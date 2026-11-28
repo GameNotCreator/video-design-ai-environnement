@@ -60,3 +60,8 @@ Metricool ; Instagram et Facebook = Metricool ; YouTube = stats publiques + Wind
 | 28/11 12:50 | video-35 Premier rendez-vous (série) | YouTube | EN | 08:00 (27/11) | 29 | 989 | 10 | – | – | – | – | – |
 | 28/11 12:50 | video-42 La coloc (série) | YouTube | EN | 04:00 | 9 | 955 | 10 | – | – | – | – | – |
 | 28/11 12:50 | video-41 Le sommeil (série) | YouTube | EN | 23:00 (27/11) | 14 | 939 | 9 | – | – | – | – | – |
+| 28/11 14:40 | video-26 Mirror (remake FR) | TikTok | FR | 14:00 (27/11) | 25 | 390 | 12 | 0 | 1 | 0 | – | – |
+| 28/11 14:40 | video-34 Partiels (série) | TikTok | FR | 08:00 | 7 | 2 (toujours bloquée) | 0 | 0 | 0 | 0 | – | – |
+| 28/11 14:40 | video-42 La coloc (série) | TikTok | FR | 11:00 | 4 | 38 | 2 | 0 | 0 | 0 | – | – |
+| 28/11 14:40 | video-43 Le chien (série) | TikTok | FR | 14:00 | 0,5 | 1 | 0 | 0 | 0 | 0 | – | – |
+| 28/11 14:40 | (Instagram et Facebook : Metricool identique au relevé de 12:50 ; YouTube EN Partiels 1 012, les autres inchangés) | – | – | – | – | – | – | – | – | – | – | – |
