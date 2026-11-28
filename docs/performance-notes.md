@@ -12,6 +12,16 @@ Limites : petits volumes (quelques centaines de vues), une vidéo par concept. C
 des lois. Une vidéo de moins de 48 h n'est pas encore jugée (video-17, video-22 au 25/11). Les chiffres YouTube de
 Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
 
+## Alerte du 28/11 (22:40) : TikTok ne distribue presque plus les vidéos du jour
+
+Les cinq vidéos publiées sur TikTok le 28/11 (Partiels, La coloc, Le chien, Mamie, Le stage) font **2 à 10 vues** au bout
+de 3 à 15 h, sauf La coloc (100). Au même âge, celles du 27/11 en faisaient 200 à 300 (Premier rendez-vous 213 à 5 h,
+Le sommeil 311 à 11 h, Mirror 278 à 20 h). Même format, même compte : ce qui a changé, c'est le volume (6 par jour depuis
+le 27/11, 12 vidéos en 36 h). C'est le sens de l'hypothèse « Cadence » (plus on publie, moins TikTok distribue chaque
+vidéo), mais aucune de ces vidéos n'a 48 h : à confirmer à l'analyse du 29/11. Instagram et Facebook : Metricool n'a pas
+de chiffres plus récents que le matin du 28/11, on ne peut pas encore dire si c'est propre à TikTok. La cadence est une
+demande du client : on la garde et on lui signale le chiffre ; c'est à lui de décider s'il faut l'alléger sur TikTok.
+
 ## Relevé du 28/11 (12:50) : la vidéo à 1 200 vues sur Instagram, c'est « Le sommeil » (série)
 
 Sources : Metricool (Instagram, Facebook ; son TikTok n'a toujours qu'un post, son YouTube n'a pas de chiffres),

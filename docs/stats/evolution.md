@@ -71,3 +71,9 @@ Metricool ; Instagram et Facebook = Metricool ; YouTube = stats publiques + Wind
 | 28/11 18:40 | video-43 Le chien (série) | TikTok | FR | 14:00 | 5 | 10 | 1 | 0 | 0 | 0 | – | 2 s |
 | 28/11 18:40 | video-34 Partiels (série) | TikTok | FR | 08:00 | 11 | 6 (toujours bloquée) | 0 | 0 | 0 | 0 | – | 3 s |
 | 28/11 18:40 | (Instagram et Facebook : Metricool n'a toujours rien de nouveau depuis le matin ; YouTube EN 944–1 013 par épisode) | – | – | – | – | – | – | – | – | – | – | – |
+| 28/11 22:40 | video-34 Partiels (série) | TikTok | FR | 08:00 | 15 | 8 | 0 | 0 | 0 | 0 | – | – |
+| 28/11 22:40 | video-42 La coloc (série) | TikTok | FR | 11:00 | 12 | 100 | 2 | 0 | 0 | 0 | – | – |
+| 28/11 22:40 | video-43 Le chien (série) | TikTok | FR | 14:00 | 9 | 10 | 1 | 0 | 0 | 0 | – | – |
+| 28/11 22:40 | video-44 Mamie (série) | TikTok | FR | 17:00 | 5,5 | 2 | 0 | 0 | 0 | 0 | – | – |
+| 28/11 22:40 | video-36 Le stage (série) | TikTok | FR | 20:00 | 2,5 | 5 | 0 | 0 | 0 | 0 | – | – |
+| 28/11 22:40 | (au même âge, les vidéos du 27/11 faisaient 213 vues à 5 h, 311 à 11 h, 278 à 20 h ; Metricool Instagram/Facebook toujours figé depuis le matin) | – | – | – | – | – | – | – | – | – | – | – |
