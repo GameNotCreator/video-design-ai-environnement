@@ -65,3 +65,9 @@ Metricool ; Instagram et Facebook = Metricool ; YouTube = stats publiques + Wind
 | 28/11 14:40 | video-42 La coloc (série) | TikTok | FR | 11:00 | 4 | 38 | 2 | 0 | 0 | 0 | – | – |
 | 28/11 14:40 | video-43 Le chien (série) | TikTok | FR | 14:00 | 0,5 | 1 | 0 | 0 | 0 | 0 | – | – |
 | 28/11 14:40 | (Instagram et Facebook : Metricool identique au relevé de 12:50 ; YouTube EN Partiels 1 012, les autres inchangés) | – | – | – | – | – | – | – | – | – | – | – |
+| 28/11 18:40 | video-26 Mirror (remake FR) | TikTok | FR | 14:00 (27/11) | 29 | 394 | 12 | 0 | 1 | 0 | temps moyen **8 s** (Metricool, le meilleur) | 8 s |
+| 28/11 18:40 | video-41 Le sommeil (série) | TikTok | FR | 23:00 (27/11) | 20 | 381 | 5 | 0 | 1 | 0 | – | 4 s |
+| 28/11 18:40 | video-42 La coloc (série) | TikTok | FR | 11:00 | 8 | 74 | 2 | 0 | 0 | 0 | – | 3 s |
+| 28/11 18:40 | video-43 Le chien (série) | TikTok | FR | 14:00 | 5 | 10 | 1 | 0 | 0 | 0 | – | 2 s |
+| 28/11 18:40 | video-34 Partiels (série) | TikTok | FR | 08:00 | 11 | 6 (toujours bloquée) | 0 | 0 | 0 | 0 | – | 3 s |
+| 28/11 18:40 | (Instagram et Facebook : Metricool n'a toujours rien de nouveau depuis le matin ; YouTube EN 944–1 013 par épisode) | – | – | – | – | – | – | – | – | – | – | – |
