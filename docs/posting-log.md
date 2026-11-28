@@ -40,3 +40,5 @@
 | 2026-12-01 04:00 | video-46 v1 « Le petit frère » (EN) | YouTube Short | 445483806 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-4778410873858208562 |
 | 2026-11-29 23:00 (test : sujet à son heure, la veille du lundi) | video-47 v1 « Le job étudiant » (FR) | TikTok, Facebook Reel, Instagram Reel | 445674862 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=1790849512726416532 |
 | 2026-12-02 00:00 | video-47 v1 « Le job étudiant » (EN) | YouTube Short | 445674929 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=8878751594953526807 |
+| 2026-11-30 08:00 (test : sujet à son heure, le lundi matin des exposés) | video-48 v1 « L'exposé de groupe » (FR) | TikTok, Facebook Reel, Instagram Reel | 445863063 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=5351453784537319315 |
+| 2026-12-02 02:00 | video-48 v1 « L'exposé de groupe » (EN) | YouTube Short | 445863112 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-3441278179867672426 |
