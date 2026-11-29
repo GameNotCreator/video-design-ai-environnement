@@ -12,6 +12,14 @@ Limites : petits volumes (quelques centaines de vues), une vidéo par concept. C
 des lois. Une vidéo de moins de 48 h n'est pas encore jugée (video-17, video-22 au 25/11). Les chiffres YouTube de
 Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
 
+## Bilan de la semaine du 23 au 29/11 (rapport : `docs/reports/2026-11-29-semaine.md`)
+
+YouTube : moins de Shorts (13 contre 17) mais une meilleure médiane par vidéo (993 contre 872) et une meilleure
+rétention (69 % contre 61 %) ; les versions françaises y font le moins. TikTok : la baisse vient du passage de l'ancien
+compte (médiane 604) au nouveau (375) et des suppressions du 28/11. Instagram (4 426 vues, deux Reels au-dessus de 1 000,
+tous deux à 23:00) devient la plateforme à suivre. Décisions : série seule, le plus fort à 23:00, suites des meilleures
+(« Nuit blanche »), test « question au spectateur + sujet à son heure » jugé au prochain bilan.
+
 ## Analyse du 29/11 (12:50) : premières vidéos jugées à 48 h
 
 | À 48 h (ou plus) | TikTok | Instagram (skip, temps moyen) |
