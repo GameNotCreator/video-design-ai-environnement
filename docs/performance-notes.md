@@ -32,10 +32,9 @@ Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
 - **YouTube EN** : six épisodes entre 828 et 1 016 vues, quel que soit le créneau (08:00, 23:00, 00:00, 02:00, 04:00) ;
   la nuit pour les États-Unis ne fait ni mieux ni moins bien. 5 784 vues au total.
 - **Facebook** : 152–275 vues par Reel, sans écart entre formats ni créneaux : pas de signal (3 002 vues au total).
-- **TikTok** : plus aucune vidéo visible après le 27/11 (voir ci-dessous). Les règles TikTok ne peuvent pas être jugées
-  tant que le client n'a pas dit pourquoi les vidéos ont disparu.
+- **TikTok** : les vidéos du 28/11 ont été supprimées par le client (29/11) ; on juge TikTok sur les suivantes.
 
-## 29/11 (10:40) : Instagram, le créneau de 23:00 ; TikTok, les vidéos du 28/11 supprimées
+## 29/11 (10:40) : Instagram, le créneau de 23:00 ; TikTok, les vidéos du 28/11 supprimées (par le client)
 
 - **Instagram : les deux seules vidéos au-dessus de 1 000 vues sont les deux publiées à 23:00** : Le sommeil (27/11,
   1 354 vues, skip 33 %, 10 s) et L'été (28/11, 1 263 vues en 11 h, skip 33 %, 11 s). Toutes les autres, à 08:00, 11:00,
@@ -46,6 +45,11 @@ Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
   à 10:40), alors que celles du 27/11 sont toujours en ligne (Le sommeil 381, Mirror 395). Supprimées par le compte ou par
   TikTok (contenu jugé répétitif, ou trop de publications) : seul le client peut le voir dans les notifications de
   l'application TikTok. Les vues très basses du 28/11 (2 à 10) venaient sans doute de là. Signalé au client.
+
+- **Correction du 29/11 (13:00) : c'est le client qui a supprimé ces vidéos TikTok**, pas TikTok (« J'ai supprimé, c'est
+  pas TikTok »). Pas de sanction ni de limite de compte : la cadence de 6 par jour n'est pas en cause pour ces
+  disparitions. Leurs vues très basses avant suppression (2 à 10 en quelques heures) restent un signal à suivre sur les
+  vidéos suivantes, à âge égal.
 
 ## Alerte du 28/11 (22:40) : TikTok ne distribue presque plus les vidéos du jour
 

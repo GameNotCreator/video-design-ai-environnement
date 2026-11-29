@@ -106,3 +106,4 @@ Metricool ; Instagram et Facebook = Metricool ; YouTube = stats publiques + Wind
 | 29/11 12:50 | Facebook (14 Reels FR du 25 au 28/11) | Facebook | FR | tous | 14–85 | 152–275 (total 3 002) | 2–6 | – | – | – | – | 2–6 s |
 | 29/11 12:50 | YouTube EN, 6 épisodes de la série (27–29/11) | YouTube | EN | 08:00, 23:00, 00:00, 02:00, 04:00 | 9–53 | 828–1 016 (total 5 784) | 8–11 | – | – | – | Windsor : 74 % vus (Premier rendez-vous, petit échantillon) | – |
 | 29/11 12:50 | TikTok : aucune vidéo publiée après le 27/11 n'est visible (les 6 du 28/11 `status_deleted` ; celles du 29/11 à 08:00 et 11:00 absentes de la liste publique) | TikTok | FR | – | – | – | – | – | – | – | – | – |
+| 29/11 13:00 | (correction : les vidéos TikTok du 28/11 ont été supprimées par le client lui-même, pas par TikTok) | TikTok | FR | – | – | – | – | – | – | – | – | – |
