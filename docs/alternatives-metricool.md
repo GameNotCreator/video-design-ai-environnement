@@ -18,3 +18,20 @@ Contraintes communes à toute solution gratuite (pas propres à Postiz) :
   YouTube ; quota par défaut 10 000 unités/jour (un envoi = 1 600) → 6 Shorts/jour, assez pour 3 par nuit.
 - **TikTok** : une app non auditée publie **en privé** (SELF_ONLY) ; l'audit prend des jours à des semaines.
 - Metricool gratuit reprend au début du mois suivant (1/12) ; les posts déjà programmés restent dans le planificateur.
+
+## Essais du 29/11 (demande du client : « essaye tous ces outils »)
+
+Fait dans la session cloud (Docker, PHP 8.3, Node 22, Python 3.13 ; PostgreSQL, MariaDB et Redis installés pour l'essai).
+
+| Outil | Résultat de l'essai | Ce qu'il manque pour publier |
+|---|---|---|
+| **Postiz** | **Fonctionne.** Compilé depuis les sources (son image Docker est sur ghcr.io, bloqué ici), avec Temporal (image via `mirror.gcr.io`, base PostgreSQL ; il a fallu retirer les champs de recherche d'exemple de Temporal, limite de 3 champs texte sans Elasticsearch). Compte créé ; la fenêtre « Connect Your Channels » propose Instagram (Facebook Business et Standalone), Facebook Page, YouTube, TikTok. Capture : `docs/tools/postiz-channels.png`. | les identifiants des apps développeur (`FACEBOOK_APP_ID/SECRET`, `YOUTUBE_CLIENT_ID/SECRET`, `TIKTOK_CLIENT_ID/SECRET`) et un serveur permanent |
+| **brightbean-studio** | **Fonctionne.** Installé (pip, PostgreSQL), compte créé ; la page « Connect a Platform » propose Facebook, Instagram (via page Facebook ou direct), TikTok, YouTube, tous « Not Configured ». Son code confirme : une app TikTok non auditée ne publie qu'en privé (`SELF_ONLY`). Capture : `docs/tools/brightbean-connect.png`. | les mêmes identifiants d'apps, un serveur permanent |
+| **tiktok-uploader** | **Fonctionne techniquement.** Installé (Playwright 1.65 + Chromium de la machine) ; essai avec une fausse session : le navigateur atteint la page d'envoi de TikTok et s'arrête à la connexion (normal). Gère l'heure de publication (`-t`) et la visibilité. | le fichier de cookies du compte TikTok du client (non officiel, risque pour le compte) |
+| **trypost** | **Pas installable ici.** Exige PHP 8.4 (la machine a 8.3) et Composer doit télécharger les archives GitHub, bloquées dans cette session : il clone les dépôts entiers à la place (disque plein, 12 Go). | un serveur avec PHP 8.4 et accès normal à GitHub |
+| **Mixpost Lite** | **Pas installable ici**, même raison (archives GitHub bloquées, 7 Go de clones). | idem ; et la version gratuite est limitée |
+| Publication directe par l'agent | YouTube Data API joignable ; `graph.facebook.com`, `graph.instagram.com`, `open.tiktokapis.com` **bloqués** par le réseau de la session (à autoriser si on choisit cette voie). | les apps développeur + l'autorisation de ces hôtes |
+
+Conclusion : **Postiz** est le plus complet et le seul testé de bout en bout jusqu'à l'écran de connexion des réseaux ;
+brightbean-studio est l'alternative plus légère (Django). Les deux demandent un serveur allumé en permanence (pas cette
+session cloud, qui s'éteint) et les apps développeur Meta, Google et TikTok du client.
