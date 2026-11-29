@@ -23,7 +23,7 @@ dans `docs/alternatives-metricool.md` était fausse sur ce point. Conséquences 
 - les vidéos TikTok du 29/11 « absentes de la liste publique » (relevé de 12:50) n'ont jamais été publiées : pas de
   suppression, pas de sanction ;
 - aucune vidéo du 29/11 ne peut être jugée ; les règles « sujet à son heure » et « question au spectateur » restent à tester ;
-- la file du 30/11 au 04/12 (31 publications) échouera de la même façon tant que la limite n'est pas levée ;
+- la file du 30/11 au 04/12 (21 publications : 7 FR sur 3 réseaux et 14 Shorts) échouera de la même façon tant que la limite n'est pas levée ;
 - les 7 publications en erreur n'ont jamais été vues : on pourra les reprogrammer une fois la limite levée (ce ne sont
   pas des anciennes vidéos pour le public).
 
