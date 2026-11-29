@@ -93,3 +93,16 @@ Metricool ; Instagram et Facebook = Metricool ; YouTube = stats publiques + Wind
 | 29/11 10:40 | video-44 Mamie (série) | Instagram | FR | 17:00 (28/11) | 18 | 166 | 3 | – | – | – | skip 46,8 % | 8,1 s |
 | 29/11 10:40 | video-36 Le stage (série) | Instagram | FR | 20:00 (28/11) | 15 | 166 | 2 | – | – | – | skip 57,7 % | 5,2 s |
 | 29/11 10:40 | **les 6 vidéos TikTok du 28/11** (Partiels, La coloc, Le chien, Mamie, Le stage, L'été) | TikTok | FR | 28/11 | – | **supprimées** (page publique : `status_deleted`) | – | – | – | – | – | – |
+| 29/11 12:50 | video-35 Premier rendez-vous (série) | TikTok | FR | 08:00 (27/11) | **53** | 393 | 10 | 0 | 0 | 0 | – | 2 s |
+| 29/11 12:50 | video-41 Le sommeil (série) | TikTok | FR | 23:00 (27/11) | 38 | 384 | 5 | 0 | 1 | 0 | – | 4 s |
+| 29/11 12:50 | video-26 Mirror (remake FR) | TikTok | FR | 14:00 (27/11) | **48** | 399 | 12 | 0 | 1 | 0 | – | 8 s |
+| 29/11 12:50 | video-31 Premiers pas (perte) | TikTok | FR | 11:00 (27/11) | **50** | 140 | 4 | 0 | 0 | 0 | – | 2 s |
+| 29/11 12:50 | video-20 Fetch (remake FR) | TikTok | FR | 17:00 (27/11) | 45 | 144 | 3 | 0 | 0 | 0 | – | 4 s |
+| 29/11 12:50 | video-9 Surgeon (remake FR) | TikTok | FR | 20:00 (27/11) | 42 | 135 | 4 | 0 | 0 | 0 | – | 2 s |
+| 29/11 12:50 | video-33 Fais un vœu (perte) | TikTok | FR | 22:25 (26/11) | **63** | 375 | 4 | 0 | 0 | 1 | – | 2 s |
+| 29/11 12:50 | video-35 Premier rendez-vous (série) | Instagram | FR | 08:00 (27/11) | **53** | 150 | 3 | – | – | 0 | skip 46,7 % | 6,7 s |
+| 29/11 12:50 | video-31 Premiers pas (perte) | Instagram | FR | 11:00 (27/11) | **50** | 23 | 2 | – | – | 0 | skip 76,5 % | 2,8 s |
+| 29/11 12:50 | video-33 Fais un vœu (perte) | Instagram | FR | 22:50 (26/11) | **62** | 214 | 6 | – | – | 0 | skip 72,8 % | 4,3 s |
+| 29/11 12:50 | Facebook (14 Reels FR du 25 au 28/11) | Facebook | FR | tous | 14–85 | 152–275 (total 3 002) | 2–6 | – | – | – | – | 2–6 s |
+| 29/11 12:50 | YouTube EN, 6 épisodes de la série (27–29/11) | YouTube | EN | 08:00, 23:00, 00:00, 02:00, 04:00 | 9–53 | 828–1 016 (total 5 784) | 8–11 | – | – | – | Windsor : 74 % vus (Premier rendez-vous, petit échantillon) | – |
+| 29/11 12:50 | TikTok : aucune vidéo publiée après le 27/11 n'est visible (les 6 du 28/11 `status_deleted` ; celles du 29/11 à 08:00 et 11:00 absentes de la liste publique) | TikTok | FR | – | – | – | – | – | – | – | – | – |

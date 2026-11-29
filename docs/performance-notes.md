@@ -1,6 +1,6 @@
 # Ce qui marche — stats réelles et règles qui en découlent
 
-Mise à jour : **2026-11-28** (relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
+Mise à jour : **2026-11-29** (relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
 - **stats privées Windsor.ai** (TikTok Studio + YouTube Studio : rétention seconde par seconde, pays, sources de
   trafic) → `docs/stats/2026-11-25/windsor_*.csv`, procédure `docs/stats/windsor.md` ;
 - stats publiques (`python3 tools/stats.py`) → `docs/stats/2026-11-25/youtube.csv`, `tiktok.csv`.
@@ -11,6 +11,29 @@ Instagram `mystudy.skills`, Facebook `Welockin` (Instagram et Facebook : reliés
 Limites : petits volumes (quelques centaines de vues), une vidéo par concept. Ce sont des tendances à confirmer, pas
 des lois. Une vidéo de moins de 48 h n'est pas encore jugée (video-17, video-22 au 25/11). Les chiffres YouTube de
 Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
+
+## Analyse du 29/11 (12:50) : premières vidéos jugées à 48 h
+
+| À 48 h (ou plus) | TikTok | Instagram (skip, temps moyen) |
+|---|---:|---|
+| Premier rendez-vous (série, 08:00) | 393 | 150 (47 %, 6,7 s) |
+| Le sommeil (série, 23:00) — 38 h | 384 | **1 354** (33 %, 10,0 s) |
+| Mirror (remake, 14:00) | 399 | 179 (40 %, 7,6 s) |
+| Premiers pas (perte, 11:00) | 140 | 23 (77 %, 2,8 s) |
+| Fais un vœu (perte, 22:25) | 375 | 214 (73 %, 4,3 s) |
+
+- **La série tient face aux histoires de perte** sur les deux plateformes jugées (TikTok 393/384 contre 140/375 ;
+  Instagram 150/1 354 contre 23/214) et les histoires de perte font fuir dès la première seconde sur Instagram (skip
+  73–77 %). → **La série « Deux trajectoires » devient le format par défaut** (règle confirmée : deux vidéos de plus de
+  48 h dans le même sens).
+- **Instagram, 23:00** : Le sommeil (1 354) et L'été (1 263 en 13 h) sont les deux seules au-dessus de 1 000 ; Fais un vœu,
+  publié à 22:50 mais histoire de perte, reste à 214. → C'est **la série à 23:00** qui marche. Règle provisoire (L'été aura
+  48 h le 30/11 à 23:00) : le concept le plus fort du jour va à 23:00.
+- **YouTube EN** : six épisodes entre 828 et 1 016 vues, quel que soit le créneau (08:00, 23:00, 00:00, 02:00, 04:00) ;
+  la nuit pour les États-Unis ne fait ni mieux ni moins bien. 5 784 vues au total.
+- **Facebook** : 152–275 vues par Reel, sans écart entre formats ni créneaux : pas de signal (3 002 vues au total).
+- **TikTok** : plus aucune vidéo visible après le 27/11 (voir ci-dessous). Les règles TikTok ne peuvent pas être jugées
+  tant que le client n'a pas dit pourquoi les vidéos ont disparu.
 
 ## 29/11 (10:40) : Instagram, le créneau de 23:00 ; TikTok, les vidéos du 28/11 supprimées
 
@@ -259,6 +282,10 @@ Historique (20/11) : le pixel 2.5D écrase le motion design plat (48 vues contre
 - **Légende** : une question fermée ou un aveu (« Tag the friend who… », « Be honest: yes or no? ») plutôt qu'une
   question ouverte ; épingler un commentaire.
 - **Cover** : régler à la main la miniature sur le poster (frame 0) sur chaque plateforme.
+- **Format par défaut : la série « Deux trajectoires »** (confirmé le 29/11 à 48 h : elle bat ou égale les histoires
+  de perte sur TikTok et Instagram ; les histoires de perte ont un skip de 73–77 % sur Instagram).
+- **Instagram : le concept le plus fort du jour à 23:00** (règle provisoire du 29/11 : Le sommeil 1 354 et L'été 1 263,
+  contre 150–214 pour tous les autres créneaux ; à confirmer quand L'été aura 48 h).
 - **Hook = une question sur la vie du spectateur, sujet à son heure (hypothèse du 28/11, à tester)** : Le sommeil
   (« t'as dormi à quelle heure hier ? », publié à 23 h) fait 1 287 vues Instagram contre 149–214 pour les autres. À tester
   sur deux vidéos (Le petit frère dimanche 20:00 « T'as promis quoi à ton petit frère ce week-end ? », Le job étudiant
