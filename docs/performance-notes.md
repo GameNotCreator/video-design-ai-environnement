@@ -12,6 +12,24 @@ Limites : petits volumes (quelques centaines de vues), une vidéo par concept. C
 des lois. Une vidéo de moins de 48 h n'est pas encore jugée (video-17, video-22 au 25/11). Les chiffres YouTube de
 Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
 
+## Alerte du 29/11 (23:05) : plus rien n'est publié depuis le 29/11 04:00 (limite Metricool)
+
+Toutes les publications du 29/11 à partir de 04:00 sont en **ERROR « You have reached your Metricool account limit »**
+sur chaque réseau : YouTube 04:00 (Erasmus EN), puis FR 08:00 (Erasmus), 11:00 (Le permis), 14:00 (Le projet),
+17:00 (Les amis), 20:00 (Le petit frère), 23:00 (Le job étudiant), soit 6 vidéos FR × 3 réseaux et 1 Short. Dernières
+publications réussies : YouTube 29/11 00:00 et 02:00. Metricool **accepte** encore les programmations par l'API
+(video-54 programmée à 23:04, statut PENDING), mais les **refuse à l'heure de publication** : la note du 29/11 15:00
+dans `docs/alternatives-metricool.md` était fausse sur ce point. Conséquences :
+- les vidéos TikTok du 29/11 « absentes de la liste publique » (relevé de 12:50) n'ont jamais été publiées : pas de
+  suppression, pas de sanction ;
+- aucune vidéo du 29/11 ne peut être jugée ; les règles « sujet à son heure » et « question au spectateur » restent à tester ;
+- la file du 30/11 au 04/12 (31 publications) échouera de la même façon tant que la limite n'est pas levée ;
+- les 7 publications en erreur n'ont jamais été vues : on pourra les reprogrammer une fois la limite levée (ce ne sont
+  pas des anciennes vidéos pour le public).
+
+Instagram à 24 h : « L'été » (28/11 23:00) **1 263 vues** contre 166–202 pour les cinq autres Reels du 28/11 : troisième
+vidéo à 23:00 au-dessus de 1 200, la règle provisoire « le plus fort à 23:00 » tient. Facebook (28/11) : 197–264 vues.
+
 ## Bilan de la semaine du 23 au 29/11 (rapport : `docs/reports/2026-11-29-semaine.md`)
 
 YouTube : moins de Shorts (13 contre 17) mais une meilleure médiane par vidéo (993 contre 872) et une meilleure

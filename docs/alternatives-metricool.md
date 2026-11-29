@@ -37,3 +37,7 @@ brightbean-studio est l'alternative plus légère (Django). Les deux demandent u
 session cloud, qui s'éteint) et les apps développeur Meta, Google et TikTok du client.
 
 > 29/11 15:00 : malgré la limite annoncée par le client, Metricool accepte encore les programmations par l'API (video-52 programmée normalement).
+>
+> **Correction du 29/11 23:05** : Metricool accepte la programmation, mais la publication échoue à l'heure prévue
+> (« You have reached your Metricool account limit ») depuis le 29/11 04:00. Rien n'est sorti depuis ; voir
+> l'alerte dans `docs/performance-notes.md`.

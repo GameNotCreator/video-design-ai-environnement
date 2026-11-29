@@ -107,3 +107,7 @@ Metricool ; Instagram et Facebook = Metricool ; YouTube = stats publiques + Wind
 | 29/11 12:50 | YouTube EN, 6 épisodes de la série (27–29/11) | YouTube | EN | 08:00, 23:00, 00:00, 02:00, 04:00 | 9–53 | 828–1 016 (total 5 784) | 8–11 | – | – | – | Windsor : 74 % vus (Premier rendez-vous, petit échantillon) | – |
 | 29/11 12:50 | TikTok : aucune vidéo publiée après le 27/11 n'est visible (les 6 du 28/11 `status_deleted` ; celles du 29/11 à 08:00 et 11:00 absentes de la liste publique) | TikTok | FR | – | – | – | – | – | – | – | – | – |
 | 29/11 13:00 | (correction : les vidéos TikTok du 28/11 ont été supprimées par le client lui-même, pas par TikTok) | TikTok | FR | – | – | – | – | – | – | – | – | – |
+| 29/11 23:05 | video-37 L'été (série) | Instagram | FR | 23:00 (28/11) | 24 | **1 263** | – | – | – | – | skip 32,9 % | – |
+| 29/11 23:05 | 5 autres Reels du 28/11 (07:00–20:00) | Instagram | FR | 08:00–20:00 | 24–39 | 166–202 | – | – | – | – | skip 43–58 % | – |
+| 29/11 23:05 | 6 Reels du 28/11 | Facebook | FR | 08:00–23:00 | 24–39 | 197–264 | – | – | – | – | – | – |
+| 29/11 23:05 | **aucune publication depuis le 29/11 04:00** : 7 envois en erreur « Metricool account limit » (6 FR × TikTok/Facebook/Instagram, 1 Short YouTube) | tous | FR, EN | – | – | – | – | – | – | – | – | – |

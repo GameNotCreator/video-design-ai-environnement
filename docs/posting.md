@@ -53,3 +53,10 @@ planificateur Metricool avant son heure (lien `plannerUrl` donné à chaque fois
 `getScheduledPosts` (3 jours) avant de produire : ne pas doubler un créneau. Un post publié y reste avec `status:
 PUBLISHED` et son `publicUrl` (le noter dans le journal). Stats : le TikTok **study_lock.in** et la page Facebook sont
 lus par **Metricool** (`docs/stats/metricool.md`) ; Windsor ne connaît que l'ancien TikTok @welockin.study et YouTube.
+
+**À chaque passage, regarder aussi le statut des posts déjà passés** (`getScheduledPosts` sur les dernières 24 h) :
+`status: ERROR` doit être signalé au client dans le message du passage. Depuis le 29/11 04:00, tout échoue avec
+« You have reached your Metricool account limit » (alerte dans `docs/performance-notes.md`) : la programmation par
+l'API est acceptée, la publication non. Tant que c'est le cas, on produit et on programme quand même (la file sortira
+si la limite est levée), on le dit en une ligne au client, et on garde la liste des posts en erreur pour les
+reprogrammer quand ça remarche (ils n'ont jamais été vus).
