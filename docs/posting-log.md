@@ -50,3 +50,5 @@
 | 2026-12-03 02:00 | video-51 v1 « La course » (EN) | YouTube Short | 446252574 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8704483893682680809 |
 | 2026-11-30 20:00 (test : sujet à son heure, l'heure du dîner) | video-52 v1 « Le dîner de famille » (FR) | TikTok, Facebook Reel, Instagram Reel | 446430743 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2779572821669232398 |
 | 2026-12-03 04:00 | video-52 v1 « Le dîner de famille » (EN) | YouTube Short | 446430878 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=7429535767672999076 |
+| 2026-11-30 23:00 (règle provisoire : le plus fort à 23:00 ; sujet à son heure) | video-53 v1 « Minuit » (FR) | TikTok, Facebook Reel, Instagram Reel | 446655627 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-4092231685068273274 |
+| 2026-12-04 00:00 | video-53 v1 « Minuit » (EN) | YouTube Short | 446655667 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=5947058010259605281 |
