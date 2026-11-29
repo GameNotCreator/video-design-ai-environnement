@@ -35,3 +35,5 @@ Fait dans la session cloud (Docker, PHP 8.3, Node 22, Python 3.13 ; PostgreSQL, 
 Conclusion : **Postiz** est le plus complet et le seul testé de bout en bout jusqu'à l'écran de connexion des réseaux ;
 brightbean-studio est l'alternative plus légère (Django). Les deux demandent un serveur allumé en permanence (pas cette
 session cloud, qui s'éteint) et les apps développeur Meta, Google et TikTok du client.
+
+> 29/11 15:00 : malgré la limite annoncée par le client, Metricool accepte encore les programmations par l'API (video-52 programmée normalement).
