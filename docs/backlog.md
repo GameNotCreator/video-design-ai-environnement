@@ -23,7 +23,7 @@ de perte sur 3 épisodes, le dire au client et proposer autre chose.
 | 9 | Janvier (résolutions) | la même liste le 1er janvier ; en juin : jaunie / tout est coché — **à programmer entre le 28/12 et le 02/01** | à faire (date fixe) |
 | 10 | La coloc | dimanche soir : scrolle dans le canapé / fait le ménage et cuisine ; lundi : vaisselle empilée, coloc fâchée / coloc qui l'invite à dîner | fait (video-42), programmé 28/11 11:00 |
 | 11 | Le mémoire | les mois de rédaction : scrolle / écrit ; soutenance : page blanche, jury perplexe / applaudissements | à faire |
-| 12 | Le concours | préparation d'un concours (médecine, école) : scrolle / révise ; résultats : nom absent / nom sur la liste | à faire |
+| 12 | Le concours | préparation d'un concours (médecine, école) : scrolle / révise ; résultats : nom absent / nom sur la liste | fait (video-49), programmé 30/11 11:00 (YouTube EN 02/12 04:00) ; l'heure des résultats |
 | 14 | La musique | les soirées : scrolle / pratique le piano ; un an après : regarde des covers / joue devant ses amis | à faire |
 | 15 | Le sommeil | 23 h : scrolle jusqu'à 3 h / téléphone verrouillé, dort ; le matin : zombie en amphi / frais et réveillé | fait (video-41), programmé 27/11 23:00 (demande du client) |
 | 16 | Les amis | samedi : scrolle seul dans sa chambre / téléphone verrouillé, sort avec ses amis ; dimanche : photos des autres / il est sur les photos — choisi le 28/11 : les deux meilleures sur TikTok sont des histoires de lien (Premier rendez-vous, Le sommeil) | fait (video-45), programmé 29/11 17:00 (YouTube EN 01/12 02:00) |
