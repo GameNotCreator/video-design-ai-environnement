@@ -83,3 +83,5 @@ Metricool ; Instagram et Facebook = Metricool ; YouTube = stats publiques + Wind
 | 29/11 02:40 | video-36 Le stage (série) | YouTube | EN | 00:00 | 1,5 | 378 | 7 | – | – | – | – | – |
 | 29/11 02:40 | video-33 Fais un vœu | TikTok | FR | 22:25 (26/11) | 53 | 374 | 4 | 0 | 0 | 1 | – | – |
 | 29/11 02:40 | (Metricool Instagram/Facebook : toujours rien après le matin du 28/11) | – | – | – | – | – | – | – | – | – | – | – |
+| 29/11 06:40 | video-42 La coloc (série) | TikTok | FR | 11:00 (28/11) | 20 | 164 | 2 | 0 | 0 | 0 | – | – |
+| 29/11 06:40 | (les autres vidéos TikTok du 28/11 restent à 4–10 vues ; Metricool Instagram/Facebook figé depuis le 28/11 au matin) | – | – | – | – | – | – | – | – | – | – | – |
