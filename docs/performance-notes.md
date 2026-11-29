@@ -12,6 +12,18 @@ Limites : petits volumes (quelques centaines de vues), une vidéo par concept. C
 des lois. Une vidéo de moins de 48 h n'est pas encore jugée (video-17, video-22 au 25/11). Les chiffres YouTube de
 Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
 
+## 29/11 (10:40) : Instagram, le créneau de 23:00 ; TikTok, les vidéos du 28/11 supprimées
+
+- **Instagram : les deux seules vidéos au-dessus de 1 000 vues sont les deux publiées à 23:00** : Le sommeil (27/11,
+  1 354 vues, skip 33 %, 10 s) et L'été (28/11, 1 263 vues en 11 h, skip 33 %, 11 s). Toutes les autres, à 08:00, 11:00,
+  14:00, 17:00 et 20:00, font 150–200 vues (skip 43–58 %). L'été n'a rien d'un sujet « de nuit » (une guitare en été) :
+  c'est le **créneau**, pas seulement le sujet, qui fait la différence. À valider à 48 h (L'été le 30/11 à 23:00) ; en
+  attendant, mettre le concept le plus fort de chaque jour à 23:00.
+- **TikTok : les six vidéos publiées le 28/11 ont disparu** : leur page publique répond `status_deleted` (vérifié le 29/11
+  à 10:40), alors que celles du 27/11 sont toujours en ligne (Le sommeil 381, Mirror 395). Supprimées par le compte ou par
+  TikTok (contenu jugé répétitif, ou trop de publications) : seul le client peut le voir dans les notifications de
+  l'application TikTok. Les vues très basses du 28/11 (2 à 10) venaient sans doute de là. Signalé au client.
+
 ## Alerte du 28/11 (22:40) : TikTok ne distribue presque plus les vidéos du jour
 
 Les cinq vidéos publiées sur TikTok le 28/11 (Partiels, La coloc, Le chien, Mamie, Le stage) font **2 à 10 vues** au bout

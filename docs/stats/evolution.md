@@ -85,3 +85,11 @@ Metricool ; Instagram et Facebook = Metricool ; YouTube = stats publiques + Wind
 | 29/11 02:40 | (Metricool Instagram/Facebook : toujours rien après le matin du 28/11) | – | – | – | – | – | – | – | – | – | – | – |
 | 29/11 06:40 | video-42 La coloc (série) | TikTok | FR | 11:00 (28/11) | 20 | 164 | 2 | 0 | 0 | 0 | – | – |
 | 29/11 06:40 | (les autres vidéos TikTok du 28/11 restent à 4–10 vues ; Metricool Instagram/Facebook figé depuis le 28/11 au matin) | – | – | – | – | – | – | – | – | – | – | – |
+| 29/11 10:40 | video-37 L'été (série) | Instagram | FR | 23:00 (28/11) | 11 | **1 263** | 20 | – | – | – | skip **32,9 %** | **11,0 s** |
+| 29/11 10:40 | video-41 Le sommeil (série) | Instagram | FR | 23:00 (27/11) | 35 | **1 354** | 29 | – | – | – | skip 33,3 % | 10,0 s |
+| 29/11 10:40 | video-34 Partiels (série) | Instagram | FR | 08:00 (28/11) | 27 | 202 | 6 | – | – | – | skip 46,1 % | 7,3 s |
+| 29/11 10:40 | video-42 La coloc (série) | Instagram | FR | 11:00 (28/11) | 24 | 168 | 2 | – | – | – | skip 49,0 % | 7,2 s |
+| 29/11 10:40 | video-43 Le chien (série) | Instagram | FR | 14:00 (28/11) | 21 | 194 | 3 | – | – | – | skip 43,0 % | 8,5 s |
+| 29/11 10:40 | video-44 Mamie (série) | Instagram | FR | 17:00 (28/11) | 18 | 166 | 3 | – | – | – | skip 46,8 % | 8,1 s |
+| 29/11 10:40 | video-36 Le stage (série) | Instagram | FR | 20:00 (28/11) | 15 | 166 | 2 | – | – | – | skip 57,7 % | 5,2 s |
+| 29/11 10:40 | **les 6 vidéos TikTok du 28/11** (Partiels, La coloc, Le chien, Mamie, Le stage, L'été) | TikTok | FR | 28/11 | – | **supprimées** (page publique : `status_deleted`) | – | – | – | – | – | – |
