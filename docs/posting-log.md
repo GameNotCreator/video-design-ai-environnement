@@ -46,3 +46,5 @@
 | 2026-12-02 04:00 | video-49 v1 « Le concours » (EN) | YouTube Short | 446011750 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=3081098820514498605 |
 | 2026-11-30 14:00 (test : sujet à son heure, l'heure des révisions à la BU) | video-50 v1 « La bibliothèque » (FR) | TikTok, Facebook Reel, Instagram Reel | 446130019 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2719340339420180892 |
 | 2026-12-03 00:00 | video-50 v1 « La bibliothèque » (EN) | YouTube Short | 446130031 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=7620714302512120364 |
+| 2026-11-30 17:00 (test : sujet à son heure, le footing de 17 h) | video-51 v1 « La course » (FR) | TikTok, Facebook Reel, Instagram Reel | 446252527 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-5829039543606425748 |
+| 2026-12-03 02:00 | video-51 v1 « La course » (EN) | YouTube Short | 446252574 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8704483893682680809 |
