@@ -54,3 +54,5 @@
 | 2026-12-04 00:00 | video-53 v1 « Minuit » (EN) | YouTube Short | 446655667 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=5947058010259605281 |
 | 2026-12-01 08:00 (test : sujet à son heure, l'heure des trains du matin) | video-54 v1 « Le train » (FR) | TikTok, Facebook Reel, Instagram Reel | 446881905 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2977927935612337539 |
 | 2026-12-04 02:00 | video-54 v1 « Le train » (EN) | YouTube Short | 446881969 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-1331761377277424005 |
+| 2026-12-01 11:00 (test : sujet à son heure, juste avant le déjeuner) | video-55 v1 « Le resto U » (FR) | TikTok, Facebook Reel, Instagram Reel | 447083920 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=4501251036715502588 |
+| 2026-12-04 04:00 | video-55 v1 « Le resto U » (EN) | YouTube Short | 447084004 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2079179991758190796 |
