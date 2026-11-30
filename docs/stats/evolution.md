@@ -117,3 +117,4 @@ Metricool ; Instagram et Facebook = Metricool ; YouTube = stats publiques + Wind
 | 30/11 02:40 | video-37 L'été EN « Same summer, two Septembers » | YouTube | EN | 02:00 (29/11) | 25 | 1 006 | 8 | – | – | – | – | – |
 | 30/11 02:40 | toujours bloqué : Shorts du 30/11 00:00 et 02:00 en erreur « Metricool account limit » (9 envois en échec depuis le 29/11 04:00) | tous | FR, EN | – | – | – | – | – | – | – | – | – |
 | 30/11 06:40 | (aucune donnée nouvelle : rien publié depuis le 29/11 02:00 ; Short du 30/11 04:00 aussi en erreur « Metricool account limit », 10 envois en échec) | tous | FR, EN | – | – | – | – | – | – | – | – | – |
+| 30/11 10:40 | (aucune donnée nouvelle ; publication FR du 30/11 08:00 aussi en erreur « Metricool account limit » : 11 envois en échec depuis le 29/11 04:00) | tous | FR, EN | – | – | – | – | – | – | – | – | – |
