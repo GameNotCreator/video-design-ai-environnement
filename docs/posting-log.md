@@ -65,3 +65,5 @@
 | 2026-12-05 04:00 | video-58 v1 « Le concert » (EN) | YouTube Short | 447796863 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=4082345180530888130 |
 | 2026-12-01 20:00 (sujet à son heure : l'heure où les parents appellent) | video-59 v1 « L'appel de papa » (FR) | TikTok, Facebook Reel, Instagram Reel | 448195699 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=1758411943064324967 |
 | 2026-12-06 00:00 | video-59 v1 « L'appel de papa » (EN) | YouTube Short | 448195781 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=6635983044924034010 |
+| 2026-12-01 23:00 (règle confirmée : le concept le plus fort du jour à 23:00) | video-60 v1 « Le voisin » (FR) | TikTok, Facebook Reel, Instagram Reel | 448514966 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=6669205748267631328 |
+| 2026-12-06 02:00 | video-60 v1 « Le voisin » (EN) | YouTube Short | 448515059 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-6882324476347659783 |
