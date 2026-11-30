@@ -1,6 +1,6 @@
 # Ce qui marche — stats réelles et règles qui en découlent
 
-Mise à jour : **2026-11-29** (relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
+Mise à jour : **2026-11-30** (relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
 - **stats privées Windsor.ai** (TikTok Studio + YouTube Studio : rétention seconde par seconde, pays, sources de
   trafic) → `docs/stats/2026-11-25/windsor_*.csv`, procédure `docs/stats/windsor.md` ;
 - stats publiques (`python3 tools/stats.py`) → `docs/stats/2026-11-25/youtube.csv`, `tiktok.csv`.
@@ -11,6 +11,24 @@ Instagram `mystudy.skills`, Facebook `Welockin` (Instagram et Facebook : reliés
 Limites : petits volumes (quelques centaines de vues), une vidéo par concept. Ce sont des tendances à confirmer, pas
 des lois. Une vidéo de moins de 48 h n'est pas encore jugée (video-17, video-22 au 25/11). Les chiffres YouTube de
 Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
+
+## Analyse du 30/11 (12:50) : rien de neuf n'est sorti, la file est bloquée
+
+- **Publication** : Metricool refuse tout depuis le 29/11 04:00 (« account limit ») : 11 envois en erreur (6 vidéos FR
+  du 29/11, celle du 30/11 08:00, 4 Shorts). Les tests « question au spectateur + sujet à son heure » (Le petit frère,
+  Le job étudiant, L'exposé…) **n'ont jamais été publiés** : ils restent à tester.
+- **Publication à la main par le client** : video-56 « La lettre de motivation » est sortie le 30/11 à 07:35 sur Instagram
+  (158 vues, skip 58 %, 5,3 s à 5 h) et Facebook (199 vues à 5 h, autant que les autres Reels à 2–4 jours). Son post
+  Metricool du 01/12 14:00 est passé en brouillon pour éviter un doublon.
+- **Instagram** : Le sommeil 1 354 (62 h) et L'été 1 281 (38 h), tous deux à 23:00, contre 23–214 pour les 11 autres ;
+  ils sont aussi regardés deux fois plus longtemps (10–11 s, skip 33 % contre 39–77 %). La règle « le plus fort à 23:00 »
+  sera confirmée ce soir quand L'été aura 48 h.
+- **YouTube EN** (Windsor) : les 6 Shorts de la série font 938–1 017 vues, 57–61 % regardés, 16–17,6 s en moyenne, quel
+  que soit le créneau ; **aucun abonné gagné** (les anciens Shorts anglais « Stop scrolling » et « How much time » en
+  avaient gagné 1–2). À surveiller : la série plaît mais ne fait pas s'abonner.
+- **TikTok** : pas de donnée nouvelle (vidéos du 28/11 supprimées par le client, rien publié depuis). À 3 jours : Premier
+  rendez-vous 434 et Le sommeil 384 (série) contre 135–545 pour les histoires de perte (Mirror 545) : pas de changement.
+- **Règles** : aucune ne change (pas de vidéo nouvelle de plus de 48 h).
 
 ## Alerte du 29/11 (23:05) : plus rien n'est publié depuis le 29/11 04:00 (limite Metricool)
 
