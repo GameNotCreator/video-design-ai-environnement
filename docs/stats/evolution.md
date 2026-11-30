@@ -127,3 +127,4 @@ Metricool ; Instagram et Facebook = Metricool ; YouTube = stats publiques + Wind
 | 30/11 12:50 | 6 Shorts de la série (27–29/11) | YouTube | EN | 08:00, 23:00, 00:00, 02:00, 04:00 | 35–78 | 938–1 017 | 7–11 | – | – | – | Windsor : 57,6–61,4 % vus | 15,9–17,6 s, **0 abonné gagné** |
 | 30/11 12:50 | TikTok study_lock.in (dernières visibles, 27/11) : Premier rendez-vous 434, Mirror 545, Le sommeil 384, 3 histoires de perte 135–144 | TikTok | FR | 08:00–23:00 | 75–90 | 135–545 | 3–20 | 0 | 0–1 | – | Metricool : 96–99 % vus en entier (chiffre douteux) | – |
 | 30/11 12:50 | **rien de publié par Metricool depuis le 29/11 02:00** (11 envois en erreur « account limit ») | tous | FR, EN | – | – | – | – | – | – | – | – | – |
+| 30/11 14:40 | (aucune donnée nouvelle ; publications FR du 30/11 11:00 et 14:00 aussi en erreur « Metricool account limit » : 13 envois en échec ; pas d'autre publication à la main vue) | tous | FR, EN | – | – | – | – | – | – | – | – | – |
