@@ -129,3 +129,5 @@ Metricool ; Instagram et Facebook = Metricool ; YouTube = stats publiques + Wind
 | 30/11 12:50 | **rien de publié par Metricool depuis le 29/11 02:00** (11 envois en erreur « account limit ») | tous | FR, EN | – | – | – | – | – | – | – | – | – |
 | 30/11 14:40 | (aucune donnée nouvelle ; publications FR du 30/11 11:00 et 14:00 aussi en erreur « Metricool account limit » : 13 envois en échec ; pas d'autre publication à la main vue) | tous | FR, EN | – | – | – | – | – | – | – | – | – |
 | 30/11 18:40 | (aucune donnée nouvelle ; publication FR du 30/11 17:00 aussi en erreur « Metricool account limit » : 14 envois en échec ; pas d'autre publication à la main vue) | tous | FR, EN | – | – | – | – | – | – | – | – | – |
+| 30/11 22:40 | video-37 L'été (série) — **48 h** | Instagram | FR | 23:00 (28/11) | 48 | **1 281** | – | – | – | – | skip 33,2 % | 10,9 s |
+| 30/11 22:40 | (publication FR du 30/11 20:00 aussi en erreur « Metricool account limit » : 15 envois en échec ; pas d'autre publication à la main vue) | tous | FR, EN | – | – | – | – | – | – | – | – | – |

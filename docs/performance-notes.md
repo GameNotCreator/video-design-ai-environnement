@@ -332,8 +332,8 @@ Historique (20/11) : le pixel 2.5D écrase le motion design plat (48 vues contre
 - **Cover** : régler à la main la miniature sur le poster (frame 0) sur chaque plateforme.
 - **Format par défaut : la série « Deux trajectoires »** (confirmé le 29/11 à 48 h : elle bat ou égale les histoires
   de perte sur TikTok et Instagram ; les histoires de perte ont un skip de 73–77 % sur Instagram).
-- **Instagram : le concept le plus fort du jour à 23:00** (règle provisoire du 29/11 : Le sommeil 1 354 et L'été 1 263,
-  contre 150–214 pour tous les autres créneaux ; à confirmer quand L'été aura 48 h).
+- **Instagram : le concept le plus fort du jour à 23:00** (**confirmée le 30/11 à 48 h** : Le sommeil 1 354 et L'été
+  1 281, tous deux à 23:00, regardés 10–11 s avec 33 % de skip, contre 23–214 vues et 39–77 % de skip pour les 11 autres).
 - **Hook = une question sur la vie du spectateur, sujet à son heure (hypothèse du 28/11, à tester)** : Le sommeil
   (« t'as dormi à quelle heure hier ? », publié à 23 h) fait 1 287 vues Instagram contre 149–214 pour les autres. À tester
   sur deux vidéos (Le petit frère dimanche 20:00 « T'as promis quoi à ton petit frère ce week-end ? », Le job étudiant

@@ -10,8 +10,7 @@ de `brand/welockin/facts.md` seulement ; varier les situations étudiantes). Rev
 de perte sur 3 épisodes, le dire au client et proposer autre chose.
 
 **Plan du 30/11 (analyse de 12:50)** : 01/12 14:00 (créneau libéré, video-56 publiée à la main) → Le concert (« La musique » écartée : trop proche de « L'été ») ;
-01/12 20:00 → L'appel de papa (« un être vivant qui attend ») ; 01/12 23:00 → Nuit blanche (suite de « Le sommeil »,
-n°1 Instagram, règle 23:00). Les tests « sujet à son heure » n'ont jamais été publiés (Metricool bloqué) : on les garde.
+01/12 20:00 → L'appel de papa (« un être vivant qui attend ») ; 01/12 23:00 → Le voisin (« Nuit blanche » écartée : remake de « Le sommeil » ; règle 23:00 confirmée le 30/11). Les tests « sujet à son heure » n'ont jamais été publiés (Metricool bloqué) : on les garde.
 
 | # | Titre | Idée (en haut scrolle / en bas verrouille) | Statut |
 |---|---|---|---|
@@ -31,7 +30,7 @@ n°1 Instagram, règle 23:00). Les tests « sujet à son heure » n'ont jamais �
 | 30 | La lettre de motivation | le master qu'il veut, dossier à envoyer : scrolle, envoie un dossier bâclé / écrit sa lettre ; la réponse : refus / « Convoqué à l'entretien » — viser **14:00** ; hook « T'as envoyé ta candidature de master ? » | fait (video-56), publiée à la main par le client le 30/11 07:35 (Instagram, Facebook) ; post Metricool du 01/12 14:00 passé en brouillon ; YouTube EN 05/12 00:00 |
 | 14 | La musique | les soirées : scrolle / pratique le piano ; un an après : regarde des covers / joue devant ses amis | écartée le 30/11 : trop proche de « L'été » (video-37, il apprend la guitare et joue devant ses amis), ce serait un remake |
 | 27 | L'appel de papa | le soir, son père l'appelle : scrolle et laisse sonner, « Je te rappelle » / téléphone verrouillé pour bosser, il décroche après sa session et ils parlent une heure ; un mois après : le père a arrêté d'appeler / ils rient au téléphone — viser **20:00** ; hook « T'as rappelé tes parents cette semaine ? » — règle « un être vivant qui attend » | fait (video-59), programmé 01/12 20:00 (YouTube EN 06/12 00:00) |
-| 32 | Nuit blanche | la veille du partiel : scrolle jusqu'à 4 h / téléphone verrouillé à 23 h, il dort ; au partiel : s'endort sur sa copie / finit en avance — **suite de « Le sommeil »** — viser **23:00** ; hook « Sois honnête : t'as dormi combien d'heures avant ton dernier partiel ? » | à faire (bilan du 29/11) |
+| 32 | Nuit blanche | la veille du partiel : scrolle jusqu'à 4 h / téléphone verrouillé à 23 h, il dort ; au partiel : s'endort sur sa copie / finit en avance — **suite de « Le sommeil »** — viser **23:00** ; hook « Sois honnête : t'as dormi combien d'heures avant ton dernier partiel ? » | écartée le 30/11 : même mécanique que « Le sommeil » (video-41 : il scrolle la nuit / il dort, puis zombie ou frais), ce serait un remake |
 | 31 | Le concert | son pote joue ce soir dans un bar et lui a gardé une place : scrolle chez lui, la place reste vide / téléphone verrouillé, il y va, le pote le voit depuis la scène — viser **20:00** ; hook « Tag le pote qui vient jamais à tes concerts. » — quelqu'un qui attend | fait (video-58), programmé 01/12 14:00 (YouTube EN 05/12 04:00) |
 | 33 | J-7 | une semaine avant les partiels, le planning au mur : scrolle, aucune case cochée / coche une case chaque soir ; le jour J : panique / sereine — viser **23:00** ; hook « T'en es à combien de fiches ? » — saison des partiels | à faire (bilan du 29/11) |
 | 25 | Le match du samedi | son équipe de foot l'attend : scrolle au vestiaire, arrive en retard, sur le banc / téléphone verrouillé, il joue et marque ; ses coéquipiers le portent — viser **samedi 11:00** ; hook « Sois honnête : t'es déjà arrivé en retard à ton match ? » | à faire (ajoutée le 28/11) |
