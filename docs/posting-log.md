@@ -58,3 +58,5 @@
 | 2026-12-04 04:00 | video-55 v1 « Le resto U » (EN) | YouTube Short | 447084004 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2079179991758190796 |
 | 2026-12-01 14:00 (sujet à son heure : la saison des candidatures de master) | video-56 v1 « La lettre de motivation » (FR) | TikTok, Facebook Reel, Instagram Reel | 447226489 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=1351672564081443574 |
 | 2026-12-05 00:00 | video-56 v1 « La lettre de motivation » (EN) | YouTube Short | 447226516 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-925405149754602339 |
+| 2026-12-01 17:00 (sujet à son heure : le retour des cours) | video-57 v1 « Le chat » (FR) | TikTok, Facebook Reel, Instagram Reel | 447443019 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-233197533157504386 |
+| 2026-12-05 02:00 | video-57 v1 « Le chat » (EN) | YouTube Short | 447443064 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=1847092746478569559 |
