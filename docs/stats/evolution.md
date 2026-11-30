@@ -111,3 +111,8 @@ Metricool ; Instagram et Facebook = Metricool ; YouTube = stats publiques + Wind
 | 29/11 23:05 | 5 autres Reels du 28/11 (07:00–20:00) | Instagram | FR | 08:00–20:00 | 24–39 | 166–202 | – | – | – | – | skip 43–58 % | – |
 | 29/11 23:05 | 6 Reels du 28/11 | Facebook | FR | 08:00–23:00 | 24–39 | 197–264 | – | – | – | – | – | – |
 | 29/11 23:05 | **aucune publication depuis le 29/11 04:00** : 7 envois en erreur « Metricool account limit » (6 FR × TikTok/Facebook/Instagram, 1 Short YouTube) | tous | FR, EN | – | – | – | – | – | – | – | – | – |
+| 30/11 02:40 | video-41 Le sommeil (série) | Instagram | FR | 23:00 (27/11) | 52 | **1 354** | – | – | – | – | skip 33,3 % | 10,0 s |
+| 30/11 02:40 | video-37 L'été (série) | Instagram | FR | 23:00 (28/11) | 28 | **1 263** | – | – | – | – | skip 32,9 % | 11,0 s |
+| 30/11 02:40 | 10 autres Reels des 27–28/11 (07:00–20:00) | Instagram | FR | 08:00–20:00 | 31–68 | 23–202 | – | – | – | – | skip 39–77 % | 2,8–8,5 s |
+| 30/11 02:40 | video-37 L'été EN « Same summer, two Septembers » | YouTube | EN | 02:00 (29/11) | 25 | 1 006 | 8 | – | – | – | – | – |
+| 30/11 02:40 | toujours bloqué : Shorts du 30/11 00:00 et 02:00 en erreur « Metricool account limit » (9 envois en échec depuis le 29/11 04:00) | tous | FR, EN | – | – | – | – | – | – | – | – | – |
