@@ -34,3 +34,5 @@ sits top right of the lower floor (over the window), so it hides neither the tre
 **Review** (stills 0.0 / 2.4 / 4.6 / 7.2 / 7.9 / 10.0 / 12.5 / 15.0): the sister read as an adult with a beard (dark long
 hair, scale .8) → blond, scale .65; she could not reach the top → a smaller tree and a taller stool; he stood on top of
 her → he waits a step to the right; in the evening she sat in front of the low star → both sit on the sofa, the star stays visible.
+**Final check** (sheet 8×2, FR and EN): 1080×1920, 24.2 s, −14.1 LUFS, peak −1.5 dBFS; readcheck FR passes (the caption
+3.17 s needed / 3.20 s got), every EN text is no longer than its French one except « Top or bottom? » (2.3 s needed / 2.8 s). Cover at 1.5 s.
