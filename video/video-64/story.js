@@ -18,7 +18,7 @@ export const shotAt = t => SHOTS.find(s => t >= s.a && t < s.b) || SHOTS[SHOTS.l
 export const SERIES = '', CAPTION = EN ? 'A new guy moves in.' : 'Un nouveau à la résidence.';
 export const LINES = [
   { id: 'n1', who: EN ? 'THE NEW GUY' : 'LE NOUVEAU', text: EN ? 'How do I turn this on?' : 'Ça s\'allume comment ?', a: 3.25, b: 6.25, y: 900 },
-  { id: 'y1', who: EN ? 'YOU' : 'TOI', text: EN ? 'No idea…' : 'Aucune idée…', a: 6.3, b: 8.5, y: 900 },
+  { id: 'y1', who: EN ? 'YOU' : 'TOI', text: EN ? 'No idea…' : 'Aucune idée…', a: 6.3, b: 8.56, y: 900 },
   { id: 'n2', who: EN ? 'THE NEW GUY' : 'LE NOUVEAU', text: EN ? 'Want to play?' : 'Tu joues ?', a: 8.8, b: 11.4, y: 900 },
   { id: 'y2', who: EN ? 'YOU' : 'TOI', text: EN ? 'Later…' : 'Plus tard…', a: 11.5, b: 14.0, y: 900 },
   { id: 'n3', who: EN ? 'THE NEW GUY' : 'LE NOUVEAU', text: EN ? 'Your turn!' : 'À toi de jouer !', a: 14.2, b: 16.9, y: 900 },
