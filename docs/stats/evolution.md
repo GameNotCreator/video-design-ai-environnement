@@ -133,3 +133,4 @@ Metricool ; Instagram et Facebook = Metricool ; YouTube = stats publiques + Wind
 | 30/11 22:40 | (publication FR du 30/11 20:00 aussi en erreur « Metricool account limit » : 15 envois en échec ; pas d'autre publication à la main vue) | tous | FR, EN | – | – | – | – | – | – | – | – | – |
 | 01/12 02:40 | **Metricool remarche** (limite mensuelle) : Shorts Mamie EN (00:00) et Les amis EN (02:00) publiés ; 30/11 23:00 (Minuit FR) était encore en erreur ; 16 publications reprogrammées | YouTube | EN | 00:00, 02:00 | 0–2 | – | – | – | – | – | – | – |
 | 01/12 06:40 | Short Le petit frère EN publié à 04:00 ; pas de production (aucun créneau FR libre avant le 04/12 : file pleine jusqu'au 03/12 23:00 avec les 16 reprogrammées) | YouTube | EN | 04:00 | 2 | – | – | – | – | – | – | – |
+| 01/12 10:40 | video-54 Le train **publié** à 08:00 (TikTok, Facebook, Instagram) : Metricool OK ; Shorts de la nuit publiés | tous | FR, EN | 08:00 | 2 | – | – | – | – | – | – | – |
