@@ -13,7 +13,7 @@ import csv, datetime, json, os, subprocess, sys, urllib.request, xml.etree.Eleme
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 ACCOUNTS = {'youtube': 'https://www.youtube.com/@welockin-students/shorts', 'tiktok': 'https://www.tiktok.com/@welockin.study',
-            'tiktok_study_lock': 'https://www.tiktok.com/@study_lock.in'}   # the account Metricool posts to since 26/11
+            'tiktok_study_lock': 'https://www.tiktok.com/@study_lock.in'}   # Metricool posted here 26/11–01/12; since 01/12 it posts to @welockin.study again
 OUT = os.path.join(ROOT, 'docs', 'stats', datetime.date.today().isoformat())
 
 def ytdlp(url):

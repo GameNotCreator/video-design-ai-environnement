@@ -12,6 +12,14 @@ Limites : petits volumes (quelques centaines de vues), une vidéo par concept. C
 des lois. Une vidéo de moins de 48 h n'est pas encore jugée (video-17, video-22 au 25/11). Les chiffres YouTube de
 Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
 
+## 01/12 (13:10) : le client relie l'ancien TikTok @welockin.study à Metricool
+
+« J'ai changé le TikTok dans Metricool, celui que je viens de mettre est meilleur. » Metricool publie désormais sur
+**@welockin.study** (le compte des débuts : médiane 604 vues, « Même nuit » 5 830) au lieu de @study_lock.in (médiane
+~375). Toutes les publications TikTok programmées partent sur ce compte. Les stats TikTok viennent de nouveau aussi de
+Windsor (compte `_0001Czq5…`, rétention seconde par seconde). Les vidéos déjà sorties sur @study_lock.in ne sont pas
+republiées sur @welockin.study (règle « seulement des vidéos neuves »), sauf demande du client.
+
 ## Analyse du 01/12 (12:50) : la publication reprend, premières heures
 
 - **Publication** : Metricool repart depuis le 01/12 00:00 (limite mensuelle). Publiés : les 3 Shorts de la nuit, Le

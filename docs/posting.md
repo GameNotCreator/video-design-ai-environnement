@@ -8,7 +8,7 @@ planificateur Metricool avant son heure (lien `plannerUrl` donné à chaque fois
 
 | Réseau | Compte | On publie ? |
 |---|---|---|
-| TikTok | study_lock.in | oui, en français |
+| TikTok | **welockin.study** (relié à Metricool par le client le 01/12 : « celui que je viens de mettre est meilleur ») ; avant : study_lock.in (26/11–01/12), on n'y publie plus | oui, en français |
 | Facebook | page 1426570190546010 | oui, en Reel, en français |
 | YouTube | @welockin-students (UCESYUmes8WTPj_a0-2hPmYw) | oui, en Short, **toujours en anglais** (public anglophone ; jamais de français, 28/11) |
 | Instagram | welock.in | oui, en Reel, en français (autorisé par le client le 26/11) |
