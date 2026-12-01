@@ -147,3 +147,8 @@ Metricool ; Instagram et Facebook = Metricool ; YouTube = stats publiques + Wind
 | 01/12 18:40 | video-57 Le chat | TikTok | FR | 18:00 (01/12) | 0,02 (24 min) | 246 | 9 | **2** (premiers commentaires de la série) | 0 | 0 | – | – |
 | 01/12 18:40 | video-56 La lettre de motivation (publiée sur @welockin.study par le client le 30/11) | TikTok | FR | 07:35 (30/11) | 1,5 | 399 | 6 | 0 | 0 | 2 | Metricool TKPO : 398 vues | – |
 | 01/12 18:40 | publications d'un autre outil (pas du studio) : carrousels Instagram 15:30, Facebook + Instagram 18:30, TikTok photo 15:30 « Juste pour l'heure ? » (572 vues) | tous | FR | 15:30, 18:30 | – | – | – | – | – | – | – | – |
+| 01/12 22:40 | video-57 Le chat | TikTok | FR | 18:00 (01/12) | 0,2 (4,5 h) | **681** | **39** | 2 | 0 | 0 | meilleur TikTok du jour (likes) | – |
+| 01/12 22:40 | video-59 L'appel de papa | TikTok | FR | 20:00 (01/12) | 0,1 (2,5 h) | 517 | 18 | 0 | 0 | 0 | publié aussi sur Instagram (DgasLMDNyz_) et Facebook | – |
+| 01/12 22:40 | video-58 Le concert | TikTok | FR | 14:00 (01/12) | 0,4 | 645 | 20 | 0 | 0 | 2 | inchangé depuis 18:40 | – |
+| 01/12 22:40 | Instagram : Metricool s'arrête au 01/12 matin (Le train 135, Le resto U 130) : un jour de retard | Instagram | FR | – | – | – | – | – | – | – | – | – |
+| 01/12 22:40 | publications d'un autre outil : photo TikTok de 19:00 **en erreur** (PNG refusé par TikTok), carrousels de 21:30 **en anglais** (Instagram, TikTok « Just checking the class chat? », 240 vues) | tous | EN | 19:00, 21:30 | – | – | – | – | – | – | – | – |
