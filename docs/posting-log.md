@@ -86,3 +86,5 @@
 | 2026-12-07 00:00 (reprogrammé, jamais publié) | video-39 v1 « Le permis » (EN) | YouTube Short | 448716693 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-5593071540942716106 |
 | 2026-12-07 02:00 (reprogrammé, jamais publié) | video-40 v1 « Le projet » (EN) | YouTube Short | 448716762 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=3453903795908068733 |
 | 2026-12-07 04:00 (reprogrammé, jamais publié) | video-43 v1 « Le chien » (EN) | YouTube Short | 448716788 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-282422782135154168 |
+| 2026-12-04 08:00 (le créneau qu'elle visait : le matin avant le week-end) | video-61 v1 « La rando avec papa » (FR) | TikTok, Facebook Reel, Instagram Reel | 449129297 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-6411657258335975414 |
+| 2026-12-08 00:00 | video-61 v1 « La rando avec papa » (EN) | YouTube Short | 449129369 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-4335107854021868030 |
