@@ -31,3 +31,5 @@ lifted ×2 (last used: video-55).
 **Review** (stills 0.0 / 2.4 / 4.6 / 7.0 / 10.0 / 12.5 / 15.0): the sick one did not read as sick → the blanket wraps
 his shoulders; the kitchen light burned his face at the counter → softer and higher; « Deux secondes… » was 0.1 s short
 for readcheck → windows moved. readcheck FR and EN: exit 0.
+**Final check** (sheet 8×2, FR and EN): 1080×1920, 24.2 s, −13.8 LUFS, peak −2.5 dBFS. The lock card (0.8–3.0 s)
+hides the roommate's head downstairs; kept, because the same pose reads upstairs at the same moment. Cover at 1.5 s.
