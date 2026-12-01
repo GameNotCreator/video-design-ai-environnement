@@ -121,3 +121,13 @@ Facebook 1456146796131913) ; publications d'un autre outil, pas du studio : 15:3
 |---|---|---|---|---|
 | 2026-12-04 14:00 | video-63 « Le sapin » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 449861368 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8246950497422327313 |
 | 2026-12-08 04:00 | video-63 « Le sapin » v1 (EN) | YouTube Short | 449861457 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-536707784332522691 |
+
+**01/12 23:08 : video-64 « Le nouveau de la résidence » v1** (passage de 22:36). Vu à ce passage : video-59 L'appel de papa
+publié à 20:00 (TikTok @welockin.study 7714413892180380961, Instagram DgasLMDNyz_, Facebook 1690185355934923) ;
+publications d'un autre outil, pas du studio : 19:00 photo TikTok **en erreur** (PNG refusé), 21:30 carrousels en anglais
+(Instagram, TikTok).
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-04 18:00 | video-64 « Le nouveau de la résidence » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 450158745 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=3839583333870226085 |
+| 2026-12-09 00:00 | video-64 « Le nouveau de la résidence » v1 (EN) | YouTube Short | 450158818 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=6788697560030334155 |
