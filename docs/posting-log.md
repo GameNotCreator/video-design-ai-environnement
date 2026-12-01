@@ -88,3 +88,17 @@
 | 2026-12-07 04:00 (reprogrammé, jamais publié) | video-43 v1 « Le chien » (EN) | YouTube Short | 448716788 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-282422782135154168 |
 | 2026-12-04 08:00 (le créneau qu'elle visait : le matin avant le week-end) | video-61 v1 « La rando avec papa » (FR) | TikTok, Facebook Reel, Instagram Reel | 449129297 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-6411657258335975414 |
 | 2026-12-08 00:00 | video-61 v1 « La rando avec papa » (EN) | YouTube Short | 449129369 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-4335107854021868030 |
+
+**01/12 13:45 : demande du client « Oui, republie les vidéos sur welockin.study ».** Les vidéos du studio sorties sur @study_lock.in (ou supprimées de ce compte le 28/11) et jamais publiées sur @welockin.study, en TikTok seul, aux pics d'audience TikTok de Metricool (12:30 et 18:30, entre nos créneaux). Pas reprises : les remakes FR dont la version (EN ou FR) est déjà sur @welockin.study (Surgeon, Fetch, Mirror, Premiers pas), video-56 (déjà publiée à la main le 30/11).
+
+| 2026-12-02 12:30 (republication sur @welockin.study) | video-41 « Le sommeil » v1 (FR) | TikTok | 449346527 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8109845046615981974 |
+| 2026-12-02 18:30 (republication sur @welockin.study) | video-37 « L'été » v1 (FR) | TikTok | 449346616 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=4060059713239466303 |
+| 2026-12-03 12:30 (republication sur @welockin.study) | video-35 « Premier rendez-vous » v1 (FR) | TikTok | 449346722 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=1775002120291176030 |
+| 2026-12-03 18:30 (republication sur @welockin.study) | video-44 « Mamie » v1 (FR) | TikTok | 449346896 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2630691718241106820 |
+| 2026-12-04 12:30 (republication sur @welockin.study) | video-43 « Le chien » v1 (FR) | TikTok | 449347023 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2908593302430790070 |
+| 2026-12-04 18:30 (republication sur @welockin.study) | video-33 « Fais un vœu » v1 (FR) | TikTok | 449347086 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=3732917311716213147 |
+| 2026-12-05 12:30 (republication sur @welockin.study) | video-42 « La coloc » v1 (FR) | TikTok | 449347221 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-5783079728539415389 |
+| 2026-12-05 18:30 (republication sur @welockin.study) | video-34 « Partiels » v1 (FR) | TikTok | 449347310 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=4457939028250414019 |
+| 2026-12-06 12:30 (republication sur @welockin.study) | video-36 « Le stage » v1 (FR) | TikTok | 449347442 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-1182408998585154289 |
+| 2026-12-06 18:30 (republication sur @welockin.study) | video-54 « Le train » v1 (FR) | TikTok | 449347561 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-3417790071812046796 |
+| 2026-12-07 12:30 (republication sur @welockin.study) | video-55 « Le resto U » v1 (FR) | TikTok | 449347674 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8099206812482056222 |

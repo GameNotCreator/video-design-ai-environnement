@@ -62,3 +62,18 @@ si la limite est levée), on le dit en une ligne au client, et on garde la liste
 reprogrammer quand ça remarche (ils n'ont jamais été vus).
 
 **01/12** : la limite Metricool est **mensuelle** (repartie le 1er décembre à 00:00). Si elle saute de nouveau, même conduite (produire, programmer, prévenir, reprogrammer ensuite).
+
+## Plan Metricool Starter (payé par le client le 01/12 : « utilise-le à notre avantage »)
+
+- **Plus de limite mensuelle** à surveiller (la limite gratuite avait bloqué 16 publications les 29–30/11) : 6 vidéos FR
+  par jour + 3 Shorts par nuit + les republications TikTok, sans risque de blocage. Continuer quand même à vérifier les
+  statuts `ERROR` à chaque passage.
+- **Meilleures heures** (`getBestTimeToPostByNetwork`, relevé du 01/12) : TikTok culmine à 10:00, 12:00 et 18:00
+  (08:00 et 23:00 faibles) ; Instagram à 10:00–12:00 et 18:00 (23:00 faible). Nos chiffres disent l'inverse pour
+  Instagram (23:00 en tête, moins de concurrence) : on garde la règle mesurée pour les créneaux FR, et on met les
+  publications TikTok supplémentaires (republications) à 12:30 et 18:30.
+- **Premier commentaire** (`firstCommentText`) : sur chaque nouvelle publication FR, mettre le commentaire prévu dans la
+  description (« Haut ou bas ? Un seul mot. ») pour lancer les réponses (Instagram, Facebook ; TikTok ne le prend pas par l'API).
+- **Concurrents** (connecteur `competitors` Instagram, Facebook, YouTube) : il faut que le client ajoute les comptes à
+  suivre dans Metricool ; ensuite, comparaison dans le bilan du dimanche.
+- **Statistiques TikTok** de @welockin.study via Metricool (`TKPO` : vus en entier, temps moyen, part « Pour toi »).
