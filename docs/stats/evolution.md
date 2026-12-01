@@ -134,3 +134,12 @@ Metricool ; Instagram et Facebook = Metricool ; YouTube = stats publiques + Wind
 | 01/12 02:40 | **Metricool remarche** (limite mensuelle) : Shorts Mamie EN (00:00) et Les amis EN (02:00) publiés ; 30/11 23:00 (Minuit FR) était encore en erreur ; 16 publications reprogrammées | YouTube | EN | 00:00, 02:00 | 0–2 | – | – | – | – | – | – | – |
 | 01/12 06:40 | Short Le petit frère EN publié à 04:00 ; pas de production (aucun créneau FR libre avant le 04/12 : file pleine jusqu'au 03/12 23:00 avec les 16 reprogrammées) | YouTube | EN | 04:00 | 2 | – | – | – | – | – | – | – |
 | 01/12 10:40 | video-54 Le train **publié** à 08:00 (TikTok, Facebook, Instagram) : Metricool OK ; Shorts de la nuit publiés | tous | FR, EN | 08:00 | 2 | – | – | – | – | – | – | – |
+| 01/12 12:50 | video-54 Le train (série) | Instagram | FR | 08:00 (01/12) | 5 | 135 | 5 | – | – | – | skip 40,3 % | 8,7 s |
+| 01/12 12:50 | video-55 Le resto U (série) | Instagram | FR | 11:00 (01/12) | 2 | 130 | 3 | – | – | – | skip 49,2 % | 5,5 s |
+| 01/12 12:50 | video-41 Le sommeil / video-37 L'été (série, 23:00) | Instagram | FR | 23:00 | 86 / 62 | 1 354 / 1 285 | 29 / 20 | – | – | – | skip 33 % | 10–11 s |
+| 01/12 12:50 | video-56 La lettre de motivation (publiée à la main) | Instagram | FR | 07:35 (30/11) | 29 | 161 | 2 | – | – | – | skip 57,2 % | 5,2 s |
+| 01/12 12:50 | video-54 Le train | Facebook | FR | 08:00 (01/12) | 5 | 193 | – | – | – | – | – | 7 s |
+| 01/12 12:50 | video-54 Le train / video-55 Le resto U | TikTok | FR | 08:00 / 11:00 | 5 / 2 | 105 / 26 | 4 / 0 | 0 | – | – | – | – |
+| 01/12 12:50 | Mamie EN / Les amis EN / Le petit frère EN | YouTube | EN | 00:00 / 02:00 / 04:00 (01/12) | 13 / 11 / 9 | 932 / 884 / 839 | 11 / 6 / 3 | – | – | – | – | – |
+| 01/12 12:50 | 6 Shorts de la série (27–29/11) | YouTube | EN | 08:00–04:00 | 82–125 | 966–1 016 | 7–11 | – | – | – | Windsor : 57,8–68,7 % vus (Same summer 68,7 %) | 15,7–19,2 s, 2 abonnés gagnés (Same summer, Same night two interviews) |
+| 01/12 12:50 | TikTok à 4 jours : Mirror 615, Premier rendez-vous 434, Le sommeil 385, 3 histoires de perte 137–144 | TikTok | FR | 27/11 | 96–102 | 137–615 | 3–23 | 0 | – | – | – | – |

@@ -1,6 +1,6 @@
 # Ce qui marche — stats réelles et règles qui en découlent
 
-Mise à jour : **2026-11-30** (relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
+Mise à jour : **2026-12-01** (relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
 - **stats privées Windsor.ai** (TikTok Studio + YouTube Studio : rétention seconde par seconde, pays, sources de
   trafic) → `docs/stats/2026-11-25/windsor_*.csv`, procédure `docs/stats/windsor.md` ;
 - stats publiques (`python3 tools/stats.py`) → `docs/stats/2026-11-25/youtube.csv`, `tiktok.csv`.
@@ -11,6 +11,20 @@ Instagram `mystudy.skills`, Facebook `Welockin` (Instagram et Facebook : reliés
 Limites : petits volumes (quelques centaines de vues), une vidéo par concept. Ce sont des tendances à confirmer, pas
 des lois. Une vidéo de moins de 48 h n'est pas encore jugée (video-17, video-22 au 25/11). Les chiffres YouTube de
 Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
+
+## Analyse du 01/12 (12:50) : la publication reprend, premières heures
+
+- **Publication** : Metricool repart depuis le 01/12 00:00 (limite mensuelle). Publiés : les 3 Shorts de la nuit, Le
+  train (08:00) et Le resto U (11:00) sur les trois réseaux. Les 16 publications perdues sont reprogrammées les 02–03/12
+  et 06–07/12. Le test « sujet à son heure » a lieu le 02/12 (l'exposé à 08:00, le footing à 17:00, le dîner à 20:00…).
+- **Instagram** : Le train 135 vues à 5 h (skip 40 %, 8,7 s), Le resto U 130 à 2 h ; à juger à 48 h. Les deux vidéos de
+  23:00 restent seules au-dessus de 1 000 (Le sommeil 1 354 à 86 h, L'été 1 285 à 62 h).
+- **YouTube EN** (Windsor) : 9 Shorts de la série, 839–1 017 vues ; les trois de la nuit font déjà 839–932 en 9–13 h.
+  « Same summer » (L'été) a la meilleure rétention (68,7 %, 19 s) et, avec « Same night, two interviews », les **2 premiers
+  abonnés gagnés** par la série.
+- **TikTok** (public, 4 jours) : Mirror 615 et Premier rendez-vous 434 restent devant ; Le train 105 en 5 h.
+- **Totaux (Reels du 27/11 au 01/12)** : Instagram 4 676 vues (15 Reels), Facebook 2 929 (14), YouTube EN ~8 650 (9 Shorts).
+- **Règles** : aucune ne change. Rien de neuf n'a plus de 48 h.
 
 ## 01/12 (02:40) : Metricool publie de nouveau, la limite était mensuelle
 
