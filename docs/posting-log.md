@@ -111,3 +111,13 @@
 |---|---|---|---|---|
 | 2026-12-04 11:00 | video-62 « Le coloc malade » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 449471500 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8897854129607327462 |
 | 2026-12-08 02:00 | video-62 « Le coloc malade » v1 (EN) | YouTube Short | 449471580 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=1652959319754490030 |
+
+**01/12 19:24 : video-63 « Le sapin » v1** (passage de 18:36 ; « J-7 », prévue à 14:00, écartée : elle refait « Partiels »).
+Vu à ce passage : video-57 Le chat publié à 18:00 (TikTok @welockin.study 7714384958730652961, Instagram DgafT_zBgyo,
+Facebook 1456146796131913) ; publications d'un autre outil, pas du studio : 15:30 (carrousel Instagram, photo TikTok
+« Juste pour l'heure ? ») et 18:30 (carrousel Facebook + Instagram).
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-04 14:00 | video-63 « Le sapin » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 449861368 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8246950497422327313 |
+| 2026-12-08 04:00 | video-63 « Le sapin » v1 (EN) | YouTube Short | 449861457 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-536707784332522691 |
