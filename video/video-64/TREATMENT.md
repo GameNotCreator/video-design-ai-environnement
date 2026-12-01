@@ -33,3 +33,6 @@ sits top left of the lower floor (over the window and the fridge), above his hea
 **Review** (stills 0.0 / 2.4 / 4.6 / 7.0 / 7.9 / 10.0 / 12.5 / 15.0): everything crowded in the middle and the two
 overlapped → the counter and the hob moved right, the table left, he waits a step away; the cards were too small to
 read → bigger, leaning toward the camera; grey tiles read as a bathroom → warm beige.
+**Final check** (sheet 8×2, FR and EN): 1080×1920, 24.2 s, −14.0 LUFS, peak −2.2 dBFS. readcheck: « Aucune idée… » was
+0.03 s short (2.20 / 2.23 s) → its box ends at 8.56 s; FR then passes. The EN file comes from the first render (box to
+8.50 s: « No idea… » needs 2.03 s). Cover at 1.5 s.
