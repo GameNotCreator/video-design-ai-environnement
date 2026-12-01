@@ -104,3 +104,10 @@
 | 2026-12-07 12:30 (republication sur @welockin.study) | video-55 « Le resto U » v1 (FR) | TikTok | 449347674 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8099206812482056222 |
 
 **01/12 14:00 : demande du client « Décale 17:00 à 18:00 ».** Déplacés à 18:00 (avec le premier commentaire « Haut ou bas ? Un seul mot. ») : video-57 Le chat (01/12, id 447443019 → 449365603), video-51 La course (02/12, 448716063 → 449365702), video-45 Les amis (03/12, 448716442 → 449365812). Republications TikTok de 18:30 déplacées à 16:00 (02/12 L'été 449365948, 03/12 Mamie 449366019, 04/12 Fais un vœu 449366125, 05/12 Partiels 449366285, 06/12 Le train 449366364). Instructions : `docs/strategie.md`.
+
+**01/12 15:09 : video-62 « Le coloc malade » v1** (passage de 14:36 ; remplace « La sœur qui déménage », trop proche de « Le voisin »).
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-04 11:00 | video-62 « Le coloc malade » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 449471500 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8897854129607327462 |
+| 2026-12-08 02:00 | video-62 « Le coloc malade » v1 (EN) | YouTube Short | 449471580 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=1652959319754490030 |
