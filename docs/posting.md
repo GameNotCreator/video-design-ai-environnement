@@ -17,7 +17,7 @@ planificateur Metricool avant son heure (lien `plannerUrl` donné à chaque fois
 ## Rythme (demandes du client le 26/11 : « 4 vidéos par jour », puis « pas assez » et « un à 8 h du matin puis
 3 heures entre chaque vidéo »)
 
-- **6 vidéos par jour et par plateforme**, toutes les 3 h : **08:00, 11:00, 14:00, 17:00, 20:00, 23:00**
+- **6 vidéos par jour et par plateforme** : **08:00, 11:00, 14:00, 18:00, 20:00, 23:00** (17:00 décalé à 18:00 par le client le 01/12 ; publications TikTok seules à 12:30 et 16:00 ; tout est dans `docs/strategie.md`)
   (Europe/Zurich). La même vidéo part en français sur TikTok + Facebook Reel + Instagram Reel et sa version anglaise
   en YouTube Short sur le premier créneau de nuit libre (ci-dessous).
 - La tâche programmée tourne 6 fois par jour (02:36, 06:36, 10:36, 14:36, 18:36, 22:36) ; chaque passage produit
