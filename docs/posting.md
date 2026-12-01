@@ -60,3 +60,5 @@ lus par **Metricool** (`docs/stats/metricool.md`) ; Windsor ne connaît que l'an
 l'API est acceptée, la publication non. Tant que c'est le cas, on produit et on programme quand même (la file sortira
 si la limite est levée), on le dit en une ligne au client, et on garde la liste des posts en erreur pour les
 reprogrammer quand ça remarche (ils n'ont jamais été vus).
+
+**01/12** : la limite Metricool est **mensuelle** (repartie le 1er décembre à 00:00). Si elle saute de nouveau, même conduite (produire, programmer, prévenir, reprogrammer ensuite).

@@ -12,6 +12,15 @@ Limites : petits volumes (quelques centaines de vues), une vidéo par concept. C
 des lois. Une vidéo de moins de 48 h n'est pas encore jugée (video-17, video-22 au 25/11). Les chiffres YouTube de
 Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
 
+## 01/12 (02:40) : Metricool publie de nouveau, la limite était mensuelle
+
+Les Shorts du 01/12 00:00 (Mamie EN) et 02:00 (Les amis EN) sont publiés. Bilan du blocage (29/11 04:00 → 30/11 23:00) :
+16 publications jamais sorties (12 vidéos FR sur 3 réseaux, 4 Shorts), toutes reprogrammées : les FR les 02/12 (48–53,
+chacune à « son heure » : le test « sujet à son heure » aura enfin lieu) et 03/12 (38, 39, 40, 45, 47, 46), les Shorts
+les nuits des 06 et 07/12. Production de nouvelles vidéos en pause jusqu'à ce qu'un créneau FR se libère dans les 3 jours
+(04/12). Risque : à 9 publications par jour, la limite gratuite risque d'être de nouveau atteinte avant la fin du mois
+(nombre exact inconnu) ; d'où la question au client (plan payant ou Postiz).
+
 ## Analyse du 30/11 (12:50) : rien de neuf n'est sorti, la file est bloquée
 
 - **Publication** : Metricool refuse tout depuis le 29/11 04:00 (« account limit ») : 11 envois en erreur (6 vidéos FR
