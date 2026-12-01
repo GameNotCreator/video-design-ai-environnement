@@ -143,3 +143,7 @@ Metricool ; Instagram et Facebook = Metricool ; YouTube = stats publiques + Wind
 | 01/12 12:50 | Mamie EN / Les amis EN / Le petit frère EN | YouTube | EN | 00:00 / 02:00 / 04:00 (01/12) | 13 / 11 / 9 | 932 / 884 / 839 | 11 / 6 / 3 | – | – | – | – | – |
 | 01/12 12:50 | 6 Shorts de la série (27–29/11) | YouTube | EN | 08:00–04:00 | 82–125 | 966–1 016 | 7–11 | – | – | – | Windsor : 57,8–68,7 % vus (Same summer 68,7 %) | 15,7–19,2 s, 2 abonnés gagnés (Same summer, Same night two interviews) |
 | 01/12 12:50 | TikTok à 4 jours : Mirror 615, Premier rendez-vous 434, Le sommeil 385, 3 histoires de perte 137–144 | TikTok | FR | 27/11 | 96–102 | 137–615 | 3–23 | 0 | – | – | – | – |
+| 01/12 18:40 | video-58 Le concert (premier épisode sur @welockin.study) | TikTok | FR | 14:00 (01/12) | 0,2 | **645** | 20 | 0 | 0 | 2 | – | – |
+| 01/12 18:40 | video-57 Le chat | TikTok | FR | 18:00 (01/12) | 0,02 (24 min) | 246 | 9 | **2** (premiers commentaires de la série) | 0 | 0 | – | – |
+| 01/12 18:40 | video-56 La lettre de motivation (publiée sur @welockin.study par le client le 30/11) | TikTok | FR | 07:35 (30/11) | 1,5 | 399 | 6 | 0 | 0 | 2 | Metricool TKPO : 398 vues | – |
+| 01/12 18:40 | publications d'un autre outil (pas du studio) : carrousels Instagram 15:30, Facebook + Instagram 18:30, TikTok photo 15:30 « Juste pour l'heure ? » (572 vues) | tous | FR | 15:30, 18:30 | – | – | – | – | – | – | – | – |
