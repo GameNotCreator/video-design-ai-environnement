@@ -89,3 +89,30 @@ Make room to focus with WeLockIn: welock.in
 Même conseil des cinq minutes et même accroche que le carrousel de 10 h. Plans animés originaux sur la notification, la prise de notes, le tiroir et le minuteur. Logo WeLockIn, typographies OFL et bruitages synthétisés sans musique. Comparer chaque format à 24 h et à 72 h en tenant compte des heures de publication. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/43f2f69411c8f33dbce55b320aee2343e743d69d/welockin2/2026-12-02/tiktok-1300/five-minute-start.mp4)
 
 Wenn du gar nicht ins Lernen reinkommst: Schreib nur die Überschrift, leg das Handy in die Schublade und stell einen Timer auf fünf Minuten. Danach entscheidest du, ob du weitermachst. Werbung für WeLockIn. #Lerntipps #Lernmotivation #StudyTokDE #WeLockIn
+
+## Passage de 09 h
+
+Metricool confirme la publication de la [vidéo TikTok allemande de 07 h](https://www.tiktok.com/@mystudyskills.ger/video/7714583079410470183). Les rapports de la journée ne remontent encore ni vues, ni rétention, ni portée, ni trafic « Pour toi » pour les nouveaux contenus.
+
+| Heure | Réseau et format | Titre | ID Metricool | Planificateur |
+|---|---|---|---:|---|
+| 12 h 00 | YouTube, Short anglais de 14,2 s | Your First Line | 450592991 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-8650590940080095063) |
+| 16 h 00 | TikTok @mystudyskills.ger, carrousel allemand de cinq images | Zu viel im Kopf? | 450591771 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-7002688768590787370) |
+
+Les deux créneaux ont été relus au statut `PENDING`, publication automatique activée et brouillon désactivé.
+
+### Your First Line
+
+Nouvelle scène fictive de répétition, des coulisses au pupitre, distincte des vidéos 19 et 48 du studio. Test exploratoire d'une accroche qui ouvre sur un enjeu social (« They're waiting for you. »). Observer les vues et la durée moyenne de visionnage à âge comparable. Illustration 2.5D et bande-son synthétisée originales, logo WeLockIn et polices OFL. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/9c735034815a54d36c34bba9b50d9a9c7a2bd245/welockin2/2026-12-02/youtube-1200/your-first-line-en.mp4)
+
+Before a group presentation, put your phone away and say your opening line out loud once. “Here’s what we found” is enough to get you started.
+
+Make room to focus with WeLockIn: welock.in
+
+#Shorts #PresentationTips #StudentLife #WeLockIn
+
+### Zu viel im Kopf?
+
+Nouveau sujet de concentration. Sur un trajet en train, noter la pensée qui interrompt la lecture, la mettre de côté, puis reprendre à l'endroit marqué. Cinq JPEG 1080 × 1920, décor pixel art original, logo WeLockIn, polices OFL et aucune musique. Garder le sujet et l'accroche si le passage suivant compare avec une vidéo, et relever les performances à 24 h et 72 h. [Images](https://github.com/GameNotCreator/video-design-ai-environnement/tree/fbed30463e213c836d1bce1b18e2ba91a38a8c48/welockin2/2026-12-02/tiktok-1600)
+
+Du willst lernen und plötzlich fällt dir alles Mögliche ein? Schreib den Gedanken als Stichwort auf einen Zettel, park ihn für später und mach genau da weiter, wo du aufgehört hast. Werbung für WeLockIn. #Lerntipps #Konzentration #StudyTokDE #WeLockIn
