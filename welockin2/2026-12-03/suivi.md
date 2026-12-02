@@ -36,3 +36,13 @@ Le catalogue `assets/music/README.md` sur la branche de Claude contient les morc
 - **TikTok Allemagne à 04 h** — « Wandern mit Papa » associe le même rendu localisé en allemand au mix original « Scheming (Instrumental Slowed) » et aux bruitages. Nouveau post 451630550, même UUID, créneau et titre. Pas de piste de dialogue dans le master. Audio −14,0 LUFS et −3,9 dBTP. [Metricool](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=3596029689966315983) · [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/cd488fd202d5c0ba52aea141bebba53a872e74e9/welockin2/2026-12-03/tiktok-0400/video-61_v1_de-studio-mix.mp4)
 
 Les deux remplacements ont été relus dans Metricool avec le statut `PENDING` et la publication automatique activée.
+
+## Réglage du label IA manuel
+
+Le propriétaire a demandé de désactiver le label IA ajouté jusque-là dans Metricool pour les vidéos et carrousels pixel art du studio. La tâche a été mise à jour. Les trois posts ci-dessous ont été relus au statut `PENDING`. Le label manuel est désactivé, les UUID, heures, légendes et médias sont conservés. La déclaration commerciale TikTok reste activée.
+
+| Heure | Réseau | ID Metricool actuel | Planificateur |
+|---|---|---:|---|
+| 00 h | YouTube | 451637428 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-4647807126073883848) |
+| 04 h | TikTok Allemagne | 451637622 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=3596029689966315983) |
+| 07 h | TikTok Allemagne | 451637720 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=4329850953469085295) |
