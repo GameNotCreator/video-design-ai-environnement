@@ -142,3 +142,13 @@ gâteau brûle / ici, il apporte le gâteau à son amie).
 |---|---|---|---|---|
 | 2026-12-04 20:00 | video-65 « La fête surprise » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 450372129 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=7997629869908248599 |
 | 2026-12-09 02:00 | video-65 « La fête surprise » v1 (EN) | YouTube Short | 450372154 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=6171490501160157244 |
+
+**02/12 06:58 : video-66 « Le Nuclear lock » v1** (passage de 06:36). Vu à ce passage : aucune erreur Metricool sur les
+dernières 24 h ; TikTok Le voisin 678 vues, Le chat 690 vues et 39 j'aime ; Facebook Le train 4 988 vues ; Instagram
+stable (126–160 vues, données du 01/12) ; Shorts YouTube de nuit 77/155/94 vues. Notre différence produit (`facts.md` :
+le Nuclear lock survit au redémarrage et à la désinstallation), montrée dans la grammaire de la série, sans nommer
+personne.
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-04 23:00 | video-66 « Le Nuclear lock » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 450504628 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-301656026119389029 |

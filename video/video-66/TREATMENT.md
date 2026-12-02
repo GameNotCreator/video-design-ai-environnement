@@ -36,3 +36,6 @@ sits top right of the lower floor (over the window), away from his head; the bin
 **Review** (stills 0.0 / 2.0 / 3.6 / 4.6 / 5.9 / 6.8 / 7.9 / 9.5 / 12.5 / 15.5): seen from the front, the bed read as a
 box and the sleeper as a rock → the bed runs along the back wall, the pillow on the left, a lighter duvet; the lock card
 touched his head → moved to the right.
+
+**Final check** (v1): 24.2 s, 1080×1920, 30 fps, −13.9 LUFS, peak −2.1 dBFS; readcheck FR 11 OK, EN 11 OK; black only
+17.0–21.07 s (the end text on black, by design); no forbidden word on screen; the last seconds hold the card ≥ 3 s.
