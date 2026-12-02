@@ -152,3 +152,9 @@ Metricool ; Instagram et Facebook = Metricool ; YouTube = stats publiques + Wind
 | 01/12 22:40 | video-58 Le concert | TikTok | FR | 14:00 (01/12) | 0,4 | 645 | 20 | 0 | 0 | 2 | inchangé depuis 18:40 | – |
 | 01/12 22:40 | Instagram : Metricool s'arrête au 01/12 matin (Le train 135, Le resto U 130) : un jour de retard | Instagram | FR | – | – | – | – | – | – | – | – | – |
 | 01/12 22:40 | publications d'un autre outil : photo TikTok de 19:00 **en erreur** (PNG refusé par TikTok), carrousels de 21:30 **en anglais** (Instagram, TikTok « Just checking the class chat? », 240 vues) | tous | EN | 19:00, 21:30 | – | – | – | – | – | – | – | – |
+| 02/12 02:40 | video-60 Le voisin | TikTok | FR | 23:00 (01/12) | 0,15 (3,5 h) | 586 | 7 | 0 | 0 | 0 | même niveau que la série sur @welockin.study (586–690) | – |
+| 02/12 02:40 | video-57 Le chat / video-59 L'appel de papa / video-58 Le concert | TikTok | FR | 18:00 / 20:00 / 14:00 (01/12) | 0,3–0,5 | 690 / 669 / 645 | **39** / 22 / 20 | 2 / 0 / 0 | – | – | Le chat reste le meilleur (5,7 % de likes) | – |
+| 02/12 02:40 | video-54 Le train | Facebook | FR | 08:00 (01/12) | 0,8 | **4 988** | 7 | – | – | – | 20 fois les autres Reels Facebook (239–282) : seul décollage Facebook à ce jour | – |
+| 02/12 02:40 | video-55 Le resto U / video-58 Le concert / video-57 Le chat / video-59 L'appel de papa / video-60 Le voisin | Facebook | FR | 11:00–23:00 (01/12) | 0,1–0,7 | 239 / 260 / 251 / 282 / 23 | 3–7 | – | – | – | – | – |
+| 02/12 02:40 | Instagram : rien après le 01/12 11:00 dans Metricool (un jour de retard) | Instagram | FR | – | – | – | – | – | – | – | – | – |
+| 02/12 02:40 | Shorts EN de la nuit : Le job étudiant 36 vues en 2,5 h, L'exposé publié à 02:00 ; la série reste à 830–1 020 vues par Short | YouTube | EN | 00:00, 02:00 | 0–3 | 36 / 0 | 1 / 0 | – | – | – | – | – |
