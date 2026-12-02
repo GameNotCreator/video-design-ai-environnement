@@ -12,6 +12,25 @@ Limites : petits volumes (quelques centaines de vues), une vidéo par concept. C
 des lois. Une vidéo de moins de 48 h n'est pas encore jugée (video-17, video-22 au 25/11). Les chiffres YouTube de
 Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
 
+## Analyse du 02/12 (12:50) : trop de posts TikTok le matin, et une rétention très basse
+
+- **Cadence (confirmée par le client)** : ce matin, 4 posts TikTok en 4 h 30 (08:00, 09:30, 11:00, 12:30) ont fait
+  0, 0, 63 et 30 vues, contre 646–692 pour les quatre épisodes de la veille, espacés de 2 à 6 h. Le client a fixé la
+  règle le 02/12 à 12:47 : **au moins 3 h entre deux publications sur un même compte** (`docs/strategie.md` §0). Les
+  trois premiers posts du matin ne sont plus visibles en public ni dans l'API (supprimés ou bloqués : à vérifier dans
+  l'appli).
+- **TikTok, rétention (Windsor, premières données privées de @welockin.study)** : les épisodes de la série sont
+  regardés **3,4 à 5,5 s sur 24 s** et vus en entier par **1,1 à 2,1 %** des gens. Toutes les vidéos s'arrêtent au
+  premier lot (~650–690 vues, 99–100 % « Pour toi ») : TikTok ne les pousse pas plus loin parce qu'on décroche avant
+  6 s. Meilleur temps : Le voisin 5,5 s, Le chat 4,6 s (et 40 j'aime, 3 commentaires, 1 abonné). Une seule vidéo a
+  plus de 48 h (La lettre de motivation : 3,4 s, 1,6 %) : **pas encore de nouvelle règle** ; à confirmer demain avec
+  les quatre épisodes du 01/12 à 48 h. Piste pour les prochains scripts : la règle « pas de creux après le hook »
+  (un nouvel état visible avant 5 s) compte plus que tout le reste.
+- **YouTube** : la série tient ~900–1 000 vues par Short ; cette nuit, seul le Short de 04:00 (Le concours, 973 en
+  10 h) est à ce niveau (00:00 : 118, 02:00 : 230), pas encore jugé. Créneaux YouTube passés à 23:00, 02:00, 05:00.
+- **Facebook** : Le train (01/12 08:00) reste seul au-dessus du lot (4 988 vues contre 200–282).
+- **Instagram** : rien de neuf (un jour de retard dans Metricool).
+
 ## 01/12 (13:10) : le client relie l'ancien TikTok @welockin.study à Metricool
 
 « J'ai changé le TikTok dans Metricool, celui que je viens de mettre est meilleur. » Metricool publie désormais sur
@@ -370,8 +389,9 @@ Historique (20/11) : le pixel 2.5D écrase le motion design plat (48 vues contre
   sur deux vidéos (Le petit frère dimanche 20:00 « T'as promis quoi à ton petit frère ce week-end ? », Le job étudiant
   dimanche 23:00 « T'as mis combien de réveils pour demain ? ») ; si elles battent la moyenne de la série au même âge,
   c'est une règle.
-- **Cadence (hypothèse à tester)** : 1 vidéo par jour et par plateforme plutôt que 3–4 ; les vues TikTok baissent depuis
-  qu'on publie plusieurs vidéos par jour.
+- **Cadence (règle du client, 02/12)** : **au moins 3 h entre deux publications sur un même compte**, tous formats et
+  agents confondus. Le 02/12, 4 TikToks en 4 h 30 ont fait 0–63 vues contre 646–692 la veille. On garde 6 vidéos par
+  jour (08:00, 11:00, 14:00, 18:00, 21:00, 00:00) ; si les vues par vidéo baissent encore, proposer moins.
 - **Mesurer chaque vidéo à 48 h** (Windsor) : TikTok `ret_1s`, `ret_2s`, `avg_watch_ratio` ; YouTube `avg_view_pct` et
   la courbe. Une règle ne change que si deux vidéos au moins vont dans le même sens.
 
