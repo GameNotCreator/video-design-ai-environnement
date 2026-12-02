@@ -131,3 +131,14 @@ publications d'un autre outil, pas du studio : 19:00 photo TikTok **en erreur** 
 |---|---|---|---|---|
 | 2026-12-04 18:00 | video-64 « Le nouveau de la résidence » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 450158745 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=3839583333870226085 |
 | 2026-12-09 00:00 | video-64 « Le nouveau de la résidence » v1 (EN) | YouTube Short | 450158818 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=6788697560030334155 |
+
+**02/12 03:18 : video-65 « La fête surprise » v1** (passage de 02:36). Vu à ce passage : video-60 Le voisin publié à
+23:00 le 01/12 (TikTok, Facebook, Instagram) ; Shorts EN de 00:00 (Le job étudiant) et 02:00 (L'exposé) publiés ; aucune
+erreur Metricool depuis la photo TikTok de 19:00 (PNG). À noter : le 04/12 à 16:00, une variante TikTok seule de
+« Fais un vœu » (anniversaire) passe 4 h avant cette fête surprise ; le récit est différent (son propre anniversaire, le
+gâteau brûle / ici, il apporte le gâteau à son amie).
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-04 20:00 | video-65 « La fête surprise » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 450372129 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=7997629869908248599 |
+| 2026-12-09 02:00 | video-65 « La fête surprise » v1 (EN) | YouTube Short | 450372154 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=6171490501160157244 |
