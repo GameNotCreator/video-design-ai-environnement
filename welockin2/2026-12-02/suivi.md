@@ -123,3 +123,30 @@ Les prochaines vidéos utilisent les designs et montages existants de Claude dan
 
 - **YouTube 12 h** — « Your First Line » a été remplacé dans le même créneau par « Same urge, two nights. Top or bottom? ». Nouvel ID 450610146, UUID inchangé, statut `PENDING`, publication automatique activée. Source Claude `video/video-66/output/video-66_v1_en.mp4` au commit `948e62b41d9e3d7b04824c97e068a32d81038bd7`. Piste vidéo reprise à l'identique, avec les bruitages synthétisés du studio. La musique aux droits non vérifiés a été retirée. [Metricool](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-8650590940080095063) · [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/fd5a23fc049fb7a803bc948ebe5ad07c606b570e/welockin2/2026-12-02/youtube-1200/video-66-v1-en-studio-sfx.mp4)
 - **TikTok Allemagne 13 h** — la vidéo « Null Bock zu lernen? » a été remplacée dans le même créneau par « Ein Neuer im Wohnheim. ». Nouvel ID 450615084, UUID inchangé, statut `PENDING`, publication automatique activée. Source Claude `video/video-64/output/video-64_v1_en.mp4` au commit `0b1b1baa34edabe80806fc47811682f7f63fcafa`. Plans, montage et graphisme du studio, textes localisés en allemand et retouches limitées aux zones de texte. Bruitages synthétisés du studio restaurés, musique aux droits non vérifiés retirée. [Metricool](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-9199044961403125193) · [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/3035af4130a68024fa9666bb67db81627c7a775b/welockin2/2026-12-02/tiktok-1300/video-64_v1_de.mp4)
+
+## Passage de 12 h
+
+Le [carrousel allemand de 10 h](https://www.tiktok.com/@mystudyskills.ger/video/7714630583946677543) est publié. Les rapports du 2 décembre ne remontent encore aucune mesure par vidéo sur ces nouveaux contenus.
+
+| Heure | Réseau et format | Titre | ID Metricool | Planificateur |
+|---|---|---|---:|---|
+| 15 h 00 | YouTube, Short anglais de 24,2 s | Same match, two Saturdays. Top or bottom? | 450792292 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-2527142574108358208) |
+| 19 h 00 | TikTok @mystudyskills.ger, vidéo allemande de 24,2 s | Der kranke Mitbewohner | 450794067 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=434272211178047946) |
+
+Les deux programmations ont été relues au statut `PENDING`, publication automatique activée et brouillon désactivé.
+
+### Same match, two Saturdays. Top or bottom?
+
+« Le match du samedi », vidéo 67 de Claude. Image et montage identiques au master anglais `video/video-67/output/video-67_v1_en.mp4` au commit `11b5e31341fb86f10b4f54c20967235311958b3f`. Musique aux droits non vérifiés retirée, bruitages synthétisés du studio conservés. Logo WeLockIn, polices OFL et logiciel MIT. Comparaison de rétention à âge égal avec l'autre master de 24,2 s à 12 h, en tenant compte des sujets différents. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/77a88a40d53bb4f4432d50a99855b77c13affc70/welockin2/2026-12-02/youtube-1500/video-67-v1-en-studio-sfx.mp4)
+
+Top or bottom? Be honest: ever been late for your own match?
+
+Same match, same student. Downstairs, he locked his phone before the warm-up, and he played. With WeLockIn’s Nuclear Lock, the block stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#studytok #football #college #lockin
+
+### Der kranke Mitbewohner
+
+Adaptation allemande de « Le coloc malade », vidéo 62 de Claude, `video/video-62/output/video-62_v1_en.mp4` à la révision `0b1b1baa34edabe80806fc47811682f7f63fcafa`. Plans et montage d'origine, texte allemand dans les emplacements du studio. La piste Acid Rain aux droits non vérifiés a été intégralement retirée et seuls les bruitages synthétisés de Claude ont été restaurés. Logo WeLockIn, polices OFL et logiciel MIT. Relever les vues, la portée, la part « Pour toi » et le taux de visionnage complet à 24 h et à 72 h. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/98c3cebedf6e84cdc164cbe502c54f6d91e0c849/welockin2/2026-12-02/tiktok-1900/video-62_v1_de.mp4)
+
+Erst ist sein Mitbewohner krank. Eine Woche später sind die Rollen getauscht. Wie läuft’s bei euch in der WG? Oben oder unten? Werbung für WeLockIn. #WGLeben #Studentenleben #StudyTokDE #WeLockIn
