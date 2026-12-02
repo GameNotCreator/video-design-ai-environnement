@@ -36,3 +36,5 @@ top right of the lower floor (0.8–3.0), away from him.
 the floor and hid the goal → people at 0.82, the keeper removed, the goal moved to the right edge; the coach covered his
 phone → moved right; the "lift" hid the teammates behind him → three side by side, arms up, he jumps; a teammate hid
 behind him in the match → moved right.
+
+**Final check** (v1): 24.2 s, 1080×1920, 30 fps, −13.9 LUFS, peak −3.5 dBFS; readcheck FR 11 OK, EN 11 OK (after "On the bench."); black only 17.0–21.07 s (the end text on black, by design); no forbidden word on screen; the card holds 3.2 s.
