@@ -1,0 +1,29 @@
+# Welockin2 · 3 décembre 2026
+
+## Passage du 2 décembre à 21 h
+
+Les huit Shorts du 2 décembre et les six TikToks déjà arrivés à échéance sont publiés. Le [Short de 21 h](https://www.youtube.com/shorts/vecdxgchU54) et la [vidéo TikTok de 19 h](https://www.tiktok.com/@mystudyskills.ger/video/7714769328586902823) sont en ligne. Le carrousel de 22 h est en attente. Metricool ne fournit encore aucune statistique par publication pour le 2 décembre.
+
+| Heure | Réseau et format | Titre | ID Metricool | Planificateur |
+|---|---|---|---:|---|
+| 00 h | YouTube, Short anglais de 24,2 s | Same food drive, two Saturdays. Top or bottom? | 451560128 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-4647807126073883848) |
+| 04 h | TikTok Allemagne, vidéo allemande de 24,2 s | Wandern mit Papa | 451314026 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=3596029689966315983) |
+| 07 h | TikTok Allemagne, carrousel de cinq images | Der leere Platz beim Konzert | 451560355 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=4329850953469085295) |
+
+Les deux nouveaux créneaux de 00 h et de 07 h ont été relus au statut `PENDING`, publication automatique activée. La vidéo de 04 h est documentée dans le [suivi précédent](../2026-12-02/suivi.md). Le contrôle d'espacement ne signale aucun créneau à moins de trois heures sur un même compte.
+
+### Same food drive, two Saturdays. Top or bottom?
+
+Claude, « La collecte », `video/video-69/output/video-69_v1_en.mp4` au commit `5d5eb8becc8dbd1a7dbacabc81e4e25c2fbba326`. Image et montage identiques au master. Piste commerciale aux droits non vérifiés retirée, bruitages synthétisés d'origine conservés. Audio −13,77 LUFS et −1,56 dBTP. Logo WeLockIn, code MIT et polices OFL. Mesurer la durée moyenne et la rétention du passage rapide de la chambre à la collecte à âge de publication identique. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/aedcc820094b492e9b6c26361dfbaeaad14dbc2f/welockin2/2026-12-03/youtube-0000/video-69-v1-en-studio-sfx.mp4)
+
+Top or bottom? Be honest: have you ever volunteered, or just liked the post?
+
+Same food drive, same student. In the bottom scene, he locked his phone and helped his friends run the table. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#studytok #volunteering #studentlife #lockin
+
+### Der leere Platz beim Konzert
+
+Cinq images tirées de « Le concert », Claude, `video/video-58/output/video-58_v1_en.mp4` à la révision `0b1b1baa34edabe80806fc47811682f7f63fcafa`, master ajouté au commit `ba55a1c31366d05a69efabb13a4810f7843c35a4`. Textes allemands dans la mise en page d'origine, logo et polices OFL, sans musique. Relever vues, portée et trafic « Pour toi » à 24 h et 72 h, avec le carrousel de la veille et l'heure de publication comme contexte. [Images](https://github.com/GameNotCreator/video-design-ai-environnement/tree/aedcc820094b492e9b6c26361dfbaeaad14dbc2f/welockin2/2026-12-03/tiktok-0700)
+
+Max hält seinem besten Freund einen Platz frei. Beim letzten Lied schaut er ins Publikum. Oben oder unten? Werbung für WeLockIn. #Konzert #Livemusik #Freundschaft #WeLockIn
