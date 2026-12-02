@@ -25,8 +25,9 @@ export const LINES = [
   { id: 's2', who: FR, text: EN ? 'It\'s over. We packed up.' : 'C\'est fini. On a tout rangé.', a: 8.8, b: 12.6, y: 900 },
   { id: 's3', who: FR, text: EN ? 'Same time next week?' : 'Tu reviens samedi ?', a: 13.95, b: 16.97, y: 900 },
 ];
-export const COUNTER = EN ? [[JUMPS[0], 'Saturday 10:30 AM'], [JUMPS[1], '11:45 AM'], [JUMPS[2], '12:30 PM']]
-  : [[JUMPS[0], 'Samedi, 10:30'], [JUMPS[1], '11:45'], [JUMPS[2], '12:30']];
+// the clock comes in once the two-line hook has gone (it overlapped it from 3.0 to 3.7 in the first render)
+export const COUNTER = EN ? [[T.capOut, 'Saturday 10:30 AM'], [JUMPS[1], '11:45 AM'], [JUMPS[2], '12:30 PM']]
+  : [[T.capOut, 'Samedi, 10:30'], [JUMPS[1], '11:45'], [JUMPS[2], '12:30']];
 export const CNT = { end: T.end, y0: 300, y1: 300, size: 76 };
 export const EVENTS = [
   { t: T.lock, type: 'lock' }, { t: T.out, type: 'steps' }, { t: T.out + .2, type: 'door' }, { t: T.arrive + .7, type: 'steps' },

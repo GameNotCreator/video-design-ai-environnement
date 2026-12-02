@@ -48,3 +48,5 @@ fixed; the flash sat in the middle of the group in a single still (position read
 computed after the positions; his two friends overlapped behind the table → 0.7 apart; upstairs the friends carried
 the boxes out past him → they leave by the left; downstairs he walked into the photographer → she goes first, then him;
 the lady stood on top of him for the handshake → 0.47 apart.
+Round 3 on the first master (contact sheet, one frame per beat): the clock « Samedi, 10:30 » came in at 3.0 s
+over the two-line hook (still up until 3.7 s) → the clock now comes in at 3.7 s; re-rendered FR and EN.
