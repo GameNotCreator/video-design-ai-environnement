@@ -35,3 +35,6 @@ sits top left of the lower floor, above his head on the sofa.
 **Review** (stills 0.0 / 2.0 / 4.6 / 7.0 / 8.3 / 9.6 / 11.0 / 12.5 / 14.15 / 15.6): going out he passed behind his friend
 (hidden) → his friend stands at the table's front-right corner, the door stays clear; Julie covered his friend → they hide
 further left; the room barely darkened at 8 p.m. → less ambient and fill light until the candles are out.
+**Final check** (sheet 8×2, FR): 1080×1920, 30 fps, 24.2 s, −13.9 LUFS, peak −6.7 dBFS, 3.7 MB. readcheck passes in FR
+and EN (no line short). Black only 17.0–21.1 s (the end text on black, by design). The forbidden-words grep finds only a
+code comment in tools/render_range.mjs (never on screen). Cover at 1.5 s.
