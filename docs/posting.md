@@ -17,7 +17,7 @@ planificateur Metricool avant son heure (lien `plannerUrl` donné à chaque fois
 ## Rythme (demandes du client le 26/11 : « 4 vidéos par jour », puis « pas assez » et « un à 8 h du matin puis
 3 heures entre chaque vidéo »)
 
-- **6 vidéos par jour et par plateforme** : **08:00, 11:00, 14:00, 18:00, 20:00, 23:00** (17:00 décalé à 18:00 par le client le 01/12 ; publications TikTok seules à 12:30 et 16:00 ; tout est dans `docs/strategie.md`)
+- **6 vidéos par jour et par plateforme** : **08:00, 11:00, 14:00, 18:00, 21:00, 00:00** (02/12 : **au moins 3 h entre deux publications sur un même compte**, tous agents et formats confondus ; plus de publications TikTok seules entre les créneaux ; tout est dans `docs/strategie.md` §0)
   (Europe/Zurich). La même vidéo part en français sur TikTok + Facebook Reel + Instagram Reel et sa version anglaise
   en YouTube Short sur le premier créneau de nuit libre (ci-dessous).
 - La tâche programmée tourne 6 fois par jour (02:36, 06:36, 10:36, 14:36, 18:36, 22:36) ; chaque passage produit
@@ -25,7 +25,7 @@ planificateur Metricool avant son heure (lien `plannerUrl` donné à chaque fois
 - Les stats et l'analyse (évolution, impact, prochains scripts) ne se font pas aux passages de publication : tâches
   « Analyse quotidienne » (12:47) et « Bilan de la semaine » (dimanche 20:13), procédure dans `docs/analyse.md`.
 - **YouTube : la nuit, pour les États-Unis** (demande du client le 28/11) : les versions anglaises partent en YouTube
-  Short **3 fois par nuit, à 00:00, 02:00 et 04:00** (heure suisse ; 18 h, 20 h et 22 h à New York, 15 h, 17 h et 19 h à
+  Short **3 fois par nuit, à 23:00, 02:00 et 05:00** (heure suisse, depuis le 02/12 ; 17 h, 20 h et 23 h à New York, 14 h, 17 h et 20 h à
   Los Angeles), sur YouTube seulement. TikTok, Facebook et Instagram restent en français aux créneaux de jour. Les vidéos
   sortent plus vite (6 par jour) que YouTube n'en prend (3 par nuit) : la file anglaise s'étend sur les nuits suivantes.
 - **Seulement des vidéos neuves** (demande du client le 27/11 : « ne poste plus les anciennes vidéos, mets que les
@@ -70,8 +70,8 @@ reprogrammer quand ça remarche (ils n'ont jamais été vus).
   statuts `ERROR` à chaque passage.
 - **Meilleures heures** (`getBestTimeToPostByNetwork`, relevé du 01/12) : TikTok culmine à 10:00, 12:00 et 18:00
   (08:00 et 23:00 faibles) ; Instagram à 10:00–12:00 et 18:00 (23:00 faible). Nos chiffres disent l'inverse pour
-  Instagram (23:00 en tête, moins de concurrence) : on garde la règle mesurée pour les créneaux FR, et on met les
-  publications TikTok supplémentaires (republications) à 12:30 et 18:30.
+  Instagram (23:00 en tête, moins de concurrence) : on garde la règle mesurée pour les créneaux FR. Plus de
+  publications TikTok supplémentaires depuis le 02/12 (règle des 3 h).
 - **Premier commentaire** (`firstCommentText`) : sur chaque nouvelle publication FR, mettre le commentaire prévu dans la
   description (« Haut ou bas ? Un seul mot. ») pour lancer les réponses (Instagram, Facebook ; TikTok ne le prend pas par l'API).
 - **Concurrents** (connecteur `competitors` Instagram, Facebook, YouTube) : il faut que le client ajoute les comptes à

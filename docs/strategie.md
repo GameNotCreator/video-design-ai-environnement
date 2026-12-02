@@ -1,17 +1,36 @@
-# Stratégie et instructions de publication (mise à jour du 01/12/2026)
+# Stratégie et instructions de publication (mise à jour du 02/12/2026)
 
 Ce fichier regroupe les **instructions en vigueur** pour la production et la publication automatiques. Il complète
 `AGENTS.md` (le studio) et `docs/posting.md` (la procédure Metricool) ; en cas de conflit, la demande du client la plus
 récente, notée ici, l'emporte. Chaque tâche planifiée le lit au début de son passage.
+
+## 0. Règle du 02/12 (prioritaire) : au moins 3 h entre deux publications
+
+Le client, le 02/12 à 12:47 : « Je te dis d'espacer tous les trucs à au moins 3 heures. […] sur TikTok, ça fait plus
+aucune vue. Efface les mauvais trucs. » Le 02/12, @welockin.study avait reçu 4 posts en 4 h 30 (08:00, 09:30, 11:00,
+12:30) et les nouveaux posts étaient tombés à 0–63 vues (contre ~680–690 avant).
+
+- **Sur chaque compte (TikTok, Instagram, Facebook, YouTube), deux publications sont toujours séparées d'au moins
+  3 h**, quel que soit l'agent qui publie (Claude, Codex) et le format (vidéo, carrousel, republication, variante).
+  Avant de programmer quoi que ce soit, lire le planning Metricool (publiés et à venir) et vérifier l'écart des deux
+  côtés.
+- Créneaux FR : **08:00, 11:00, 14:00, 18:00, 21:00, 00:00** (20:00 → 21:00 et 23:00 → 00:00, pour garder 18:00
+  demandé le 01/12 et 6 vidéos par jour).
+- YouTube : **23:00, 02:00, 05:00** (17 h, 20 h, 23 h à New York).
+- Plus aucune publication TikTok seule entre les créneaux (12:30, 16:00) : les 10 republications et variantes du
+  02 au 07/12 sont passées en **brouillon** dans Metricool le 02/12 (rien n'a été supprimé). Les carrousels de Codex
+  du 02/12 21:30 aussi (TikTok et Instagram). Avec 6 vidéos FR à 3 h d'écart, la journée est pleine : un carrousel ou
+  une republication ne peut prendre que la place d'une vidéo, sur demande du client.
+- Un post déjà publié ne se supprime pas par l'API Metricool : il se supprime dans l'appli du réseau.
 
 ## 1. Demandes du client du 01/12
 
 | Demande | Ce que ça change |
 |---|---|
 | « J'ai changé le TikTok dans Metricool, celui que je viens de mettre est meilleur » | TikTok = **@welockin.study** (plus @study_lock.in) |
-| « Oui, republie les vidéos sur welockin.study » | 11 vidéos du studio sorties sur @study_lock.in republiées sur @welockin.study, TikTok seul, du 02 au 07/12 |
+| « Oui, republie les vidéos sur welockin.study » | 11 vidéos du studio sorties sur @study_lock.in republiées sur @welockin.study, TikTok seul, du 02 au 07/12 (la 1re est sortie le 02/12 à 12:30 ; les autres en brouillon depuis le 02/12, §0) |
 | « Je viens de payer le plan Starter, utilise-le à notre avantage » | plus de limite mensuelle ; meilleures heures, premier commentaire, concurrents (§4) |
-| « Décale 17:00 à 18:00 » | créneaux FR : **08:00, 11:00, 14:00, 18:00, 20:00, 23:00** |
+| « Décale 17:00 à 18:00 » | créneaux FR : 08:00, 11:00, 14:00, 18:00, 20:00, 23:00 (devenus **08:00, 11:00, 14:00, 18:00, 21:00, 00:00** le 02/12, §0) |
 | « Les concurrents sont Opal et Brainrot » | suivi et comparaison chaque semaine (§5) |
 
 Demandes plus anciennes toujours en vigueur : 6 vidéos FR par jour, nouvelles vidéos seulement (jamais d'ancienne vidéo
@@ -22,12 +41,12 @@ Threads), analyser l'impact à chaque passage, aucun fait inventé (`brand/weloc
 
 | Quoi | Où | Quand (heure de Zurich) |
 |---|---|---|
-| Vidéo FR du jour (une nouvelle vidéo par créneau) | TikTok @welockin.study + Facebook Reel + Instagram Reel, un seul post | **08:00, 11:00, 14:00, 18:00, 20:00, 23:00** |
-| Version anglaise de chaque vidéo | YouTube Short @welockin-students | 00:00, 02:00, 04:00 (3 par nuit, public US) |
-| Republications et tests TikTok seuls | TikTok @welockin.study | **12:30 et 16:00** (pics d'audience TikTok d'après Metricool, entre nos créneaux) |
+| Vidéo FR du jour (une nouvelle vidéo par créneau) | TikTok @welockin.study + Facebook Reel + Instagram Reel, un seul post | **08:00, 11:00, 14:00, 18:00, 21:00, 00:00** (au moins 3 h d'écart, §0) |
+| Version anglaise de chaque vidéo | YouTube Short @welockin-students | **23:00, 02:00, 05:00** (3 par nuit, public US, 3 h d'écart) |
+| ~~Republications et tests TikTok seuls~~ | ~~TikTok @welockin.study~~ | supprimé le 02/12 (règle des 3 h, §0) |
 
-- La vidéo la plus forte du jour va à **23:00** (règle mesurée sur Instagram : Le sommeil 1 354, L'été 1 285, contre
-  23–214 pour les autres créneaux).
+- La vidéo la plus forte du jour va au dernier créneau, **00:00** (le plus proche de 23:00, le créneau qui marchait sur
+  Instagram : Le sommeil 1 354, L'été 1 285, contre 23–214 pour les autres créneaux) ; à vérifier dans l'analyse.
 - 18:00 remplace 17:00 : c'est aussi l'un des trois pics TikTok et Instagram de Metricool (avec 10:00 et 12:00).
 - Les publications déjà programmées à 17:00 ont été déplacées à 18:00 (01/12, 02/12, 03/12) ; les republications
   prévues à 18:30 à 16:00, pour ne pas tomber 30 minutes après la vidéo de 18:00.
@@ -43,7 +62,7 @@ Threads), analyser l'impact à chaque passage, aucun fait inventé (`brand/weloc
 
 ## 4. Metricool Starter : comment on s'en sert
 
-1. **Pas de limite mensuelle** : on garde la cadence complète (6 FR + 3 Shorts par jour + les publications TikTok en plus)
+1. **Pas de limite mensuelle** : on garde la cadence complète (6 FR + 3 Shorts par jour, rien en plus : §0)
    sans craindre un blocage comme celui des 29–30/11. On vérifie quand même les statuts `ERROR` à chaque passage.
 2. **Meilleures heures** (`getBestTimeToPostByNetwork`) : relevées le 01/12 ; à relever de nouveau le dimanche. On les
    utilise pour les publications TikTok supplémentaires ; pour les créneaux FR, nos chiffres priment (23:00).
@@ -76,10 +95,9 @@ Ce qu'on en tire (sans jamais les nommer ni les comparer à l'écran : pas de pu
    « contrôle » et de « friction » ; nous, d'un verrou qui ne cède pas.
 2. **Le ton** : Brainrot joue l'humour « brainrot » ; nous gardons l'émotion de la série « Deux trajectoires » (un être
    vivant qui attend), ce qui marche chez nous (Instagram 23:00, YouTube ~1 000 vues par Short).
-3. **Le volume sur TikTok** : on ne peut pas produire 50 vidéos par jour (un rendu ≈ 25 min), mais on ajoute des
-   publications TikTok seules aux pics (12:30, 16:00) : d'abord les 11 republications (02–07/12), puis, à partir du 08/12,
-   **une variante de hook par jour** (même film, première image ou texte d'accroche différent) pour tester ce qui retient
-   à 1 s. Plafond : 8 TikToks par jour ; on mesure l'effet de la cadence (vues par vidéo) dans l'analyse quotidienne.
+3. **Le volume sur TikTok** : ~~publications TikTok seules aux pics (12:30, 16:00), plafond 8 TikToks par jour~~ :
+   **annulé le 02/12** (§0) : 4 posts en 4 h 30 ont fait tomber les vues à 0–63. On ne copie pas le volume de Brainrot :
+   6 vidéos par jour, 3 h d'écart, et on mesure les vues par vidéo dans l'analyse quotidienne.
 4. **Un nouvel épisode qui montre le verrou** : « Le Nuclear lock » (backlog) : à 1 h du matin, il veut rouvrir TikTok ;
    en haut il n'a rien verrouillé, en bas la session refuse (« Verrouillé · 0:42:10 »), il redémarre, désinstalle : le
    verrou tient (`facts.md`), il rit et va dormir. C'est notre

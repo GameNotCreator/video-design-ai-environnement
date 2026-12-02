@@ -163,3 +163,22 @@ Choix : un être vivant qui attend (l'équipe, le coach), sujet à son heure (ma
 |---|---|---|---|---|
 | 2026-12-05 08:00 | video-67 « Le match du samedi » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 450720259 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-4765764093073602979 |
 | 2026-12-10 00:00 | video-67 « Le match du samedi » v1 (EN) | YouTube Short | 450729779 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-4020775056702487041 |
+
+**02/12 12:55 : règle des 3 h** (demande du client de 12:47 : « espacer tous les trucs à au moins 3 heures […] efface
+les mauvais trucs »). Ce matin sur TikTok @welockin.study : 08:00 L'exposé (Claude), 09:30 carrousel « Tu ouvres le PDF »
+(Codex), 11:00 Le concours (Claude), 12:30 republication Le sommeil (Claude), soit 1 h 30 d'écart ; vues publiques à
+12:45 : 0, 0, 63, 30 (contre ~680–690 pour les vidéos d'avant). Déjà publiés : à supprimer dans l'appli si le client le
+veut (l'API Metricool ne supprime pas). Changements dans Metricool (aucune suppression, tout est réversible) :
+
+| Quoi | Avant | Après |
+|---|---|---|
+| Binôme (FR) | 02/12 14:00 | 02/12 15:30 |
+| La course (FR) | 02/12 18:00 | 02/12 18:30 |
+| Le dîner (FR) | 02/12 20:00 | 02/12 21:30 |
+| Minuit (FR) | 02/12 23:00 | 03/12 00:30 |
+| Le job étudiant, Le petit frère, La fête surprise, Le Nuclear lock (FR) | 20:00 / 23:00 | 21:00 / 00:00 |
+| 10 publications TikTok seules (republications et variante « Fais un vœu », 02–07/12, 12:30 et 16:00) | programmées | **brouillon** |
+| Carrousels Codex TikTok + Instagram du 02/12 21:30 | programmés | **brouillon** (déjà fait à 12:51) |
+| 15 Shorts YouTube (02–09/12) | 00:00 / 02:00 / 04:00 | 23:00 (la veille) / 02:00 / 05:00 |
+
+Vérifié après coup : sur chaque compte, toutes les publications à venir sont à 3 h ou plus l'une de l'autre.

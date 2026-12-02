@@ -297,9 +297,10 @@ Characters: <nombre> / 2200
 
 - 3 à 5 hashtags, portée mixte (un large type `#studytok`, un ou deux de niche `#focus` `#productivity`, un spécifique).
 - Pas de vocabulaire "IA" (`leverage`, `streamline`, `unlock`…), tirets cadratins quasi absents, noms propres en capitales.
-- Publication : **automatique, 6 vidéos par jour, nouvelles vidéos seulement** (27/11), à 08:00, 11:00, 14:00, 18:00, 20:00 et 23:00 (17:00 → 18:00 le 01/12), par Metricool (plan Starter depuis le 01/12 ; demandes du client le 26/11 ; **instructions en vigueur : `docs/strategie.md`**) : comptes, réglages et
+- **Au moins 3 h entre deux publications sur un même compte** (TikTok, Instagram, Facebook, YouTube), quel que soit l'agent (Claude, Codex) et le format (vidéo, carrousel, republication) : demande du client du 02/12. Lire le planning Metricool avant de programmer.
+- Publication : **automatique, 6 vidéos par jour, nouvelles vidéos seulement** (27/11), à 08:00, 11:00, 14:00, 18:00, 21:00 et 00:00 (17:00 → 18:00 le 01/12 ; 20:00 → 21:00 et 23:00 → 00:00 le 02/12), par Metricool (plan Starter depuis le 01/12 ; demandes du client le 26/11 ; **instructions en vigueur : `docs/strategie.md`**) : comptes, réglages et
   procédure dans `docs/posting.md`, journal dans `docs/posting-log.md`, file d'attente dans `docs/backlog.md`. Réseaux :
-  TikTok, Facebook, Instagram (FR, de jour) et YouTube (EN, 3 par nuit à 00:00, 02:00, 04:00 pour les États-Unis, 28/11). Jamais LinkedIn ni les comptes perso sans demande explicite du client.
+  TikTok, Facebook, Instagram (FR, de jour) et YouTube (EN, 3 par nuit à 23:00, 02:00, 05:00 pour les États-Unis, 28/11 et 02/12). Jamais LinkedIn ni les comptes perso sans demande explicite du client.
 
 ---
 
