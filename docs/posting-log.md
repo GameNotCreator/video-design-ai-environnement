@@ -162,3 +162,4 @@ Choix : un être vivant qui attend (l'équipe, le coach), sujet à son heure (ma
 | Date | Vidéo | Réseaux | Id Metricool | Lien |
 |---|---|---|---|---|
 | 2026-12-05 08:00 | video-67 « Le match du samedi » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 450720259 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-4765764093073602979 |
+| 2026-12-10 00:00 | video-67 « Le match du samedi » v1 (EN) | YouTube Short | 450729779 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-4020775056702487041 |
