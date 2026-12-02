@@ -35,3 +35,30 @@ Make room to focus. WeLockIn blocks distracting apps while you study: welock.in
 Cinq images JPEG 1080 × 1920. Accroche sur le rappel actif, décor de bibliothèque original en pixel art, logo WeLockIn et polices OFL, sans musique. Le créneau de 07 h pourra recevoir une vidéo courte allemande entre les deux carrousels de 04 h et de 10 h. Relever les vues, la portée et le trafic « Pour toi » à 24 h et à 72 h lorsque Metricool les fournit. [Images](https://github.com/GameNotCreator/video-design-ai-environnement/tree/6252ab3bb349af94e14993d17ac1b4295238bc1d/welockin2/2026-12-02/tiktok-0400)
 
 Wenn du nach dem Lesen kaum noch weißt, was im Text stand: Klapp das Buch zu und schreib drei Stichpunkte aus dem Kopf auf. Erst danach schaust du nach und ergänzt die Lücken. Werbung für WeLockIn. #Lerntipps #AktivesLernen #StudyTokDE #WeLockIn
+
+## Passage de 03 h
+
+Metricool confirme le statut publié du Short « One Library Seat, Two Different Choices » de 03 h. [Voir sur YouTube](https://www.youtube.com/shorts/dX5wZA8VqN8). Les rapports du 2 décembre n'ont encore aucune ligne de statistiques pour les deux comptes. Le seul relevé TikTok antérieur retourne zéro vue pour une vidéo anglaise du 17 novembre et aucune part « Pour toi ».
+
+| Heure | Réseau et format | Titre | ID Metricool | Planificateur |
+|---|---|---|---:|---|
+| 06 h 00 | YouTube, Short anglais de 12,5 s | One Stop. One Question. | 450366177 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=4630504035149103805) |
+| 07 h 00 | TikTok @mystudyskills.ger, vidéo allemande de 11,6 s | Gelesen. Alles vergessen? | 450365193 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=2156702850102087128) |
+
+Les deux lignes ont été relues dans le calendrier au statut `PENDING`, publication automatique activée et brouillon désactivé.
+
+### One Stop. One Question.
+
+Décor inédit de bus nocturne, avec une carte à mémoriser et un seul plan animé. Création originale avec logo WeLockIn, polices OFL, bande-son et bruitages synthétisés sans média tiers. Même durée que le Short de 03 h. Le décor et l'accroche changent, donc toute comparaison de rétention est exploratoire. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/d9dfb9d223a39686fddafa2d9423fbea8612f359/welockin2/2026-12-02/youtube-0600/one-stop-one-question-en.mp4)
+
+Try one flashcard on your next ride. Put your phone face down, say the answer from memory, then flip to check.
+
+Make room to focus with WeLockIn: welock.in
+
+#Shorts #ActiveRecall #StudyTips #PixelArt
+
+### Gelesen. Alles vergessen? (vidéo)
+
+Même sujet, même accroche à l'écran et même direction artistique que le carrousel de 04 h pour comparer les formats. La vidéo emploie de nouveaux plans animés montrant le livre qu'on ferme et les notes qu'on écrit. Elle utilise le décor original du carrousel, le logo WeLockIn, les polices OFL et des bruitages synthétisés sans musique. Relever les vues, la portée et la part « Pour toi » à 24 h et 72 h. Tenir compte des heures différentes des deux publications. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/686f4742f1bed7eed1be867a9debf2bf779f1e39/welockin2/2026-12-02/tiktok-0700/active-recall.mp4)
+
+Weißt du nach dem Lesen noch, worum es ging? Klapp das Buch zu, notier drei Stichpunkte aus dem Kopf und ergänz erst danach, was fehlt. Werbung für WeLockIn. #Lerntipps #AktivesLernen #StudyTokDE #WeLockIn
