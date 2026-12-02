@@ -150,3 +150,30 @@ Same match, same student. Downstairs, he locked his phone before the warm-up, an
 Adaptation allemande de « Le coloc malade », vidéo 62 de Claude, `video/video-62/output/video-62_v1_en.mp4` à la révision `0b1b1baa34edabe80806fc47811682f7f63fcafa`. Plans et montage d'origine, texte allemand dans les emplacements du studio. La piste Acid Rain aux droits non vérifiés a été intégralement retirée et seuls les bruitages synthétisés de Claude ont été restaurés. Logo WeLockIn, polices OFL et logiciel MIT. Relever les vues, la portée, la part « Pour toi » et le taux de visionnage complet à 24 h et à 72 h. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/98c3cebedf6e84cdc164cbe502c54f6d91e0c849/welockin2/2026-12-02/tiktok-1900/video-62_v1_de.mp4)
 
 Erst ist sein Mitbewohner krank. Eine Woche später sind die Rollen getauscht. Wie läuft’s bei euch in der WG? Oben oder unten? Werbung für WeLockIn. #WGLeben #Studentenleben #StudyTokDE #WeLockIn
+
+## Passage de 15 h
+
+Le [Short de 12 h](https://www.youtube.com/shorts/d02i6eryXzg) et la [vidéo allemande de 13 h](https://www.tiktok.com/@mystudyskills.ger/video/7714676115910020391) sont publiés. Lors de ce relevé, Metricool ne remonte encore aucune donnée par publication pour la journée. Le Short de 15 h est en cours de publication.
+
+| Heure | Réseau et format | Titre | ID Metricool | Planificateur |
+|---|---|---|---:|---|
+| 18 h 00 | YouTube, Short anglais de 24,2 s | Same party, two surprises. Top or bottom? | 451037802 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-7006887521545074922) |
+| 22 h 00 | TikTok @mystudyskills.ger, carrousel allemand de cinq images | Der Stern auf dem Tannenbaum | 451038050 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-193499687278850679) |
+
+Les créneaux ont été relus au statut `PENDING` avec publication automatique activée. Le contrôle d'espacement du studio confirme au moins trois heures entre les publications de chaque compte. Les sept créneaux TikTok du jour sont occupés.
+
+### Same party, two surprises. Top or bottom?
+
+Master anglais « La fête surprise », vidéo 65 de Claude, `video/video-65/output/video-65_v1_en.mp4` au commit `6eb4202c9763206c41885ace35e0e61be2fe86a8`. Flux vidéo identique. Bruitages synthétisés du studio seuls après retrait complet de la piste musicale aux droits non vérifiés. Audio −13,86 LUFS et −2,14 dBTP. Logo WeLockIn, polices OFL, logiciel MIT. Relever la durée moyenne de visionnage à âge égal avec les autres montages de Claude de 24,2 s. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/44be48e7d85a52e888857b49dd60c39e009c9b8b/welockin2/2026-12-02/youtube-1800/video-65-v1-en-studio-sfx.mp4)
+
+Top or bottom? Tag the friend you'd never trust with the cake.
+
+Same party, same student. Downstairs, he locked his phone and the cake got there before she did. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#studytok #surpriseparty #friends #lockin
+
+### Der Stern auf dem Tannenbaum
+
+Cinq images de « Le sapin », vidéo 63 de Claude, `video/video-63/output/video-63_v1_en.mp4` à la révision `0b1b1baa34edabe80806fc47811682f7f63fcafa` (master ajouté au commit `274bcb511a5b973e98679f9bef2f2da9287c6668`). Plans et graphisme du studio, dialogues et écrans en allemand. JPEG 1080 × 1920, logo WeLockIn et polices OFL, sans musique. Premier carrousel de cette marque composé d'images du montage de Claude. Relever la portée et le trafic « Pour toi » à 24 h et 72 h. [Images](https://github.com/GameNotCreator/video-design-ai-environnement/tree/44be48e7d85a52e888857b49dd60c39e009c9b8b/welockin2/2026-12-02/tiktok-2200)
+
+Seine kleine Schwester will den Stern auf den Tannenbaum setzen. Oben hört sie „Warte kurz …“. Unten hilft er ihr. Wie wär’s bei dir? Werbung für WeLockIn. #Weihnachtsbaum #Weihnachten #Familienzeit #WeLockIn
