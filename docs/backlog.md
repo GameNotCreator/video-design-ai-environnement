@@ -11,7 +11,7 @@ de perte sur 3 épisodes, le dire au client et proposer autre chose.
 
 **Plan du 01/12 (analyse de 12:50, revu au passage de 18:36)** : vendredi 04/12 (08:00 La rando avec papa, faite) → 11:00 Le coloc malade (fait, video-62) ;
 14:00 **Le sapin** (fait, video-63) ; 18:00 Le nouveau de la résidence (fait, video-64) ; 20:00 La fête surprise (faite, video-65) ; 23:00 Le Nuclear lock (fait, video-66)
-(notre différence produit, `docs/strategie.md`) ; samedi 05/12 11:00 → Le match du samedi. « La coloc en pleurs » plus tard (même mécanique que
+(notre différence produit, `docs/strategie.md`) ; samedi 05/12 08:00 → Le match du samedi (video-67). « La coloc en pleurs » plus tard (même mécanique que
 « Le coloc malade » : pas le même jour). **J-7 et Le dessin écartées le 01/12 à 18:40** : J-7 refait « Partiels » (video-34 : réviser ou non, le jour de
 l'examen), Le dessin refait « L'été » (video-37 : apprendre le soir, montrer son talent un an après), comme « La musique » écartée le 30/11.
 Preuve du jour pour la règle « un être vivant qui attend » : sur @welockin.study, Le concert 645 vues en 5 h, Le chat 246 vues et 2 commentaires en 24 min.
@@ -45,7 +45,7 @@ Preuve du jour pour la règle « un être vivant qui attend » : sur @welockin.s
 | 21 | Le dessin | les soirées : scrolle / dessine ; un an après : regarde des artistes / ses dessins exposés à la fête de la fac | écartée le 01/12 : refait « L'été » (video-37), comme « La musique » |
 | 41 | La fête surprise | ses potes préparent l'anniversaire surprise de leur amie, c'est lui qui apporte le gâteau : scrolle, arrive en retard les mains vides / téléphone verrouillé, il arrive avec le gâteau au moment où elle entre — viser **20:00** ; hook « Tag le pote à qui on peut pas confier le gâteau. » | **fait** : video-65 (FR 04/12 20:00, EN YouTube 09/12 02:00) |
 | 33 | J-7 | une semaine avant les partiels, le planning au mur : scrolle, aucune case cochée / coche une case chaque soir ; le jour J : panique / sereine — viser **23:00** ; hook « T'en es à combien de fiches ? » — saison des partiels | écartée le 01/12 : refait « Partiels » (video-34) |
-| 25 | Le match du samedi | son équipe de foot l'attend : scrolle au vestiaire, arrive en retard, sur le banc / téléphone verrouillé, il joue et marque ; ses coéquipiers le portent — viser **samedi 11:00** ; hook « Sois honnête : t'es déjà arrivé en retard à ton match ? » | à faire (ajoutée le 28/11) |
+| 25 | Le match du samedi | son équipe de foot l'attend : scrolle au vestiaire, arrive en retard, sur le banc / téléphone verrouillé, il joue et marque ; ses coéquipiers le portent — viser **samedi 11:00** ; hook « Sois honnête : t'es déjà arrivé en retard à ton match ? » | en cours : video-67 (FR programmée 05/12 08:00, EN en rendu) |
 | 40 | La coloc en pleurs | sa coloc a raté un partiel et pleure dans la cuisine : écouteurs, il passe chercher un soda / téléphone verrouillé, il s'assoit avec elle et fait du thé ; un mois après : elle déménage sans un mot / ils fêtent son rattrapage — viser **20:00** ; hook « Tag ta coloc qui t'a déjà remonté le moral. » — un être vivant qui attend | à faire (ajoutée le 01/12) |
 | 11 | Le mémoire | les mois de rédaction : scrolle / écrit ; soutenance : page blanche, jury perplexe / applaudissements | à faire |
 | 5 | La salle de sport | scrolle entre les séries / s'entraîne ; six mois après, la différence se voit | à faire (descendue le 27/11 : règle « objet ou système » de `docs/performance-notes.md`) |

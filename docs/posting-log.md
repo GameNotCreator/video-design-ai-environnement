@@ -153,3 +153,12 @@ personne.
 |---|---|---|---|---|
 | 2026-12-04 23:00 | video-66 « Le Nuclear lock » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 450504628 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-301656026119389029 |
 | 2026-12-09 04:00 | video-66 « Le Nuclear lock » v1 (EN) | YouTube Short | 450510139 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8381428017935859425 |
+
+**02/12 11:00 : video-67 « Le match du samedi » v1** (passage de 10:36). Vu à ce passage : video-48 L'exposé publié à
+08:00 (TikTok, Facebook, Instagram), aucune erreur Metricool en 24 h ; Shorts EN de la nuit publiés, Le concours à 747
+vues en 6,5 h (le 04:00 démarre le plus vite) ; TikTok : Le chat reste devant (691 vues, 40 j'aime, 3 commentaires).
+Choix : un être vivant qui attend (l'équipe, le coach), sujet à son heure (match du samedi matin, publié samedi 08:00).
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-05 08:00 | video-67 « Le match du samedi » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 450720259 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-4765764093073602979 |
