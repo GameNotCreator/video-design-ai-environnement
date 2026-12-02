@@ -182,3 +182,16 @@ veut (l'API Metricool ne supprime pas). Changements dans Metricool (aucune suppr
 | 15 Shorts YouTube (02–09/12) | 00:00 / 02:00 / 04:00 | 23:00 (la veille) / 02:00 / 05:00 |
 
 Vérifié après coup : sur chaque compte, toutes les publications à venir sont à 3 h ou plus l'une de l'autre.
+
+**02/12 18:38 : video-68 « La sœur qui déménage » v1** (passage de 14:36). Vu à ce passage : les TikToks du 02/12
+(08:00, 09:30, 11:00) encore sans vues publiques ; Metricool a un jour de retard sur Instagram et Facebook. Meilleures
+vidéos : TikTok Le chat (690 vues, 39 j'aime ; Le voisin a le meilleur temps moyen, 5,5 s), Instagram Le chat (160 vues,
+35,7 % de passage, le plus bas), Facebook Le train (4 988), YouTube Le concours (973, créneau 04:00). Choix : un être
+vivant qui attend (la grande sœur), sujet à son heure (déménagement du samedi matin, publié samedi 11:00).
+`check_spacing.py` avant et après : 0 publication à venir à moins de 3 h d'une autre sur le même réseau
+(05/12 : 08:00 → 11:00 ; YouTube : 09/12 23:00 → 10/12 02:00).
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-05 11:00 | video-68 « La sœur qui déménage » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 451360111 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=8902340829854125834 |
+| 2026-12-10 02:00 | video-68 « La sœur qui déménage » v1 (EN) | YouTube Short | 451360202 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=1504059554623212592 |
