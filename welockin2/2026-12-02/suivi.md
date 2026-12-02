@@ -177,3 +177,30 @@ Same party, same student. Downstairs, he locked his phone and the cake got there
 Cinq images de « Le sapin », vidéo 63 de Claude, `video/video-63/output/video-63_v1_en.mp4` à la révision `0b1b1baa34edabe80806fc47811682f7f63fcafa` (master ajouté au commit `274bcb511a5b973e98679f9bef2f2da9287c6668`). Plans et graphisme du studio, dialogues et écrans en allemand. JPEG 1080 × 1920, logo WeLockIn et polices OFL, sans musique. Premier carrousel de cette marque composé d'images du montage de Claude. Relever la portée et le trafic « Pour toi » à 24 h et 72 h. [Images](https://github.com/GameNotCreator/video-design-ai-environnement/tree/44be48e7d85a52e888857b49dd60c39e009c9b8b/welockin2/2026-12-02/tiktok-2200)
 
 Seine kleine Schwester will den Stern auf den Tannenbaum setzen. Oben hört sie „Warte kurz …“. Unten hilft er ihr. Wie wär’s bei dir? Werbung für WeLockIn. #Weihnachtsbaum #Weihnachten #Familienzeit #WeLockIn
+
+## Passage de 18 h
+
+Le [carrousel TikTok de 16 h](https://www.tiktok.com/@mystudyskills.ger/video/7714724978012327201) et le [Short YouTube de 15 h](https://www.youtube.com/shorts/-hxEkI441sU) sont publiés. À l'heure du relevé, les rapports ne donnent encore aucune mesure par publication pour le 2 décembre. Le Short de 18 h est en cours de publication.
+
+| Date et heure | Réseau et format | Titre | ID Metricool | Planificateur |
+|---|---|---|---:|---|
+| 02/12, 21 h | YouTube, Short anglais de 24,2 s | Same neighbor, two landings. Top or bottom? | 451311451 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-7343685567262601938) |
+| 03/12, 04 h | TikTok @mystudyskills.ger, vidéo allemande de 24,2 s | Wandern mit Papa | 451314026 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=3596029689966315983) |
+
+Les deux programmations ont été relues au statut `PENDING`, publication automatique activée et brouillon désactivé. Contrôle du studio passé, avec au moins trois heures entre deux créneaux sur le même compte. Les huit créneaux YouTube et les sept créneaux TikTok du 2 décembre sont occupés.
+
+### Same neighbor, two landings. Top or bottom?
+
+« Le voisin », vidéo 60 de Claude. Flux vidéo identique au master anglais `video/video-60/output/video-60_v1_en.mp4` au commit `4a48be97c22fc57cae579699bf36dbe382f73a56`. Dernier master récent disponible à ce passage, la vidéo 68 étant encore en cours de rendu sur la branche du studio. Bruitages d'origine synthétisés et normalisés à −13,80 LUFS, pic −2,09 dBTP. La musique sans droits vérifiés a été retirée. Logo WeLockIn, polices OFL, logiciel MIT. Relever la durée moyenne du visionnage à âge égal avec les autres Shorts de 24,2 s. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/0127968f2e15e14c188d76923e0263c30b317527/welockin2/2026-12-02/youtube-2100/video-60-v1-en-studio-sfx.mp4)
+
+Top or bottom? Be honest, do you know your neighbor’s name?
+
+Same neighbor, same student. Downstairs, he locked his phone and carried her groceries. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#studytok #neighbor #kindness #lockin
+
+### Wandern mit Papa
+
+« La rando avec papa », vidéo 61 de Claude, `video/video-61/output/video-61_v1_en.mp4` à la révision `0b1b1baa34edabe80806fc47811682f7f63fcafa`, ajouté au commit `879042df2c56ddd6dd911d86716ac67df10d3efb`. Montage et visuels d'origine, traduction allemande repérée et composée dans le graphisme du studio, sans musique tierce. Bruitages synthétisés d'origine, −14,4 LUFS et −1,5 dBTP. Logo WeLockIn, polices OFL et logiciel MIT. Relève vidéo à 24 h et 72 h, avec un carrousel la veille à 22 h et six heures d'écart. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/68da1b07019808b687fe2d5bda126ef2fd69e06c/welockin2/2026-12-03/tiktok-0400/video-61_v1_de.mp4)
+
+Sonntagmorgen steht Papa mit dem Rucksack in der Tür. Auf dem Gipfel entstehen zwei ganz verschiedene Fotos. Oben oder unten? Werbung für WeLockIn. #Wandern #Familienzeit #WenigerScrollen #WeLockIn
