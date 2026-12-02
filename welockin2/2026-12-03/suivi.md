@@ -46,3 +46,30 @@ Le propriétaire a demandé de désactiver le label IA ajouté jusque-là dans M
 | 00 h | YouTube | 451637428 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-4647807126073883848) |
 | 04 h | TikTok Allemagne | 451637622 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=3596029689966315983) |
 | 07 h | TikTok Allemagne | 451637720 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=4329850953469085295) |
+
+## Passage de minuit
+
+Le bilan du 2 décembre est de huit Shorts YouTube et sept TikToks publiés, dont le [carrousel TikTok de 22 h](https://www.tiktok.com/@mystudyskills.ger/video/7714815671711829287). Le Short de minuit est en cours de publication au moment du contrôle. Les rapports n'ont encore aucune ligne de vues, rétention ou portée pour les nouvelles publications.
+
+| Heure | Réseau et format | Titre | ID Metricool | Planificateur |
+|---|---|---|---:|---|
+| 03 h | YouTube, Short anglais de 24,2 s | Same friend, two Fridays. Top or bottom? | 451753769 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=3750040957127311862) |
+| 10 h | TikTok Allemagne, vidéo allemande de 24,2 s | Sein erster 10-km-Lauf | 451755464 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-4535196975600677548) |
+
+Les deux posts ont été relus au statut `PENDING`, avec publication automatique activée, et label IA manuel désactivé. La déclaration commerciale TikTok est activée. Le contrôle du studio confirme au moins trois heures d'écart sur chaque compte.
+
+### Same friend, two Fridays. Top or bottom?
+
+« Le pote du lycée », vidéo 70 de Claude, `video/video-70/output/video-70_v1_en.mp4` au commit `bc9c1255d5e2aa6bf58ad72a570a949a2d8a1f71`. Fichier anglais d'origine, avec « Can You Hear The Music » de Ludwig Göransson et les bruitages du studio, −14,27 LUFS et −1,47 dBTP. Observer la durée moyenne de visionnage à âge égal avec les montages de même durée. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/da186b2f63b8078022473491e403f62aa48ab71b/welockin2/2026-12-03/youtube-0300/video-70-v1-en-studio-mix.mp4)
+
+Top or bottom? Tag the high school friend you haven’t seen in a year.
+
+Same friend, same student. In the bottom scene, he locked his phone and spent the evening with his friend. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#studytok #friendship #studentlife #lockin
+
+### Sein erster 10-km-Lauf
+
+« La course », vidéo 51 de Claude, `video/video-51/output/video-51_v1_en.mp4` à la révision `0b1b1baa34edabe80806fc47811682f7f63fcafa`, fichier ajouté au commit `9936a69e6669e20057fd1cb8d3549acab6fbe055`. Plan, rythme et typographie du studio, texte traduit en allemand. Piste audio d'origine copiée à l'identique, avec « Nightcrawler (Instrumental) » de fam0uz, dont la montée coïncide avec le départ à 1,9 s, et les bruitages du studio. Relever portée, trafic « Pour toi » et visionnages complets à 24 h et 72 h. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/6b9b877fc0e26ead3a31aa22197f35b67b58d938/welockin2/2026-12-03/tiktok-1000/video-51_v1_de.mp4)
+
+Drei Monate bis zu seinem ersten 10-km-Lauf. Oben sitzt er auf der Bank am Handy, unten trainiert er. Wer kommt ans Ziel? Werbung für WeLockIn. #Laufen #Lauftraining #WenigerScrollen #WeLockIn
