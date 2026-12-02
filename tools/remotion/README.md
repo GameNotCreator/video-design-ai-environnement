@@ -1,0 +1,55 @@
+# Remotion + remocn workspace (covers and hook cards)
+
+Added on 02/12 at the client's request (skills `remotion-*` and `remocn*` in `.claude/skills/`).
+The films themselves stay in Lemo-Opuscar (`video/video-N/`, `window.render(t)`): this workspace makes **covers** and
+**hook cards** around them, with Remotion and remocn components.
+
+## Install
+
+`sh tools/setup.sh` runs `npm install` here when `node_modules/` is missing (348 MB, not committed).
+Renders use the preinstalled Chromium (`/opt/pw-browsers/chromium`, SwiftShader): no browser download.
+
+## Cover of a film (`HookCard`)
+
+```sh
+. tools/env.sh && cd tools/remotion
+node render-cover.mjs --video ../../video/video-41/output/video-41_v1.mp4 --at 4 \
+  --hook "Haut ou bas ? Sois honnête, t'as dormi à quelle heure hier ?" --accent "dormi" \
+  --out ../../video/video-41/output/video-41_v1_cover.jpg
+```
+
+- `--at` takes a clean frame of the film (no dialogue box, the hero visible); `--poster <jpg>` uses an image instead.
+- `--accent` is **one** word of the hook, set in EB Garamond italic; the rest is Cinzel (style rule for hook text).
+- `.jpg` out = the settled last frame (a still, a few seconds); `.mp4` out = the 5 s typed hook card (about 20 s).
+- Text sits in the TikTok safe zone (y 210–1480, x 60–940). The hook is the client's line, never rewritten.
+
+Use the still as the cover where a platform takes an image (YouTube thumbnail, Instagram cover), set by hand in each
+app as before (`AGENTS.md` §8). The animated card is a test, not a pipeline step: a film already opens on its hook.
+
+## remocn components
+
+The official install is `npx shadcn@latest add @remocn/<name>` (skill `remocn-add`), but shadcn also calls
+ui.shadcn.com, which this network blocks. `node remocn-add.mjs <name>` does the same from `https://remocn.dev/r/<name>.json`
+(follows `registryDependencies`, writes to `src/components/remocn/` and `src/lib/remocn/`, lists missing npm packages).
+Catalogue: https://remocn.dev/llms-components.txt (one docs page per component: append `.md`).
+
+Installed: `cooling-type` (typewriter hook line that cools from hot to ink, one word in serif italic).
+**Local change**: it loads the brand fonts from `public/fonts/` (`src/lib/brand-fonts.ts`) instead of Google Fonts,
+so a render never depends on a font download.
+
+## Files
+
+| Path | What |
+|---|---|
+| `src/Root.tsx`, `src/HookCard.tsx` | composition `HookCard`, 1080×1920, 30 fps, 150 frames |
+| `src/lib/brand-fonts.ts`, `public/fonts/` | Cinzel, EB Garamond italic, Figtree (OFL, licences next to the files) |
+| `src/components/remocn/`, `src/lib/remocn/` | remocn sources (MIT), copied by `remocn-add.mjs` |
+| `public/samples/poster.jpg` | default background (video-41 poster) for `npx remotion studio` |
+| `remotion.config.ts` | Chromium path, SwiftShader, the `@/` alias remocn needs |
+| `out/`, `public/work/`, `node_modules/` | not committed |
+
+## Licence
+
+Remotion is free for individuals and for companies of **up to 3 people**; above that a Company licence is needed
+(https://www.remotion.dev/license, skill `remotion-license`). WeLockIn is three founders (site FAQ), so it fits the
+free licence today; it must be bought if the team grows past 3. remocn is MIT.

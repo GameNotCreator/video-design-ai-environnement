@@ -14,6 +14,9 @@ aucune vue. Efface les mauvais trucs. » Le 02/12, @welockin.study avait reçu 4
   3 h**, quel que soit l'agent qui publie (Claude, Codex) et le format (vidéo, carrousel, republication, variante).
   Avant de programmer quoi que ce soit, lire le planning Metricool (publiés et à venir) et vérifier l'écart des deux
   côtés.
+  Outil : enregistrer la sortie de `getScheduledPosts` (fenêtres de 2–3 jours, sinon elle déborde) et lancer
+  `python3 tools/check_spacing.py <fichiers.json>` : il liste chaque post par réseau et sort en erreur si un post à
+  venir est à moins de 3 h du précédent. Contrôle du 02/12 à 13:10 : 0 écart de moins de 3 h à venir jusqu'au 13/12.
 - Créneaux FR : **08:00, 11:00, 14:00, 18:00, 21:00, 00:00** (20:00 → 21:00 et 23:00 → 00:00, pour garder 18:00
   demandé le 01/12 et 6 vidéos par jour).
 - YouTube : **23:00, 02:00, 05:00** (17 h, 20 h, 23 h à New York).

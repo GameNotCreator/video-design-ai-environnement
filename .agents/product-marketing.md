@@ -1,0 +1,118 @@
+# Product Marketing Context
+
+**Document version:** v1
+**Last updated:** 2026-12-02
+
+Read by the `marketingskills` skills (`.claude/skills/<name>/`) before they ask anything. Sources: `brand/welockin/facts.md`
+(the only facts a post may state), `brand/welockin/BRAND.md`, `docs/strategie.md`, `docs/performance-notes.md`.
+If this file and `AGENTS.md` disagree, `AGENTS.md` wins.
+
+## Product Overview
+**One-liner:** WeLockIn blocks the apps and sites that distract you, and with the Nuclear lock nothing turns it off before the timer ends.
+**What it does:** Cross-platform app, website and notification blocker. One session locks every connected device at once. Strictness goes from Soft Lock (pause or stop early allowed) to Nuclear Lock (no pausing, no stopping, survives restarts and uninstalling the app). Blocklists, recurring schedules, timed breaks, focus sounds, password lock on settings. "From install to locked-in in under a minute."
+**Product category:** focus app / app blocker / screen-time blocker.
+**Product type:** consumer app (iOS, iPadOS, macOS, Windows). Android is "coming soon": never show it as available.
+**Business model:** not stated publicly. Never quote a price or a subscription term.
+
+## Target Audience
+**Target companies:** none (B2C).
+**Decision-makers:** the student themself.
+**Primary use case:** a student who wants to study, sleep or show up for someone, and keeps losing the evening to the phone.
+**Jobs to be done:**
+- Make the decision to focus once, at the start, so I can't undo it at 23:00.
+- Get through revisions, a deadline or an exam without the phone eating the time.
+- Be present for people (family dinner, a friend, a little brother) instead of scrolling next to them.
+**Use cases:**
+- Revision sessions, exam season (partiels), group projects, deadlines at 23:59.
+- Sleep: locking the phone at 23:00.
+- Real-life moments: dinner, sport, a trip, a friend's party.
+
+## Personas
+B2C, one persona: French-speaking university student (TikTok, Instagram, Facebook), English-speaking student (YouTube, US evening).
+
+## Problems & Pain Points
+**Core problem:** the phone wins every time the decision is made again ("just five minutes"), so the evening goes and the work, the sleep or the moment with someone doesn't happen.
+**Why alternatives fall short:**
+- Built-in screen-time limits can be dismissed in one tap.
+- Willpower resets every evening.
+**What it costs them:** grades, sleep, the race they trained for, the dinner with their dad, the call to their grandmother.
+**Emotional tension:** guilt and the "I'll do it tomorrow" loop; the quiet regret of the bottom-half life they could have had.
+
+## Competitive Landscape
+**Direct:** other app blockers, Opal and Brainrot first (client, 02/12). **Never named, shown or compared on screen or in a caption.**
+**Secondary:** the phone's built-in screen-time limits; putting the phone in another room.
+**Indirect:** willpower, study apps that don't block anything.
+
+## Differentiation
+**Key differentiators:**
+- Nuclear lock: really impossible to turn off before the timer ends, even after a restart or an uninstall.
+- One session locks every device at once (iPhone, iPad, Mac, Windows PC).
+- Made by students, for students (three engineers between EPFL and Polytechnique Paris).
+**How we do it differently:** the commitment is made once, at the start, and cannot be bargained with.
+**Why that's better:** the 23:00 version of you can't undo what the 20:00 version decided.
+**Why customers choose us:** cross-platform hard lock, built by people who had the same problem.
+
+## Objections
+| Objection | Response |
+|-----------|----------|
+| "I'll just turn it off." | With the Nuclear lock you can't: not by restarting, not by uninstalling. |
+| "I need my phone for my courses." | Blocklists choose what's blocked; the rest still works. |
+| "Is it on Android?" | Not yet ("coming soon"). iOS, macOS and Windows today. |
+
+**Anti-persona:** people looking for parental control over someone else's phone.
+
+## Switching Dynamics
+**Push:** screen-time limits dismissed in one tap; another evening lost.
+**Pull:** a lock that holds; every device at once; made by students.
+**Habit:** "I'll be strong tonight"; the phone on the desk.
+**Anxiety:** missing something important while locked (timed breaks and Soft Lock exist).
+
+## Customer Language
+**How they describe the problem (French, the TikTok/IG/FB audience):**
+- "Juste cinq minutes", "je scrolle", "j'ai dormi à 3 h", "je m'y mets demain", "les partiels", "la BU", "rendu à 23:59".
+**How they describe us:** "lock in", "verrouiller son téléphone".
+**Words to use:** verrouiller, bloquer, le timer, en haut / en bas, sois honnête, tag ton pote.
+**Words to avoid:** productivity jargon, "IA" vocabulary (leverage, streamline, unlock, game-changer), "follow for more", any number not in `facts.md`.
+**Glossary:**
+| Term | Meaning |
+|------|---------|
+| Nuclear lock | strictest level; nothing turns it off before the timer ends |
+| Haut ou bas ? | the series' closing question: top half (scrolls) or bottom half (locked in) |
+
+## Brand Voice
+**Tone:** warm, honest, a bit teasing; a friend at the next desk, not a coach.
+**Style:** short spoken lines, one idea per sentence, a closed question at the end.
+**Personality:** student, direct, kind, never preachy.
+**Visual:** 2.5D pixel art dioramas; one saturated colour, the fez red `#C41919`; cream end card `#F5F0E8` with the real logo.
+
+## Proof Points
+**Metrics:** none public. Never quote the live session counter, a user count, a ranking or a price.
+**Customers:** no university names or logos; no testimonials without the founder's OK.
+**Testimonials:** none usable yet.
+**Value themes:**
+| Theme | Proof |
+|-------|-------|
+| It really can't be turned off | site FAQ: "It survives restarts and even uninstalling the app." |
+| Every device at once | site: "Block it once. Locked everywhere." |
+| Fast to start | site: "From install to locked-in in under a minute." |
+
+## Goals
+**Business goal:** installs and sign-ups at welock.in.
+**Conversion action:** visit welock.in, install on iOS, macOS or Windows.
+**Current metrics:** TikTok @welockin.study ~650–690 views per "Deux trajectoires" episode, average watch 3.4–5.5 s of ~24 s (Windsor, 02/12); Instagram best ~1,300 views (late-evening question hooks); YouTube Shorts 100–1,000 views.
+
+## Learnings
+*Decisions and tested lessons. Newest first. Keep it to about 20 active entries. Full log: `docs/performance-notes.md`.*
+| Date | Learning | Evidence | Applies to | Status |
+|------|----------|----------|------------|--------|
+| 2026-12-02 | At least 3 h between two posts on one account, all formats and agents. | Client rule; 4 TikToks in 4 h 30 got 0–63 views vs 646–692 the day before. | all networks | active |
+| 2026-12-02 | Viewers leave in the first 5 s: a new visible state must land before 5 s. | Windsor TikTok avg watch 3.4–5.5 s of 24 s. | video scripts | active |
+| 2026-11-30 | The day's strongest concept goes in the late-evening slot on Instagram. | Le sommeil 1,354 and L'été 1,281 views at 23:00 vs 23–214 for the 11 others. | Instagram | active |
+| 2026-11-29 | "Deux trajectoires" (split screen, same student, "Haut ou bas ?") is the default format. | Beats or matches the loss stories on TikTok and Instagram at 48 h. | video concepts | active |
+| 2026-11-28 | Hook = a question about the viewer's own life, posted at its hour. | Le sommeil ("t'as dormi à quelle heure hier ?") 1,287 IG views vs 149–214. | hooks, captions | watch |
+| 2026-11-28 | French on TikTok, Instagram and Facebook; English only on YouTube. | French Shorts got 2–3× fewer views at the same age. | all | active |
+| 2026-11-25 | Frame 0 = a close face and the phone, plus the written hook; no establishing shot. | Mirror 74 % still watching at 1 s vs 61 % for a wide shot. | video scripts | active |
+
+## Changelog
+*Newest first. One line per revision: what changed and why.*
+- v1 (2026-12-02) — Initial context, from facts.md, BRAND.md, strategie.md and performance-notes.md.

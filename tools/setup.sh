@@ -32,6 +32,16 @@ sh "$SKILL" deps voice music 2>&1 | grep -vE '^\s*#|%' | tail -4
 # yt-dlp (skill youtube-audio: YouTube link → MP3), from PyPI
 PYTHONPATH="$ROOT/.tools/py" python3 -c 'import yt_dlp' 2>/dev/null || python3 -m pip install --quiet --disable-pip-version-check --target "$ROOT/.tools/py" yt-dlp || echo "! yt-dlp could not be installed"
 
+# Instagram agent skills (ig-*) read ~/.claude/instagram/voice.md: point it at the brand's voice file
+mkdir -p "$HOME/.claude/instagram"
+[ -L "$HOME/.claude/instagram/voice.md" ] || [ ! -e "$HOME/.claude/instagram/voice.md" ] && ln -sfn "$ROOT/brand/welockin/ig-voice.md" "$HOME/.claude/instagram/voice.md"
+
+# Remotion + remocn workspace (tools/remotion/): node packages, only when it exists and is not installed yet
+if [ -f "$ROOT/tools/remotion/package.json" ] && [ ! -d "$ROOT/tools/remotion/node_modules/remotion" ]; then
+  echo "== Remotion workspace (tools/remotion): npm install"
+  (cd "$ROOT/tools/remotion" && npm install --no-audit --no-fund --loglevel=error) || echo "! npm install failed in tools/remotion"
+fi
+
 # Machine-specific settings, sourced by tools/env.sh
 {
   echo "# written by tools/setup.sh on $(date -u +%Y-%m-%dT%H:%MZ); machine-specific, not committed"

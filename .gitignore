@@ -22,3 +22,8 @@ __pycache__/
 assets/music/*.webm
 assets/music/*.m4a
 assets/music/*.part
+
+# Remotion workspace (tools/remotion): packages and renders
+tools/remotion/node_modules/
+tools/remotion/out/
+tools/remotion/public/work/

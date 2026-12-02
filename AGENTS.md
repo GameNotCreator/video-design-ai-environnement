@@ -64,8 +64,12 @@ sh tools/setup.sh      # bibliothèque Lemo-Opuscar dans .lemo-opuscar/ + paquet
 | `marketing` (plugin claude.ai, Claude Code) | plugin « Marketing » d'Anthropic | `campaign-plan`, `performance-report`, `competitive-brief`, `brand-review` |
 | Windsor.ai for Social Media (connecteur claude.ai) | outils `mcp__Windsor_ai_for_Social_Media__*` | **source principale** des stats privées : TikTok et YouTube reliés (rétention seconde par seconde, pays, sources de trafic) ; Instagram et Facebook à relier : `docs/stats/windsor.md` |
 | Metricool (connecteur claude.ai) | outils `mcp__Metricool_Social_Media_Management__*` | secours, aucun réseau relié au 25/11 ; meilleure heure de publication : `docs/stats/metricool.md` |
+| Instagram agent skill (13 `ig-*`, 02/12) | `.claude/skills/ig-*/` | hook et beats (`ig-reel` : `beats.py`, `hookscore.py`), texte humain (`ig-human` : `detect.py`), légende (`ig-caption` : `caption.py`), post-mortem (`ig-audit`), tendances (`ig-viral`) ; voix : `brand/welockin/ig-voice.md` |
+| marketingskills (24 skills, 02/12) | `.claude/skills/<nom>/` (`social`, `copywriting`, `marketing-psychology`…) | stratégie, concurrents (jamais nommés à l'écran), tests ; contexte : `.agents/product-marketing.md` |
+| Remotion (14 `remotion-*`) + remocn (5 `remocn*`, 02/12) | `.claude/skills/` ; espace `tools/remotion/` | covers et cartes de hook (`tools/remotion/render-cover.mjs`) ; les films restent en Lemo-Opuscar. Licence Remotion gratuite jusqu'à 3 personnes |
 
 Ces skills/plugins complètent `tiktok-marketing` sans le remplacer ; s'ils contredisent ce fichier, ce fichier gagne.
+Les skills du 02/12 : où chacun sert, sources et licences dans `docs/skills.md`.
 Ils ne sont pas visibles par Codex (plugins et connecteurs claude.ai).
 
 Codex trouve les mêmes skills via les liens symboliques de `.agents/skills/`. Sous-skills TikTok :
@@ -128,6 +132,8 @@ Lire d'abord, à chaque vidéo : `$LIB/AGENTS.md` (Style and story, Workflow), `
    à l'écran (beaucoup regardent sans le son). Le texte du script est celui du client : on ne le réécrit pas ; on dérive le
    texte à l'écran et on passe `tt-humanizer --mode audit` sur les lignes parlées. Si l'audit trouve un vrai problème, on
    livre quand même le script tel quel et on le signale en une ligne au client.
+   Contrôles chiffrés (`docs/skills.md`) : `python3 .claude/skills/ig-reel/beats.py script.txt --target 24` (le hook tient
+   en **≤ 3 s**, ≤ 8 mots) ; `hookscore.py` sur le hook anglais (viser ≥ 50) ; `ig-human/detect.py` sur la description.
 3b. **Ce qui marche (boucle d'amélioration, à chaque nouvelle vidéo ou proposition de scripts)** :
    1. Rafraîchir les stats :
       - **Windsor.ai** (connecteur claude.ai) : rétention seconde par seconde, temps moyen, % vus en entier, pays et
@@ -161,7 +167,9 @@ Lire d'abord, à chaque vidéo : `$LIB/AGENTS.md` (Style and story, Workflow), `
    `--q ss=1`, 3 workers (≈ 25 min pour 18 s). TikTok accepte très bien le 30 fps.
 9. **Compression TikTok** : `sh tools/compress.sh out/master.mp4 output/video-N_vK.mp4` (H.264 High, yuv420p BT.709,
    AAC 192k, +faststart). Vérifier : durée, 1080×1920, taille raisonnable (viser < 30 Mo pour 60 s).
-10. **Description TikTok** (`tt-caption-writer`) → `output/video-N_vK_tiktok.md` (format §8).
+10. **Description TikTok** (`tt-caption-writer`) → `output/video-N_vK_tiktok.md` (format §8). Vérifier avec
+    `python3 .claude/skills/ig-caption/caption.py caption.txt --keywords "..."` (première ligne avant « … plus »,
+    hashtags sous le pli). Cover : `tools/remotion/render-cover.mjs` (hook sur une image propre du film).
 11. **Contrôles finaux** (DIRECTOR.md §11) : pas de frames noires/NaN, loudness, sous-titres en sync et hors du sujet,
     `grep -rniE "lemo ?lab|opus 5\.5|hd-2d|octopath|square enix" video/video-N --exclude-dir=out --exclude=TREATMENT.md`
     ne trouve rien à l'écran ; regarder les dernières secondes du film.

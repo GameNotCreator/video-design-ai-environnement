@@ -5,6 +5,7 @@
 - Skills du projet : `lemo-opuscar` (réalisation/production) et `tiktok-marketing` (hook, audit du script, description).
   Les invoquer avec l'outil Skill quand une vidéo commence ; les sous-skills TikTok se lisent dans
   `.claude/skills/tiktok-marketing/skills/<tt-nom>/SKILL.md`.
+- Skills du 02/12 (`ig-*`, marketingskills, `remotion-*`, `remocn*`) : à quelle étape chacun sert dans `docs/skills.md`.
 - Au début d'une session : `sh tools/setup.sh` (rapide si déjà fait), puis `. tools/env.sh` dans chaque commande Bash
   qui lance un outil de rendu (l'état du shell ne persiste pas entre deux appels).
 - Agent : se déclarer `claude` dans `tools/new-video.sh`.

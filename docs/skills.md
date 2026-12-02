@@ -1,0 +1,52 @@
+# Skills ajoutés le 02/12 (demande du client)
+
+Demande du client : « utilise les skills suivants : Instagram-agent-skill by jakeschincariol, marketingskills by
+coreyhaines31, skills by remotion-dev, remocn by remocn ». Ils sont copiés dans `.claude/skills/` (commités, donc
+présents dans chaque session cloud) et liés dans `.agents/skills/` pour Codex. S'ils contredisent `AGENTS.md`,
+`AGENTS.md` gagne (langue, faits de `facts.md`, style hd-2d, règle des 3 h).
+
+| Collection | Source (commit) | Licence | Installés |
+|---|---|---|---|
+| Instagram agent skill | github.com/Jakeschincariol/instagram-agent-skill (`d03c56b`) | MIT | les 13 `ig-*` |
+| marketingskills | github.com/coreyhaines31/marketingskills (`68882ca`) | MIT | 24 sur 53 (liste ci-dessous) |
+| Remotion skills | github.com/remotion-dev/skills (`10b5cd0`, Remotion 4.0.548) | licence Remotion | les 14 `remotion-*` |
+| remocn | github.com/Remocn/remocn, `plugins/remocn` (`1765865`) | MIT | `remocn`, `remocn-add`, `remocn-setup`, `remocn-video`, `remocn-changelog` + agents `remocn-video-director`, `remocn-scene-reviewer` |
+
+Licences MIT : `docs/skills-licenses/`. Pour mettre à jour : recloner le dépôt et recopier le dossier du skill.
+
+## Où ils servent dans le pipeline (`AGENTS.md` §5)
+
+| Étape | Skill | Ce qu'on en fait |
+|---|---|---|
+| 3. Hook | `ig-reel` (`hookscore.py`, `beats.py`) | `beats.py script.txt --target 24` sur les lignes parlées : le hook doit tenir en **≤ 3 s** (≤ 8 mots). `hookscore.py` sur le hook **anglais** (YouTube) : viser ≥ 50 ; son lexique est anglais, la note d'un hook français n'est qu'indicative (chiffre concret, enjeu, mot fort en tête). On ne réécrit pas le script du client : on signale en une ligne. |
+| 3. Audit du texte | `ig-human` (`detect.py`, `humanize.py`) | `detect.py` sur la description et les lignes parlées : FINGERPRINT et SLOP DENSITY à 100 (pas de tiret cadratin, de caractères invisibles, de mots « IA »). BURSTINESS et VOICE sont calibrés pour l'anglais. |
+| 3b. Ce qui marche | `ig-audit`, `ig-viral`, `reverse-engineer-marketing`, `competitor-profiling`, `marketing-psychology`, `ab-testing` | lire les stats (Windsor, Metricool) comme un post-mortem ; comprendre ce que font les concurrents (jamais nommés à l'écran) ; une règle ne change qu'avec deux vidéos de plus de 48 h dans le même sens. |
+| 10. Description | `ig-caption` (`caption.py`), `social`, `copy-editing` | `caption.py caption.txt --keywords "..."` : la première ligne tient avant « … plus », 3 à 5 hashtags sous le pli, mots de recherche présents. Pour Instagram et Facebook, même texte (règle de publication). |
+| Cover | `remotion-*`, `remocn*` | `tools/remotion/render-cover.mjs` : cover 1080×1920 avec le hook sur une image propre du film (`tools/remotion/README.md`). |
+| Planning | `ig-plan`, `content-strategy`, `marketing-plan`, `social` | proposer des idées et une semaine ; **le calendrier reste celui de `docs/strategie.md`** (6 FR + 3 Shorts par jour, 3 h minimum). |
+| Profil, carrousels, stories | `ig-profile`, `ig-carousel`, `ig-story` | sur demande du client seulement (les carrousels sont le terrain de Codex). |
+| Commentaires, DM | `ig-reply`, `ig-comment`, `ig-dm` | brouillons seulement : rien n'est publié ni envoyé sans l'accord du client. |
+| Contexte | `product-marketing` | `.agents/product-marketing.md` : produit, public, objections, voix, apprentissages. À tenir à jour avec `docs/performance-notes.md`. |
+
+Fichiers de contexte lus par ces skills :
+- `.agents/product-marketing.md` (marketingskills) ;
+- `brand/welockin/ig-voice.md` (skills `ig-*`, lu comme `~/.claude/instagram/voice.md` : `tools/setup.sh` crée le lien).
+
+## marketingskills : les 24 installés et les 29 laissés de côté
+
+Installés (utiles pour une marque grand public qui vit de vidéos courtes) : ab-testing, ad-creative, analytics, aso,
+co-marketing, community-marketing, competitor-profiling, competitors, content-strategy, copy-editing, copywriting,
+customer-research, image, influencer-marketing, launch, marketing-ideas, marketing-loops, marketing-plan,
+marketing-psychology, product-marketing, referrals, reverse-engineer-marketing, social, video.
+
+Laissés de côté (B2B, SaaS ou site web, hors du travail de ce studio) : ads, ai-seo, attribution, churn-prevention,
+cold-email, conversion-tracking, cro, directory-submissions, emails, events, free-tools, lead-magnets, link-building,
+marketing-council, offers, onboarding, paywalls, popups, pricing, programmatic-seo, prospecting, public-relations,
+revops, sales-enablement, schema, seo-audit, signup, site-architecture, sms. Pour en ajouter un : copier
+`skills/<nom>` du dépôt dans `.claude/skills/` et créer le lien dans `.agents/skills/`.
+
+## Réseau
+
+remocn.dev et www.remotion.dev sont autorisés dans l'environnement cloud depuis le 02/12 (docs des composants,
+registre remocn, docs Remotion). remotion.media et ui.shadcn.com ne le sont pas : `tools/remotion/remocn-add.mjs`
+remplace `npx shadcn add`.

@@ -1,0 +1,21 @@
+import { Composition } from "remotion";
+import { HookCard, hookCardSchema } from "./HookCard";
+
+// 1080x1920 at 30 fps (TikTok). Every remocn length is counted at 30 fps, so no doubling here.
+export const RemotionRoot: React.FC = () => (
+  <Composition
+    id="HookCard"
+    component={HookCard}
+    schema={hookCardSchema}
+    width={1080}
+    height={1920}
+    fps={30}
+    durationInFrames={150}
+    defaultProps={{
+      poster: "samples/poster.jpg",
+      hook: "Haut ou bas ? Sois honnête, t'as dormi à quelle heure hier ?",
+      accentWord: "hier ?",
+      footer: "welock.in",
+    }}
+  />
+);
