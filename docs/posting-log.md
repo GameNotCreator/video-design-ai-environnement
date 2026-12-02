@@ -152,3 +152,4 @@ personne.
 | Date | Vidéo | Réseaux | Id Metricool | Lien |
 |---|---|---|---|---|
 | 2026-12-04 23:00 | video-66 « Le Nuclear lock » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 450504628 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-301656026119389029 |
+| 2026-12-09 04:00 | video-66 « Le Nuclear lock » v1 (EN) | YouTube Short | 450510139 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8381428017935859425 |
