@@ -208,3 +208,17 @@ après : 0 publication à venir à moins de 3 h (05/12 : 11:00 → 14:00 ; YouTu
 |---|---|---|---|---|
 | 2026-12-05 14:00 | video-69 « La collecte » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 451442733 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=5266447123498288101 |
 | 2026-12-10 05:00 | video-69 « La collecte » v1 (EN) | YouTube Short | 451442803 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-5807977765034831960 |
+
+**02/12 23:22 : video-70 « Le pote du lycée » v1** (passage de 22:36). Vu à ce passage : aucune erreur Metricool en 24 h
+(Le footing 18:30 et Le dîner 21:30 publiés sur TikTok, Facebook, Instagram ; les deux carrousels de 21:30 restent en
+brouillon). **Impact** : TikTok Le binôme 723 (7 h), Le footing 626 (4 h), Le dîner 255 (1 h), au niveau d'avant
+l'incident ; YouTube Le concours 994 (04:00) ; Instagram et Facebook : Metricool a toujours un jour de retard.
+Choix : un être vivant qui attend (son meilleur ami du lycée, en ville un seul soir) et l'appel « Tag ton… » du meilleur
+post du jour (Le binôme). Musique #2 (la moins récemment utilisée), son premier coup sur le quai, sa montée sur le
+verdict. `check_spacing.py` avant et après : 0 publication à venir à moins de 3 h (05/12 : 14:00 → 18:00 ; YouTube :
+10/12 05:00 → 23:00).
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-05 18:00 | video-70 « Le pote du lycée » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 451716407 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=4462885822369712118 |
+| 2026-12-10 23:00 | video-70 « Le pote du lycée » v1 (EN) | YouTube Short | 451716496 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-3257246984691495706 |
