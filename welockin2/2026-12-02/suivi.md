@@ -62,3 +62,30 @@ Make room to focus with WeLockIn: welock.in
 Même sujet, même accroche à l'écran et même direction artistique que le carrousel de 04 h pour comparer les formats. La vidéo emploie de nouveaux plans animés montrant le livre qu'on ferme et les notes qu'on écrit. Elle utilise le décor original du carrousel, le logo WeLockIn, les polices OFL et des bruitages synthétisés sans musique. Relever les vues, la portée et la part « Pour toi » à 24 h et 72 h. Tenir compte des heures différentes des deux publications. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/686f4742f1bed7eed1be867a9debf2bf779f1e39/welockin2/2026-12-02/tiktok-0700/active-recall.mp4)
 
 Weißt du nach dem Lesen noch, worum es ging? Klapp das Buch zu, notier drei Stichpunkte aus dem Kopf und ergänz erst danach, was fehlt. Werbung für WeLockIn. #Lerntipps #AktivesLernen #StudyTokDE #WeLockIn
+
+## Passage de 06 h
+
+Metricool a confirmé la publication du [carrousel allemand de 04 h](https://www.tiktok.com/@mystudyskills.ger/video/7714536490012839201) et du [Short anglais de 06 h](https://www.youtube.com/shorts/N7MfSOKA-mM). Au moment du relevé, les rapports de la journée ne contiennent aucune ligne sur les vues, la portée, la durée moyenne de visionnage ou le trafic « Pour toi ».
+
+| Heure | Réseau et format | Titre | ID Metricool | Planificateur |
+|---|---|---|---:|---|
+| 09 h 00 | YouTube, Short anglais de 13,8 s | One Paragraph Left | 450473129 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-1440078666861755991) |
+| 13 h 00 | TikTok @mystudyskills.ger, vidéo allemande de 12,2 s | Null Bock zu lernen? | 450472817 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-9199044961403125193) |
+
+Les deux programmations ont été relues au statut `PENDING`, avec publication automatique activée et brouillon désactivé.
+
+### One Paragraph Left
+
+Création originale en pixel art avec un changement de plan au moment de l'impression. La première image annonce qu'il reste un paragraphe à écrire. Observer la rétention à âge comparable avec les Shorts de 03 h et de 06 h, en tenant compte du changement de durée et de sujet. Logo WeLockIn, polices OFL et bande-son synthétisée pour la vidéo, sans échantillon tiers. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/e555157e0fc90b5b8998c6921f001ce03a6baedd/welockin2/2026-12-02/youtube-0900/one-paragraph-left-en.mp4)
+
+When you’re one paragraph from done and your phone lights up, put it face down and write one rough sentence. You can polish it later.
+
+Make room to focus with WeLockIn: welock.in
+
+#Shorts #StudyTips #PixelArt #WeLockIn
+
+### Null Bock zu lernen? (vidéo)
+
+Même conseil des cinq minutes et même accroche que le carrousel de 10 h. Plans animés originaux sur la notification, la prise de notes, le tiroir et le minuteur. Logo WeLockIn, typographies OFL et bruitages synthétisés sans musique. Comparer chaque format à 24 h et à 72 h en tenant compte des heures de publication. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/43f2f69411c8f33dbce55b320aee2343e743d69d/welockin2/2026-12-02/tiktok-1300/five-minute-start.mp4)
+
+Wenn du gar nicht ins Lernen reinkommst: Schreib nur die Überschrift, leg das Handy in die Schublade und stell einen Timer auf fünf Minuten. Danach entscheidest du, ob du weitermachst. Werbung für WeLockIn. #Lerntipps #Lernmotivation #StudyTokDE #WeLockIn
