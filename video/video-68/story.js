@@ -17,13 +17,13 @@ export const T = {
 export const phaseAt = t => { let p = 0; JUMPS.forEach((j, i) => { if (t >= j) p = i + 1; }); return p; };
 export const SHOTS = [{ id: 'room', a: 0, b: T.txt - .2 }, { id: 'black', a: T.txt - .2, b: T.card }, { id: 'card', a: T.card, b: DUR }];
 export const shotAt = t => SHOTS.find(s => t >= s.a && t < s.b) || SHOTS[SHOTS.length - 1];
-export const SERIES = '', CAPTION = EN ? 'Your sister has 12 boxes.\nHelp her?' : 'Ta sœur a 12 cartons.\nTu l\'aides ?';
+export const SERIES = '', CAPTION = EN ? 'Your sister has 12 boxes.' : 'Ta sœur a 12 cartons.';
 const SIS = EN ? 'YOUR SISTER' : 'TA SŒUR', YOU = EN ? 'YOU' : 'TOI';
 export const LINES = [
   { id: 's1', who: SIS, text: EN ? 'Can you help me?' : 'Tu m\'aides ?', a: T.ask, b: 6.32, y: 900 },
   { id: 'y1', who: YOU, text: EN ? 'Coming…' : 'J\'arrive…', a: 6.36, b: 8.56, y: 900 },
-  { id: 's2', who: SIS, text: EN ? 'My brother? Always on his phone.' : 'Mon frère ? Toujours sur son tel.', a: 8.8, b: 11.6, y: 900 },
-  { id: 's3', who: SIS, text: EN ? 'You\'re sleeping over tonight!' : 'Tu dors ici ce soir !', a: 14.2, b: 16.9, y: 900 },
+  { id: 's2', who: SIS, text: EN ? 'My brother? Always on his phone.' : 'Mon frère ? Toujours sur son tel.', a: 8.8, b: 12.6, y: 900 },
+  { id: 's3', who: SIS, text: EN ? 'Stay over tonight!' : 'Tu dors ici ce soir !', a: 13.95, b: 16.97, y: 900 },
 ];
 export const COUNTER = EN ? [[JUMPS[0], 'Saturday 10:05 AM'], [JUMPS[1], '11:30 AM'], [JUMPS[2], 'A year later']]
   : [[JUMPS[0], 'Samedi, 10:05'], [JUMPS[1], '11:30'], [JUMPS[2], 'Un an après']];

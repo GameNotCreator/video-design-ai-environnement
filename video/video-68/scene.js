@@ -171,7 +171,7 @@ export function build() {
         const fk = seg(t, T.flash - .02, T.flash + .3); if (t >= T.flash - .02 && t < T.flash + .3) { F.flash.visible = true; F.flash.material.opacity = 1 - fk; F.flash.position.copy(R.local(28, 14)); flashK = Math.max(flashK, 1 - fk); }
         if (up) {
           hv = false;
-          if (t >= 8.8 && t < 11.6) { sf = alt(t, 3) ? 'sittalk' : 'sit'; }
+          if (t >= 8.8 && t < 11.5) { sf = alt(t, 3) ? 'sittalk' : 'sit'; }
           else if (t >= 12.2) sf = alt(t, 1.3) ? 'sitsad' : 'sit';
           if (t >= 12.4 && t < 13.8) { rp = path(PHOTO, DOOR, seg(t, 12.4, 13.8)); rf = walkFrame(t); rflip = false; }
           else if (t >= 13.8) rv = false;
@@ -179,7 +179,7 @@ export function build() {
         } else {
           hp = SM; hf = t >= 8.8 && t < 10.4 && alt(t, 3) ? 'sittalk' : 'sit';
           if (t >= T.verdict) {
-            sp = [-1.0, 0, -1.3]; sf = t >= 14.2 && t < 16.9 && alt(t, 3) ? 'talks' : 'smile';
+            sp = [-1.0, 0, -1.3]; sf = t >= 14.0 && t < 16.9 && alt(t, 3) ? 'talks' : 'smile';
             hf = t >= T.pillow + .3 ? (alt(t, 2.5) ? 'sitclap' : 'sit') : 'sit';
             F.pillow.visible = true;
             const k = eio(seg(t, T.pillow - .25, T.pillow + .15)), a = S.local(30, 25), b = [SM[0] + .05, .38, SM[2] + .08];

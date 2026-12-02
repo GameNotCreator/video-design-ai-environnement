@@ -28,4 +28,4 @@ Same sister, same student. Downstairs, he locked his phone and carried the boxes
 - Créneau : samedi 05/12 11:00 (FR) ; YouTube : jeudi 10/12 02:00
 
 ## On-screen hook (0–3 s)
-« Ta sœur a 12 cartons. Tu l'aides ? » / « Your sister has 12 boxes. Help her? », la même chambre l'une au-dessus de l'autre, les douze cartons, elle qui scotche, lui sur le lit sur son téléphone ; à 0,8 s celui du bas verrouille son téléphone / pas de voix off
+« Ta sœur a 12 cartons. » / « Your sister has 12 boxes. », puis « Tu m'aides ? » / « Can you help me? » à 3,25 s, la même chambre l'une au-dessus de l'autre, les douze cartons, elle qui scotche, lui sur le lit sur son téléphone ; à 0,8 s celui du bas verrouille son téléphone / pas de voix off

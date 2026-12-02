@@ -27,14 +27,14 @@ TA SŒUR « Tu dors ici ce soir ! »
 > **Haut ou bas ?**
 > Carte : logo welock.in · « Bloque tes distractions. » · iOS · Windows · macOS
 
-Hook écrit (0–3 s) : « Ta sœur a 12 cartons. Tu l'aides ? » (7 mots, ~2,5 s).
+Hook écrit (0–3,2 s) : « Ta sœur a 12 cartons. » (5 mots, ~1,8 s), puis sa question « Tu m'aides ? » à 3,25 s.
 
-EN (YouTube) : « Your sister has 12 boxes. Help her? » · YOUR SISTER « Can you help me? » · YOU « Coming… » ·
-YOUR SISTER « My brother? Always on his phone. » · YOUR SISTER « You're sleeping over tonight! » · « Same sister. Two
+EN (YouTube) : « Your sister has 12 boxes. » · YOUR SISTER « Can you help me? » · YOU « Coming… » ·
+YOUR SISTER « My brother? Always on his phone. » · YOUR SISTER « Stay over tonight! » · « Same sister. Two
 housewarmings. » / « Top or bottom? »
 
-Contrôles : `beats.py` (EN) : hook 2,5 s, 7 mots ; `hookscore.py` « Your sister has 12 boxes. Help her? » = 54,8 (OK ;
-point faible : l'enjeu). Audit des lignes parlées (`tt-humanizer --mode audit`) : courtes, orales, sans tic « IA » ;
+Contrôles : `beats.py` (EN) : hook ≤ 3 s, 5 mots ; `hookscore.py` « Your sister has 12 boxes. » = 51,8 (OK ; point
+faible : l'enjeu). La version « … Help her? » (54,8) ne tenait pas 3,2 s au `readcheck` (trop longue à lire). Audit des lignes parlées (`tt-humanizer --mode audit`) : courtes, orales, sans tic « IA » ;
 rien à signaler.
 
 ## Journal des versions
