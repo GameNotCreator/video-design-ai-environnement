@@ -1,6 +1,6 @@
 // video-67 "Le match du samedi" (FR, EN with ?lang=en), series "Deux trajectoires": timeline, single source of truth.
 // Saturday 8:50 a.m., the club pitch, kick-off at 9. He sits in the dugout in his kit, his teammates warm up, the coach
-// waits for him. Upstairs he scrolls ("Coming…") and stays: "You're on the bench."; the others play and score without
+// waits for him. Upstairs he scrolls ("Coming…") and stays: "On the bench."; the others play and score without
 // him. Downstairs he locks his phone for the 90 minutes, puts it in his bag, warms up with them, plays, calls for the
 // ball ("Pass!") and scores; his teammates run to him, the coach: "What a goal!".
 export const DUR = 24.2;
@@ -19,7 +19,7 @@ export const SERIES = '', CAPTION = EN ? 'Kickoff in 10 minutes.' : 'Match dans 
 export const LINES = [
   { id: 'c1', who: 'COACH', text: EN ? 'We\'re waiting for you!' : 'On t\'attend !', a: 3.25, b: 6.32, y: 900 },
   { id: 'y1', who: EN ? 'YOU' : 'TOI', text: EN ? 'Coming…' : 'J\'arrive…', a: 6.36, b: 8.56, y: 900 },
-  { id: 'c2', who: 'COACH', text: EN ? 'You\'re on the bench.' : 'Toi, sur le banc.', a: 8.8, b: 11.4, y: 900 },
+  { id: 'c2', who: 'COACH', text: EN ? 'On the bench.' : 'Toi, sur le banc.', a: 8.8, b: 11.4, y: 900 },
   { id: 'y2', who: EN ? 'YOU' : 'TOI', text: EN ? 'Pass!' : 'Passe !', a: 11.5, b: 14.0, y: 900 },
   { id: 'c3', who: 'COACH', text: EN ? 'What a goal!' : 'Quel but !', a: 14.2, b: 16.9, y: 900 },
 ];

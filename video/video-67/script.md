@@ -20,7 +20,7 @@ En bas : il joue, TOI « Passe ! », il marque ; ses coéquipiers courent vers l
 > **Haut ou bas ?**
 > Carte : logo welock.in · « Bloque tes distractions. » · iOS · Windows · macOS
 
-EN (YouTube) : « Kickoff in 10 minutes. » · COACH « We're waiting for you! » · YOU « Coming… » · COACH « You're on the
+EN (YouTube) : « Kickoff in 10 minutes. » · COACH « We're waiting for you! » · YOU « Coming… » · COACH « On the
 bench. » · YOU « Pass! » · COACH « What a goal! » · « Same match. Two Saturdays. » / « Top or bottom? »
 
 Audit des lignes parlées (`tt-humanizer --mode audit`) : courtes, orales, sans tic « IA » ; rien à signaler.
