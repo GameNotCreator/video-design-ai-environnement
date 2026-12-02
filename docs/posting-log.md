@@ -195,3 +195,16 @@ vivant qui attend (la grande sœur), sujet à son heure (déménagement du samed
 |---|---|---|---|---|
 | 2026-12-05 11:00 | video-68 « La sœur qui déménage » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 451360111 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=8902340829854125834 |
 | 2026-12-10 02:00 | video-68 « La sœur qui déménage » v1 (EN) | YouTube Short | 451360202 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=1504059554623212592 |
+
+**02/12 19:40 : video-69 « La collecte » v1** (passage de 18:36). Vu à ce passage : aucune erreur Metricool en 24 h
+(Le binôme 15:30 et Le footing 18:30 publiés sur TikTok, Facebook, Instagram). **Impact de la règle des 3 h** : Le
+binôme, premier post à 3 h d'écart, 679 vues TikTok en 3 h (contre 0–63 pour les posts serrés du matin, ~680–692 pour
+Le chat et Le voisin) ; YouTube : Le concours 983 (04:00) ; Instagram et Facebook : Metricool a un jour de retard.
+Choix : un être vivant qui attend (ses amis de l'asso, la dame âgée), sujet de saison (collectes de décembre), samedi.
+Revue : l'heure chevauchait le hook de 3,0 à 3,7 s au premier rendu → re-rendu FR et EN. `check_spacing.py` avant et
+après : 0 publication à venir à moins de 3 h (05/12 : 11:00 → 14:00 ; YouTube : 10/12 02:00 → 05:00).
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-05 14:00 | video-69 « La collecte » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 451442733 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=5266447123498288101 |
+| 2026-12-10 05:00 | video-69 « La collecte » v1 (EN) | YouTube Short | 451442803 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-5807977765034831960 |
