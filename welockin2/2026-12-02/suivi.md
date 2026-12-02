@@ -116,3 +116,9 @@ Make room to focus with WeLockIn: welock.in
 Nouveau sujet de concentration. Sur un trajet en train, noter la pensée qui interrompt la lecture, la mettre de côté, puis reprendre à l'endroit marqué. Cinq JPEG 1080 × 1920, décor pixel art original, logo WeLockIn, polices OFL et aucune musique. Garder le sujet et l'accroche si le passage suivant compare avec une vidéo, et relever les performances à 24 h et 72 h. [Images](https://github.com/GameNotCreator/video-design-ai-environnement/tree/fbed30463e213c836d1bce1b18e2ba91a38a8c48/welockin2/2026-12-02/tiktok-1600)
 
 Du willst lernen und plötzlich fällt dir alles Mögliche ein? Schreib den Gedanken als Stichwort auf einen Zettel, park ihn für später und mach genau da weiter, wo du aufgehört hast. Werbung für WeLockIn. #Lerntipps #Konzentration #StudyTokDE #WeLockIn
+
+## Correction demandée par le propriétaire
+
+Les prochaines vidéos utilisent les designs et montages existants de Claude dans le dépôt du studio. Adapter les langues et l'audio lorsque nécessaire. L'automatisation a été mise à jour.
+
+- **YouTube 12 h** — « Your First Line » a été remplacé dans le même créneau par « Same urge, two nights. Top or bottom? ». Nouvel ID 450610146, UUID inchangé, statut `PENDING`, publication automatique activée. Source Claude `video/video-66/output/video-66_v1_en.mp4` au commit `948e62b41d9e3d7b04824c97e068a32d81038bd7`. Piste vidéo reprise à l'identique, avec les bruitages synthétisés du studio. La musique aux droits non vérifiés a été retirée. [Metricool](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-8650590940080095063) · [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/fd5a23fc049fb7a803bc948ebe5ad07c606b570e/welockin2/2026-12-02/youtube-1200/video-66-v1-en-studio-sfx.mp4)
