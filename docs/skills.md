@@ -50,3 +50,18 @@ revops, sales-enablement, schema, seo-audit, signup, site-architecture, sms. Pou
 remocn.dev et www.remotion.dev sont autorisés dans l'environnement cloud depuis le 02/12 (docs des composants,
 registre remocn, docs Remotion). remotion.media et ui.shadcn.com ne le sont pas : `tools/remotion/remocn-add.mjs`
 remplace `npx shadcn add`.
+
+## `welockin-video` : la méthode du studio, pour Codex et ChatGPT (02/12)
+
+Demande du client : « génère-moi un skill pour que ChatGPT puisse faire des vidéos de la même qualité que toi ».
+`.claude/skills/welockin-video/` (lien dans `.agents/skills/` pour Codex) : les règles du client, le niveau de qualité
+chiffré (hook ≤ 3 s, un état visible avant 5 s, révélation visible, −14 LUFS, zone sûre…), le pipeline commande par
+commande, l'anatomie d'un épisode (`story.js`, `scene.js`, `extra.js`, `mix.py`), les pièges relevés dans les revues
+des épisodes 34 à 67, la description et la programmation (règle des 3 h).
+
+- Contrôle final : `. tools/env.sh && python3 .claude/skills/welockin-video/scripts/preflight.py video/video-N`
+  (fichiers, MP4 FR et EN, loudness, hook, légendes, mots interdits) ; il doit finir sur `PASS`.
+- Zip pour ChatGPT : `docs/chatgpt/welockin-video-skill.zip`, refait par
+  `sh .claude/skills/welockin-video/scripts/package.sh` (il copie aussi `facts.md`, `BRAND.md`, l'épisode modèle
+  video-67 et les règles, car ChatGPT n'a pas le dépôt). Sans le dépôt, ChatGPT prépare le paquet créatif complet et
+  le rendu se lance dans le dépôt.

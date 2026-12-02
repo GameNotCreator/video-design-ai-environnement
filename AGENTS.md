@@ -67,6 +67,7 @@ sh tools/setup.sh      # bibliothèque Lemo-Opuscar dans .lemo-opuscar/ + paquet
 | Instagram agent skill (13 `ig-*`, 02/12) | `.claude/skills/ig-*/` | hook et beats (`ig-reel` : `beats.py`, `hookscore.py`), texte humain (`ig-human` : `detect.py`), légende (`ig-caption` : `caption.py`), post-mortem (`ig-audit`), tendances (`ig-viral`) ; voix : `brand/welockin/ig-voice.md` |
 | marketingskills (24 skills, 02/12) | `.claude/skills/<nom>/` (`social`, `copywriting`, `marketing-psychology`…) | stratégie, concurrents (jamais nommés à l'écran), tests ; contexte : `.agents/product-marketing.md` |
 | Remotion (14 `remotion-*`) + remocn (5 `remocn*`, 02/12) | `.claude/skills/` ; espace `tools/remotion/` | covers et cartes de hook (`tools/remotion/render-cover.mjs`) ; les films restent en Lemo-Opuscar. Licence Remotion gratuite jusqu'à 3 personnes |
+| `welockin-video` (02/12, écrit par Claude) | `.claude/skills/welockin-video/` ; zip pour ChatGPT : `docs/chatgpt/welockin-video-skill.zip` | la méthode du studio en un skill : règles, niveau de qualité chiffré, pipeline commande par commande, pièges connus ; contrôle final `scripts/preflight.py video/video-N` (doit finir sur PASS) |
 
 Ces skills/plugins complètent `tiktok-marketing` sans le remplacer ; s'ils contredisent ce fichier, ce fichier gagne.
 Les skills du 02/12 : où chacun sert, sources et licences dans `docs/skills.md`.
