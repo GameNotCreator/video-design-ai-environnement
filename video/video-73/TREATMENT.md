@@ -39,7 +39,7 @@ cool glow, the sky darkening an hour later, a front fill on the characters.
 **Subtitles**: the dialogue box (serif italic, ≥ 58 px) at y 900, between the floors, inside the safe zone. The lock card
 top right of the lower floor (0.8–3.0), clear of the faces. The hook in two lines under the top edge, 0–4.5 s (readcheck: 4.3 s needed in FR, 4.4 s in EN).
 **Checks**: hookscore EN 54.8 (the backlog hook « He's been waiting in his skates since 3 PM. » scored 40.4, replaced);
-beats.py: hook 2.5 s, 7 words.
+beats.py: hook 2.5 s, 7 words in English (preflight WARN: 9 words in French, « 7 ans » counted); readcheck FR and EN exit 0 (the written hook held to 4.5 s); preflight 36 PASS + 1 WARN; true peak brought under −1 dBTP after the AAC pass (−0.5 dB); caption: SLOP and FINGERPRINT 100 (FR and EN).
 **Review** (stills, 2 rounds): the speaker tag « TON PETIT FRÈRE » was clipped (letter spacing not counted in its width)
 → fixed in the template too; the little brother sat at the frame's left edge in the dark → bench moved right; the two
 brothers overlapped on the ice and the big one reached the right edge → wider gap, shorter glide; his brother's lap
