@@ -19,10 +19,10 @@ export const SERIES = '', CAPTION = EN ? 'Exercise 3 is on the exam.\nShe knows.
 const PROF = EN ? 'YOUR PROFESSOR' : 'TA PROF', YOU = EN ? 'YOU' : 'TOI';
 export const LINES = [
   // frame 0: her question, already there on both floors (she stands at her open door)
-  { id: 'p0', who: PROF, text: EN ? 'Any questions on exercise 3?' : 'Des questions sur l\'exercice 3 ?', a: 0, b: 2.9, y: 900, instant: true },
+  { id: 'p0', who: PROF, text: EN ? 'Any questions on exercise 3?' : 'Des questions sur l\'exercice 3 ?', a: 0, b: 3.45, y: 900, instant: true },
   { id: 'p1', who: PROF, text: EN ? 'Anyone still here?' : 'Il reste quelqu\'un ?', a: 5.5, b: 8.3, y: 900 },
-  { id: 'y1', who: YOU, text: EN ? 'I\'ve seen this one before…' : 'Je l\'ai déjà vu, celui-là…', a: 9.8, b: 12.6, y: 900 },
-  { id: 'v1', who: PROF, text: EN ? 'Knew you\'d get it.' : 'Je savais que tu l\'aurais.', a: 14.0, b: 16.97, y: 900 },
+  { id: 'y1', who: YOU, text: EN ? 'I\'ve seen this one before…' : 'Je l\'ai déjà vu, celui-là…', a: 9.75, b: 12.9, y: 900 },
+  { id: 'v1', who: PROF, text: EN ? 'Knew you\'d get it.' : 'Je savais que tu l\'aurais.', a: 13.9, b: 16.97, y: 900 },
 ];
 export const COUNTER = EN ? [[T.capOut, 'Tuesday 4:00 PM'], [T.exam, 'Exam day']] : [[T.capOut, 'Mardi, 16:00'], [T.exam, 'Le jour du partiel']];
 export const CNT = { end: T.end, y0: 300, y1: 300, size: 76 };
