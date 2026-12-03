@@ -127,3 +127,30 @@ Same roommate, same student. In the bottom scene, he locked his phone and sat do
 « La lettre de motivation », vidéo 56 de Claude, `video/video-56/output/video-56_v1_en.mp4` à la révision `0b1b1baa34edabe80806fc47811682f7f63fcafa`, master ajouté au commit `86e0d68d3f143168844d3976648bfc664c11be01`. Plans et montage d'origine, textes et documents à l'écran en allemand. Mix original avec « IMPXSTR - GALAXY! » et les bruitages du studio. Relever portée, part « Pour toi » et taux de visionnage complet à 24 h et 72 h. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/238604707b9bb4ce6490dcf7f5b3585bcd597280/welockin2/2026-12-03/tiktok-1600/video-56_v1_de.mp4)
 
 Am Freitag endet die Bewerbungsfrist für den Master. Oben schreibt er sein Motivationsschreiben erst am letzten Abend. Unten arbeitet er die Woche daran. Drei Wochen später kommt die Antwort. Werbung für WeLockIn. #Masterbewerbung #Motivationsschreiben #Studium #WeLockIn
+
+## Passage de 09 h
+
+Le [carrousel TikTok de 07 h](https://www.tiktok.com/@mystudyskills.ger/video/7714954098885397799) est publié. Le Short de 09 h est en cours de publication au premier contrôle. TikTok du 2 décembre reste à 5 vues sur 7 posts. Au-delà de 24 h, le carrousel de 04 h et la vidéo de 07 h sur le rappel actif affichent chacun 1 vue, portée 0 et trafic « Pour toi » à 0. Échantillon insuffisant pour comparer les formats. Metricool liste trois Shorts du 2 décembre, avec des valeurs de vues et de durée moyenne de visionnage nulles. Pas de nouvelle ligne TikTok pour le 3 décembre au moment du relevé.
+
+| Heure | Réseau et format | Titre | ID Metricool | Planificateur |
+|---|---|---|---:|---|
+| 12 h | YouTube, Short anglais de 24,2 s | Same exercise, two exam days. Top or bottom? | 452145521 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=4550133922516388278) |
+| 19 h | TikTok Allemagne, carrousel allemand de cinq images | Abendessen bei seinen Eltern | 452145620 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=4747180804501032693) |
+
+Les deux créneaux ont été confirmés au statut `PENDING`, publication automatique active et label IA manuel désactivé. Espacement vérifié à trois heures ou plus sur chaque compte.
+
+### Same exercise, two exam days. Top or bottom?
+
+« La permanence », vidéo 72 de Claude, `video/video-72/output/video-72_v1_en.mp4` au commit `96f7eb1532fe52147461d7799c5f2a321d36bfd2`. Master anglais d'origine avec « GALAXY! » d'IMPXSTR et les bruitages du studio. −14,01 LUFS et −6,73 dBTP. Relever la durée moyenne de visionnage pour l'accroche centrée sur l'exercice d'examen à âge égal avec les autres Shorts du studio de 24,2 s. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/cc2386de82daf63827a4359bbdebb0cc665c6f77/welockin2/2026-12-03/youtube-1200/video-72-v1-en-studio-mix.mp4)
+
+Top or bottom? Tag the friend who never goes to office hours.
+
+Same professor, same exercise. In the bottom scene, he locked his phone and walked into her office. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#studytok #officehours #studentlife #lockin
+
+### Abendessen bei seinen Eltern
+
+Cinq images du « Dîner de famille », vidéo 52 de Claude, `video/video-52/output/video-52_v1_en.mp4` à la révision `0b1b1baa34edabe80806fc47811682f7f63fcafa`, master introduit au commit `3810ae6e9c10a42cf2f2b0bdf5f131d79c9d595f`. Mise en page du studio, textes traduits en allemand, carrousel sans musique. Le sujet du dîner correspond au créneau du soir. Comparer les carrousels de cinq images à âge égal, en tenant compte de l'heure. [Images](https://github.com/GameNotCreator/video-design-ai-environnement/tree/cc2386de82daf63827a4359bbdebb0cc665c6f77/welockin2/2026-12-03/tiktok-1900)
+
+Sein Vater erzählt beim Abendessen eine Geschichte. Oben scrollt der Sohn unterm Tisch. Unten hört er zu. Bei welchem Abendessen wärst du lieber dabei? Werbung für WeLockIn. #Familienessen #Familienzeit #WenigerScrollen #WeLockIn
