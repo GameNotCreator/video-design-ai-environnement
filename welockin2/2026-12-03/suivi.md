@@ -100,3 +100,30 @@ Same sister, same student. In the bottom scene, he locked his phone and helped h
 Cinq images de « Le chat », vidéo 57 de Claude, `video/video-57/output/video-57_v1_en.mp4` à la révision `0b1b1baa34edabe80806fc47811682f7f63fcafa`, master introduit au commit `fa7af93ffc616c95e168834c75f9de80d3458abe`. Textes adaptés à l'allemand dans la mise en page du studio, logo original. Observer les vues et la portée à 24 h et 72 h, avec les autres carrousels de cinq images comme référence et l'heure comme contexte. [Images](https://github.com/GameNotCreator/video-design-ai-environnement/tree/92964d69231ba3394200e84a5a16d7b4d4487d30/welockin2/2026-12-03/tiktok-1300)
 
 Seine Katze bringt ihm die Schnur zum Spielen. Oben scrollt er weiter. Unten legt er das Handy weg. Einen Monat später sieht man den Unterschied. Werbung für WeLockIn. #Katzenliebe #Katzen #OfflineZeit #WeLockIn
+
+## Passage de 06 h
+
+La vidéo allemande [« Wandern mit Papa » de 04 h](https://www.tiktok.com/@mystudyskills.ger/video/7714907684209708327) est publiée. Le Short de 06 h est encore en cours de publication au moment du premier contrôle. Le carrousel de 04 h du 2 décembre a 1 vue dans Metricool à environ 26 h. Les sept posts du 2 décembre totalisent toujours 5 vues. Les vues du 3 décembre et les statistiques par Short ne sont pas encore disponibles.
+
+| Heure | Réseau et format | Titre | ID Metricool | Planificateur |
+|---|---|---|---:|---|
+| 09 h | YouTube, Short anglais de 24,2 s | Same roommate, two Saturday nights. Top or bottom? | 452014850 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=2662509894697107940) |
+| 16 h | TikTok Allemagne, vidéo allemande de 24,2 s | Das Motivationsschreiben | 452016069 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=7423139350706274719) |
+
+Relus au statut `PENDING`, publication automatique et label IA manuel désactivé. Le contrôle du studio confirme au moins trois heures entre les posts de chaque compte.
+
+### Same roommate, two Saturday nights. Top or bottom?
+
+« La coloc en pleurs », vidéo 71 de Claude, `video/video-71/output/video-71_v1_en.mp4` au commit `0bb893732c88e349d6e2c2f711fff8fafb743083`. Master anglais repris à l'identique avec « I'll Do It (Instrumental) » de lucii. et les bruitages du studio. −14,06 LUFS, −1,99 dBTP. Suivre à âge égal la durée moyenne de visionnage de l'accroche sur l'examen, par rapport aux autres histoires du studio de même durée. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/fb8a865b4c21a10ed02d0eb62f6fb70a8216f3f2/welockin2/2026-12-03/youtube-0900/video-71-v1-en-studio-mix.mp4)
+
+Top or bottom? Tag the roommate who cheered you up once.
+
+Same roommate, same student. In the bottom scene, he locked his phone and sat down with her. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#studytok #roommate #studentlife #lockin
+
+### Das Motivationsschreiben
+
+« La lettre de motivation », vidéo 56 de Claude, `video/video-56/output/video-56_v1_en.mp4` à la révision `0b1b1baa34edabe80806fc47811682f7f63fcafa`, master ajouté au commit `86e0d68d3f143168844d3976648bfc664c11be01`. Plans et montage d'origine, textes et documents à l'écran en allemand. Mix original avec « IMPXSTR - GALAXY! » et les bruitages du studio. Relever portée, part « Pour toi » et taux de visionnage complet à 24 h et 72 h. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/238604707b9bb4ce6490dcf7f5b3585bcd597280/welockin2/2026-12-03/tiktok-1600/video-56_v1_de.mp4)
+
+Am Freitag endet die Bewerbungsfrist für den Master. Oben schreibt er sein Motivationsschreiben erst am letzten Abend. Unten arbeitet er die Woche daran. Drei Wochen später kommt die Antwort. Werbung für WeLockIn. #Masterbewerbung #Motivationsschreiben #Studium #WeLockIn
