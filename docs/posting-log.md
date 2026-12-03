@@ -237,6 +237,21 @@ la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication
 | 2026-12-05 21:00 | video-71 « La coloc en pleurs » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 451916825 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2575675434731683712 |
 | 2026-12-11 02:00 | video-71 « La coloc en pleurs » v1 (EN) | YouTube Short | 451916859 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=9015677814768355438 |
 
+**03/12 15:30 : video-74 « La tablette de mamie » v1** (passage de 14:37). **Impact** : TikTok Le permis 537 vues en
+4,5 h (le meilleur du jour), Le binôme 723 (toujours le meilleur) ; YouTube : Le dîner EN 1 150 vues en 10,6 h, le
+meilleur départ de la série ; Facebook : les Reels du matin restent devant ; Instagram : Le binôme 11,9 s regardées
+(Metricool a un jour de retard sur Instagram, Facebook et TikTok). Choix : « un être vivant qui attend » (Le binôme, Le
+dîner) : la grand-mère et sa tablette, ligne 52 du backlog (première du « Plan du 03/12 »), visée un dimanche à 11:00.
+Hook de la ligne complété (hookscore 48,2 → « Your grandma asked 3 times. / Christmas won't wait. », 80,8). Musique #6
+(la plus adaptée à l'arc ; la moins récemment utilisée, #3, est trop rythmée). Readcheck FR et EN exit 0, preflight
+37 PASS. `check_spacing.py` avant et après : 0 publication à venir à moins de 3 h (06/12 08:00 → 11:00, 12:30 et 16:00
+sont des brouillons ; YouTube : 11/12 23:00 → 12/12 02:00).
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-06 11:00 | video-74 « La tablette de mamie » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 452636338 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=6085648803079802057 |
+| 2026-12-12 02:00 | video-74 « La tablette de mamie » v1 (EN) | YouTube Short | 452636438 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=2005041447938050209 |
+
 **03/12 12:50 : analyse quotidienne, liens publics des posts publiés depuis le 01/12 23:00** (relevés dans Metricool et
 Windsor ; ids aussi dans `docs/stats/videos.csv`). Aucune erreur de publication en 24 h. Contrôle des 3 h
 (`check_spacing.py`, 53 posts du 03/12 08:00 au 11/12 23:00) : 0 publication à venir à moins de 3 h d'une autre sur le
