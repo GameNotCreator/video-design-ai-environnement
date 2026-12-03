@@ -41,6 +41,7 @@ light, her office lamp, the exam hall's cool light, a front fill on the characte
 **Subtitles**: the dialogue box (serif italic, ≥ 58 px) at y 900, between the floors, inside the safe zone. The lock card
 top left of the lower floor (0.8–3.0), left of her doorway; the exam sheets right of each floor (9.2–17.0), clear of the
 faces. The hook in two lines (70 px italic) under the top edge, 0–4.1 s.
+**Checks**: hookscore EN 50.6 (the backlog hook « Ever gone to your professor's office hours? » scored 37.8, replaced); beats.py: hook 8 words; readcheck FR and EN exit 0 (three lines held 0.2–0.5 s longer after the first pass); preflight PASS (37/37); caption: SLOP and FINGERPRINT 100 (FR and EN).
 **Review** (stills, 3 rounds): he floated above the bench → a bench at seat height; she and he overlapped at the
 door, in the office and in the hall → she waits in her doorway, explains from the left of the board, he sits at a desk on
 the right, the exam row moved left; the clocks hid behind heads → moved to free wall; her brown hair read as a beard at
