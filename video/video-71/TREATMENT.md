@@ -41,7 +41,7 @@ Light: the warm pendant over the table, the window at night, the fridge light, t
 **Subtitles**: the dialogue box (serif italic, ≥ 58 px) at y 900, between the floors, inside the safe zone. The lock card
 bottom left of the lower floor (0.9–3.2); the paper card right of the lower floor (9.6–17.0), over the fridge, clear of
 the faces. The hook in two lines (70 px italic) under the top edge, 0–4.1 s.
-**Checks**: hookscore EN 77.8 (STRONG); beats.py: hook 2.5 s, 8 words; readcheck FR and EN.
+**Checks**: hookscore EN 77.8 (STRONG); beats.py: hook 2.5 s, 8 words; readcheck FR and EN exit 0; preflight PASS (37/37); caption: SLOP and FINGERPRINT 100 (FR and EN).
 **Review** (stills, 3 rounds): her mustard top and blonde hair read as one yellow blob → purple jumper, brown hair;
 seated, the two overlapped → a wider table, chairs 0.76 apart; the props took the previous frame's facing (box and paper
 on the wrong side) → props placed after the characters; the box upstairs vanished against the chair back → larger,
