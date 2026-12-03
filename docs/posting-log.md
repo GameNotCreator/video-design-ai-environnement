@@ -222,3 +222,17 @@ verdict. `check_spacing.py` avant et après : 0 publication à venir à moins de
 |---|---|---|---|---|
 | 2026-12-05 18:00 | video-70 « Le pote du lycée » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 451716407 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=4462885822369712118 |
 | 2026-12-10 23:00 | video-70 « Le pote du lycée » v1 (EN) | YouTube Short | 451716496 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-3257246984691495706 |
+
+**03/12 03:24 : video-71 « La coloc en pleurs » v1** (passage de 02:36). Vu à ce passage : Minuit (03/12 00:00) publié,
+322 vues TikTok en 1 h. **Impact** : TikTok Le binôme 723, Le dîner 689 (15 likes, le plus aimé), Le footing 674 ;
+Facebook : les Reels du matin dépassent 5 000 vues (L'exposé 08:00 8 156, Le concours 11:00 6 056), les autres
+200–260 ; Instagram : Metricool reste au 01/12 ; YouTube Le concours 996, Le binôme EN 188 en 3,5 h.
+Choix : un être vivant qui attend (sa coloc qui pleure, « T'as deux minutes ? ») et l'appel « Tag ta coloc… » (ligne 40
+du backlog), dans la lignée des « Tag ton… » qui mènent sur TikTok. Musique #5 (la moins récemment utilisée), sa mesure
+la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication à venir à moins de 3 h (05/12 : 18:00 →
+21:00, 06/12 00:00 libre ; YouTube : 10/12 23:00 → 11/12 02:00).
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-05 21:00 | video-71 « La coloc en pleurs » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 451916825 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2575675434731683712 |
+| 2026-12-11 02:00 | video-71 « La coloc en pleurs » v1 (EN) | YouTube Short | 451916859 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=9015677814768355438 |
