@@ -44,7 +44,7 @@ the tree; a front fill on the characters, the tablet's glow on her face (warm wh
 cards on the right of each floor (x 680–936), clear of the faces; the lock card under it on the lower floor (0.8–3.0).
 The hook in two lines under the top edge, 0–4.9 s.
 **Checks**: hookscore EN 80.8 (the backlog hook « Your grandma asked you 3 times. » scored 48.2, completed with the
-stake); beats.py: hook 2.9 s, 8 words in English.
+stake); beats.py: hook 2.9 s, 8 words in English; readcheck FR and EN exit 0 (the written hook held to 4.9 s: 4.3 s needed in EN); caption: SLOP and FINGERPRINT 100 (FR and EN).
 **Review** (stills, 2 rounds): the daylight window was nearly white and her white hair vanished against it → a winter-blue
 sky; the phone and tablet lights washed out both faces upstairs → softer; the hook caption broke with one word on its
 second line → two set lines; the lock card touched her hair → moved under the faces; Mom's long hair read as a beard on
