@@ -237,6 +237,20 @@ la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication
 | 2026-12-05 21:00 | video-71 « La coloc en pleurs » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 451916825 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2575675434731683712 |
 | 2026-12-11 02:00 | video-71 « La coloc en pleurs » v1 (EN) | YouTube Short | 451916859 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=9015677814768355438 |
 
+**03/12 11:23 : video-73 « La patinoire » v1** (passage de 10:37). **Impact** : TikTok Le binôme 723 (toujours le
+meilleur), L'Erasmus de 08:00 à 451 vues en 2,5 h ; Instagram : Le binôme 11,9 s regardées (Metricool a un jour de
+retard sur Instagram) ; Facebook : les Reels du matin restent devant ; YouTube : Le dîner EN 730 vues en 5,5 h (05:00),
+le meilleur départ de la série. Choix : « un être vivant qui attend » (Le binôme, Le dîner) : le petit frère en patins,
+ligne 49 du backlog, visée un dimanche. Hook de la ligne remplacé (hookscore 40,4 → « Your little brother, 7, waits. /
+You promised. », 54,8). Musique #1 (la moins récemment utilisée). Readcheck FR et EN exit 0 (hook écrit tenu 4,5 s),
+preflight 36 PASS + 1 WARN (hook FR 9 mots). `check_spacing.py` avant et après : 0 publication à venir à moins de 3 h
+(06/12 00:00 → 08:00 ; YouTube : 11/12 05:00 → 23:00).
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-06 08:00 | video-73 « La patinoire » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 452301607 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=3246833448245085217 |
+| 2026-12-11 23:00 | video-73 « La patinoire » v1 (EN) | YouTube Short | 452301717 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=7893771629882394498 |
+
 **03/12 07:22 : video-72 « La permanence » v1** (passage de 06:37). Vu à ce passage : les Shorts EN de 02:00 et 05:00
 (03/12) publiés, Minuit à 423 vues TikTok en 6 h, aucune erreur en 24 h. **Impact** : TikTok Le binôme 723 (le meilleur),
 Le dîner 689 (15 likes), Le footing 674 ; Instagram enfin à jour pour le 02/12 : **Le binôme 11,9 s regardées et 33,9 %
