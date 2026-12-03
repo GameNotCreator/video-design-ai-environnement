@@ -1,0 +1,29 @@
+video-75 "Le spectacle de Noël" — third-party material and licences
+
+Music
+- "Can You Hear The Music" — Ludwig Göransson (catalogue row 2), https://www.youtube.com/watch?v=4JZ-o3iAJv4 — supplied
+  by the client (catalogue assets/music); licence not stated on YouTube: rights not verified. Used in mix.py from track
+  10.98 s: its first hit (track 19.0 s) on the cut to the school hall (film 8.0), its rise (track 24.98 s) on the verdict
+  (film 14.0).
+
+Code
+- px.js, kit.js, fx.js, post_ts.js, tools/render_range.mjs: from Lemo-Opuscar by Lemomo (LemoLab), styles/hd-2d/demo,
+  https://github.com/lemomo-ai/lemo-opuscar — MIT License, Copyright (c) 2026 Lemomo (LemoLab).
+- people.js, scene.js, ui.js, extra.js: written for this studio, after the techniques of the same demo.
+- three.js r170 (MIT) and the lemo-opuscar core render tools (MIT), loaded from the library at render time.
+
+Fonts (SIL Open Font License 1.1, licence texts in fonts/)
+- Cinzel — Natanael Gama · EB Garamond — Georg Duffner, Octavio Pardo · Figtree — Erik Kennedy
+  Source: https://github.com/google/fonts/tree/main/ofl
+
+Images
+- assets/logo-mascot.png: the WeLockIn logo, from welock.in (the client's own brand).
+- The lock card, her script sheet and its marks, the speech bubbles, the living room (wallpaper, sofa, window and snow,
+  framed photo, lamps, Christmas tree and its bulbs), the school hall (stage, painted backdrop, paper star, curtains,
+  bunting, folding chairs, spotlight), him, his sister in her star costume and their parents: drawn in code (extra.js,
+  scene.js, people.js); a generic lock, not any real app's UI. No school or show named.
+
+Sound effects
+- room tone, padlock click, paper, small steps, pencil ticks, sparkle, costume rustle, the audience murmuring, curtains,
+  spotlight clunk, cough, applause, bells, rise: synthesized in mix.py (numpy, tools/mixkit.py, lemo-opuscar
+  core/audio/sfx.py, MIT).
