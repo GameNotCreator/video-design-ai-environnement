@@ -1,6 +1,6 @@
 # Ce qui marche — stats réelles et règles qui en découlent
 
-Mise à jour : **2026-12-01** (relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
+Mise à jour : **2026-12-03** (relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
 - **stats privées Windsor.ai** (TikTok Studio + YouTube Studio : rétention seconde par seconde, pays, sources de
   trafic) → `docs/stats/2026-11-25/windsor_*.csv`, procédure `docs/stats/windsor.md` ;
 - stats publiques (`python3 tools/stats.py`) → `docs/stats/2026-11-25/youtube.csv`, `tiktok.csv`.
@@ -11,6 +11,29 @@ Instagram `mystudy.skills`, Facebook `Welockin` (Instagram et Facebook : reliés
 Limites : petits volumes (quelques centaines de vues), une vidéo par concept. Ce sont des tendances à confirmer, pas
 des lois. Une vidéo de moins de 48 h n'est pas encore jugée (video-17, video-22 au 25/11). Les chiffres YouTube de
 Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
+
+## Analyse du 03/12 (12:50) : TikTok plafonne au premier lot, YouTube ne monte plus qu'au dernier Short de la nuit
+
+- **TikTok @welockin.study (Windsor, à jour au 03/12)** : les 4 épisodes du 01/12 (38–47 h, stables depuis 24 h) et
+  les 4 du 02/12 espacés de 3 h finissent tous entre **646 et 723 vues** : le premier lot, rien au-delà. On décroche
+  vite : **2,7 à 5,5 s regardées sur 24 s, 1 à 3 % vus en entier**. L'espacement de 3 h a rendu la distribution normale
+  (0–63 vues le 02/12 au matin) mais ne la fait pas dépasser ce plafond. Le seul levier qui reste est la tenue des 5
+  premières secondes ; les premiers épisodes écrits avec la règle « hook ≤ 3 s, nouvel état avant 5 s » (video-68 et
+  suivantes) sortent à partir du 05/12 11:00 : on les compare au temps moyen de 4,5 s de la série.
+- **YouTube** : les trois Shorts de la nuit du 01/12 sont jugés (57–61 h) : **1 003 à 1 099 vues chacun**, quel que soit
+  le créneau. Mais les deux nuits suivantes, **seul le dernier Short de la nuit passe ~1 000** (Le concours 1 000 à
+  04:00 ; Le dîner 908 en 8 h à 05:00) ; les autres restent à 104–317. Pas encore de règle (moins de 48 h) : si
+  Le job étudiant et L'exposé (nuit du 02/12) restent sous 400 demain, c'est le créneau de fin de nuit (22–23 h à New
+  York) qui porte, et le Short le plus fort de chaque nuit va à 05:00.
+- **Facebook** : 4 Reels sur 14 au-dessus de 5 000 vues depuis le 01/12, dont 3 publiés le matin (08:00, 08:00, 11:00) ;
+  les autres 0–260. Une seule de ces vidéos a 48 h (Le train) : à juger demain.
+- **Instagram** : Metricool toujours un jour en retard. Le voisin, publié à 23:05 le 01/12, reste à 130 vues à 38 h
+  (Le sommeil et L'été, au même créneau : 1 355 et 1 286). Si Minuit (00:30) reste aussi bas à 48 h, la règle
+  « Instagram : le plus fort à 23:00 » tombe (deux vidéos).
+- **Règles** : aucune ne change aujourd'hui (aucun écart porté par deux vidéos de plus de 48 h). **Backlog** : trois
+  lignes « à faire » refaisaient des vidéos sorties (La conduite accompagnée ≈ Le permis, Le vieux chien ≈ Le chien,
+  L'entretien de stage ≈ Le stage) : écartées (règle « jamais de remake ») ; quatre nouvelles lignes, toujours un être
+  vivant qui attend et un hook avec un chiffre.
 
 ## Analyse du 02/12 (12:50) : trop de posts TikTok le matin, et une rétention très basse
 

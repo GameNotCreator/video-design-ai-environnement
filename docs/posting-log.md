@@ -237,6 +237,23 @@ la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication
 | 2026-12-05 21:00 | video-71 « La coloc en pleurs » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 451916825 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2575675434731683712 |
 | 2026-12-11 02:00 | video-71 « La coloc en pleurs » v1 (EN) | YouTube Short | 451916859 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=9015677814768355438 |
 
+**03/12 12:50 : analyse quotidienne, liens publics des posts publiés depuis le 01/12 23:00** (relevés dans Metricool et
+Windsor ; ids aussi dans `docs/stats/videos.csv`). Aucune erreur de publication en 24 h. Contrôle des 3 h
+(`check_spacing.py`, 53 posts du 03/12 08:00 au 11/12 23:00) : 0 publication à venir à moins de 3 h d'une autre sur le
+même réseau.
+
+| Publié | Vidéo | TikTok | Instagram | Facebook | YouTube |
+|---|---|---|---|---|---|
+| 01/12 23:05 | video-60 Le voisin (FR) | https://www.tiktok.com/@welockin.study/video/7714459985027026215 | https://www.instagram.com/reel/DgbApvPBEQ3/ | https://www.facebook.com/reel/1110865758442779/ | – |
+| 02/12 08:00 / 11:00 | video-48 L'exposé, video-49 Le concours (FR) | retirés du profil (règle des 3 h, 02/12) | https://www.instagram.com/reel/Dgb-aTWBEZm/ · https://www.instagram.com/reel/DgcTbEXqHrr/ | https://www.facebook.com/reel/1884836729366929/ · https://www.facebook.com/reel/925148957258775/ | – |
+| 02/12 15:30 | video-50 La bibliothèque (Le binôme, FR) | https://www.tiktok.com/@welockin.study/video/7714714487206464801 | https://www.instagram.com/reel/DgcxrGKhVgq/ | https://www.facebook.com/reel/2126535837965538/ | EN 02/12 23:04 : https://www.youtube.com/shorts/YGo-xHiwGoo |
+| 02/12 18:30 | video-51 La course (Le footing, FR) | https://www.tiktok.com/@welockin.study/video/7714761407635459367 | https://www.instagram.com/reel/DgdGdhsRoFP/ | https://www.facebook.com/reel/1163416266551705/ | EN 03/12 02:02 : https://www.youtube.com/shorts/vYJtCcTOrwU |
+| 02/12 21:30 | video-52 Le dîner de famille (FR) | https://www.tiktok.com/@welockin.study/video/7714807076458892577 | https://www.instagram.com/reel/DgdazKRJG5W/ | https://www.facebook.com/reel/2212306999496818/ | EN 03/12 05:02 : https://www.youtube.com/shorts/JnWGTGifFhw |
+| 03/12 00:30 | video-53 Minuit (FR) | https://www.tiktok.com/@welockin.study/video/7714853504392727841 | https://www.instagram.com/reel/DgdvZmiuy63/ | https://www.facebook.com/reel/1142698838368282/ | – |
+| 03/12 08:00 | video-38 Erasmus (FR) | https://www.tiktok.com/@welockin.study/video/7714969741114215719 | https://www.instagram.com/reel/DgejB_zIDqI/ | https://facebook.com/reel/1148834354223096 | – |
+| 03/12 11:00 | video-39 Le permis (FR) | https://www.tiktok.com/@welockin.study/video/7715017406204087585 | https://www.instagram.com/reel/Dge4LxbhJBZ/ | https://facebook.com/reel/1648858666718575 | – |
+| 02/12 00:03 / 02:02 / 04:02 | video-47 Le job étudiant, video-48 L'exposé, video-49 Le concours (EN) | – | – | – | https://www.youtube.com/shorts/fBLUZUf_QcY · https://www.youtube.com/shorts/Ym4xSFwVur0 · https://www.youtube.com/shorts/4YyA54OHTO0 |
+
 **03/12 11:23 : video-73 « La patinoire » v1** (passage de 10:37). **Impact** : TikTok Le binôme 723 (toujours le
 meilleur), L'Erasmus de 08:00 à 451 vues en 2,5 h ; Instagram : Le binôme 11,9 s regardées (Metricool a un jour de
 retard sur Instagram) ; Facebook : les Reels du matin restent devant ; YouTube : Le dîner EN 730 vues en 5,5 h (05:00),
