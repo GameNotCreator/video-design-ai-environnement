@@ -211,3 +211,33 @@ Same dad, same student. In the bottom scene, he locked his phone to get some wor
 Die Abgabe schließt um Mitternacht. Oben klappt er um 23:58 Uhr den Laptop auf. Unten hat er die Aufgabe um 22:04 Uhr schon eingereicht. Wann würdest du anfangen? Werbung für WeLockIn. #Studium #Abgabefrist #Prokrastination #WeLockIn
 
 Le [Short de 15 h](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=3439761096391084415) était encore au statut `PUBLISHING` au dernier contrôle de ce passage.
+
+
+## Passage de 18 h
+
+Le [Short de 15 h](https://www.youtube.com/shorts/Yrpv2YQnU4c) et le [TikTok de 16 h](https://www.tiktok.com/@mystudyskills.ger/video/7715096216161307937) sont publiés. Le [Short de 18 h](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=5308124452303949569) était au statut `PUBLISHING` au relevé.
+
+Les sept TikToks du 2 décembre totalisent 5 vues au relevé, trois sur les carrousels et deux sur les vidéos. Les cinq premiers créneaux (04 h à 16 h) affichent chacun 1 vue après 24 h. La portée remonte à 0 et certaines valeurs de trafic sont incohérentes avec le nombre de vues. Les TikToks publiés le 3 décembre n’ont pas encore de ligne d’analyse. Sur YouTube, les dernières lignes par Short de Welockin2 ont des vues et une durée moyenne de visionnage absentes. Sur la marque d’origine, trois Shorts de la même série sortis dans la nuit du 30 novembre au 1er décembre affichent de 815 à 927 vues et de 6 à 9 s de visionnage moyen au relevé du 3 décembre. Les données disponibles sur Welockin2 ne permettent pas encore de faire la comparaison à âge égal.
+
+| Créneau Europe/Zurich | Réseau et format | Titre | ID Metricool | Planificateur |
+|---|---|---|---:|---|
+| 3 décembre à 21 h | YouTube, Short anglais de 24,2 s | Same tablet, two Christmases. Top or bottom? | 452877787 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-2841668649612196516) |
+| 4 décembre à 07 h | TikTok Allemagne, vidéo en allemand de 24,2 s | Eine Woche bis zur Klausur | 452884164 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=1770383595049142211) |
+
+Les deux posts ont été relus au statut `PENDING`, en publication automatique. Les MP4 épinglés ont renvoyé HTTP 200 et correspondent aux fichiers contrôlés. Espacement de trois heures confirmé sur chaque compte. Sur TikTok, le carrousel de 04 h précède la vidéo de 07 h.
+
+### Same tablet, two Christmases. Top or bottom?
+
+« La tablette de mamie », vidéo 74 de Claude, `video/video-74/output/video-74_v1_en.mp4` au commit `14dec172588642669b4b2a622f666c84d2ccc223`. Master anglais et mix d’origine avec « you lost - Scheming (Instrumental Slowed) » crédité à Gijuri Drop dans le studio, et ses bruitages synthétisés. Montée sur le verdict à 14 s. −14,09 LUFS et −3,71 dBTP. Comparer à durée et âge égaux les vues et le temps moyen pour l’accroche « Your grandma asked 3 times. Christmas won't wait. ». [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/99e9ce60a338d1abf1f85fd737f3898327037de1/welockin2/2026-12-03/youtube-2100/video-74-v1-en-studio-mix.mp4)
+
+Would you make time to show Grandma how to video call?
+
+In the bottom scene, he puts his phone away and teaches her. On Christmas Eve, the whole family is on her screen. WeLockIn blocks the apps that distract you. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#christmas #family #pixelart #lockin
+
+### Eine Woche bis zur Klausur
+
+« La bibliothèque », vidéo 50 de Claude, `video/video-50/output/video-50_v1_en.mp4` à la révision `0b1b1baa34edabe80806fc47811682f7f63fcafa`, master introduit au commit `a37174facf585fcbfde9742f782b1e136e4c16d0`. Textes à l’écran, accessoires d’examen, dialogues écrits et carte de fin traduits en allemand. Mix copié à l’identique, avec « IMPXSTR - GALAXY! » et les bruitages du studio. −13,9 LUFS et −6,7 dBTP. Le test porte sur une question personnelle en ouverture de légende. Relever à 24 h et 72 h les vues, la portée, le visionnage complet et le trafic « Pour toi » disponibles sur les vidéos du même créneau. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/39a61d42ed67e00b8566a10390f758a43d0d4931/welockin2/2026-12-04/tiktok-0700/video-50_v1_de.mp4)
+
+Lernst du lieber allein oder zu zweit? Eine Woche vor der Klausur sitzt er mit seiner Lernpartnerin in der Bib. Oben scrollt er weiter. Unten lernen sie zusammen. Dann kommt Aufgabe 3. Werbung für WeLockIn. #Studium #Klausurphase #Bibliothek #WeLockIn
