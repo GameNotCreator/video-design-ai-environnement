@@ -73,3 +73,30 @@ Same friend, same student. In the bottom scene, he locked his phone and spent th
 « La course », vidéo 51 de Claude, `video/video-51/output/video-51_v1_en.mp4` à la révision `0b1b1baa34edabe80806fc47811682f7f63fcafa`, fichier ajouté au commit `9936a69e6669e20057fd1cb8d3549acab6fbe055`. Plan, rythme et typographie du studio, texte traduit en allemand. Piste audio d'origine copiée à l'identique, avec « Nightcrawler (Instrumental) » de fam0uz, dont la montée coïncide avec le départ à 1,9 s, et les bruitages du studio. Relever portée, trafic « Pour toi » et visionnages complets à 24 h et 72 h. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/6b9b877fc0e26ead3a31aa22197f35b67b58d938/welockin2/2026-12-03/tiktok-1000/video-51_v1_de.mp4)
 
 Drei Monate bis zu seinem ersten 10-km-Lauf. Oben sitzt er auf der Bank am Handy, unten trainiert er. Wer kommt ans Ziel? Werbung für WeLockIn. #Laufen #Lauftraining #WenigerScrollen #WeLockIn
+
+## Passage de 03 h
+
+Les Shorts de [00 h](https://www.youtube.com/shorts/eIocxv3_e8Y) et de [03 h](https://www.youtube.com/shorts/VjadRrUYpZQ) sont publiés. Les statistiques YouTube par vidéo n'ont pas encore remonté. Premier relevé TikTok du 2 décembre à 03 h 04 le 3 décembre : 7 posts, 5 vues au total (04 h, 07 h, 10 h, 13 h, 16 h : 1 chacune, 19 h et 22 h : 0). La portée vaut 0 pour les sept lignes. Le carrousel de 22 h présente un indicateur « Pour toi » incohérent avec ses 0 vues. Effectif TikTok : 10 abonnés contre 7 la veille. Les contenus n'ont pas tous le même âge et les premiers volumes ne permettent pas de classer les formats ou d'établir une restriction.
+
+| Heure | Réseau et format | Titre | ID Metricool | Planificateur |
+|---|---|---|---:|---|
+| 06 h | YouTube, Short anglais de 24,2 s | Same sister, two housewarmings. Top or bottom? | 451905452 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-3651361554955350657) |
+| 13 h | TikTok Allemagne, carrousel allemand de cinq images | Seine Katze will spielen | 451905531 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=17503810134164603) |
+
+Les deux créneaux ont été relus au statut `PENDING`, avec publication automatique et label IA manuel désactivé. L'espacement d'au moins trois heures est vérifié sur chaque compte.
+
+### Same sister, two housewarmings. Top or bottom?
+
+« La sœur qui déménage », vidéo 68 de Claude, `video/video-68/output/video-68_v1_en.mp4` au commit `0d2e7e505bd0a228a2f12b2627d79d16bd6cd191`. Fichier anglais et mix d'origine, avec « you lost - Scheming (Instrumental Slowed) » et les bruitages du studio, −14,05 LUFS et −4,45 dBTP. Relever la durée moyenne de visionnage à âge égal avec les autres montages de 24,2 s. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/92964d69231ba3394200e84a5a16d7b4d4487d30/welockin2/2026-12-03/youtube-0600/video-68-v1-en-studio-mix.mp4)
+
+Top or bottom? Be honest: who did you help move this year?
+
+Same sister, same student. In the bottom scene, he locked his phone and helped his sister carry the boxes. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#studytok #movingday #family #lockin
+
+### Seine Katze will spielen
+
+Cinq images de « Le chat », vidéo 57 de Claude, `video/video-57/output/video-57_v1_en.mp4` à la révision `0b1b1baa34edabe80806fc47811682f7f63fcafa`, master introduit au commit `fa7af93ffc616c95e168834c75f9de80d3458abe`. Textes adaptés à l'allemand dans la mise en page du studio, logo original. Observer les vues et la portée à 24 h et 72 h, avec les autres carrousels de cinq images comme référence et l'heure comme contexte. [Images](https://github.com/GameNotCreator/video-design-ai-environnement/tree/92964d69231ba3394200e84a5a16d7b4d4487d30/welockin2/2026-12-03/tiktok-1300)
+
+Seine Katze bringt ihm die Schnur zum Spielen. Oben scrollt er weiter. Unten legt er das Handy weg. Einen Monat später sieht man den Unterschied. Werbung für WeLockIn. #Katzenliebe #Katzen #OfflineZeit #WeLockIn
