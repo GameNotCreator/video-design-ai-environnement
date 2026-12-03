@@ -241,3 +241,33 @@ In the bottom scene, he puts his phone away and teaches her. On Christmas Eve, t
 « La bibliothèque », vidéo 50 de Claude, `video/video-50/output/video-50_v1_en.mp4` à la révision `0b1b1baa34edabe80806fc47811682f7f63fcafa`, master introduit au commit `a37174facf585fcbfde9742f782b1e136e4c16d0`. Textes à l’écran, accessoires d’examen, dialogues écrits et carte de fin traduits en allemand. Mix copié à l’identique, avec « IMPXSTR - GALAXY! » et les bruitages du studio. −13,9 LUFS et −6,7 dBTP. Le test porte sur une question personnelle en ouverture de légende. Relever à 24 h et 72 h les vues, la portée, le visionnage complet et le trafic « Pour toi » disponibles sur les vidéos du même créneau. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/39a61d42ed67e00b8566a10390f758a43d0d4931/welockin2/2026-12-04/tiktok-0700/video-50_v1_de.mp4)
 
 Lernst du lieber allein oder zu zweit? Eine Woche vor der Klausur sitzt er mit seiner Lernpartnerin in der Bib. Oben scrollt er weiter. Unten lernen sie zusammen. Dann kommt Aufgabe 3. Werbung für WeLockIn. #Studium #Klausurphase #Bibliothek #WeLockIn
+
+
+## Passage de 21 h
+
+Le [Short de 18 h](https://www.youtube.com/shorts/JoI3DV76AJg) et le [carrousel TikTok de 19 h](https://www.tiktok.com/@mystudyskills.ger/video/7715140681676705057) sont en ligne. Le [Short de 21 h](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-2841668649612196516) était au statut `PUBLISHING` au dernier relevé. Aucune erreur de publication signalée dans le calendrier.
+
+Les sept TikToks du 2 décembre totalisent 5 vues au relevé (3 vues pour 4 carrousels, 2 vues pour 3 vidéos). Six posts ont dépassé 24 h, cinq à une vue et la vidéo de 19 h à zéro. La portée affichée à zéro et la part « Pour toi » affichée à 100 % pour un carrousel à zéro vue ne permettent pas d’interpréter la distribution. Les TikToks du 3 décembre n’ont pas encore de ligne d’analyse. Aucun relevé de la série à 72 h ni trois jours comparables. Sur la marque d’origine, quatre vidéos du 2 décembre affichent de 423 à 723 vues au relevé. Les comptes et publics diffèrent. Les rapports de Welockin2 ne fournissent pas encore les mesures de visionnage des Shorts.
+
+| Créneau Europe/Zurich | Réseau et format | Titre | ID Metricool | Planificateur |
+|---|---|---|---:|---|
+| 4 décembre à 00 h | YouTube, Short anglais de 24,2 s | Same star, two shows. Top or bottom? | 453135388 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-5524898960569645320) |
+| 4 décembre à 10 h | TikTok Allemagne, carrousel allemand de cinq images | Der erste Tag im Nebenjob | 453136392 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=4342048787008539537) |
+
+Statut `PENDING` et publication automatique vérifiés pour les deux posts. Les six fichiers épinglés renvoient HTTP 200 et correspondent aux fichiers contrôlés. Espacement de trois heures vérifié sur chaque réseau. Le carrousel de 10 h suit la vidéo de 07 h.
+
+### Same star, two shows. Top or bottom?
+
+« Le spectacle de Noël », vidéo 75 de Claude, `video/video-75/output/video-75_v1_en.mp4` au commit `543064786bb7c25a131b7e76c4ca44191cdb024c`. Master anglais inchangé, avec « Can You Hear The Music » de Ludwig Göransson et les bruitages du studio. La montée du morceau accompagne le verdict à 14 s. Comparer l’accroche autour de la petite sœur aux autres Shorts de 24,2 s à âge égal, avec les vues et la durée moyenne de visionnage dès qu’elles sont disponibles. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/fd44af0d431e1bc6630891f725355d184b89fac5/welockin2/2026-12-04/youtube-0000/video-75-v1-en-studio-mix.mp4)
+
+Would you put your phone away to help her learn one line?
+
+His little sister is the star of the school play. In the bottom scene, he locks his phone and helps her rehearse. When the curtain goes up, he’s watching from the front row. WeLockIn blocks the apps that distract you. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#christmas #siblings #pixelart #lockin
+
+### Der erste Tag im Nebenjob
+
+« Le job étudiant », vidéo 47 de Claude, `video/video-47/output/video-47_v1_en.mp4` à la révision `0b1b1baa34edabe80806fc47811682f7f63fcafa`, master introduit au commit `a779414b85bd38782d922073dcc2061fb0b474ff`. Plans d’origine à 1,600 s, 9,867 s, 15,800 s, 19,500 s et 22,700 s, avec textes et dialogues écrits en allemand. Carrousel sans musique. Le test porte sur l’accroche de la légende, qui annonce un retard de 40 minutes dès la première phrase. Comparer à 24 h et 72 h aux autres carrousels de cinq images au même créneau. [Image 1](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/213bf602f059e1a68eea4f4569835301a840910a/welockin2/2026-12-04/tiktok-1000/01.jpg) · [Image 2](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/213bf602f059e1a68eea4f4569835301a840910a/welockin2/2026-12-04/tiktok-1000/02.jpg) · [Image 3](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/213bf602f059e1a68eea4f4569835301a840910a/welockin2/2026-12-04/tiktok-1000/03.jpg) · [Image 4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/213bf602f059e1a68eea4f4569835301a840910a/welockin2/2026-12-04/tiktok-1000/04.jpg) · [Image 5](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/213bf602f059e1a68eea4f4569835301a840910a/welockin2/2026-12-04/tiktok-1000/05.jpg)
+
+40 Minuten zu spät am ersten Arbeitstag. Oben kommt er um 9:40 Uhr im Café an. Unten steht er um 9 Uhr schon hinterm Tresen. Oben oder unten? Werbung für WeLockIn. #Nebenjob #Studium #WenigerScrollen #WeLockIn
