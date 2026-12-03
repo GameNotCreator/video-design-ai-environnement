@@ -236,3 +236,18 @@ la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication
 |---|---|---|---|---|
 | 2026-12-05 21:00 | video-71 « La coloc en pleurs » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 451916825 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2575675434731683712 |
 | 2026-12-11 02:00 | video-71 « La coloc en pleurs » v1 (EN) | YouTube Short | 451916859 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=9015677814768355438 |
+
+**03/12 07:22 : video-72 « La permanence » v1** (passage de 06:37). Vu à ce passage : les Shorts EN de 02:00 et 05:00
+(03/12) publiés, Minuit à 423 vues TikTok en 6 h, aucune erreur en 24 h. **Impact** : TikTok Le binôme 723 (le meilleur),
+Le dîner 689 (15 likes), Le footing 674 ; Instagram enfin à jour pour le 02/12 : **Le binôme 11,9 s regardées et 33,9 %
+de skip, le meilleur des 13 Reels** ; Facebook : les Reels du matin (L'exposé 8 156, Le concours 6 056), les autres
+200–250 ; YouTube : Le dîner EN 136 en 1,5 h (05:00), Le concours 997. Choix : la même mécanique que Le binôme (une
+étude, quelqu'un qui attend : la prof à sa porte), ligne 48 du backlog. Hook de la ligne remplacé (hookscore 37,8 →
+« L'exercice 3 tombe au partiel. / Elle le sait. », 50,6 en anglais). Musique #4 (la moins récemment utilisée), sa mesure
+la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication à venir à moins de 3 h (05/12 21:00 →
+06/12 00:00 ; YouTube : 11/12 02:00 → 05:00).
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-06 00:00 | video-72 « La permanence » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 452071621 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=7317810507879369875 |
+| 2026-12-11 05:00 | video-72 « La permanence » v1 (EN) | YouTube Short | 452071664 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=6138434890651552402 |
