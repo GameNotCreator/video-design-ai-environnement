@@ -24,7 +24,7 @@ En bas : le petit frère fait un tour de piste tout seul ; il applaudit. TON PET
 > **Haut ou bas ?**
 > Carte : logo welock.in · « Bloque tes distractions. » · iOS · Windows · macOS
 
-Hook écrit (0–4,1 s, deux lignes) : « Ton petit frère, 7 ans, t'attend. / Tu lui as promis. » (7 mots en anglais), sa
+Hook écrit (0–4,5 s, deux lignes) : « Ton petit frère, 7 ans, t'attend. / Tu lui as promis. » (7 mots en anglais), sa
 question dès 0 s ; un nouvel état visible à 0,8 s (le cadenas), 1,4 s (il se lève en bas), 1,7 s (ils partent vers la
 glace), 2,2 s (sur la glace).
 

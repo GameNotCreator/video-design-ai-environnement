@@ -8,7 +8,7 @@ export const DUR = 24.2;
 export const EN = new URLSearchParams(globalThis.location?.search || '').get('lang') === 'en';
 export const JUMPS = [8.6, 14.0];
 export const T = {
-  capOut: 4.1, lock: .8, lockEnd: 3.0, stand: 1.4, hands: 1.7, ice: 2.2, alone: 5.2, fall: 6.7,
+  capOut: 4.5, lock: .8, lockEnd: 3.0, stand: 1.4, hands: 1.7, ice: 2.2, alone: 5.2, fall: 6.7,
   hour: 8.6, lap: 9.0, clap: 12.2, verdict: 14.0, end: 17.0,
   txt: 17.2, txt2: 18.2, txtOut: 21.0, card: 21.0, logo: 21.05, line: 21.15, plat: 21.35,
 };

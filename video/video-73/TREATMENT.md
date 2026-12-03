@@ -21,7 +21,7 @@ verdict at 14.0 on the music's strongest bar.
 |---|---|
 | 0.0 | the same rink twice, the two brothers on the bench; « Ton petit frère, 7 ans, t'attend. / Tu lui as promis. »; TON PETIT FRÈRE « Tu m'apprends ? » |
 | 0.8 | downstairs « Verrouillé · 3:00:00 »; 1.4 he stands and smiles; 1.7 they walk to the ice; 2.2 on the ice, hands held |
-| 4.1 | « Dimanche, 15:00 »; upstairs TOI « Deux minutes… »; 5.2 his brother stands and glides out alone |
+| 4.5 | « Dimanche, 15:00 »; upstairs TOI « Deux minutes… »; 5.2 his brother stands and glides out alone |
 | 6.7 | upstairs the fall (the brother on his knees on the ice); downstairs they glide on, hand in hand |
 | 8.6 | « Une heure après »: upstairs the brother back on the bench, sad; downstairs he laps on his own (9.0–13.9) |
 | 9.4 | upstairs TON PETIT FRÈRE « On peut rentrer ? »; downstairs 12.2 the big brother claps |
@@ -37,7 +37,7 @@ on each line.
 trousers, white skates, small). Light: the lamp post by the bench, the Christmas tree, the string of lights, the ice's
 cool glow, the sky darkening an hour later, a front fill on the characters.
 **Subtitles**: the dialogue box (serif italic, ≥ 58 px) at y 900, between the floors, inside the safe zone. The lock card
-top right of the lower floor (0.8–3.0), clear of the faces. The hook in two lines under the top edge, 0–4.1 s.
+top right of the lower floor (0.8–3.0), clear of the faces. The hook in two lines under the top edge, 0–4.5 s (readcheck: 4.3 s needed in FR, 4.4 s in EN).
 **Checks**: hookscore EN 54.8 (the backlog hook « He's been waiting in his skates since 3 PM. » scored 40.4, replaced);
 beats.py: hook 2.5 s, 7 words.
 **Review** (stills, 2 rounds): the speaker tag « TON PETIT FRÈRE » was clipped (letter spacing not counted in its width)
