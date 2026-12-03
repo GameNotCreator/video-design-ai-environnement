@@ -237,6 +237,22 @@ la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication
 | 2026-12-05 21:00 | video-71 « La coloc en pleurs » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 451916825 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2575675434731683712 |
 | 2026-12-11 02:00 | video-71 « La coloc en pleurs » v1 (EN) | YouTube Short | 451916859 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=9015677814768355438 |
 
+**03/12 19:16 : video-75 « Le spectacle de Noël » v1** (passage de 18:36). **Impact** : TikTok Le binôme 723 vues
+(toujours le meilleur), Le permis 665 en 8,5 h, mais L'idée (14:00, un objet, personne qui attend) seulement 24 vues en
+5,5 h ; YouTube : Le dîner EN 1 157 vues, il plafonne ; Instagram : Le binôme 11,9 s regardées ; Facebook : les Reels du
+matin au-dessus de 5 000 vues (Metricool a toujours un jour de retard sur Instagram, Facebook et TikTok : données
+arrêtées au 02/12 23:31). Toutes les publications des dernières 24 h sont parties sans erreur. Choix : « un être vivant
+qui attend » : sa petite sœur et sa réplique, ligne 54 du backlog (la suivante du « Plan du 03/12 »), premier créneau libre
+à 3 h. Hook de la ligne raccourci (3,3 s à l'oral avec « vendredi » → « Ta sœur, 8 ans, / joue l'étoile. », 2,9 s ;
+hookscore EN 54,8). Musique #2 (son premier coup sur le passage à la salle, sa montée sur le verdict). Readcheck FR et EN
+exit 0, preflight 37 PASS. `check_spacing.py` avant et après : 0 publication à venir à moins de 3 h (06/12 11:00 → 14:00,
+12:30 et 16:00 sont des brouillons ; YouTube : 12/12 02:00 → 05:00).
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-06 14:00 | video-75 « Le spectacle de Noël » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 452996708 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-5622523328308494295 |
+| 2026-12-12 05:00 | video-75 « Le spectacle de Noël » v1 (EN) | YouTube Short | 452996806 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-5720134816232029780 |
+
 **03/12 15:30 : video-74 « La tablette de mamie » v1** (passage de 14:37). **Impact** : TikTok Le permis 537 vues en
 4,5 h (le meilleur du jour), Le binôme 723 (toujours le meilleur) ; YouTube : Le dîner EN 1 150 vues en 10,6 h, le
 meilleur départ de la série ; Facebook : les Reels du matin restent devant ; Instagram : Le binôme 11,9 s regardées
