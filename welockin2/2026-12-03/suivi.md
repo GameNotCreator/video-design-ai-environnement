@@ -154,3 +154,30 @@ Same professor, same exercise. In the bottom scene, he locked his phone and walk
 Cinq images du « Dîner de famille », vidéo 52 de Claude, `video/video-52/output/video-52_v1_en.mp4` à la révision `0b1b1baa34edabe80806fc47811682f7f63fcafa`, master introduit au commit `3810ae6e9c10a42cf2f2b0bdf5f131d79c9d595f`. Mise en page du studio, textes traduits en allemand, carrousel sans musique. Le sujet du dîner correspond au créneau du soir. Comparer les carrousels de cinq images à âge égal, en tenant compte de l'heure. [Images](https://github.com/GameNotCreator/video-design-ai-environnement/tree/cc2386de82daf63827a4359bbdebb0cc665c6f77/welockin2/2026-12-03/tiktok-1900)
 
 Sein Vater erzählt beim Abendessen eine Geschichte. Oben scrollt der Sohn unterm Tisch. Unten hört er zu. Bei welchem Abendessen wärst du lieber dabei? Werbung für WeLockIn. #Familienessen #Familienzeit #WenigerScrollen #WeLockIn
+
+## Passage de 12 h
+
+Le [Short de 09 h](https://www.youtube.com/shorts/1edaJzncciQ) et le [TikTok de 10 h avec « Nightcrawler »](https://www.tiktok.com/@mystudyskills.ger/video/7715001892346039585) sont publiés. Le Short de 12 h est en cours de mise en ligne au premier contrôle. Les TikToks de 04 h, 07 h et 10 h du 2 décembre affichent 1 vue chacun après 24 h. Le total de la série du 2 décembre reste à 5 vues sur 7 publications. Les dernières données par Short disponibles ne fournissent pas de mesures de vues ou de visionnage, et les TikToks du 3 décembre n'ont pas encore de ligne d'analyse.
+
+| Heure | Réseau et format | Titre | ID Metricool | Planificateur |
+|---|---|---|---:|---|
+| 15 h | YouTube, Short anglais de 24,2 s | Same rink, two Sundays. Top or bottom? | 452359188 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=3439761096391084415) |
+| 22 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Zug um 7:12 Uhr | 452360505 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-751886857811508457) |
+
+Les deux créneaux ont été relus au statut `PENDING`, publication automatique active et label IA manuel désactivé. L'espacement minimal de trois heures est vérifié. Les sept créneaux TikTok du 3 décembre sont occupés.
+
+### Same rink, two Sundays. Top or bottom?
+
+« La patinoire », vidéo 73 de Claude, `video/video-73/output/video-73_v1_en.mp4` au commit `61db3e56f91bcb4582bfa2aa033a76f5ed444281`. Master repris à l'identique, avec « Stranger Things Main Theme » par L'Orchestra Cinématique et les bruitages du studio. −14,59 LUFS, −1,42 dBTP. Observer la durée moyenne de visionnage à âge égal pour l'accroche familiale et le décor hivernal. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/5a8425468bc4ed300a5ba2491eb280b5e502f1df/welockin2/2026-12-03/youtube-1500/video-73-v1-en-studio-mix.mp4)
+
+Top or bottom? Tag the big brother who taught you to skate.
+
+Same rink, same Sunday. In the bottom scene, he locked his phone and took his little brother by the hands. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#studytok #iceskating #siblings #lockin
+
+### Der Zug um 7:12 Uhr
+
+« Le train », vidéo 54 de Claude, `video/video-54/output/video-54_v1_en.mp4` à la révision `0b1b1baa34edabe80806fc47811682f7f63fcafa`, master ajouté au commit `1fd68d63ec7283b1bd252e739bfa5a46abf9c092`. Scènes, rythme et habillage conservés. Dialogues et indications d'heure en allemand. Piste audio d'origine copiée à l'identique, avec « Scheming (Instrumental Slowed) » et les bruitages du studio. Relever les vues, la portée, le visionnage complet et le trafic « Pour toi » à 24 h et 72 h pour le créneau de 22 h. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/48849d3850b37e8d0b84db1e493b5891e86c87ba/welockin2/2026-12-03/tiktok-2200/video-54_v1_de.mp4)
+
+Sein Zug nach Hause fährt um 7:12 Uhr. Oben scrollt er bis tief in die Nacht. Unten legt er das Handy weg und schläft. Am Bahnsteig warten seine Eltern. Oben oder unten? Werbung für WeLockIn. #Zugfahrt #Heimfahrt #WenigerScrollen #WeLockIn
