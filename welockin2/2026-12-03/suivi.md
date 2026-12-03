@@ -181,3 +181,33 @@ Same rink, same Sunday. In the bottom scene, he locked his phone and took his li
 « Le train », vidéo 54 de Claude, `video/video-54/output/video-54_v1_en.mp4` à la révision `0b1b1baa34edabe80806fc47811682f7f63fcafa`, master ajouté au commit `1fd68d63ec7283b1bd252e739bfa5a46abf9c092`. Scènes, rythme et habillage conservés. Dialogues et indications d'heure en allemand. Piste audio d'origine copiée à l'identique, avec « Scheming (Instrumental Slowed) » et les bruitages du studio. Relever les vues, la portée, le visionnage complet et le trafic « Pour toi » à 24 h et 72 h pour le créneau de 22 h. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/48849d3850b37e8d0b84db1e493b5891e86c87ba/welockin2/2026-12-03/tiktok-2200/video-54_v1_de.mp4)
 
 Sein Zug nach Hause fährt um 7:12 Uhr. Oben scrollt er bis tief in die Nacht. Unten legt er das Handy weg und schläft. Am Bahnsteig warten seine Eltern. Oben oder unten? Werbung für WeLockIn. #Zugfahrt #Heimfahrt #WenigerScrollen #WeLockIn
+
+
+## Passage de 15 h
+
+Le [Short de 12 h](https://www.youtube.com/shorts/hMCeChdYKow) et le [carrousel TikTok de 13 h](https://www.tiktok.com/@mystudyskills.ger/video/7715048094299065639) sont publiés. Les sept TikToks du 2 décembre totalisent 5 vues au relevé du 3 décembre. Les quatre premiers (04 h à 13 h) ont 1 vue chacun après 24 h. Les nouvelles publications du 3 décembre ne figurent pas encore dans le rapport TikTok. Les données par Short ne fournissent pas encore de vues ni de durée moyenne de visionnage. L'échantillon TikTok est encore insuffisant pour comparer les formats, les créneaux et les volumes sur trois jours.
+
+| Créneau Europe/Zurich | Réseau et format | Titre | ID Metricool | Planificateur |
+|---|---|---|---:|---|
+| 3 décembre à 18 h | YouTube, Short anglais de 24,2 s | Same dad, two sons. Top or bottom? | 452596590 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=5308124452303949569) |
+| 4 décembre à 04 h | TikTok Allemagne, carrousel allemand de cinq images | Abgabe bis Mitternacht | 452597306 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-2167812860934995027) |
+
+Les deux créneaux sont confirmés au statut `PENDING` dans le calendrier, avec publication automatique active. Les six fichiers épinglés au commit `1adee24d4aca0e237d06c0baebf545996f45fa3a` renvoient HTTP 200 et correspondent aux fichiers contrôlés. L'espacement vérifié est d’au moins trois heures sur chaque compte, dont six heures entre la vidéo TikTok de 22 h et le carrousel de 04 h.
+
+### Same dad, two sons. Top or bottom?
+
+« L’appel de papa », vidéo 59 de Claude, `video/video-59/output/video-59_v1_en.mp4` à la révision `911fea7382107661ba843087cdad3f9cab9cdf33`. Master anglais repris à l’identique, avec la montée de « Can You Hear The Music » de Ludwig Göransson au verdict et les bruitages du studio, tels que documentés dans `CREDITS`. −14,35 LUFS et −1,43 dBTP. Comparer à âge égal l’accroche familiale et la durée moyenne de visionnage aux autres Shorts du studio de 24,2 s. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/1adee24d4aca0e237d06c0baebf545996f45fa3a/welockin2/2026-12-03/youtube-1800/video-59-v1-en-studio-mix.mp4)
+
+Top or bottom? Be honest, did you call your parents back this week?
+
+Same dad, same student. In the bottom scene, he locked his phone to get some work done, then called his dad back. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#studytok #family #studentlife #lockin
+
+### Abgabe bis Mitternacht
+
+« Minuit », vidéo 53 de Claude, `video/video-53/output/video-53_v1_en.mp4` à la révision `0b1b1baa34edabe80806fc47811682f7f63fcafa`, master ajouté au commit `0133baddad5d2c3d1efea9be3b815e8b31fb3031`. Cinq plans d’origine à 1,600 s, 9,867 s, 15,800 s, 19,500 s et 22,700 s. Textes des plans et de la carte de fin en allemand, carrousel sans musique. Le texte d’accroche annonce l’heure limite dès la première image. Comparer avec les autres carrousels de cinq images du même créneau à 24 h et 72 h, selon les vues, la portée, la part de trafic « Pour toi » et le visionnage complet disponibles. [Image 1](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/1adee24d4aca0e237d06c0baebf545996f45fa3a/welockin2/2026-12-04/tiktok-0400/01.jpg) · [Image 2](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/1adee24d4aca0e237d06c0baebf545996f45fa3a/welockin2/2026-12-04/tiktok-0400/02.jpg) · [Image 3](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/1adee24d4aca0e237d06c0baebf545996f45fa3a/welockin2/2026-12-04/tiktok-0400/03.jpg) · [Image 4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/1adee24d4aca0e237d06c0baebf545996f45fa3a/welockin2/2026-12-04/tiktok-0400/04.jpg) · [Image 5](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/1adee24d4aca0e237d06c0baebf545996f45fa3a/welockin2/2026-12-04/tiktok-0400/05.jpg)
+
+Die Abgabe schließt um Mitternacht. Oben klappt er um 23:58 Uhr den Laptop auf. Unten hat er die Aufgabe um 22:04 Uhr schon eingereicht. Wann würdest du anfangen? Werbung für WeLockIn. #Studium #Abgabefrist #Prokrastination #WeLockIn
+
+Le [Short de 15 h](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=3439761096391084415) était encore au statut `PUBLISHING` au dernier contrôle de ce passage.
