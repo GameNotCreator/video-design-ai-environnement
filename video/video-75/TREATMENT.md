@@ -48,6 +48,10 @@ lost), his phone's glow on his face upstairs.
 card on the right of each floor (x 610–940), above her head; the lock card on the lower floor (0.8–3.0) above her star;
 the speech bubbles above the stage (x 270–910), their tails on her. The hook in two lines under the top edge, 0–4.9 s;
 the counter at y 300.
+**Checks**: hookscore EN 54.8 (« Your sister, 8, plays the star on Friday. »); beats.py: hook 2.9 s (FR and EN), the end
+echoes the hook (no loop warning); readcheck FR (in the master build) and EN exit 0; caption: SLOP and FINGERPRINT 100 (FR
+and EN; caption.py's « ONE ASK » warns because it does not know « Tag »); preflight 37 PASS, 0 WARN; master −14.0 LUFS,
+peak −1.6 dBFS; FR and EN 24.2 s, 1080×1920, 30 fps, 3.1 MB.
 **Review** (stills, round 1): the counter « Vendredi, le spectacle » ran edge to edge, out of the safe zone → « Vendredi,
 19:00 » (the stage tells the rest); the lower bubble read « Je suis l'étoile… Suivez-moi ! » (a hesitation where there
 should be none) → « Je suis l'étoile. Suivez-moi ! »; the audience overlapped → him and his father moved apart; the hook
