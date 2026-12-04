@@ -88,3 +88,27 @@ Same project, same student. In the bottom scene, he locks his phone the night be
 « Le chien », vidéo 43 de Claude, `video/video-43/output/video-43_v1_en.mp4` à la révision `0b1b1baa34edabe80806fc47811682f7f63fcafa`, master introduit au commit `41595a652f0027769631e2a214f87267dd9d2ace`. Textes en allemand et mix complet conservé avec « Acid Rain (Slowed) » de lucii. et bruitages du studio. Copie de travail `video-43_v1_de.mp4` vérifiée en 1080×1920 et 24,2 s, SHA-256 `2613fd88dde66798bc8160a7010e59a5a910dfab0a935ecfcabc38a5d85c48ac`. Le test préparé ouvre la légende sur l’action du chien qui tient sa laisse, avec la question de fin habituelle.
 
 Die Leine hat er schon im Maul. Oben bleibt sein Besitzer am Handy. Unten gehen die beiden raus. Sechs Monate später fällt der Schwester der Unterschied auf. Oben oder unten? Werbung für WeLockIn. #Hund #Gassirunde #WenigerScrollen #WeLockIn
+
+
+## Passage de 09 h
+
+Le [Short de 09 h](https://www.youtube.com/shorts/2Jdl0SzATE8) et la [vidéo TikTok de 07 h](https://www.tiktok.com/@mystudyskills.ger/video/7715325258005318951) sont publiés selon le planificateur. Espacement de trois heures vérifié sur les deux comptes.
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut | Planificateur |
+|---|---|---|---|---|
+| 4 décembre à 12 h | YouTube, Short anglais de 24,2 s | Same promise, two Sundays. Top or bottom? | `PENDING`, ID 453728229 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-2132288383075073913) |
+| 4 décembre à 19 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média prêt localement, créneau libre | |
+
+Le Short de 12 h est confirmé en publication automatique. Le MP4 épinglé renvoie HTTP 200 et correspond au fichier contrôlé. Le décalage d’identifiant TikTok persiste. Paramètres et planificateur affichent `mystudyskills.ger`. Le rapport attribue les mêmes ID, dont `7715278642162437409`, à `welockin.germany`. Le MP4 allemand préparé au passage de 06 h, avec son mix d’origine, reste disponible localement. Le test prévu porte sur la laisse du chien en ouverture de légende.
+
+Les mesures TikTok sont stables depuis 06 h, avec 12 vues sur sept posts le 2 décembre, 11 vues sur cinq posts renseignés le 3 décembre et 0 vue pour le carrousel de 04 h au relevé d’environ 5 h après publication. Le premier relevé à 72 h sera possible le 5 décembre. Les mesures par Short de Welockin2 restent indisponibles. Sur la chaîne d’origine, « Same promise, two Sundays. Top or bottom? » a 927 vues et 8 s de visionnage moyen au relevé. Attendre des données à âge comparable avant de rapprocher les deux publications. [Short original](https://www.youtube.com/shorts/yHK6yS0lMMs)
+
+### Same promise, two Sundays. Top or bottom?
+
+« Mamie », vidéo 44 de Claude, `video/video-44/output/video-44_v1_en.mp4` au commit `ab313748c9b4f0a163c5d3e2dc02a35ff5cf6e68`. Master anglais repris à l’identique avec « Can You Hear The Music » de Ludwig Göransson et les bruitages du studio. Montée du morceau sur le verdict à 14 s. −14,37 LUFS et −1,45 dBTP. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/0048dba6d70a94d5b51205ba0af0d5b4b901a07a/welockin2/2026-12-04/youtube-1200/video-44-v1-en-studio-mix.mp4)
+
+Grandma made cake. He promised to be there. Which Sunday would you choose?
+
+In one version he keeps scrolling. In the other, he locks his phone and goes to see her. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#studytok #grandma #family #lockin
