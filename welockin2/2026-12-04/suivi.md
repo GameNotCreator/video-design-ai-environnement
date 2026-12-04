@@ -140,7 +140,7 @@ Same chores, same student. In the bottom scene, he locks his phone and does the 
 
 ## Passage de 15 h
 
-Le [Short de 12 h](https://www.youtube.com/shorts/MijBl_9iqJE) et la [vidéo TikTok de 13 h](https://www.tiktok.com/@mystudyskills.ger/video/7715419123773099297) sont publiés. Le [Short de 15 h](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-2475150369402961828) était au statut `PUBLISHING` au relevé.
+Le [Short de 12 h](https://www.youtube.com/shorts/MijBl_9iqJE) et la [vidéo TikTok de 13 h](https://www.tiktok.com/@mystudyskills.ger/video/7715419123773099297) sont publiés. Le [Short de 15 h](https://www.youtube.com/shorts/b4yvdht18wg) est également publié.
 
 | Créneau Europe/Zurich | Réseau et format | Titre | Statut | Planificateur |
 |---|---|---|---|---|
