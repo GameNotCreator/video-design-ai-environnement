@@ -28,3 +28,33 @@ At the campus cafeteria, one lunch leads to two very different weekends. In the 
 « Les amis », vidéo 45 de Claude, `video/video-45/output/video-45_v1_en.mp4` à la révision `0b1b1baa34edabe80806fc47811682f7f63fcafa`, master introduit au commit `d35f17931a6dae0db9c78406c80695815581bd2b`. Textes, dialogues écrits et carte de fin traduits en allemand. Master repris avec le mix audio complet, « Nightcrawler (Instrumental) » de fam0uz et les bruitages du studio. −13,9 LUFS et −2,9 dBTP. La légende teste une invitation personnelle au partage. Comparer les partages, les vues, la portée, le trafic « Pour toi » et le visionnage complet à 24 h et 72 h avec les vidéos au même créneau. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/210510829b9973f931571d987a859ccb1d5a1f46/welockin2/2026-12-04/tiktok-1300/video-45_v1_de.mp4)
 
 Seine Freunde gehen aus. Oben bleibt er mit dem Handy zu Hause. Unten ist er mit ihnen unterwegs. Schick das der Person, die auf deinem Gruppenfoto nie fehlen darf. Werbung für WeLockIn. #Freundschaft #Gruppenfoto #WenigerScrollen #WeLockIn
+
+
+## Passage de 03 h
+
+Le [Short de minuit](https://www.youtube.com/shorts/pF-QlYlYB_o) est en ligne. Le [Short de 03 h](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=5256839572785809488) était au statut `PENDING` au relevé. Le TikTok de 22 h du 3 décembre est publié. [TikTok](https://www.tiktok.com/@mystudyskills.ger/video/7715187173913333025)
+
+Les sept TikToks du 2 décembre totalisent toujours 5 vues, dont 3 sur quatre carrousels et 2 sur trois vidéos. Les relevés à 24–48 h ne permettent pas de départager les formats. La portée remonte à zéro pour les sept lignes et le connecteur ne fournit aucun statut d’éligibilité. Les publications TikTok du 3 décembre n’ont pas encore de ligne d’analyse. Les données par Short de Welockin2 ne fournissent ni vues ni durée de visionnage. Le relevé du studio pour « Le concours » sur la chaîne d’origine était de 973 vues à environ 10 h après publication. Relever le même âge sur Welockin2 lorsque les données sont disponibles.
+
+| Créneau Europe/Zurich | Réseau et format | Titre | ID Metricool | Planificateur |
+|---|---|---|---:|---|
+| 4 décembre à 06 h | YouTube, Short anglais de 24,2 s | Same exam, two results. Top or bottom? | 453479992 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=4420322370434188350) |
+| 4 décembre à 16 h | TikTok Allemagne, carrousel allemand de cinq images | Mathe mit dem kleinen Bruder | 453480721 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-8521158544615912819) |
+
+Statut `PENDING` et publication automatique vérifiés pour les deux posts. Les six fichiers épinglés ont renvoyé HTTP 200 et correspondent aux fichiers contrôlés. Espacement de trois heures vérifié sur chaque compte. Le carrousel de 16 h suit la vidéo de 13 h.
+
+### Same exam, two results. Top or bottom?
+
+« Le concours », vidéo 49 de Claude, `video/video-49/output/video-49_v1_en.mp4` au commit `bcb520c45bff25243db3a6b2196a9a1bdfa11017`. Master anglais inchangé avec « Acid Rain (Slowed) » de lucii. et les bruitages du studio. Montée sur le verdict à 14 s. −14,08 LUFS et −2,22 dBTP. Comparer l’accroche à trois mois de l’examen avec les autres Shorts de 24,2 s à âge égal. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/cf39536d2c91d379d29ab84a08555daa543c170e/welockin2/2026-12-04/youtube-0600/video-49-v1-en-studio-mix.mp4)
+
+Three months until the exam. What would you do with the first two hours?
+
+Same exam, same student. In the bottom scene, Lucas locks his phone for a study session and keeps practising in the months leading up to the exam. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#studytok #exam #studymotivation #lockin
+
+### Mathe mit dem kleinen Bruder
+
+« Le petit frère », vidéo 46 de Claude, `video/video-46/output/video-46_v1.mp4` à la révision `0b1b1baa34edabe80806fc47811682f7f63fcafa`, master introduit au commit `6b3bb8220a0fa63bcdc4d3fd78bea10a8f1203b2`. Plans d’origine à 1,600 s, 9,867 s, 15,800 s, 19,500 s et 22,700 s. Textes et dialogues traduits en allemand, barème d’origine sur 20, carrousel sans musique. Le test porte sur une question de légende qui invite à raconter un souvenir d’entraide. Comparer les commentaires, les vues et la portée à 24 h et 72 h avec les autres carrousels du même créneau. [Image 1](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/a621cee81c9e93684b1e7e68f6aeb8379435caa4/welockin2/2026-12-04/tiktok-1600/01.jpg) · [Image 2](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/a621cee81c9e93684b1e7e68f6aeb8379435caa4/welockin2/2026-12-04/tiktok-1600/02.jpg) · [Image 3](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/a621cee81c9e93684b1e7e68f6aeb8379435caa4/welockin2/2026-12-04/tiktok-1600/03.jpg) · [Image 4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/a621cee81c9e93684b1e7e68f6aeb8379435caa4/welockin2/2026-12-04/tiktok-1600/04.jpg) · [Image 5](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/a621cee81c9e93684b1e7e68f6aeb8379435caa4/welockin2/2026-12-04/tiktok-1600/05.jpg)
+
+Sein kleiner Bruder schreibt einen Mathetest. Oben wartet er vergeblich auf Hilfe. Unten setzen sie sich gemeinsam an den Tisch. Wer hat dir früher bei Mathe geholfen? Werbung für WeLockIn. #Mathe #Geschwister #WenigerScrollen #WeLockIn
