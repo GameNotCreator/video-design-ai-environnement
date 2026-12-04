@@ -136,3 +136,27 @@ It’s his turn to do the dishes. Will his flatmate come home to a clean sink?
 Same chores, same student. In the bottom scene, he locks his phone and does the dishes. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
 
 #studytok #roommates #studentlife #lockin
+
+
+## Passage de 15 h
+
+Le [Short de 12 h](https://www.youtube.com/shorts/MijBl_9iqJE) et la [vidéo TikTok de 13 h](https://www.tiktok.com/@mystudyskills.ger/video/7715419123773099297) sont publiés. Le [Short de 15 h](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-2475150369402961828) était au statut `PUBLISHING` au relevé.
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut | Planificateur |
+|---|---|---|---|---|
+| 4 décembre à 18 h | YouTube, Short anglais de 24,2 s | Same night, two mornings. Top or bottom? | `PENDING`, ID 454169343 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=277096476475804764) |
+| 4 décembre à 19 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média prêt localement, créneau libre | |
+
+Le Short de 18 h est confirmé en publication automatique. Le MP4 épinglé a renvoyé HTTP 200 et correspond au fichier contrôlé. Espacement minimal de trois heures vérifié. L’identité TikTok reste divergente entre `mystudyskills.ger` dans les réglages et le planificateur et `welockin.germany` dans le rapport pour le même ID de vidéo `7715278642162437409`. Le MP4 allemand validé lors du passage de 06 h reste disponible. Son test d’accroche porte sur le chien qui tient sa laisse.
+
+Les rapports TikTok affichent 12 vues sur les sept publications du 2 décembre et 11 vues sur les cinq publications renseignées du 3 décembre. Pour le 4 décembre, seul le carrousel de 04 h est renseigné, à 0 vue. Les autres publications TikTok du jour déjà confirmées n’ont pas encore de ligne d’analyse. Les premiers posts du 2 décembre approchent 60 h. L’échantillon reste trop faible pour départager les formats. Les vues et la durée moyenne par Short restent indisponibles sur Welockin2.
+
+### Same night, two mornings. Top or bottom?
+
+« Le sommeil », vidéo 41 de Claude, `video/video-41/output/video-41_v1_en.mp4` au commit `953fcd5a5f6a4e43a6c1937b7ffabf2051a52142`. Master anglais original, incluant « IMPXSTR - GALAXY! » et les bruitages du studio. Point fort du morceau sur la réponse à 14 s. −14,03 LUFS et −6,74 dBTP. Comparer à durée et âge égaux les vues et la rétention de l’accroche « Tomorrow: class at 8 AM. ». [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/c1b3b973c69755075e3c119efca18088cdf5508b/welockin2/2026-12-04/youtube-1800/video-41-v1-en-studio-mix.mp4)
+
+Class at 8 AM. How late would you keep scrolling?
+
+Same night, same student. In the bottom scene, he locks his phone at 11 PM and goes to bed. The next morning, the professor asks a question. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#studytok #studentlife #screentime #lockin
