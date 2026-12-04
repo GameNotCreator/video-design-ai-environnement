@@ -186,3 +186,29 @@ What idea is still sitting on a sticky note?
 Same app idea, same student. In the bottom scene, he locks his phone and starts building. A year later, both versions end up in the same room. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
 
 #studytok #studentfounder #studymotivation #lockin
+
+
+## Passage de 21 h
+
+Le [Short de 18 h](https://www.youtube.com/shorts/c52JmP4fJ1I) et le [carrousel TikTok de 16 h](https://www.tiktok.com/@mystudyskills.ger/video/7715468614949752103) sont publiés. Le [Short de 21 h](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=7003906119480594377) était au statut `PENDING` au contrôle.
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut | Planificateur |
+|---|---|---|---|---|
+| 5 décembre à 00 h | YouTube, Short anglais de 24,2 s | Same test, two drivers. Top or bottom? | `PENDING`, ID 454657574 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-7084046259072839776) |
+| 4 décembre à 22 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média prêt localement, créneau libre | |
+
+Le Short de minuit est confirmé en publication automatique et respecte les trois heures d’espacement. Le MP4 épinglé a renvoyé HTTP 200 et correspond au fichier contrôlé. Le premier créneau TikTok encore à venir est 22 h, après le carrousel publié à 16 h. Le créneau de 19 h est passé. Le même ID `7715278642162437409` reste rattaché à `mystudyskills.ger` dans les réglages et le planificateur, et à `welockin.germany` dans les rapports. Le MP4 allemand validé au passage de 06 h reste disponible, avec son accroche de légende sur la laisse du chien.
+
+Les 4 855 vues de neuf Shorts mesurés sont stables. Au relevé, les trois épisodes du studio en écran partagé du 2 décembre à 12 h, 15 h et 18 h ont environ 51 à 57 h et durent 24,2 s. Le sujet du défilement nocturne atteint 1 070 vues et 4 s de visionnage moyen, le match 208 vues et 2 s, et la fête surprise 725 vues et 4 s. Les sujets et les accroches diffèrent. Les valeurs d’âge strictement identique et les courbes de rétention restent indisponibles. [Défilement nocturne](https://www.youtube.com/shorts/d02i6eryXzg) · [Match](https://www.youtube.com/shorts/-hxEkI441sU) · [Fête surprise](https://www.youtube.com/shorts/k9VR4qt0BQ0)
+
+TikTok reste à 12 vues sur 7 posts le 2 décembre, dont 7 vues sur quatre carrousels et 5 vues sur trois vidéos. Le 3 décembre, 11 vues remontent pour cinq des sept posts. Les vidéos de 10 h et 16 h sont confirmées publiées. La comparaison des formats à 24 h et 72 h reste incomplète. Le carrousel de 04 h du 4 décembre est le seul post du jour renseigné, à 0 vue.
+
+### Same test, two drivers. Top or bottom?
+
+« Le permis », vidéo 39 de Claude, `video/video-39/output/video-39_v1_en.mp4` au commit `7561a238ee73ad460612a75d8dda69ef8ce32949`. Master anglais inchangé, mix avec « Nightcrawler (Instrumental) » de fam0uz et les bruitages du studio. Point fort du morceau au début de l’épreuve à 7,8 s. −14,10 LUFS et −2,22 dBTP. Comparer à durée et âge égaux l’accroche sur le permis aux autres épisodes avec un examen annoncé dès la première image. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/59bc88404204864b07ace0e5c61b390422f3b299/welockin2/2026-12-05/youtube-0000/video-39-v1-en-studio-mix.mp4)
+
+Driving test in three months. Would you have hit the cone?
+
+Same test, same student. In the bottom scene, he locks his phone for a study session and reviews the road signs before test day. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#studytok #drivingtest #studymotivation #lockin
