@@ -112,3 +112,27 @@ Grandma made cake. He promised to be there. Which Sunday would you choose?
 In one version he keeps scrolling. In the other, he locks his phone and goes to see her. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
 
 #studytok #grandma #family #lockin
+
+
+## Passage de 12 h
+
+Le [carrousel TikTok de 10 h](https://www.tiktok.com/@mystudyskills.ger/video/7715372927843175719) est publié selon le planificateur. Le [Short de 12 h](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-2132288383075073913) était au statut `PENDING` au relevé. Aucune erreur signalée sur ces publications.
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut | Planificateur |
+|---|---|---|---|---|
+| 4 décembre à 15 h | YouTube, Short anglais de 24,2 s | Same chores, two Mondays. Top or bottom? | `PENDING`, ID 453922076 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-2475150369402961828) |
+| 4 décembre à 19 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média prêt localement, programmation en attente | |
+
+Le Short de 15 h est confirmé en publication automatique. Le MP4 épinglé renvoie HTTP 200 et correspond au fichier vérifié. L’espacement minimal de trois heures est confirmé. Le planning TikTok désigne le carrousel de 04 h par l’ID `7715278642162437409` sous `mystudyskills.ger`. Le rapport désigne ce même ID sous `welockin.germany`. Les réglages de la marque affichent toujours `mystudyskills.ger`. Le navigateur Cloud était indisponible pour vérifier la page Connexions. Le MP4 allemand et son test d’accroche sur la laisse du chien restent prêts.
+
+Le rapport est toujours à 12 vues sur ses sept posts du 2 décembre et à 11 vues sur cinq des sept posts du 3 décembre. Le carrousel du 4 décembre à 04 h reste à zéro dans le rapport. Les mesures à 72 h commenceront le 5 décembre. Les vues et la durée moyenne de visionnage par Short n’ont pas encore remonté.
+
+### Same chores, two Mondays. Top or bottom?
+
+« La coloc », vidéo 42 de Claude, `video/video-42/output/video-42_v1_en.mp4` au commit `ecf63d2982fc4a36be36c5a98b22986c2ab04c58`. Master anglais et mix repris à l’identique, avec « you lost - Scheming (Instrumental Slowed) » de Gijuri Drop, catalogue du studio, et bruitages synthétisés. Montée du morceau au verdict à 14 s. −14,07 LUFS et −3,13 dBTP. Comparer à âge égal l’accroche sur le tour de vaisselle aux autres Shorts de 24,2 s quand les vues et la durée moyenne sont disponibles. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/fe8d9e19e07403c269c8977b3a181247f3fe04b6/welockin2/2026-12-04/youtube-1500/video-42-v1-en-studio-mix.mp4)
+
+It’s his turn to do the dishes. Will his flatmate come home to a clean sink?
+
+Same chores, same student. In the bottom scene, he locks his phone and does the dishes. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#studytok #roommates #studentlife #lockin
