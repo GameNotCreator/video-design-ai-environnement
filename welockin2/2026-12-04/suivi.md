@@ -58,3 +58,33 @@ Same exam, same student. In the bottom scene, Lucas locks his phone for a study 
 « Le petit frère », vidéo 46 de Claude, `video/video-46/output/video-46_v1.mp4` à la révision `0b1b1baa34edabe80806fc47811682f7f63fcafa`, master introduit au commit `6b3bb8220a0fa63bcdc4d3fd78bea10a8f1203b2`. Plans d’origine à 1,600 s, 9,867 s, 15,800 s, 19,500 s et 22,700 s. Textes et dialogues traduits en allemand, barème d’origine sur 20, carrousel sans musique. Le test porte sur une question de légende qui invite à raconter un souvenir d’entraide. Comparer les commentaires, les vues et la portée à 24 h et 72 h avec les autres carrousels du même créneau. [Image 1](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/a621cee81c9e93684b1e7e68f6aeb8379435caa4/welockin2/2026-12-04/tiktok-1600/01.jpg) · [Image 2](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/a621cee81c9e93684b1e7e68f6aeb8379435caa4/welockin2/2026-12-04/tiktok-1600/02.jpg) · [Image 3](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/a621cee81c9e93684b1e7e68f6aeb8379435caa4/welockin2/2026-12-04/tiktok-1600/03.jpg) · [Image 4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/a621cee81c9e93684b1e7e68f6aeb8379435caa4/welockin2/2026-12-04/tiktok-1600/04.jpg) · [Image 5](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/a621cee81c9e93684b1e7e68f6aeb8379435caa4/welockin2/2026-12-04/tiktok-1600/05.jpg)
 
 Sein kleiner Bruder schreibt einen Mathetest. Oben wartet er vergeblich auf Hilfe. Unten setzen sie sich gemeinsam an den Tisch. Wer hat dir früher bei Mathe geholfen? Werbung für WeLockIn. #Mathe #Geschwister #WenigerScrollen #WeLockIn
+
+
+## Passage de 06 h
+
+Le [Short de 03 h](https://www.youtube.com/shorts/Tb9w--cnF9A) et le [carrousel TikTok de 04 h](https://www.tiktok.com/@mystudyskills.ger/video/7715278642162437409) sont publiés selon le planificateur. Le [Short de 06 h](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=4420322370434188350) était au statut `PENDING` au relevé.
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut | Planificateur |
+|---|---|---|---|---|
+| 4 décembre à 09 h | YouTube, Short anglais de 24,2 s | Same project, two presentations. Top or bottom? | `PENDING`, ID 453597678 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=1702394856823539638) |
+| 4 décembre à 19 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média prêt localement, créneau libre | |
+
+Le Short de 09 h est confirmé en publication automatique. Le MP4 épinglé renvoie HTTP 200 et correspond au fichier contrôlé. L’espacement prévu est d’au moins trois heures. Le paramétrage Metricool de Welockin2 affiche `mystudyskills.ger`, alors que le rapport TikTok renvoie `welockin.germany` pour les mêmes identifiants de vidéo, dont `7715278642162437409`. La confirmation du nom autorisé reste en attente. Le statut du carrousel de 04 h et les chiffres ci-dessous proviennent du connecteur Metricool.
+
+Metricool a révisé le 2 décembre à 12 vues sur sept posts (7 vues sur quatre carrousels, 5 sur trois vidéos). Le 3 décembre compte 11 vues sur les cinq posts remontés (6 sur trois carrousels, 5 sur deux vidéos). Les vidéos de 10 h et 16 h du 3 décembre, publiées selon le calendrier, n’ont pas encore de ligne d’analyse. Le carrousel du 4 décembre à 04 h affiche 0 vue moins de 2 h après publication. À environ 26 h, le premier post du 2 décembre (carrousel) était à 1 vue et le premier du 3 décembre (vidéo) est à 2 vues. Cet échantillon est trop petit pour isoler un effet du format. La portée et le trafic « Pour toi » restent trop faibles ou incohérents pour conclure sur la diffusion. Les données à 72 h et les mesures par Short restent indisponibles.
+
+### Same project, two presentations. Top or bottom?
+
+« L’exposé de groupe », vidéo 48 de Claude, `video/video-48/output/video-48_v1_en.mp4` au commit `8a5a18e62c0dbebb547e077b50253dfcbfee8bbf`. Master anglais inchangé avec « you lost - Scheming (Instrumental Slowed) » de Gijuri Drop et bruitages du studio. Montée sur le verdict à 14 s. −14,07 LUFS et −1,35 dBTP. Comparer les vues et la durée moyenne de visionnage avec les autres Shorts de 24,2 s à âge égal. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/a35cd5f1a388e7e1f753c05e37cecdbf69d1cd50/welockin2/2026-12-04/youtube-0900/video-48-v1-en-studio-mix.mp4)
+
+Your group presents tomorrow. Is your part ready?
+
+Same project, same student. In the bottom scene, he locks his phone the night before and gets his slides ready. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#studytok #groupproject #studentlife #lockin
+
+### Der Hund wartet auf seine Runde
+
+« Le chien », vidéo 43 de Claude, `video/video-43/output/video-43_v1_en.mp4` à la révision `0b1b1baa34edabe80806fc47811682f7f63fcafa`, master introduit au commit `41595a652f0027769631e2a214f87267dd9d2ace`. Textes en allemand et mix complet conservé avec « Acid Rain (Slowed) » de lucii. et bruitages du studio. Copie de travail `video-43_v1_de.mp4` vérifiée en 1080×1920 et 24,2 s, SHA-256 `2613fd88dde66798bc8160a7010e59a5a910dfab0a935ecfcabc38a5d85c48ac`. Le test préparé ouvre la légende sur l’action du chien qui tient sa laisse, avec la question de fin habituelle.
+
+Die Leine hat er schon im Maul. Oben bleibt sein Besitzer am Handy. Unten gehen die beiden raus. Sechs Monate später fällt der Schwester der Unterschied auf. Oben oder unten? Werbung für WeLockIn. #Hund #Gassirunde #WenigerScrollen #WeLockIn
