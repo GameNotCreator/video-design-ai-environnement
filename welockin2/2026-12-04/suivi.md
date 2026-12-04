@@ -160,3 +160,29 @@ Class at 8 AM. How late would you keep scrolling?
 Same night, same student. In the bottom scene, he locks his phone at 11 PM and goes to bed. The next morning, the professor asks a question. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
 
 #studytok #studentlife #screentime #lockin
+
+
+## Passage de 18 h
+
+Le [Short de 15 h](https://www.youtube.com/shorts/b4yvdht18wg) et le [carrousel TikTok de 16 h](https://www.tiktok.com/@mystudyskills.ger/video/7715468614949752103) sont publiés. Le [Short de 18 h](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=277096476475804764) était au statut `PUBLISHING` au relevé.
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut | Planificateur |
+|---|---|---|---|---|
+| 4 décembre à 21 h | YouTube, Short anglais de 24,2 s | Same idea, two paths. Top or bottom? | `PENDING`, ID 454436382 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=7003906119480594377) |
+| 4 décembre à 19 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média prêt localement, créneau libre | |
+
+Publication automatique et espacement de trois heures confirmés. Le MP4 épinglé a renvoyé HTTP 200 et correspond au fichier vérifié. L’identifiant TikTok reste contradictoire pour le même ID de post `7715278642162437409`. Les réglages et le planificateur affichent `mystudyskills.ger`, le rapport `welockin.germany`. La vidéo allemande avec l’accroche sur la laisse du chien reste disponible.
+
+Metricool remonte maintenant 4 855 vues sur neuf Shorts renseignés, dont 2 791 vues sur sept Shorts du 2 décembre et 2 064 vues sur deux Shorts du 3 décembre. À environ 36–39 h et sur une durée identique de 24,2 s, l’épisode sur le copain de lycée atteint 1 035 vues et 10 s de visionnage moyen, contre 1 029 vues et 9 s pour l’épisode sur le déménagement de la sœur. Environ 41 % et 37 % de la durée. Ces relevés sont cumulés à l’heure du contrôle. Le connecteur ne fournit pas la courbe de rétention ni les vues exactes à 24 h. [Le pote du lycée](https://www.youtube.com/shorts/VjadRrUYpZQ) · [La sœur qui déménage](https://www.youtube.com/shorts/_p8Ok6KUgLY)
+
+Sur TikTok, le rapport reste à 12 vues sur sept posts le 2 décembre et 11 vues sur cinq des sept posts du 3 décembre. Le carrousel de 04 h du 4 décembre est le seul post renseigné du jour, à 0 vue. Les relevés à 72 h ne sont pas encore disponibles. Les chiffres ne départagent pas les formats.
+
+### Same idea, two paths. Top or bottom?
+
+« Le projet », vidéo 40 de Claude, `video/video-40/output/video-40_v1_en.mp4` au commit `e975e0ab3fae2d125a7c2d188dcbbe88b9078b00`. Master de 24,2 s repris à l’identique avec « Can You Hear The Music » de Ludwig Göransson et les bruitages du studio. Montée du morceau au verdict à 14 s. −14,21 LUFS et −1,61 dBTP. Comparer l’accroche sur l’idée d’application et la durée moyenne de visionnage avec les autres Shorts de même durée à âge égal. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/0427972fc6ea2b8305f0c66c0654dd557e76f50e/welockin2/2026-12-04/youtube-2100/video-40-v1-en-studio-mix.mp4)
+
+What idea is still sitting on a sticky note?
+
+Same app idea, same student. In the bottom scene, he locks his phone and starts building. A year later, both versions end up in the same room. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#studytok #studentfounder #studymotivation #lockin
