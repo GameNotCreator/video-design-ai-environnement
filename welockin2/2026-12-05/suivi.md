@@ -74,3 +74,27 @@ Your internship interview is tomorrow. How would you answer “Tell me about you
 Same interview, same student. In the bottom scene, he locks his phone and prepares the night before. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
 
 #studytok #internship #interviewprep #lockin
+
+
+## Passage de 09 h
+
+Le [Short de 06 h](https://www.youtube.com/shorts/24Ps18WFQ64) est publié. Le [Short de 09 h](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-8339909246170282418) était au statut `PENDING` au relevé.
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut | Planificateur |
+|---|---|---|---|---|
+| 5 décembre à 12 h | YouTube, Short anglais de 22,6 s | Same date, same guy. Top or bottom? | `PENDING`, ID 455153718 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=1290539002184157684) |
+| 5 décembre à 10 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média prêt localement, créneau libre | |
+
+La publication automatique et l’espacement sont confirmés. Le MP4 épinglé a renvoyé HTTP 200 et correspond au fichier contrôlé. Le premier créneau TikTok à venir est 10 h, au format vidéo après le dernier carrousel. Les réglages affichent toujours `mystudyskills.ger`, alors que les rapports attribuent les mêmes identifiants de vidéos à `welockin.germany`. Le MP4 allemand v43 est conservé et son test d’accroche sur la laisse reste prêt.
+
+Après 72 h, le carrousel de 04 h et la vidéo de 07 h du 2 décembre affichent chacun 2 vues et une portée de 2, contre 1 vue chacun lors d’un relevé vers 26 h. Les deux affichent 0 % de trafic « Pour toi ». Le temps moyen est de 1 s pour le carrousel et 5 s pour la vidéo, sur un seul post par format et des accroches différentes. Les posts des mêmes créneaux du 4 décembre affichent toujours 0 vue après 24 h. Totaux TikTok au relevé, 12 vues sur sept posts le 2 décembre, 11 vues pour cinq posts renseignés le 3 décembre et 0 vue sur cinq posts le 4 décembre. Les jours ne sont pas encore comparables. Les neuf Shorts renseignés totalisent toujours 4 855 vues.
+
+### Same date, same guy. Top or bottom?
+
+« Premier rendez-vous », vidéo 35 de Claude, `video/video-35/output/video-35_v1_en.mp4` au commit `9c555a3e776aa0c67b551f4bbb2425ee8f5edff8`. Master anglais de 22,6 s repris à l’identique, avec « Can You Hear The Music » de Ludwig Göransson et les bruitages. Montée au saut d’un an à 9,6 s. −14,11 LUFS et −1,46 dBTP. Les notes du studio indiquent 905 vues vers 5 h sur la chaîne d’origine. Comparer le même âge sur Welockin2 quand les données sont disponibles. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/04a7b92e405644095a5fe4bd349811b5a2231c41/welockin2/2026-12-05/youtube-1200/video-35-v1-en-studio-mix.mp4)
+
+On a first date, would you put your phone away before the coffee arrives?
+
+Same first date, same guy. In the bottom scene, he locks his phone and pays attention. A year later, the two versions look very different. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#studytok #dating #screentime #lockin
