@@ -98,3 +98,29 @@ On a first date, would you put your phone away before the coffee arrives?
 Same first date, same guy. In the bottom scene, he locks his phone and pays attention. A year later, the two versions look very different. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
 
 #studytok #dating #screentime #lockin
+
+
+## Passage de 12 h
+
+Le [Short de 09 h](https://www.youtube.com/shorts/im86F7AT6Ls) est publié. Le [Short de 12 h](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=1290539002184157684) était au statut `PENDING` au relevé.
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut | Planificateur |
+|---|---|---|---|---|
+| 5 décembre à 15 h | YouTube, Short anglais de 24,0 s | Same night, same student. Top or bottom? | `PENDING`, ID 455272250 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=447444492574739730) |
+| 5 décembre à 13 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média prêt localement, créneau libre | |
+
+Le Short de 15 h est confirmé en publication automatique. L’espacement est vérifié et le MP4 épinglé a renvoyé HTTP 200. Le premier créneau TikTok à venir est 13 h au format vidéo. Les réglages et le planificateur affichent `mystudyskills.ger` et les rapports `welockin.germany` pour les mêmes identifiants. Le MP4 allemand v43 reste disponible, avec l’accroche de légende sur la laisse du chien.
+
+Les trois premiers TikToks du 2 décembre (carrousel à 04 h, vidéo à 07 h, carrousel à 10 h) ont dépassé 72 h. Ils affichent chacun 2 vues, 2 personnes atteintes et 0 % de trafic « Pour toi », contre 1 vue chacun vers 24–30 h. Les trois publications du 4 décembre aux mêmes créneaux restent à 0 vue après 24 h. Les totaux restent 12 vues sur sept posts le 2 décembre, 11 vues sur cinq posts renseignés le 3 décembre et 0 sur cinq le 4 décembre. Les données ne permettent pas d’isoler un effet du format ou d’établir une restriction. Aucune erreur de publication n’a été signalée.
+
+YouTube affiche 4 855 vues pour neuf Shorts renseignés et 322 abonnés. Quatre Shorts ont dépassé 72 h, de 15 à 496 vues et de 2 à 5 s de visionnage moyen selon le post. L’épisode « Same urge, two nights » atteint déjà 1 070 vues à l’approche de 72 h, avec un temps moyen de 4 s. Les relevés sont cumulatifs et la courbe de rétention n’est pas disponible. [Same urge, two nights](https://www.youtube.com/shorts/d02i6eryXzg)
+
+### Same night, same student. Top or bottom?
+
+« Partiels », vidéo 34 de Claude, `video/video-34/output/video-34_v1_en.mp4` au commit `cf3c907f487da6e2626bb41b7e6b0fb1115f8992`. Master anglais repris à l’identique avec « I’ll Do It (Instrumental) » de lucii. et bruitages du studio. Montée sur les résultats à 13,4 s. −13,93 LUFS et −1,58 dBTP. Comparer l’accroche sur la veille de l’examen à celle de « Le concours » au même âge, à durée voisine (24,0 s et 24,2 s). [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/cdf27cf5ebc7486f74cb5aab910b76e0188fe17a/welockin2/2026-12-05/youtube-1500/video-34-v1-en-studio-mix.mp4)
+
+It’s the night before finals. What would you do with the next two hours?
+
+Same night, same student. In the bottom scene, he locks his phone and spends the time reviewing. The next day, they both face the same exam. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#studytok #finals #studymotivation #lockin
