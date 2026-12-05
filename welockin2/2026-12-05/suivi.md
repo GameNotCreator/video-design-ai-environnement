@@ -124,3 +124,29 @@ It’s the night before finals. What would you do with the next two hours?
 Same night, same student. In the bottom scene, he locks his phone and spends the time reviewing. The next day, they both face the same exam. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
 
 #studytok #finals #studymotivation #lockin
+
+
+## Passage de 15 h
+
+Le [Short de 12 h](https://www.youtube.com/shorts/bQISosQdOLE) est publié. Le [Short de 15 h](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=447444492574739730) était au statut `PENDING` au relevé.
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut | Planificateur |
+|---|---|---|---|---|
+| 5 décembre à 18 h | YouTube, Short anglais de 23,4 s | The Zoo | `PENDING`, ID 455419152 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=5320576100950361166) |
+| 5 décembre à 16 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média prêt localement, créneau libre | |
+
+Le Short de 18 h est confirmé en publication automatique. L’espacement est vérifié et le MP4 épinglé a renvoyé HTTP 200. Les réglages et le planificateur TikTok affichent toujours `mystudyskills.ger`. Les rapports indiquent `welockin.germany` sur les mêmes identifiants de posts. La vidéo allemande v43 est prête avec l’accroche sur la laisse du chien.
+
+Quatre TikToks du 2 décembre ont dépassé 72 h, les carrousels de 04 h et 10 h et les vidéos de 07 h et 13 h. Chaque post affiche 2 vues et une portée de 2, avec 0 % de trafic « Pour toi ». Les posts correspondants du 4 décembre sont à 0 vue après 24 h. Les sujets diffèrent et les comparaisons par format et sur trois jours comparables restent insuffisantes. Totaux actuels, 12 vues sur sept posts le 2 décembre, 11 vues sur cinq posts renseignés le 3 décembre et 0 vue sur cinq posts le 4 décembre.
+
+Metricool affiche 4 855 vues sur neuf Shorts de Welockin2. Parmi les cinq ayant dépassé 72 h, « Same urge, two nights » atteint 1 070 vues et 4 s de visionnage moyen vers 75 h. Les autres affichent 15, 73, 204 et 496 vues. Les vues sont cumulatives et le connecteur ne fournit pas de courbe de rétention ni de relevé à la même minute d’exposition. [Same urge, two nights](https://www.youtube.com/shorts/d02i6eryXzg)
+
+### The Zoo
+
+« The Zoo », vidéo 30 de Claude, master anglais `video/video-30/output/video-30_v1.mp4` au commit `eda8fea46610419434c10ba1036eb81c8ea9f696`. Image et mix inchangés, avec « Nightcrawler (Instrumental) » de fam0uz et bruitages du studio. Point fort du morceau lorsque la caméra franchit les barreaux à 3,6 s. −14,37 LUFS et −1,52 dBTP. Comparer l’accroche visuelle des barreaux sur 23,4 s aux autres accroches de durée et d’âge voisins. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/f368b23b36d87d5389730acd46e1c0a0fcc1f088/welockin2/2026-12-05/youtube-1800/video-30-v1-en-studio-mix.mp4)
+
+If someone watched you scroll for an hour, what would the sign say?
+
+The kids took photos. He didn’t notice the bars. WeLockIn blocks distracting apps. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#darkhumor #screentime #pixelart #lockin
