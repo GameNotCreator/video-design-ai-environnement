@@ -176,3 +176,29 @@ What’s the book you keep meaning to start?
 It was due back in two weeks. Forty years later, the librarian came to get it. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
 
 #studytok #booktok #procrastination #lockin
+
+
+## Passage de 21 h
+
+Le [Short de 18 h](https://www.youtube.com/shorts/bH624CJUxmE) est publié. Le [Short de 21 h](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-7519132053672081136) était au statut `PUBLISHING` au relevé.
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut | Planificateur |
+|---|---|---|---|---|
+| 6 décembre à 00 h | YouTube, Short anglais de 24,4 s | Desert Island | `PENDING`, ID 455742727 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-195757405438981935) |
+| 5 décembre à 22 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média prêt localement, créneau libre | |
+
+La publication automatique et l’espacement sont confirmés. Le MP4 épinglé a renvoyé HTTP 200 et correspond au fichier contrôlé. Les réglages et le planificateur TikTok affichent toujours `mystudyskills.ger`, les rapports `welockin.germany` pour les mêmes identifiants de posts. Le MP4 allemand v43 reste prêt pour une vidéo, avec le test d’accroche sur la laisse.
+
+Six TikToks du 2 décembre ont dépassé 72 h. Les trois carrousels cumulent 6 vues et les trois vidéos 5 vues, avec un trafic « Pour toi » déclaré à zéro sur chacun. L’écart d’une vue ne départage pas les formats. Les cinq posts du 4 décembre restent à 0 vue après 24 h. Totaux des relevés, 12 vues pour sept posts le 2 décembre, 11 vues pour cinq posts renseignés le 3 décembre, 0 vue pour cinq posts le 4 décembre.
+
+YouTube affiche 4 855 vues sur neuf Shorts mesurés et 322 abonnés. Les trois épisodes en écran partagé de 24,2 s du 2 décembre, désormais à environ 75–81 h, affichent 1 070, 208 et 725 vues, avec 4, 2 et 4 s de visionnage moyen. Les quatre autres Shorts mesurés du même jour affichent 73, 15, 204 et 496 vues après 72 h. Âges, durées et accroches diffèrent. Les données exactes à 72 h et les courbes de rétention restent indisponibles.
+
+### Desert Island
+
+« Desert island », vidéo 28 de Claude, master anglais `video/video-28/output/video-28_v1.mp4` au commit `a07091cd8492d37007862a6cd7b52fbd748d343d`. Image et mix d’origine avec « Acid Rain (Slowed) » de lucii. et bruitages de studio. Le morceau change d’intensité au départ du bateau à 10 s. −14,29 LUFS et −1,48 dBTP. Comparer l’ouverture sur l’île et la barre de réseau aux autres épisodes de durée voisine à âge comparable. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/fa7a865d695ad6ea2ae34826c636b52230263c76/welockin2/2026-12-06/youtube-0000/video-28-v1-en-studio-mix.mp4)
+
+A rescue ship sounds its horn three times. Would you look up from your phone?
+
+Day 47 on a desert island. He has one bar of signal and a ship on the horizon. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#darkhumor #screentime #pixelart #lockin
