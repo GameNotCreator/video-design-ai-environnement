@@ -150,3 +150,29 @@ If someone watched you scroll for an hour, what would the sign say?
 The kids took photos. He didn’t notice the bars. WeLockIn blocks distracting apps. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
 
 #darkhumor #screentime #pixelart #lockin
+
+
+## Passage de 18 h
+
+Le [Short de 15 h](https://www.youtube.com/shorts/0ssqNV13-m0) est publié. Le [Short de 18 h](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=5320576100950361166) était au statut `PENDING` au relevé.
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut | Planificateur |
+|---|---|---|---|---|
+| 5 décembre à 21 h | YouTube, Short anglais de 24,2 s | Overdue | `PENDING`, ID 455583173 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-7519132053672081136) |
+| 5 décembre à 19 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média prêt localement, créneau libre | |
+
+Le Short de 21 h est confirmé en publication automatique. L’espacement est vérifié et le MP4 épinglé a renvoyé HTTP 200. Le créneau vidéo TikTok de 19 h reste libre. Les réglages et le planificateur affichent `mystudyskills.ger`, les rapports `welockin.germany` pour les mêmes identifiants. Le MP4 allemand v43 reste prêt avec son test de légende sur la laisse du chien.
+
+À plus de 72 h, les cinq premières publications TikTok du 2 décembre, trois carrousels et deux vidéos, affichent chacune 2 vues, une portée de 2 et 0 % de trafic « Pour toi ». Les cinq posts des mêmes créneaux le 4 décembre affichent toujours 0 vue et 0 portée après 24 h. Les relevés journaliers restent à 12 vues sur sept posts le 2 décembre, 11 vues sur cinq posts renseignés le 3 décembre et 0 vue sur cinq posts le 4 décembre. Aucun écart entre formats n’est établi.
+
+YouTube affiche 4 855 vues pour neuf Shorts renseignés et 322 abonnés. Deux épisodes de 24,2 s du 2 décembre ont atteint 72 h, avec 1 070 vues et 4 s de visionnage moyen pour le défilement nocturne contre 208 vues et 2 s pour le match. Âges approximatifs au relevé, 78 h et 75 h. Les accroches diffèrent et aucune courbe de rétention n’est fournie. [Défilement nocturne](https://www.youtube.com/shorts/d02i6eryXzg) · [Match](https://www.youtube.com/shorts/-hxEkI441sU)
+
+### Overdue
+
+« Overdue », vidéo 29 de Claude, master anglais `video/video-29/output/video-29_v1.mp4` au commit `a766e81509f81ea9fa4633bef5603b05ce985ab3`. Image et mix d’origine avec « you lost - Scheming (Instrumental Slowed) » de Gijuri Drop et les bruitages du studio. Le point fort du morceau arrive quand la bibliothécaire frappe à 8 s. −14,24 LUFS et −2,12 dBTP. Comparer l’accroche du livre à rendre aux autres accroches à durée et âge voisins. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/43f65d2d67ecc0d2a32eedb8572f3c2db152154d/welockin2/2026-12-05/youtube-2100/video-29-v1-en-studio-mix.mp4)
+
+What’s the book you keep meaning to start?
+
+It was due back in two weeks. Forty years later, the librarian came to get it. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#studytok #booktok #procrastination #lockin
