@@ -22,3 +22,29 @@ You’re in a Madrid café. Could you order without pointing at the menu?
 Same semester abroad, same student. In the bottom scene, he locks his phone and practises Spanish before he leaves. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
 
 #studytok #erasmus #studyabroad #lockin
+
+
+## Passage de 03 h
+
+Le [Short de minuit](https://www.youtube.com/shorts/EAD104YPyvQ) est publié. Le [Short de 03 h](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-5326287953633587244) était au statut `PUBLISHING` au relevé.
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut | Planificateur |
+|---|---|---|---|---|
+| 5 décembre à 06 h | YouTube, Short anglais de 24,2 s | Same summer, two Septembers. Top or bottom? | `PENDING`, ID 454969377 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-2684854641143167167) |
+| 5 décembre à 04 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média prêt localement, créneau libre | |
+
+La publication automatique du Short de 06 h et l’espacement de trois heures sont confirmés. Le MP4 épinglé a renvoyé HTTP 200 et correspond au fichier contrôlé. L’écart d’identité affecte maintenant les cinq posts TikTok du 4 décembre dans les données disponibles. Le planificateur et les réglages indiquent `mystudyskills.ger`, et le rapport `welockin.germany` pour les mêmes identifiants. Le MP4 allemand v43 reste disponible avec l’accroche sur la laisse du chien.
+
+Metricool affiche 4 855 vues sur neuf Shorts et 322 abonnés. Autour de 72–75 h, « He Scrolled Through His Own Birthday » (25,2 s, les amis attendent à l’anniversaire) affiche 73 vues et 5 s de visionnage moyen. « One Library Seat, Two Different Choices » (12,5 s, une séance de bibliothèque) affiche 15 vues et 4 s. Cela représente environ 20 % et 32 % de la durée. Les chiffres sont cumulatifs, les durées et les sujets diffèrent et aucune courbe de rétention n’est fournie. [Anniversaire](https://www.youtube.com/shorts/RdH0j8eZu8Y) · [Bibliothèque](https://www.youtube.com/shorts/dX5wZA8VqN8)
+
+Les cinq publications TikTok du 4 décembre sont renseignées pour la première fois. Toutes sont confirmées publiées et affichent 0 vue et 0 de portée après environ 11 à 23 h. La part « Pour toi » donnée à 100 % avec zéro vue reste inexploitable. Les relevés des 2 et 3 décembre restent respectivement à 12 vues pour sept posts et 11 vues pour cinq posts renseignés. Le premier TikTok du 2 décembre atteindra 72 h à 04 h 02 environ. Aucune erreur de publication ni déclaration d’inéligibilité n’a été remontée par Metricool.
+
+### Same summer, two Septembers. Top or bottom?
+
+« L’été », vidéo 37 de Claude, `video/video-37/output/video-37_v1_en.mp4` au commit `f1f3a4e87de1726cf2836ef85ed65d0c45221e99`. Master anglais original avec « Acid Rain (Slowed) » de lucii. et les bruitages du studio. La montée accompagne la guitare à la fête à 13,6 s. −14,24 LUFS et −1,59 dBTP. Comparer l’accroche de 24,2 s sur les deux mois de vacances aux autres accroches par échéance, à durée et âge égaux. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/481ae08d636a4e8295d42963ebb8cec103f127ce/welockin2/2026-12-05/youtube-0600/video-37-v1-en-studio-mix.mp4)
+
+What would you practise if you had two months off?
+
+Same summer, same student. In the bottom scene, he locks his phone, practises guitar and plays for his friends when school starts again. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#studytok #guitar #studymotivation #lockin
