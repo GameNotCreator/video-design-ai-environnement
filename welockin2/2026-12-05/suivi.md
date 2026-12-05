@@ -26,7 +26,7 @@ Same semester abroad, same student. In the bottom scene, he locks his phone and 
 
 ## Passage de 03 h
 
-Le [Short de minuit](https://www.youtube.com/shorts/EAD104YPyvQ) est publié. Le [Short de 03 h](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-5326287953633587244) était au statut `PUBLISHING` au relevé.
+Le [Short de minuit](https://www.youtube.com/shorts/EAD104YPyvQ) est publié. Le [Short de 03 h](https://www.youtube.com/shorts/KvzIoJ6Jmoo) est également publié.
 
 | Créneau Europe/Zurich | Réseau et format | Titre | Statut | Planificateur |
 |---|---|---|---|---|
