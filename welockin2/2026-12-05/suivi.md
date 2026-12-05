@@ -48,3 +48,29 @@ What would you practise if you had two months off?
 Same summer, same student. In the bottom scene, he locks his phone, practises guitar and plays for his friends when school starts again. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
 
 #studytok #guitar #studymotivation #lockin
+
+
+## Passage de 06 h
+
+Le [Short de 03 h](https://www.youtube.com/shorts/KvzIoJ6Jmoo) est publié. Le [Short de 06 h](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-2684854641143167167) était au statut `PENDING` au relevé.
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut | Planificateur |
+|---|---|---|---|---|
+| 5 décembre à 09 h | YouTube, Short anglais de 24,2 s | Same night, two interviews. Top or bottom? | `PENDING`, ID 455060801 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-8339909246170282418) |
+| 5 décembre à 07 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média prêt localement, créneau libre | |
+
+Le Short de 09 h est confirmé en publication automatique. L’espacement est vérifié et le MP4 épinglé a renvoyé HTTP 200. Le premier créneau TikTok à venir est 07 h après le dernier carrousel publié le 4 décembre. Le réglage `mystudyskills.ger` et le nom `welockin.germany` dans les rapports désignent les mêmes ID de posts sans confirmation du nom autorisé. Le MP4 v43 et le test d’accroche sur la laisse restent prêts.
+
+Le premier carrousel TikTok du 2 décembre, publié peu après 04 h, est passé de 1 vue au relevé vers 26 h à 2 vues et 2 personnes atteintes vers 74 h. Le rapport affiche 0 % de trafic « Pour toi » et 0 % de visionnage complet sur ce post. À environ 26 h, le carrousel du même créneau le 4 décembre reste à 0 vue et 0 portée. Sa part « Pour toi » à 100 % est incohérente avec ce compteur. Les totaux sont de 12 vues sur sept posts le 2 décembre, 11 vues pour cinq des sept posts le 3 décembre et 0 vue sur cinq posts publiés le 4 décembre. Les jours diffèrent en complétude et en volume. Aucun statut de publication en erreur ni d’inéligibilité n’est remonté pour ces posts. [Carrousel du 2 décembre](https://www.tiktok.com/@mystudyskills.ger/video/7714536490012839201) · [Carrousel du 4 décembre](https://www.tiktok.com/@mystudyskills.ger/video/7715278642162437409)
+
+YouTube reste à 4 855 vues sur les neuf Shorts renseignés. Les premiers Shorts mesurés au-delà de 72 h sont documentés au passage de 03 h. La durée moyenne n’a pas évolué depuis ce relevé.
+
+### Same night, two interviews. Top or bottom?
+
+« Le stage », vidéo 36 de Claude, `video/video-36/output/video-36_v1_en.mp4` au commit `dc5bf2c75f5d2944fcc516233930b1c78ed1e97e`. Master anglais repris à l’identique avec « IMPXSTR - GALAXY! » et les bruitages du studio. Point fort du morceau au verdict à 13,6 s. −14,03 LUFS et −6,43 dBTP. Comparer l’accroche sur l’entretien du lendemain aux autres Shorts de 24,2 s à âge comparable. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/e1b6865cdc88b2205fb080073865500f5f6c4457/welockin2/2026-12-05/youtube-0900/video-36-v1-en-studio-mix.mp4)
+
+Your internship interview is tomorrow. How would you answer “Tell me about yourself”?
+
+Same interview, same student. In the bottom scene, he locks his phone and prepares the night before. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#studytok #internship #interviewprep #lockin
