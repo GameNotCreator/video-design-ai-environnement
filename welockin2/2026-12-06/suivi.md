@@ -24,3 +24,29 @@ What record would your screen time win?
 In this pixel-art short, fourteen years of scrolling earn him a trophy. He doesn’t even look up. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
 
 #darkhumor #screentime #pixelart #lockin
+
+
+## Passage de 03 h
+
+Le [Short de minuit](https://www.youtube.com/shorts/Ek5hvIOzjzY) et le [Short de 03 h](https://www.youtube.com/shorts/aIjhoNQH0DQ) sont publiés.
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut | Planificateur |
+|---|---|---|---|---|
+| 6 décembre à 06 h | YouTube, Short anglais de 24,2 s | The Mirror | `PENDING`, ID 455981915 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-6351561574322648899) |
+| 6 décembre à 04 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média prêt localement, créneau libre | |
+
+Le Short de 06 h est confirmé en publication automatique. L’espacement a été vérifié. Le MP4 épinglé a renvoyé HTTP 200 et correspond au fichier contrôlé. Le créneau TikTok de 04 h reste libre. Les réglages et le planificateur affichent toujours `mystudyskills.ger` et les rapports `welockin.germany` pour les mêmes identifiants de posts. Le MP4 allemand v43 est conservé avec son accroche sur la laisse.
+
+La chaîne YouTube a enregistré 6 752 vues le 3 décembre contre 4 858 le 2 décembre, soit +39 %. Le dernier relevé affiche 323 abonnés. L’échantillon distinct des neuf Shorts renseignés totalise 4 855 vues. Vers 72 h, « Same friend, two Fridays » affiche 1 035 vues et 10 s de visionnage moyen sur 24,2 s (environ 41 %). « Same sister, two housewarmings » (24,2 s, 1 029 vues et 9 s au relevé) atteindra le même âge à 06 h 02. La courbe de rétention reste indisponible. [Copain du lycée](https://www.youtube.com/shorts/VjadRrUYpZQ) · [Déménagement de la sœur](https://www.youtube.com/shorts/_p8Ok6KUgLY)
+
+Côté TikTok, les sept posts du 2 décembre dépassent 72 h et totalisent 12 vues. Le 3 décembre totalise 11 vues sur cinq posts renseignés, avec le premier relevé à 72 h possible après 04 h 02. Les cinq posts du 4 décembre restent à zéro après 24 h. Le planificateur confirme leurs mises en ligne. Aucun état d’inéligibilité n’est fourni par le connecteur.
+
+### The Mirror
+
+« The mirror », vidéo 26 de Claude, master anglais v1 `video/video-26/output/video-26_v1.mp4` au commit `8bf79840998846d9a753facdc885b9ab5ab3a035`. Image et mix originaux avec « I’ll Do It (Instrumental) » de lucii. et les bruitages. Montée au premier choix du reflet à 3 s. −14,27 LUFS et −1,44 dBTP. Comparer l’ouverture où le reflet décide de partir aux autres accroches visuelles, à durée et âge voisins. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/c88ee85af8c92182c18a98fd083bf048aef44c54/welockin2/2026-12-06/youtube-0600/video-26-v1-en-studio-mix.mp4)
+
+What would your reflection do if it stopped scrolling before you did?
+
+His reflection puts its phone down, brings home a medal and a diploma, and finally walks away. He’s still scrolling. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#darkhumor #screentime #pixelart #lockin
