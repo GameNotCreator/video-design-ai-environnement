@@ -24,7 +24,7 @@ hit at 11.0; the verdict at 14.0 back in the living room, the two drawings side 
 | 0.8 | downstairs « Verrouillé · 3:00:00 »; 1.5 he stands up, 1.7–2.5 joins the cousin; 3.2 the cap comes off; 3.9 the lamp goes off, the Moon lights the room |
 | 4.5 | upstairs TOI « Plus tard… »; « Lundi, 21:00 » at 4.9; 5.4 downstairs they carry the telescope out; 5.6 upstairs the cousin goes to the sofa, 7.0 asleep |
 | 8.0 | « Lundi, 22:30 »: upstairs the dark living room, the cousin asleep, him on his phone; downstairs the snowy garden under the Moon |
-| 9.0 | the eyepiece view downstairs: the Moon and its craters; 10.5 the tube swings; 11.0 Saturn and its rings (the music's hit); 11.2 « Elle a des anneaux ! »; 12.4 upstairs the tree goes off |
+| 9.0 | the eyepiece view downstairs: the Moon and its craters; 10.5 the tube swings; 11.0 Saturn and its rings (the music's hit); 11.15–13.95 « Elle a des anneaux ! »; 12.4 upstairs the tree goes off |
 | 14.0 | « Réveillon »: the family on the sofa; the holiday drawings: upstairs a blank page, his head down; downstairs Saturn, the family claps; COUSIN « J'ai vu Saturne ! » |
 | 17.2 | « Même télescope. Deux ciels. » / « HAUT OU BAS ? » · end card 21.0–24.2 |
 

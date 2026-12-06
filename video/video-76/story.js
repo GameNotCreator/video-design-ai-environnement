@@ -11,7 +11,7 @@ export const JUMPS = [8.0, 14.0];
 export const T = {
   capOut: 4.9, lock: .8, lockEnd: 3.0, stand: 1.5, walk: 1.7, walkEnd: 2.5, cap: 3.2, dark: 3.9, out: 5.4, outEnd: 6.9,
   wait: 5.6, sit: 6.3, sleep: 7.0,
-  show: 8.0, look: 8.5, moon: 9.0, swing: 10.5, saturn: 11.0, wow: 11.2, bubOut: 13.6, insetOut: 13.7, treeOff: 12.4,
+  show: 8.0, look: 8.5, moon: 9.0, swing: 10.5, saturn: 11.0, wow: 11.15, bubOut: 13.95, insetOut: 13.95, treeOff: 12.4,
   verdict: 14.0, end: 17.0, txt: 17.2, txt2: 18.2, txtOut: 21.0, card: 21.0, logo: 21.05, line: 21.15, plat: 21.35,
 };
 T.draw = 14.15;   // the holiday drawing (T.card is the end card)
