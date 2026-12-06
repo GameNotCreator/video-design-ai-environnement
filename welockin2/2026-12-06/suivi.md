@@ -130,3 +130,31 @@ How many workout videos have you saved without trying one?
 They spend a year lifting. He spends it scrolling. On day 365, someone finally asks if he’s using the bench. WeLockIn blocks distracting apps so you can focus. Built by students, for students. iOS, Windows and macOS at welock.in
 
 #gymtok #screentime #pixelart #lockin
+
+
+## Passage de 15 h
+
+Metricool confirme la publication de « Transformation » au créneau de 15 h, ID 456272893. [Transformation](https://www.youtube.com/shorts/SHMzG-iyaxg) · [Planificateur](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=6826133550751563893) « Right in Front of You » est publié au créneau de midi, ID 456152271. [Short de midi](https://www.youtube.com/shorts/sqAQk73tYLo)
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut | Planificateur |
+|---|---|---|---|---|
+| 6 décembre à 18 h | YouTube, Short anglais de 24,6 s | Take a Break? | `PENDING`, ID 456415965 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-7831638206968938291) |
+| 6 décembre à 16 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média prêt localement, créneau libre | |
+
+Publication automatique vérifiée sur la chaîne YouTube `UCpZ6rMCtIjkvEBMBrAxe12A` de Welockin2 (8497660). Le calendrier confirme un intervalle de trois heures avec le Short de 15 h. Le téléchargement de l’URL GitHub épinglée renvoie HTTP 200. Le MP4 H.264 1080×1920 est identique au master contrôlé.
+
+Le dernier TikTok confirmé est le carrousel du 4 décembre à 16 h. Le créneau vidéo de 16 h reste libre. Les réglages, la fiche de marque et le planificateur indiquent `@mystudyskills.ger`. Les URL des rapports indiquent `@welockin.germany` pour les cinq mêmes identifiants de publication. Le connecteur ne confirme pas le pseudo public actuel. Le fichier allemand v43, avec « Acid Rain (Slowed) » de lucii. et les bruitages du studio, est intact. Le test préparé se limite à la première phrase de la légende, « Die Leine hat er schon im Maul. » [Adaptation v43](../2026-12-04/suivi.md#der-hund-wartet-auf-seine-runde)
+
+Le rapport YouTube couvre désormais 25 Shorts et totalise 19 702 vues cumulées, dont 3 168 sur sept Shorts du 2 décembre, 6 973 sur sept du 3, 7 033 sur huit du 4 et 2 528 sur trois du 5. L’élargissement du relevé explique une partie de la hausse du total. Les 11 Shorts d’au moins 72 h affichent une médiane de 1 068 vues pour les sept à écran partagé et de 213 pour les quatre autres. Leurs sujets, heures et âges diffèrent. « Same urge, two nights » affiche 1 213 vues et 4 s de visionnage moyen, « Same exam, two results » 1 108 vues et 13 s. Les Shorts du 6 décembre et les courbes de rétention restent absents. La chaîne compte 323 abonnés.
+
+TikTok totalise 12 vues sur les sept posts du 2 décembre, 13 sur les cinq posts mesurés parmi sept le 3 et zéro sur les cinq publications confirmées du 4 après 24 h. Vers 74 h, à 13 h le 2 et le 3 décembre, la vidéo et le carrousel ont chacun deux vues et 0 % de complétion et de trafic « Pour toi ». Portée et visionnage moyen dans le rapport respectivement 2 et 0 s pour la vidéo, 1 et 1 s pour le carrousel. Vers 50 h, la vidéo du 4 au même créneau reste à zéro vue. Le planificateur confirme les mises en ligne et le connecteur ne signale aucune inéligibilité. La comparaison de trois journées au même âge reste incomplète.
+
+### Take a Break?
+
+Vidéo 22 de Claude, master anglais `video/video-22/output/video-22_v1.mp4` au commit `fa8695564dacc8767f7cfb9c1d58c4c54b049f51`. Image, montage, écran de marque et bande-son conservés. « you lost - Scheming (Instrumental Slowed) » par Gijuri Drop, du catalogue fourni par le propriétaire, avec notifications et bruitages du studio. La montée musicale coïncide avec l’apparition du squelette à 12,4 s. −14,06 LUFS et −2,05 dBTP. Le test porte sur la notification de temps d’écran visible dès la première image. Comparer les vues et le temps de visionnage moyen à 24 h et à 72 h avec des Shorts d’environ 24 s. Le studio a consigné 924 vues à 14 h sur la chaîne d’origine. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/34cf95a8cd07e4566acfa4093ce2b84793e81379/welockin2/2026-12-06/youtube-1800/video-22-v1-en-studio-mix.mp4) · [Crédits du studio](https://github.com/GameNotCreator/video-design-ai-environnement/blob/fa8695564dacc8767f7cfb9c1d58c4c54b049f51/video/video-22/CREDITS)
+
+How many times did you tap “Remind me later” today?
+
+The screen time reminder keeps coming back. He keeps putting it off. WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#screentime #darkhumor #pixelart #lockin
