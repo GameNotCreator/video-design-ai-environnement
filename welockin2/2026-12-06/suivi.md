@@ -158,3 +158,31 @@ How many times did you tap “Remind me later” today?
 The screen time reminder keeps coming back. He keeps putting it off. WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows and macOS at welock.in
 
 #screentime #darkhumor #pixelart #lockin
+
+
+## Passage de 18 h
+
+« Take a Break? », ID 456415965, reste au statut `PUBLISHING` à 18 h 07, sans lien public ni erreur affichée. [Planificateur](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-7831638206968938291) Metricool confirme aussi la mise en ligne de « Transformation », créneau de 15 h. [Transformation](https://www.youtube.com/shorts/SHMzG-iyaxg)
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut | Planificateur |
+|---|---|---|---|---|
+| 6 décembre à 21 h | YouTube, Short anglais de 23,8 s | Final Call | `PENDING`, ID 456606366 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=4545669608559562716) |
+| 6 décembre à 19 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média prêt localement, créneau libre | |
+
+Le planificateur Welockin2 (8497660) confirme la programmation automatique sur `UCpZ6rMCtIjkvEBMBrAxe12A`. Les huit créneaux YouTube du jour sont couverts, à trois heures d’intervalle. L’URL brute épinglée répond HTTP 200. Le corps téléchargé est un MP4 H.264 1080×1920 identique au master contrôlé.
+
+Les réglages TikTok, la fiche Metricool et les liens du planificateur affichent `@mystudyskills.ger`. Les liens statistiques affichent `@welockin.germany` pour les mêmes cinq identifiants de vidéos. Le pseudo public actuel reste à confirmer. Le créneau vidéo de 19 h reste libre après le dernier carrousel publié, le 4 décembre à 16 h. Le fichier allemand v43 est intact et conserve le mix original, avec « Acid Rain (Slowed) » de lucii. Le test préparé porte sur la première phrase, « Die Leine hat er schon im Maul. » [Adaptation v43](../2026-12-04/suivi.md#der-hund-wartet-auf-seine-runde)
+
+YouTube totalise 19 702 vues sur 25 Shorts mesurés et 323 abonnés. Aucun relevé par Short du 6 décembre ni courbe de rétention disponible. Parmi les épisodes vieux d’au moins 72 h, médiane de 1 068 vues pour sept Shorts en écran partagé et de 213 pour quatre autres. Les heures et sujets varient. « Same exam, two results » affiche 1 108 vues et 13 s de visionnage moyen.
+
+TikTok totalise 12 vues sur sept publications le 2 décembre, 13 sur cinq des sept publications le 3 et zéro sur les cinq posts publiés le 4 après 24 h. Au créneau de 16 h, le carrousel du 2 décembre affiche deux vues, deux comptes touchés, 2 s de visionnage moyen et 0 % de complétion et de trafic « Pour toi » après 72 h. La vidéo du 3 au même créneau est confirmée publiée et reste absente du rapport après 72 h, comme la vidéo de 10 h. Le carrousel du 4 affiche zéro vue et zéro compte touché vers 50 h. Les champs d’audience associés à zéro vue ne suffisent pas à interpréter sa diffusion. Metricool ne signale aucune erreur de publication ni inéligibilité pour les cinq posts du 4. Le relevé couvre encore moins de trois jours comparables. [TikTok du 3 décembre à 16 h](https://www.tiktok.com/@mystudyskills.ger/video/7715096216161307937)
+
+### Final Call
+
+Vidéo 21 de Claude, master anglais `video/video-21/output/video-21_v1.mp4` au commit `de5d40f0f224fac721138aa152fb75f001e9b889`. Image, montage, écran de marque et mix conservés. « Acid Rain (Slowed) » de lucii. vient du catalogue fourni par le propriétaire. Bruitages synthétisés du terminal et du tableau. Montée sur « YOUR 20s » à 10,8 s, coupure sur l’agent à 11,6 s. −14,19 LUFS et −1,39 dBTP. Le test porte sur l’annonce au tableau des départs dès la première image. À 24 h et 72 h, comparer les vues et la durée moyenne aux montages de durée voisine et regarder la rétention avant la révélation si elle remonte. Le studio a consigné 223 vues, 61 vues engagées et 76 % de durée moyenne vue sur la chaîne d’origine, à un âge non précisé. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/3deb5123d818e61e8d69f559e074f07547c8352c/welockin2/2026-12-06/youtube-2100/video-21-v1-en-studio-mix.mp4) · [Crédits du studio](https://github.com/GameNotCreator/video-design-ai-environnement/blob/de5d40f0f224fac721138aa152fb75f001e9b889/video/video-21/CREDITS)
+
+Final call. Would you look up if they called your name?
+
+Paris, Tokyo, the dream job. The departure board keeps changing while he scrolls at the gate. WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#screentime #pixelart #darkhumor #lockin
