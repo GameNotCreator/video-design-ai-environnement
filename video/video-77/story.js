@@ -23,7 +23,7 @@ const PROF = EN ? 'YOUR TEACHER' : 'TON PROF', REP = EN ? 'CLASS REP' : 'LA DÉL
 export const LINES = [
   // frame 0: his line, already there on both floors (he stands at the board)
   { id: 's0', who: PROF, text: EN ? 'This is my last class.' : 'C\'est mon dernier cours.', a: 0, b: 3.3, y: 900, instant: true },
-  { id: 'c1', who: REP, text: EN ? 'Will you sign the card?' : 'Tu signes la carte ?', a: 4.3, b: 6.95, y: 900 },
+  { id: 'c1', who: REP, text: EN ? 'Sign the card?' : 'Tu signes la carte ?', a: 4.3, b: 6.95, y: 900 },
   { id: 'v1', who: PROF, text: EN ? 'Thanks for listening.' : 'Merci d\'avoir écouté.', a: 10.3, b: 13.3, y: 900 },
   { id: 'v2', who: REP, text: EN ? 'Everyone in the photo!' : 'Tous sur la photo !', a: 14.0, b: 16.97, y: 900 },
 ];

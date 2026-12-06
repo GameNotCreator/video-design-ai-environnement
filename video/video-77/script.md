@@ -31,10 +31,10 @@ classe et le prof ; lui reste en dehors, au fond, sur son téléphone. En bas : 
 
 ## Version anglaise (YouTube)
 
-Hook « 40 years teaching. / Your teacher's last class. » · YOUR TEACHER « This is my last class. » · CLASS REP « Will
-you sign the card? » · YOUR TEACHER « Thanks for listening. » · CLASS REP « Everyone in the photo! » · « Same teacher.
+Hook « 40 years teaching. / Your teacher's last class. » · YOUR TEACHER « This is my last class. » · CLASS REP « Sign
+the card? » · YOUR TEACHER « Thanks for listening. » · CLASS REP « Everyone in the photo! » · « Same teacher.
 Two photos. » / « Top or bottom? » · « Block your distractions. »
 
 ## Journal des versions
 
-- v1 (06/12) : premier rendu, FR + EN.
+- v1 (06/12) : premier rendu, FR + EN (lignes raccourcies pour le contrôle de lecture : « Tous sur la photo ! », « Sign the card? »).

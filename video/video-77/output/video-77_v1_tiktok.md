@@ -22,7 +22,7 @@ Same teacher, same last class before he retires. Downstairs, he locked his phone
 - Viewer: PUBLIC_TO_EVERYONE
 - Comments: on · Duet: off · Stitch: off
 - Content disclosure: "Your brand" on (commercialContent + brandOrganic: on promeut notre propre produit)
-- Cover: 1,0 s (la même salle deux fois, le prof au tableau, le cadenas « Verrouillé » en bas, le hook écrit), output/video-77_v1_poster.jpg ; cover avec le hook : output/video-77_v1_cover.jpg
+- Cover: 1,0 s (la même salle deux fois, le prof au tableau, le cadenas « Verrouillé » en bas, le hook écrit), output/video-77_v1_poster.jpg ; cover avec le hook (9,0 s, « Son dernier cours. Haut ou bas ? ») : output/video-77_v1_cover.jpg
 - Sound: original audio (contient la piste fournie par le client "Nightcrawler (Instrumental)", fam0uz, droits non vérifiés)
 - Premier commentaire (Metricool, Instagram et Facebook) : « Haut ou bas ? Un seul mot. »
 - Créneau : lundi 07/12 08:00 (FR) ; YouTube : dimanche 13/12 02:00
