@@ -50,3 +50,29 @@ What would your reflection do if it stopped scrolling before you did?
 His reflection puts its phone down, brings home a medal and a diploma, and finally walks away. He’s still scrolling. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
 
 #darkhumor #screentime #pixelart #lockin
+
+
+## Passage de 06 h
+
+Metricool confirme la mise en ligne de « The Mirror » à 06 h, ID 455981915. [Short](https://www.youtube.com/shorts/6kpvMJah6js) · [Planificateur](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-6351561574322648899) Le [Short de 03 h, « World Record »](https://www.youtube.com/shorts/aIjhoNQH0DQ), est publié, ID 455876459.
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut | Planificateur |
+|---|---|---|---|---|
+| 6 décembre à 09 h | YouTube, Short anglais de 25 s | The Elevator | `PENDING`, ID 456058557 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-4478398358926769905) |
+| 6 décembre à 07 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média prêt localement, créneau libre | |
+
+Publication automatique confirmée à 09 h sur la chaîne YouTube `UCpZ6rMCtIjkvEBMBrAxe12A` de Welockin2 (8497660), à trois heures de « The Mirror ». Le MP4 épinglé a renvoyé HTTP 200, son type vidéo est confirmé et ses octets correspondent au master. Le dernier TikTok confirmé est un carrousel le 4 décembre à 16 h. Le créneau vidéo de 07 h reste libre. Pour les cinq mêmes identifiants de posts, le planificateur et les réglages désignent `@mystudyskills.ger` et le rapport désigne `@welockin.germany`. Le MP4 allemand v43, avec « Acid Rain (Slowed) » de lucii. et les bruitages du studio, est conservé dans l’espace de travail. Le test préparé porte sur la première phrase de la légende, « Die Leine hat er schon im Maul. » [Adaptation du 4 décembre](../2026-12-04/suivi.md#der-hund-wartet-auf-seine-runde)
+
+YouTube affiche 4 855 vues sur les neuf Shorts renseignés et 323 abonnés. La chaîne a cumulé 6 752 vues le 3 décembre contre 4 858 le 2 décembre. Les Shorts de Claude de 24,2 s « Same friend, two Fridays » et « Same sister, two housewarmings » affichent autour de 72 h respectivement 1 035 vues et 10 s de visionnage moyen, puis 1 029 vues et 9 s. Les courbes de rétention ne remontent pas.
+
+TikTok totalise 12 vues sur sept posts le 2 décembre, 13 sur cinq posts renseignés le 3 décembre, et zéro sur cinq posts publiés le 4 décembre après 24 h. Pour les posts de 04 h, le carrousel du 2 décembre passe de 1 à 2 vues entre environ 26 h et 74 h, la vidéo du 3 décembre reste à 2. À 74 h, le carrousel a une portée de 2 et un visionnage moyen de 1 s, la vidéo une portée de 1 et un visionnage moyen de 3 s. Leur part « Pour toi » et leur taux de visionnage complet sont à zéro aux deux relevés. La comparaison porte sur un seul post par format. Le planificateur confirme les cinq publications du 4 décembre. Les données ne permettent pas de qualifier les zéros ni de comparer trois journées au même âge.
+
+### The Elevator
+
+« The Elevator », vidéo 25 de Claude, master anglais `video/video-25/output/video-25_v1.mp4` au commit `c285770c968f8572b8a8697edda4ccc83b6b4bb0`. Image, montage et mix identiques, avec « Nightcrawler (Instrumental) » de fam0uz et les bruitages du studio. Les portes du premier étage s’ouvrent à 3,4 s et le morceau s’interrompt au dernier étage à 12,8 s. −14,38 LUFS et −1,12 dBTP. Le test porte sur l’accroche où chaque étage représente une année de vie. Relever les vues et la durée moyenne à 24 h et à 72 h pour comparer à « The Mirror » et « World Record ». Le relevé du studio sur la chaîne d’origine compte 620 vues, 234 vues engagées et 54 % de la durée visionnée en moyenne pour cet épisode. L’âge du relevé est à confirmer pour une comparaison. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/1d98a1b20622f1e17cd19a0bf9bf5591c73770d9/welockin2/2026-12-06/youtube-0900/video-25-v1-en-studio-mix.mp4)
+
+Every floor is a year of his life. Which one would you get off at?
+
+Every time the doors open, there’s something he meant to do. He keeps scrolling as the elevator goes up. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#screentime #pixelart #darkhumor #lockin
