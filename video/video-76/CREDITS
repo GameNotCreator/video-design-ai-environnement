@@ -1,0 +1,28 @@
+video-76 "Le télescope" — third-party material and licences
+
+Music
+- "Acid Rain (Slowed)" — lucii. (catalogue row 7), https://www.youtube.com/watch?v=A9hzqHsocEA — supplied by the client
+  (catalogue assets/music); licence not stated on YouTube: rights not verified. Used in mix.py from track 13.0 s: its
+  first big hit (track 24.0 s) on Saturn appearing in the eyepiece (film 11.0).
+
+Code
+- px.js, kit.js, fx.js, post_ts.js, tools/render_range.mjs: from Lemo-Opuscar by Lemomo (LemoLab), styles/hd-2d/demo,
+  https://github.com/lemomo-ai/lemo-opuscar — MIT License, Copyright (c) 2026 Lemomo (LemoLab).
+- people.js, scene.js, ui.js, extra.js: written for this studio, after the techniques of the same demo.
+- three.js r170 (MIT) and the lemo-opuscar core render tools (MIT), loaded from the library at render time.
+
+Fonts (SIL Open Font License 1.1, licence texts in fonts/)
+- Cinzel — Natanael Gama · EB Garamond — Georg Duffner, Octavio Pardo · Figtree — Erik Kennedy
+  Source: https://github.com/google/fonts/tree/main/ofl
+
+Images
+- assets/logo-mascot.png: the WeLockIn logo, from welock.in (the client's own brand).
+- The lock card, the eyepiece view (the Moon, Saturn), the speech bubble, the holiday drawings, the living room
+  (wallpaper, sofa, window with snow and the Moon, framed photo, floor lamp, Christmas tree and its bulbs), the garden
+  (snow, night sky, fence, pines), the telescope, him, his cousin, his aunt and uncle: drawn in code (extra.js, scene.js,
+  people.js); a generic lock, not any real app's UI; a generic telescope, no brand.
+
+Sound effects
+- room tone, padlock click, steps, dust cap, light switch, blanket, winter wind, steps in the snow, focuser clicks, the
+  tube turning, sparkle, paper, applause, bells, rise: synthesized in mix.py (numpy, tools/mixkit.py, lemo-opuscar
+  core/audio/sfx.py, MIT).
