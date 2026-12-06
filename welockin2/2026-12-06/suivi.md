@@ -104,3 +104,29 @@ She smiled at him for three stops. He only looked up after she left.
 What have you missed while looking at your phone? WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows and macOS at welock.in
 
 #missedconnection #screentime #pixelart #lockin
+
+
+## Passage de 12 h
+
+Metricool confirme la publication de « Right in Front of You » au créneau de 12 h, ID 456152271. [Short](https://www.youtube.com/shorts/sqAQk73tYLo) · [Planificateur](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=2471926334820204744)
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut | Planificateur |
+|---|---|---|---|---|
+| 6 décembre à 15 h | YouTube, Short anglais de 24,4 s | Transformation | `PENDING`, ID 456272893 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=6826133550751563893) |
+| 6 décembre à 13 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média prêt localement, créneau libre | |
+
+Le calendrier Welockin2 (8497660) confirme la publication automatique sur la chaîne `UCpZ6rMCtIjkvEBMBrAxe12A`, trois heures après le Short de midi. Le MP4 épinglé a renvoyé HTTP 200 et correspond au master contrôlé en H.264 1080×1920. Les réglages TikTok, la fiche de marque et les liens du planificateur affichent `@mystudyskills.ger`. Le rapport par post indique `@welockin.germany` pour les cinq mêmes identifiants de vidéos. Le pseudo actuel reste à confirmer. Aucun post n’est programmé pour le créneau vidéo de 13 h. Le dernier format publié est un carrousel le 4 décembre à 16 h. Le master allemand v43 et son mix « Acid Rain (Slowed) » restent conservés. Le test préparé porte sur la première phrase de la légende, « Die Leine hat er schon im Maul. » [Adaptation v43](../2026-12-04/suivi.md#der-hund-wartet-auf-seine-runde)
+
+Metricool affiche 4 855 vues pour neuf Shorts renseignés et 323 abonnés. Les deux Shorts de 24,2 s du 3 décembre affichent 1 035 vues et 10 s de visionnage moyen pour « Same friend, two Fridays », et 1 029 vues et 9 s pour « Same sister, two housewarmings », après 72 h. Les résultats par Short des 4 au 6 décembre et les courbes de rétention restent indisponibles.
+
+TikTok totalise 12 vues sur sept posts le 2 décembre, 13 sur cinq des sept posts le 3 et zéro sur les cinq publications confirmées du 4 après 24 h. Les deux vidéos et les deux carrousels des créneaux de 04 h et 07 h totalisent quatre vues par format autour de 74 h. Au créneau de 10 h, le carrousel du 2 décembre a deux vues, deux comptes touchés, 2 s de visionnage moyen, 0 % de complétion et 0 % de trafic « Pour toi » après 72 h. Le rapport omet la vidéo du 3 au même créneau. Le carrousel du 4 reste à zéro vue et zéro compte touché vers 51 h. Aucune erreur de publication des cinq posts du 4 ni inéligibilité signalée. Un troisième jour comparable à 72 h manque encore.
+
+### Transformation
+
+Vidéo 23 de Claude, master anglais `video/video-23/output/video-23_v1.mp4` au commit `33f37ab28df10fe29f4659f94a7c8a8839b93383`. Montage, durée, écran de marque et mix conservés. « IMPXSTR - GALAXY! » du catalogue fourni par le propriétaire, crédit I N S O M N I A 死, avec bruitages synthétisés du studio. Basse sur « DAY 30 » à 3 s et coupure sur la question à 10 s. −14,18 LUFS, −2,94 dBTP. Le test porte sur l’ouverture « New year. New me. » et le compteur de jours. Comparer les vues et la durée moyenne à 24 h et 72 h aux Shorts de durée voisine. Le relevé de la chaîne d’origine donne 529 vues, 195 vues engagées et 59 % de durée moyenne vue, à un âge non précisé. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/05e3bb0db91fd95aaca742cc6105e21feebcc510/welockin2/2026-12-06/youtube-1500/video-23-v1-en-studio-mix.mp4) · [Crédits du studio](https://github.com/GameNotCreator/video-design-ai-environnement/blob/33f37ab28df10fe29f4659f94a7c8a8839b93383/video/video-23/CREDITS)
+
+How many workout videos have you saved without trying one?
+
+They spend a year lifting. He spends it scrolling. On day 365, someone finally asks if he’s using the bench. WeLockIn blocks distracting apps so you can focus. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#gymtok #screentime #pixelart #lockin
