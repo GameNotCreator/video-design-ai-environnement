@@ -40,6 +40,8 @@ clapping, a rise into the verdict.
 hair), his aunt (teal, long hair) and uncle (navy, beard) on Christmas Eve. Light: the floor lamp and the tree, the Moon
 in the window (cool light once the lamp is off); in the garden a cool moonlight from the upper right and a warm spill
 from the house on the left; his phone's glow on his face upstairs.
+**Checks**: hookscore EN 51.8 (« Your cousin, 9, got a telescope. »); beats.py: hook 2.9 s FR, 2.2 s EN, the end text echoes « télescope »; readcheck FR (in the master build, after the bubble was held to 2.8 s) and EN exit 0; captions SLOP and FINGERPRINT 100 (FR and EN; caption.py « ONE ASK » warns, it does not know « Tag »); preflight 37 PASS, 0 WARN; master −13.9 LUFS, peak −1.6 dBFS, no black frame; cover on the frame at 7.6 s (no in-film hook under the cover hook).
+
 **Subtitles**: the dialogue box (serif italic, ≥ 58 px) at y 900, between the floors, inside the safe zone. The lock card
 on the lower floor (0.8–3.0); the eyepiece view top left of the lower floor (x 104–352, y 1008–1256), clear of his head;
 the bubble top right (x 410–930) with its tail on the cousin; the holiday drawings over the tree on each floor (x
