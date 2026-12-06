@@ -237,6 +237,22 @@ la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication
 | 2026-12-05 21:00 | video-71 « La coloc en pleurs » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 451916825 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2575675434731683712 |
 | 2026-12-11 02:00 | video-71 « La coloc en pleurs » v1 (EN) | YouTube Short | 451916859 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=9015677814768355438 |
 
+**06/12 23:35 : video-77 « Le dernier cours » v1** (passe automatique de 22:36). Vu à ce passage : 24 dernières
+heures sans erreur (FR 06/12 08:00, 11:00, 14:00 publiés ; YouTube 06/12 02:00, 05:00 et 23:00 publiés). **Impact**
+(Metricool, toujours arrêté au 05/12 23:04 UTC, aucune donnée nouvelle depuis le bilan) : meilleure vidéo TikTok La fête
+surprise 717 vues ; Instagram La fête surprise 1 638 (les soirs et 08:00 décollent, 11:00 et 14:00 restent sous 330) ;
+Facebook Le permis 5 916 (03/12 11:00). Choix : plan du bilan du 06/12, 08:00 = ligne 62 (un prof, comme La permanence),
+hook de description « Tag le prof qui t'a donné envie. » (test « Tag » de la semaine). Hook écrit refait avant le rendu
+(hookscore 28,2 → « 40 years teaching. / Your teacher's last class. », 58,4 ; 7 mots, 2,5 s). Musique #3 (la moins
+récemment utilisée), son premier coup (0:07,7) sur midi et les applaudissements. Readcheck FR et EN exit 0 (deux lignes
+raccourcies), preflight 37 PASS. `check_spacing.py` avant et après : 0 publication à venir à moins de 3 h (07/12 00:00 →
+08:00 ; YouTube : 12/12 23:00 → 13/12 02:00).
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-07 08:00 | video-77 « Le dernier cours » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 456918594 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=5362034950291801998 |
+| 2026-12-13 02:00 | video-77 « Le dernier cours » v1 (EN) | YouTube Short | 456926848 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8425830044317168969 |
+
 **06/12 20:10 : video-76 « Le télescope » v1** (reprise après le reset de la limite, demandée par le client à 19:10 ;
 les 3 tâches planifiées étaient en pause depuis le 03/12 18:40, les créneaux FR de 18:00 et 21:00 du 06/12 sont restés
 vides). Vu à ce passage : video-75 (06/12 14:00) publié sur les trois réseaux, aucune erreur. **Impact** (Metricool, au
