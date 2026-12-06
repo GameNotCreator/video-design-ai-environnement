@@ -186,3 +186,31 @@ Final call. Would you look up if they called your name?
 Paris, Tokyo, the dream job. The departure board keeps changing while he scrolls at the gate. WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows and macOS at welock.in
 
 #screentime #pixelart #darkhumor #lockin
+
+
+## Passage de 21 h
+
+Metricool confirme « Take a Break? » au créneau de 18 h, ID 456415965, et « Final Call » à 21 h, ID 456606366. Les huit créneaux YouTube du 6 décembre sont publiés. [Take a Break?](https://www.youtube.com/shorts/KZPPoMgIWG0) · [Final Call](https://www.youtube.com/shorts/ZlZcxDXJ8wc)
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut | Planificateur |
+|---|---|---|---|---|
+| 7 décembre à 00 h | YouTube, Short anglais de 24,2 s | Same telescope, two skies. Top or bottom? | `PENDING`, ID 456788642 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=3436156910421953744) |
+| 6 décembre à 22 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média prêt localement, créneau libre | |
+
+Le calendrier Welockin2 (8497660) confirme la publication automatique sur la chaîne `UCpZ6rMCtIjkvEBMBrAxe12A`, trois heures après « Final Call ». Le MP4 épinglé répond HTTP 200, son type vidéo H.264 1080×1920 est confirmé et ses octets sont identiques à ceux du master.
+
+Les réglages TikTok, la fiche de marque et le planificateur affichent `@mystudyskills.ger`. Les liens statistiques affichent `@welockin.germany` pour les cinq mêmes identifiants de publication. Le pseudo public actuel reste à confirmer. Le créneau vidéo de 22 h reste libre après le dernier carrousel du 4 décembre à 16 h. Le master allemand v43 est intact, avec « Acid Rain (Slowed) » de lucii. Le test préparé porte sur l’ouverture de la légende, « Die Leine hat er schon im Maul. » [Adaptation v43](../2026-12-04/suivi.md#der-hund-wartet-auf-seine-runde)
+
+Metricool affiche 19 702 vues sur 25 Shorts et 323 abonnés. Le relevé par Short du 6 décembre et les courbes de rétention restent indisponibles. Parmi les Shorts d’au moins 72 h, les sept à écran partagé ont une médiane de 1 068 vues avec des sujets et des heures de diffusion différents. La v76 reprend ce format. Comparer ses vues et son visionnage moyen à 24 h et 72 h aux épisodes de 24,2 s, en particulier « Same exam, two results » et « Same sister, two housewarmings ».
+
+TikTok totalise 12 vues sur sept posts le 2 décembre, 13 sur cinq des sept posts confirmés le 3 et zéro sur cinq publications confirmées le 4 après 24 h. Pour le créneau de 19 h vers 74 h, le carrousel du 3 affiche deux vues, deux comptes touchés et 1 s de visionnage moyen. La vidéo du 2 affiche une vue, un compte touché et 9 s. Complétion et part « Pour toi » à zéro pour les deux. Chaque format est représenté par un seul post à ce créneau. Les écarts de couverture empêchent encore la comparaison de trois journées au même âge. Aucune erreur ni inéligibilité signalée pour les cinq posts du 4.
+
+### Le télescope
+
+Vidéo 76 de Claude, master anglais `video/video-76/output/video-76_v1_en.mp4` livré le 6 décembre au commit `3419745a35454ec0f6da95e0b546cb60a3c5a287`. Image, montage, durée et mix original conservés. « Acid Rain (Slowed) » de lucii. vient du catalogue fourni par le propriétaire. L’accent musical à 11 s coïncide avec Saturne dans l’oculaire. Bruitages du studio. −14,07 LUFS et −1,60 dBTP. Le test porte sur la demande de regarder la Lune dès l’ouverture. Si la courbe devient disponible, relever aussi la rétention à l’apparition de Saturne. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/870847c90b5b04d46e1f682dc14a17495812b68a/welockin2/2026-12-07/youtube-0000/video-76-v1-en-studio-mix.mp4) · [Crédits du studio](https://github.com/GameNotCreator/video-design-ai-environnement/blob/3419745a35454ec0f6da95e0b546cb60a3c5a287/video/video-76/CREDITS)
+
+Your little cousin asks to look at the Moon. How long would you make him wait?
+
+In the bottom scene, he locks his phone and they take the telescope outside. On Christmas Eve, his cousin has something to show the family. WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#christmas #astronomy #pixelart #lockin
