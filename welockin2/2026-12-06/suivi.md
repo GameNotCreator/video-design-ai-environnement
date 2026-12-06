@@ -76,3 +76,31 @@ Every floor is a year of his life. Which one would you get off at?
 Every time the doors open, there’s something he meant to do. He keeps scrolling as the elevator goes up. WeLockIn blocks the apps that distract you. With Nuclear Lock, the session stays on until the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in
 
 #screentime #pixelart #darkhumor #lockin
+
+
+## Passage de 09 h
+
+Metricool confirme la publication du Short de 09 h « The Elevator », ID 456058557. [The Elevator](https://www.youtube.com/shorts/qA1fxvHtnTk) · [Planificateur](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-4478398358926769905) Le Short de 06 h « The Mirror » est publié, ID 455981915. [The Mirror](https://www.youtube.com/shorts/6kpvMJah6js)
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut | Planificateur |
+|---|---|---|---|---|
+| 6 décembre à 12 h | YouTube, Short anglais de 23 s | Right in Front of You | `PENDING`, ID 456152271 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=2471926334820204744) |
+| 6 décembre à 10 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média prêt localement, créneau libre | |
+
+La chaîne YouTube `UCpZ6rMCtIjkvEBMBrAxe12A` de Welockin2 (8497660) publiera automatiquement à 12 h. Le calendrier confirme un espacement de trois heures avec le Short de 09 h. L’URL brute épinglée du MP4 répond HTTP 200. Le téléchargement contient le même fichier H.264 1080×1920 que celui contrôlé.
+
+Sur TikTok, les réglages de connexion, la fiche Metricool et le planificateur affichent `@mystudyskills.ger`. Les liens statistiques affichent `@welockin.germany` pour les mêmes cinq identifiants TikTok, sans confirmation du pseudo actuel. Le dernier post confirmé est un carrousel le 4 décembre à 16 h. Le créneau vidéo de 10 h reste libre. Le MP4 v43 conserve les bruitages et « Acid Rain (Slowed) » de lucii. Le test préparé porte sur la première phrase de la légende, « Die Leine hat er schon im Maul. » [Adaptation v43](../2026-12-04/suivi.md#der-hund-wartet-auf-seine-runde)
+
+YouTube affiche 323 abonnés et 4 855 vues sur les neuf Shorts renseignés. La chaîne totalise 6 752 vues le 3 décembre contre 4 858 le 2. Les deux Shorts de 24,2 s du 3 décembre ayant dépassé 72 h affichent 1 035 vues et 10 s de visionnage moyen (« Same friend, two Fridays »), et 1 029 vues et 9 s (« Same sister, two housewarmings »). Les vues par Short des 4 au 6 décembre et les courbes de rétention de Welockin2 ne sont pas disponibles au relevé.
+
+TikTok totalise 12 vues sur sept posts le 2 décembre, 13 sur cinq posts renseignés le 3, et zéro sur les cinq publications confirmées du 4 après 24 h. Les carrousels et les vidéos comparés à 04 h et à 07 h totalisent chacun quatre vues vers 74 h, à raison de deux posts par format. Le 2 décembre à 07 h, la vidéo passe de 1 à 2 vues entre environ 26 h et 74 h, avec deux comptes touchés et 5 s de visionnage moyen au dernier relevé. Pour le carrousel du 3 décembre à 07 h, le même relevé donne 2 vues, un compte touché et 1 s de visionnage moyen. Le trafic « Pour toi » est à zéro pour les deux. Au dernier relevé, le taux de complétion du carrousel est à zéro et la valeur brute du taux de la vidéo est de 0,001667. Les données disponibles couvrent deux journées arrivées à 72 h avec un suivi incomplet le 3. Metricool confirme la publication des cinq posts du 4 sans signal d’inéligibilité.
+
+### Right in Front of You
+
+Vidéo 24 de Claude, master anglais `video/video-24/output/video-24_v1.mp4` au commit `ed7ab10955782709bf42739e6f74db0a505c65f6`. Image, durée et mix du studio conservés. La piste « Can You Hear The Music » de Ludwig Göransson vient du catalogue fourni par le propriétaire. Sa montée coïncide avec le match à 10 s. Bruitages du train et notification synthétisés par le studio. −14,37 LUFS et −1,44 dBTP. Le relevé d’origine indique 1 152 vues, 352 vues engagées et 50 % de durée moyenne vue, à un âge non précisé. À 24 h et 72 h, comparer l’ouverture sur le regard dans le train à celles de « The Mirror » et « The Elevator », de durée voisine. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/35194c0807ce092b7db09cbc08db250f23446059/welockin2/2026-12-06/youtube-1200/video-24-v1-en-studio-mix.mp4) · [Crédits du studio](https://github.com/GameNotCreator/video-design-ai-environnement/blob/ed7ab10955782709bf42739e6f74db0a505c65f6/video/video-24/CREDITS)
+
+She smiled at him for three stops. He only looked up after she left.
+
+What have you missed while looking at your phone? WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#missedconnection #screentime #pixelart #lockin
