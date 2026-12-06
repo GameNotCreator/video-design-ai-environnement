@@ -1,6 +1,6 @@
 # Ce qui marche — stats réelles et règles qui en découlent
 
-Mise à jour : **2026-12-03** (relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
+Mise à jour : **2026-12-06** (bilan de la semaine ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
 - **stats privées Windsor.ai** (TikTok Studio + YouTube Studio : rétention seconde par seconde, pays, sources de
   trafic) → `docs/stats/2026-11-25/windsor_*.csv`, procédure `docs/stats/windsor.md` ;
 - stats publiques (`python3 tools/stats.py`) → `docs/stats/2026-11-25/youtube.csv`, `tiktok.csv`.
@@ -11,6 +11,23 @@ Instagram `mystudy.skills`, Facebook `Welockin` (Instagram et Facebook : reliés
 Limites : petits volumes (quelques centaines de vues), une vidéo par concept. Ce sont des tendances à confirmer, pas
 des lois. Une vidéo de moins de 48 h n'est pas encore jugée (video-17, video-22 au 25/11). Les chiffres YouTube de
 Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
+
+## Bilan de la semaine du 30/11 au 06/12 (rapport : `docs/reports/2026-12-06-semaine.md`)
+
+- **TikTok** : 22 vidéos visibles sur @welockin.study, médiane 678 (633 à 743) : le plafond du premier lot.
+  **11 vidéos du studio ont disparu** du profil et de l'API alors que Metricool les marque publiées : 02/12 matin, 03/12
+  après-midi, 05/12 (4 sur 6). Même musique, même gabarit et même espacement que celles qui restent. Question posée au
+  client (`docs/stats/2026-12-06/tiktok_disparues.csv`).
+- **Instagram** : 11 653 vues (4 466 la semaine d'avant) et 5 percées au-dessus de 1 000. Les percées ont 27 à 35 % de
+  zappeurs, les autres 37 à 58 %. 4 percées sur 5 ont un hook « Tag … ». Aucune percée à 11:00 ni à 14:00 (0 sur 10).
+  Les 4 Reels publiés à 00:00 et âgés de plus de 48 h sont restés sous 300 vues.
+- **Facebook** : 41 812 vues (4 350 la semaine d'avant), 6 Reels au-dessus de 5 000 du 01/12 08:00 au 03/12 11:00,
+  abonnés 3 → 37. Plus rien au-dessus de 400 depuis.
+- **YouTube** : 18 Shorts, médiane 323 (993 la semaine d'avant), 3 abonnés gagnés (9 la semaine d'avant). Un seul
+  Short est poussé par nuit (600 à 1 100 vues), et depuis le 04/12 les deux autres font 0 ou 1 vue. Le client doit
+  dire s'il accepte de passer à 2 Shorts par nuit.
+- **Frame 0** : les Reels les plus zappés montrent un objet ou un texte : La lettre de motivation 58 %, Le job étudiant
+  54 %, Le concours 54 %, Le resto U 54 %.
 
 ## Analyse du 03/12 (12:50) : TikTok plafonne au premier lot, YouTube ne monte plus qu'au dernier Short de la nuit
 
@@ -405,8 +422,13 @@ Historique (20/11) : le pixel 2.5D écrase le motion design plat (48 vues contre
 - **Cover** : régler à la main la miniature sur le poster (frame 0) sur chaque plateforme.
 - **Format par défaut : la série « Deux trajectoires »** (confirmé le 29/11 à 48 h : elle bat ou égale les histoires
   de perte sur TikTok et Instagram ; les histoires de perte ont un skip de 73–77 % sur Instagram).
-- **Instagram : le concept le plus fort du jour à 23:00** (**confirmée le 30/11 à 48 h** : Le sommeil 1 354 et L'été
-  1 281, tous deux à 23:00, regardés 10–11 s avec 33 % de skip, contre 23–214 vues et 39–77 % de skip pour les 11 autres).
+- **Instagram : pas de concept fort à 11:00 ni à 14:00 (changée le 06/12).** Les concepts les plus forts vont à
+  18:00, 21:00, 00:00 ou 08:00. La règle du 30/11 (« le plus fort à 23:00 », d'après Le sommeil 1 354 et L'été 1 281)
+  est retirée : 4 Reels publiés à 00:00, tous âgés de plus de 48 h, sont restés sous 300 vues (Le voisin 132,
+  Minuit 163, Le petit frère 172, Le Nuclear lock 280). Les percées sont venues à 08:00 (La rando avec papa 1 442) et à
+  21:00 (La fête surprise 1 638). À 11:00 et 14:00 : aucune percée en deux semaines.
+- **Hook « Tag … » (test du 07 au 13/12)** : 4 des 5 percées Instagram de la semaine du 30/11. Une seule a plus de 48 h
+  (La fête surprise) : c'est un test, pas encore une règle.
 - **Hook = une question sur la vie du spectateur, sujet à son heure (hypothèse du 28/11, à tester)** : Le sommeil
   (« t'as dormi à quelle heure hier ? », publié à 23 h) fait 1 287 vues Instagram contre 149–214 pour les autres. À tester
   sur deux vidéos (Le petit frère dimanche 20:00 « T'as promis quoi à ton petit frère ce week-end ? », Le job étudiant

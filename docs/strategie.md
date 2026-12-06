@@ -1,4 +1,4 @@
-# Stratégie et instructions de publication (mise à jour du 02/12/2026)
+# Stratégie et instructions de publication (mise à jour du 06/12/2026)
 
 Ce fichier regroupe les **instructions en vigueur** pour la production et la publication automatiques. Il complète
 `AGENTS.md` (le studio) et `docs/posting.md` (la procédure Metricool) ; en cas de conflit, la demande du client la plus
@@ -48,8 +48,10 @@ Threads), analyser l'impact à chaque passage, aucun fait inventé (`brand/weloc
 | Version anglaise de chaque vidéo | YouTube Short @welockin-students | **23:00, 02:00, 05:00** (3 par nuit, public US, 3 h d'écart) |
 | ~~Republications et tests TikTok seuls~~ | ~~TikTok @welockin.study~~ | supprimé le 02/12 (règle des 3 h, §0) |
 
-- La vidéo la plus forte du jour va au dernier créneau, **00:00** (le plus proche de 23:00, le créneau qui marchait sur
-  Instagram : Le sommeil 1 354, L'été 1 285, contre 23–214 pour les autres créneaux) ; à vérifier dans l'analyse.
+- **Changé au bilan du 06/12** : les concepts les plus forts vont à **18:00, 21:00, 00:00 ou 08:00**, jamais à 11:00
+  ni à 14:00. Sur Instagram, aucun Reel n'a percé à 11:00 ou à 14:00 en deux semaines (0 sur 10 la semaine du 30/11), et
+  les 4 Reels publiés à 00:00 sont restés sous 300 vues. L'ancienne règle « le plus fort à 00:00 » est retirée. Plan par
+  créneau : en tête de `docs/backlog.md`.
 - 18:00 remplace 17:00 : c'est aussi l'un des trois pics TikTok et Instagram de Metricool (avec 10:00 et 12:00).
 - Les publications déjà programmées à 17:00 ont été déplacées à 18:00 (01/12, 02/12, 03/12) ; les republications
   prévues à 18:30 à 16:00, pour ne pas tomber 30 minutes après la vidéo de 18:00.
@@ -67,8 +69,15 @@ Threads), analyser l'impact à chaque passage, aucun fait inventé (`brand/weloc
 
 1. **Pas de limite mensuelle** : on garde la cadence complète (6 FR + 3 Shorts par jour, rien en plus : §0)
    sans craindre un blocage comme celui des 29–30/11. On vérifie quand même les statuts `ERROR` à chaque passage.
-2. **Meilleures heures** (`getBestTimeToPostByNetwork`) : relevées le 01/12 ; à relever de nouveau le dimanche. On les
-   utilise pour les publications TikTok supplémentaires ; pour les créneaux FR, nos chiffres priment (23:00).
+2. **Meilleures heures** (`getBestTimeToPostByNetwork`), relevées le 01/12 puis le 06/12 (pour le 07 au 13/12, heure
+   de Zurich) :
+   - TikTok : 10:00, 12:00 et 18:00 (mercredi et jeudi les plus forts) ;
+   - Instagram : 10:00 à 12:00, puis 18:00 ;
+   - Facebook : 10:00 et 12:00, puis 17:00 ;
+   - YouTube : 15:00 à 17:00.
+
+   À relever de nouveau chaque dimanche. Nos chiffres priment : sur Instagram, aucune percée à 11:00 ni à 14:00 malgré
+   ces pics, et les créneaux restent ceux du client.
 3. **Premier commentaire** (`firstCommentText`) sur chaque publication FR : « Haut ou bas ? Un seul mot. » (Instagram et
    Facebook ; TikTok ne le prend pas par l'API).
 4. **Concurrents** (connecteur `competitors` : Instagram, Facebook, YouTube) : le client ajoute Opal et Brainrot dans
@@ -87,8 +96,10 @@ Ce qu'on sait (sources publiques, non vérifiées au-delà) :
   passe du temps dans les applis bloquées, quotas quotidiens, écrans de blocage drôles. D'après Starter Story, sa
   croissance vient surtout de TikTok, avec **50 à 100 publications automatisées par jour** (affirmation non vérifiée).
   Sources : [App Store](https://apps.apple.com/app/id6744338972), [Starter Story](https://www.starterstory.com/businesses/brainrot-screen-time-control/growth-channels).
-- Comptes sociaux officiels : pas trouvés par recherche ; à ajouter par le client dans Metricool (la recherche de
-  Metricool trouve les comptes par nom), et à noter ici.
+- Comptes sociaux officiels : pas trouvés par recherche (de nouveau le 06/12 : seulement les fiches App Store).
+  **Au 06/12, ils ne sont pas dans Metricool Concurrents** (les métriques `IGCO*` ne renvoient aucune ligne) : il faut
+  que le client les ajoute (Concurrents : Instagram, Facebook, YouTube) ou qu'il nous donne leurs pseudos. Ils sont à
+  noter ici.
 
 Ce qu'on en tire (sans jamais les nommer ni les comparer à l'écran : pas de publicité comparative, pas de marques tierces) :
 
@@ -109,6 +120,9 @@ Ce qu'on en tire (sans jamais les nommer ni les comparer à l'écran : pas de pu
 ## 6. Mesure
 
 - **À chaque passage** : statut des publications (ERROR ?), impact rapide (Metricool 4 jours), une ligne au client.
+- **YouTube (bilan du 06/12)** : un seul Short est poussé par nuit (600 à 1 100 vues). Les deux autres font 100 à 500
+  vues, et depuis le 04/12 seulement 0 ou 1 vue. **Proposé au client** : 2 Shorts par nuit (02:00 et 05:00) au lieu de
+  3. Rien ne change sans son accord.
 - **Chaque jour à 12:47** : relevé complet (Metricool, Windsor, stats publiques), `docs/stats/evolution.md`,
   `docs/performance-notes.md`, backlog.
 - **Chaque dimanche à 20:13** : bilan de la semaine + **comparaison avec Opal et Brainrot** (Metricool Concurrents dès
