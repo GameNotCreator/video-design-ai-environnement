@@ -237,6 +237,20 @@ la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication
 | 2026-12-05 21:00 | video-71 « La coloc en pleurs » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 451916825 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2575675434731683712 |
 | 2026-12-11 02:00 | video-71 « La coloc en pleurs » v1 (EN) | YouTube Short | 451916859 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=9015677814768355438 |
 
+**06/12 20:10 : video-76 « Le télescope » v1** (reprise après le reset de la limite, demandée par le client à 19:10 ;
+les 3 tâches planifiées étaient en pause depuis le 03/12 18:40, les créneaux FR de 18:00 et 21:00 du 06/12 sont restés
+vides). Vu à ce passage : video-75 (06/12 14:00) publié sur les trois réseaux, aucune erreur. **Impact** (Metricool, au
+05/12 23:04) : TikTok stable à 633–717 vues par vidéo depuis le 04/12 (La fête surprise 717) ; Instagram : les soirs
+décollent (18:00, 21:00, 00:00 : 1 296–1 638 vues, contre 153–329 à 11:00 et 14:00). Choix : ligne 57 du backlog (le
+ciel de nuit) au créneau de minuit. Musique #7 (coup à 0:24 sur Saturne). Readcheck FR et EN exit 0, preflight 37 PASS.
+`check_spacing.py` avant et après : 0 publication à venir à moins de 3 h (06/12 14:00 → 07/12 00:00 ; YouTube : 12/12
+05:00 → 23:00).
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-07 00:00 | video-76 « Le télescope » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 456734717 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8902124470511382956 |
+| 2026-12-12 23:00 | video-76 « Le télescope » v1 (EN) | YouTube Short | 456734735 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-3870617065475782907 |
+
 **03/12 19:16 : video-75 « Le spectacle de Noël » v1** (passage de 18:36). **Impact** : TikTok Le binôme 723 vues
 (toujours le meilleur), Le permis 665 en 8,5 h, mais L'idée (14:00, un objet, personne qui attend) seulement 24 vues en
 5,5 h ; YouTube : Le dîner EN 1 157 vues, il plafonne ; Instagram : Le binôme 11,9 s regardées ; Facebook : les Reels du
