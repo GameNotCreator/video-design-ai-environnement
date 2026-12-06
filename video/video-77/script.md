@@ -23,7 +23,7 @@ passer sans lui.
 Vendredi, midi. La classe se lève et applaudit le prof. En haut : il ne lève pas la tête ; la déléguée sort, le prof
 s'arrête à côté de son bureau, puis s'en va et éteint la lumière ; il relève la tête dans la salle vide.
 En bas : il applaudit debout ; le prof vient lui serrer la main : TON PROF « Merci d'avoir écouté. »
-La photo de promo, devant le tableau : LA DÉLÉGUÉE « Tout le monde sur la photo ! » Flash. En haut : la photo encadre la
+La photo de promo, devant le tableau : LA DÉLÉGUÉE « Tous sur la photo ! » Flash. En haut : la photo encadre la
 classe et le prof ; lui reste en dehors, au fond, sur son téléphone. En bas : il est sur la photo, à côté du prof.
 > **Même prof. Deux photos.**
 > **Haut ou bas ?**

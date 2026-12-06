@@ -24,7 +24,7 @@ him outside upstairs.
 | 3.7 | downstairs the class rep comes with the card; 4.3 LA DÉLÉGUÉE « Tu signes la carte ? »; upstairs she holds it out, he doesn't look up; 5.05–7.4 the card close up, his signature |
 | 7.7 | « Vendredi, 12:00 » (the music's hit): the class stands and claps; upstairs he stays on his phone |
 | 9.9 | upstairs the room empties, the teacher stops by his desk (11.2), leaves, 13.0 the light goes off, 13.2 he looks up; downstairs 10.3 the handshake, TON PROF « Merci d'avoir écouté. » |
-| 14.0 | « La photo de promo »: the line-up in front of the board, LA DÉLÉGUÉE « Tout le monde sur la photo ! »; 14.53 the flash and the photo frame: upstairs he is outside it, downstairs next to the teacher |
+| 14.0 | « La photo de promo »: the line-up in front of the board, LA DÉLÉGUÉE « Tous sur la photo ! »; 14.53 the flash and the photo frame: upstairs he is outside it, downstairs next to the teacher |
 | 17.2 | « Même prof. Deux photos. » / « HAUT OU BAS ? » · end card 21.0–24.2 |
 
 **Music**: catalogue #3 "Nightcrawler (Instrumental)" (123 BPM), from the top of the track: its quiet intro under the

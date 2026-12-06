@@ -25,7 +25,7 @@ export const LINES = [
   { id: 's0', who: PROF, text: EN ? 'This is my last class.' : 'C\'est mon dernier cours.', a: 0, b: 3.3, y: 900, instant: true },
   { id: 'c1', who: REP, text: EN ? 'Will you sign the card?' : 'Tu signes la carte ?', a: 4.3, b: 6.95, y: 900 },
   { id: 'v1', who: PROF, text: EN ? 'Thanks for listening.' : 'Merci d\'avoir écouté.', a: 10.3, b: 13.3, y: 900 },
-  { id: 'v2', who: REP, text: EN ? 'Everyone in the photo!' : 'Tout le monde sur la photo !', a: 14.0, b: 16.97, y: 900 },
+  { id: 'v2', who: REP, text: EN ? 'Everyone in the photo!' : 'Tous sur la photo !', a: 14.0, b: 16.97, y: 900 },
 ];
 export const COUNTER = EN ? [[T.capOut, 'Friday 10:00 AM'], [T.bell, 'Friday 12:00 PM'], [T.verdict, 'The class photo']]
   : [[T.capOut, 'Vendredi, 10:00'], [T.bell, 'Vendredi, 12:00'], [T.verdict, 'La photo de promo']];
