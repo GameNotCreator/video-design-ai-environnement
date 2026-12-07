@@ -237,6 +237,22 @@ la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication
 | 2026-12-05 21:00 | video-71 « La coloc en pleurs » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 451916825 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2575675434731683712 |
 | 2026-12-11 02:00 | video-71 « La coloc en pleurs » v1 (EN) | YouTube Short | 451916859 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=9015677814768355438 |
 
+**07/12 15:30 : video-81 « La raclette » v1** (passe automatique de 14:36). Vu à ce passage : 24 dernières heures
+sans erreur (FR 06/12 18:00 à 07/12 14:00 publiés sur les trois réseaux ; YouTube 06/12 23:00, 07/12 02:00 et 05:00
+publiés). **Impact** (Metricool en retard d'un jour, arrêté au 06/12 23:05 UTC) : meilleure vidéo TikTok La tablette de
+mamie 743 (public : La recette de maman 608 en 5 h avec 3 enregistrements, Le don du sang 123 en 1 h) ; Instagram La
+patinoire 1 794 ; Facebook Le permis 5 924 ; YouTube Same dog 936 (Same idea et Same test toujours à 0). Choix : plan
+du 07/12, créneau 21:00 → ligne 58 (adaptée : il est sur le canapé du salon et non dans son lit, pour que la frame 0
+montre Léa, la planche vide et la table dans la même image). Hook écrit « Soirée raclette. / N'oublie pas le
+fromage. » 2,5 s (« Toi, tu ramènes le fromage. » faisait 3,3 s) ; hook EN « Raclette night. / You can't forget the
+cheese. » 81,4 (47 avant). Musique #3, son premier coup sur « 21:00 ». Readcheck FR et EN exit 0 ; preflight 37 PASS ;
+−14,1 LUFS, crête −1,7 dBFS. `check_spacing.py` avant et après : 0 publication à venir à moins de 3 h (07/12 18:00 →
+21:00 ; YouTube : 14/12 02:00 → 05:00).
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-07 21:00 | video-81 « La raclette » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 457836054 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-6537038685749818172 |
+
 **07/12 11:20 : video-80 « Le tutorat » v1** (passe automatique de 10:36). Vu à ce passage : 24 dernières heures
 sans erreur (FR 06/12 11:00 à 07/12 11:00 publiés, dont 07/12 08:00 et 11:00 sur les trois réseaux ; YouTube 06/12
 23:00, 07/12 02:00 et 05:00 publiés). **Impact** (Metricool en retard d'un jour, arrêté au 06/12 23:05 UTC) : meilleure
