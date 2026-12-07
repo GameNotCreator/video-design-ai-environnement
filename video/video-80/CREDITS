@@ -1,0 +1,29 @@
+video-80 "Le tutorat" — third-party material and licences
+
+Music
+- "Can You Hear The Music" — Ludwig Göransson (catalogue row 2), https://www.youtube.com/watch?v=4JZ-o3iAJv4 — supplied
+  by the client (catalogue assets/music); licence not stated on YouTube: rights not verified. Used in mix.py from track
+  11.3 s: its quiet opening under the study room, its first hit (track 19.0 s) on the cut to "1 h après" (film 7.70), its
+  rise (track 25.0 s) on the results (film 13.70).
+
+Code
+- px.js, kit.js, fx.js, post_ts.js, tools/render_range.mjs: from Lemo-Opuscar by Lemomo (LemoLab), styles/hd-2d/demo,
+  https://github.com/lemomo-ai/lemo-opuscar — MIT License, Copyright (c) 2026 Lemomo (LemoLab).
+- people.js, scene.js, ui.js, extra.js: written for this studio, after the techniques of the same demo.
+- three.js r170 (MIT) and the lemo-opuscar core render tools (MIT), loaded from the library at render time.
+
+Fonts (SIL Open Font License 1.1, licence texts in fonts/)
+- Cinzel — Natanael Gama · EB Garamond — Georg Duffner, Octavio Pardo · Figtree — Erik Kennedy
+  Source: https://github.com/google/fonts/tree/main/ofl
+
+Images
+- assets/logo-mascot.png: the WeLockIn logo, from welock.in (the client's own brand).
+- The lock card, the speech bubbles, the close up of the whiteboard, her message card and her picture, her exam sheet,
+  the study room of the library (shelves, window, whiteboard and its writing, table, chairs, paper coffee cups, her bag
+  and notes), him and Inès: drawn in code (extra.js, scene.js, people.js); a generic lock, a generic messaging card and
+  a generic exam sheet, not any real app's UI nor any real university's documents.
+
+Sound effects
+- room tone, a paper cup slid on the table, padlock click, chairs, steps, a marker on the whiteboard, a cup put down, a
+  bag zip, the tick, a small bell, rise, phone vibration, a sheet of paper: synthesized in mix.py (numpy,
+  tools/mixkit.py, lemo-opuscar core/audio/sfx.py, MIT).
