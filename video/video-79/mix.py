@@ -10,7 +10,7 @@ from mixkit import *
 DUR, EV = events(HERE); e = lambda ty: next(x['t'] for x in EV if x['type'] == ty)
 CUT = 7.7   # the jump to fifteen minutes later
 N = int(DUR * SR); mix = np.zeros((N, 2)); tt = t_(DUR)[:N]; mus = track('Q_rAdk72b-k')
-place(mix, mus, 26.75 - CUT, 0, DUR, .3, .05, 1.6)
+place(mix, mus, 26.75 - CUT, 0, DUR, .3, .2, 1.6)
 mix *= np.interp(tt, [0, 2.3, 2.6, CUT - .25, CUT, DUR], [1.0, 1.0, 1.3, 1.3, 1.0, 1.0])[:, None]   # the quiet bars, lifted
 room = lp(noise(DUR), 260)[:N]; add(mix, norm(room), 0, .008)
 rng = np.random.default_rng(79)
