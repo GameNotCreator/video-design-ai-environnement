@@ -110,3 +110,31 @@ Vidéo 79 de Claude, master anglais `video/video-79/output/video-79_v1_en.mp4` a
 In the bottom scene, he locks his phone and takes her hand. Afterward, they share biscuits. WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows and macOS at welock.in
 
 #friendship #studentlife #pixelart #lockin
+
+
+## Passage de 12 h
+
+« Same friend, two afternoons. Top or bottom? », ID 457333771, était au statut `PUBLISHING` à 12 h 07, sans lien public ni erreur affichée. [Planificateur](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=5533469438727963609)
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut | Planificateur |
+|---|---|---|---|---|
+| 7 décembre à 15 h | YouTube, Short anglais de 24,2 s | Same exam, two grades. Top or bottom? | `PENDING`, ID 457540808 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-8948277083035382176) |
+| 7 décembre à 13 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média prêt localement, créneau libre | |
+
+La programmation en publication automatique sur la chaîne `UCpZ6rMCtIjkvEBMBrAxe12A` de Welockin2 (8497660) est confirmée, trois heures après le Short de midi. L’URL GitHub épinglée répond HTTP 200 et fournit le MP4 H.264 1080×1920 contrôlé, identique au master.
+
+Les réglages TikTok, la fiche de marque et le planificateur affichent `@mystudyskills.ger`. Les liens statistiques affichent `@welockin.germany` pour les cinq mêmes identifiants de publication. Le connecteur ne confirme pas le pseudo public actuel. Le créneau vidéo de 13 h reste libre après le carrousel du 4 décembre à 16 h, dernier post confirmé. Le master allemand de la v43 est intact avec « Acid Rain (Slowed) » de lucii. Le test préparé porte sur la première phrase de la légende, « Die Leine hat er schon im Maul. » [Adaptation v43](../2026-12-04/suivi.md#der-hund-wartet-auf-seine-runde)
+
+Le rapport YouTube affiche 19 702 vues cumulées sur 25 Shorts mesurés et 325 abonnés. Au créneau de midi, le Short du 4 décembre affiche 1 038 vues et 8 s de visionnage moyen vers 72 h. Celui de la veille affichait 1 068 vues et 8 s vers 75 h au premier relevé. Le rapport quotidien de la chaîne affiche 4 858, 6 752 et 8 245 vues du 2 au 4 décembre. Les courbes de rétention restent indisponibles.
+
+Le rapport TikTok affiche 12 vues sur sept posts le 2 décembre, 16 sur cinq des sept posts publiés le 3 et zéro sur les cinq posts confirmés du 4. À 10 h vers 74 h, le carrousel du 4 affiche zéro vue, zéro compte touché, zéro seconde de visionnage moyen et 0 % de complétion et de trafic « Pour toi ». Le carrousel du 2 au même créneau affichait deux vues, deux comptes touchés et 2 s de visionnage moyen, complétion et « Pour toi » à zéro. La vidéo du 3 à 10 h est confirmée publiée et ses données restent absentes. Les trois premiers posts du 4 ont dépassé 72 h. La comparaison des totaux de trois journées au même âge reste incomplète. Aucune inéligibilité signalée.
+
+### Le tutorat
+
+Vidéo 80 de Claude, master anglais `video/video-80/output/video-80_v1_en.mp4` au commit `e6baead5db9dae89c160a71a5a699d643600b49a`. Image, durée, montage, écran de marque et mix conservés. « Can You Hear The Music » de Ludwig Göransson vient du catalogue fourni par le propriétaire. Accents musicaux à 7,7 s et à 13,7 s, sur le saut d’une heure puis sur les résultats. Bruitages synthétisés du studio. −14,28 LUFS et −1,49 dBTP. Le test porte sur la demande d’aide dès l’ouverture. Comparer les vues et le visionnage moyen à 24 h et 72 h à la v49 « Same exam, two results », de même durée, dont l’accroche porte sur la préparation de son propre concours. Relever la rétention sur le tableau à 7,7 s si la courbe remonte. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/aa8ae6af858ecb3d968538d287ecbfbd9fc2ba59/welockin2/2026-12-07/youtube-1500/video-80-v1-en-studio-mix.mp4) · [Crédits du studio](https://github.com/GameNotCreator/video-design-ai-environnement/blob/e6baead5db9dae89c160a71a5a699d643600b49a/video/video-80/CREDITS)
+
+“Can you explain integrals?” Inès has a math exam coming up and asks for help.
+
+In the bottom scene, he locks his phone and works through the problem with her at the whiteboard. On results day, she has something to show him. WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#studytok #math #pixelart #lockin
