@@ -237,6 +237,24 @@ la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication
 | 2026-12-05 21:00 | video-71 « La coloc en pleurs » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 451916825 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2575675434731683712 |
 | 2026-12-11 02:00 | video-71 « La coloc en pleurs » v1 (EN) | YouTube Short | 451916859 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=9015677814768355438 |
 
+**07/12 07:40 : video-79 « Le don du sang » v1** (passe automatique de 06:36). Vu à ce passage : 24 dernières
+heures sans erreur (FR 06/12 08:00, 11:00, 14:00, 18:00, 21:00 et 07/12 00:00 publiés ; YouTube 06/12 23:00, 07/12
+02:00 et 05:00 publiés ; FR 07/12 08:00 et 11:00 en attente). **Impact** (Metricool, Instagram et Facebook jusqu'au
+06/12 23:05 UTC) : meilleure vidéo TikTok La tablette de mamie 743 (toutes les récentes entre 650 et 745) ; Instagram
+La patinoire 1 794 ; Facebook Le permis 5 924 (03/12) ; YouTube : une seule Short par nuit prend des vues (Same dog 154,
+Same test et Same idea 0), ce qui va dans le sens de la question posée le 06/12 (passer de 3 à 2 par nuit). Choix : plan
+du 06/12, créneau 14:00 = « La cabane (44, mercredi 09/12), puis Le don du sang (64) » ; lundi → ligne 64. Hook écrit
+raccourci pour tenir en 3 s (« Don du sang. / Ta pote flippe des aiguilles. », 2,9 s) ; hook EN « Blood drive. / Your
+friend can't do needles. » 77,8. Musique #4 (la moins récemment utilisée ; la #5 était sur video-78), sa reprise
+(0:26,75) sur « 15 min après ». Readcheck FR et EN exit 0 ; preflight 37 PASS après correction d'un true peak +1,7 dBTP
+(clic AAC à l'attaque de la musique : fondu d'entrée 0,2 s, −5,0 dBTP). `check_spacing.py` avant et après : 0
+publication à venir à moins de 3 h (07/12 11:00 → 14:00 ; YouTube : 13/12 05:00 → 23:00).
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-07 14:00 | video-79 « Le don du sang » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 457268371 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=912273019132790102 |
+| 2026-12-13 23:00 | video-79 « Le don du sang » v1 (EN) | YouTube Short | 457268384 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=8068545177900237117 |
+
 **07/12 03:15 : video-78 « La recette de maman » v1** (passe automatique de 02:36). Vu à ce passage : 24 dernières
 heures sans erreur (FR 06/12 08:00, 11:00, 14:00, 18:00, 21:00 et 07/12 00:00 publiés ; YouTube 06/12 23:00 et 07/12
 02:00 publiés). **Impact** (Metricool, Instagram et Facebook jusqu'au 06/12 23:05 UTC, TikTok toujours arrêté au 05/12
