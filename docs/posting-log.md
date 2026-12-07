@@ -83,8 +83,8 @@
 | 2026-12-03 20:00 (reprogrammé, jamais publié) | video-47 v1 « Le job étudiant » (FR, #lundi → #premierjour) | TikTok, Facebook Reel, Instagram Reel | 448716509 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-5313770934409212366 |
 | 2026-12-03 23:00 (reprogrammé, jamais publié) | video-46 v1 « Le petit frère » (FR, « ce week-end » → « cette semaine ») | TikTok, Facebook Reel, Instagram Reel | 448716570 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=1286463563757274972 |
 | 2026-12-06 04:00 (reprogrammé, jamais publié) | video-38 v1 « Erasmus » (EN) | YouTube Short | 448716649 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=6660102348576409547 |
-| 2026-12-07 00:00 (reprogrammé, jamais publié) | video-39 v1 « Le permis » (EN) | YouTube Short | 448716693 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-5593071540942716106 |
-| 2026-12-07 02:00 (reprogrammé, jamais publié) | video-40 v1 « Le projet » (EN) | YouTube Short | 448716762 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=3453903795908068733 |
+| 2026-12-07 00:00 (reprogrammé, jamais publié) | video-39 v1 « Le permis » (EN) | YouTube Short | 448716693 — **publié le 06/12 à 23:03** : https://www.youtube.com/shorts/tlsOcZEV0ZE | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-5593071540942716106 |
+| 2026-12-07 02:00 (reprogrammé, jamais publié) | video-40 v1 « Le projet » (EN) | YouTube Short | 448716762 — **publié** : https://www.youtube.com/shorts/WlwQFcTqTMs | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=3453903795908068733 |
 | 2026-12-07 04:00 (reprogrammé, jamais publié) | video-43 v1 « Le chien » (EN) | YouTube Short | 448716788 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-282422782135154168 |
 | 2026-12-04 08:00 (le créneau qu'elle visait : le matin avant le week-end) | video-61 v1 « La rando avec papa » (FR) | TikTok, Facebook Reel, Instagram Reel | 449129297 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-6411657258335975414 |
 | 2026-12-08 00:00 | video-61 v1 « La rando avec papa » (EN) | YouTube Short | 449129369 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-4335107854021868030 |
@@ -286,7 +286,7 @@ YouTube : 13/12 02:00 → 05:00).
 
 | Date | Vidéo | Réseaux | Id Metricool | Lien |
 |---|---|---|---|---|
-| 2026-12-07 11:00 | video-78 « La recette de maman » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 457092136 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=2725785355044865212 |
+| 2026-12-07 11:00 | video-78 « La recette de maman » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 457092136 — **publié** : https://www.tiktok.com/@welockin.study/video/7716500559922040103 · https://facebook.com/reel/1845417023435821 · https://www.instagram.com/reel/DgpK0bcgcyO/ | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=2725785355044865212 |
 | 2026-12-13 05:00 | video-78 « La recette de maman » v1 (EN) | YouTube Short | 457095374 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-1020419460186420466 |
 
 **06/12 23:35 : video-77 « Le dernier cours » v1** (passe automatique de 22:36). Vu à ce passage : 24 dernières
@@ -302,7 +302,7 @@ raccourcies), preflight 37 PASS. `check_spacing.py` avant et après : 0 publicat
 
 | Date | Vidéo | Réseaux | Id Metricool | Lien |
 |---|---|---|---|---|
-| 2026-12-07 08:00 | video-77 « Le dernier cours » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 456918594 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=5362034950291801998 |
+| 2026-12-07 08:00 | video-77 « Le dernier cours » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 456918594 — **publié** : https://www.tiktok.com/@welockin.study/video/7716454339421703457 · https://facebook.com/reel/1167662949410827 · https://www.instagram.com/reel/Dgo2YFBpuJm/ | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=5362034950291801998 |
 | 2026-12-13 02:00 | video-77 « Le dernier cours » v1 (EN) | YouTube Short | 456926848 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8425830044317168969 |
 
 **06/12 20:10 : video-76 « Le télescope » v1** (reprise après le reset de la limite, demandée par le client à 19:10 ;
@@ -316,7 +316,7 @@ ciel de nuit) au créneau de minuit. Musique #7 (coup à 0:24 sur Saturne). Read
 
 | Date | Vidéo | Réseaux | Id Metricool | Lien |
 |---|---|---|---|---|
-| 2026-12-07 00:00 | video-76 « Le télescope » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 456734717 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8902124470511382956 |
+| 2026-12-07 00:00 | video-76 « Le télescope » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 456734717 — **publié** : https://www.tiktok.com/@welockin.study/video/7716330906797083937 · https://facebook.com/reel/2231177887746902 · https://www.instagram.com/reel/Dgn_g-Axpia/ | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8902124470511382956 |
 | 2026-12-12 23:00 | video-76 « Le télescope » v1 (EN) | YouTube Short | 456734735 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-3870617065475782907 |
 
 **03/12 19:16 : video-75 « Le spectacle de Noël » v1** (passage de 18:36). **Impact** : TikTok Le binôme 723 vues

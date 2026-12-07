@@ -1,6 +1,6 @@
 # Ce qui marche — stats réelles et règles qui en découlent
 
-Mise à jour : **2026-12-06** (bilan de la semaine ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
+Mise à jour : **2026-12-07** (analyse quotidienne ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
 - **stats privées Windsor.ai** (TikTok Studio + YouTube Studio : rétention seconde par seconde, pays, sources de
   trafic) → `docs/stats/2026-11-25/windsor_*.csv`, procédure `docs/stats/windsor.md` ;
 - stats publiques (`python3 tools/stats.py`) → `docs/stats/2026-11-25/youtube.csv`, `tiktok.csv`.
@@ -11,6 +11,33 @@ Instagram `mystudy.skills`, Facebook `Welockin` (Instagram et Facebook : reliés
 Limites : petits volumes (quelques centaines de vues), une vidéo par concept. Ce sont des tendances à confirmer, pas
 des lois. Une vidéo de moins de 48 h n'est pas encore jugée (video-17, video-22 au 25/11). Les chiffres YouTube de
 Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
+
+## Analyse du 07/12 (12:50) : TikTok retient mieux, Instagram perce à tous les créneaux
+
+Sources : Windsor TikTok à jour (07/12 12:45) ; Metricool toujours arrêté au 06/12 23:05 UTC (un jour de retard, rien
+du 07/12) ; Windsor YouTube au 05/12 ; stats publiques du 07/12. Rien n'est jugé à 48 h de plus qu'hier : aucune règle ne
+change.
+
+- **TikTok** : les vues restent au premier lot (633 à 743 par vidéo), mais **le temps moyen monte**. Les 5 vidéos du
+  04/12 en journée : 2,7 à 3,8 s (médiane 3,2 s), 0,3 à 0,7 % vus en entier. Les 8 vidéos visibles depuis Le Nuclear
+  lock (05/12 00:00) : 3,7 à 5,8 s (médiane 4,7 s), 1,0 à 2,0 %. Record du compte : **Le dernier cours** (07/12 08:00),
+  5,8 s et 1,96 % en 5 h. La cause n'est pas isolée (des hooks « Tag … » et « Sois honnête … » des deux côtés). Au mieux
+  24 % de la durée regardée : encore sous les ~30 % qui feraient sortir une vidéo du premier lot.
+- **Instagram** (au 06/12 23:05) : **6 Reels de suite au-dessus de 1 250** depuis le 05/12 18:00, tous avec un hook
+  « Tag … », 27,6 à 35,6 % de zappeurs. Deux de ces percées sont à **11:00** (La tablette de mamie 1 254) et à **14:00**
+  (Le spectacle de Noël 1 272) : les premières à ces créneaux. Le 04/12, trois hooks « Tag … » à 11:00, 14:00 et 18:00
+  étaient restés sous 200. Le hook seul n'explique donc pas tout ; le compte prend peut-être de l'élan depuis le 05/12
+  au soir. La règle « pas de concept fort à 11:00 ni à 14:00 » est remise en question : à trancher le 08/12, quand ces
+  deux Reels auront 48 h et que Metricool aura les Reels du 07/12 (Le dernier cours 08:00, La recette de maman 11:00,
+  Le don du sang 14:00).
+- **Facebook** : plat, 183 à 288 vues par Reel du 04 au 06/12 ; plus rien au-dessus de 300 depuis Le permis (03/12,
+  5 924).
+- **YouTube** : toujours un seul Short poussé par nuit, et pas au même créneau : Same neighbor 948 à 02:00 (nuit du
+  06/12), Same dog 860 à 05:00 (nuit du 07/12) ; les quatre autres font 0 à 2 vues. Ce n'est pas l'heure : la question
+  posée au client (2 Shorts par nuit au lieu de 3) tient toujours.
+- **Total des vidéos du 06/12** (4 vidéos, 18:00 et 21:00 restés vides) : TikTok 2 838, Instagram 4 497, Facebook 636 ;
+  YouTube, nuit du 07/12 : 860.
+- **Contrôle des 3 h** (planning du 07/12 au 14/12) : 0 publication à venir à moins de 3 h d'une autre.
 
 ## Bilan de la semaine du 30/11 au 06/12 (rapport : `docs/reports/2026-12-06-semaine.md`)
 
@@ -427,8 +454,11 @@ Historique (20/11) : le pixel 2.5D écrase le motion design plat (48 vues contre
   est retirée : 4 Reels publiés à 00:00, tous âgés de plus de 48 h, sont restés sous 300 vues (Le voisin 132,
   Minuit 163, Le petit frère 172, Le Nuclear lock 280). Les percées sont venues à 08:00 (La rando avec papa 1 442) et à
   21:00 (La fête surprise 1 638). À 11:00 et 14:00 : aucune percée en deux semaines.
+  **Remise en question le 07/12** : La tablette de mamie (06/12 11:00) 1 254 et Le spectacle de Noël (06/12 14:00)
+  1 272, à 13–16 h. À trancher le 08/12 (48 h) ; d'ici là on garde la règle.
 - **Hook « Tag … » (test du 07 au 13/12)** : 4 des 5 percées Instagram de la semaine du 30/11. Une seule a plus de 48 h
-  (La fête surprise) : c'est un test, pas encore une règle.
+  (La fête surprise) : c'est un test, pas encore une règle. Au 07/12 : 6 Reels « Tag … » de suite au-dessus de 1 250 sur Instagram
+  depuis le 05/12 18:00 ; mais 3 « Tag … » du 04/12 sous 200 ; sur TikTok, aucune différence de vues.
 - **Hook = une question sur la vie du spectateur, sujet à son heure (hypothèse du 28/11, à tester)** : Le sommeil
   (« t'as dormi à quelle heure hier ? », publié à 23 h) fait 1 287 vues Instagram contre 149–214 pour les autres. À tester
   sur deux vidéos (Le petit frère dimanche 20:00 « T'as promis quoi à ton petit frère ce week-end ? », Le job étudiant

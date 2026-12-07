@@ -15,12 +15,15 @@ correspond au créneau libre, dans cet ordre :
 
 | Créneau | Lignes |
 |---|---|
-| 08:00 | Le dernier cours (62) |
-| 11:00 | Les échecs de papi (55, un dimanche), puis La recette de maman (56) |
-| 14:00 | La cabane (44, **mercredi 09/12**), puis Le don du sang (64) |
-| 18:00 | Le tutorat (59), puis Le chat de la coloc (61) |
+| 08:00 | ~~Le dernier cours (62)~~ fait ; Le premier Noël loin (65, avant le 24/12), puis La lettre au Père Noël (66, avant le 20/12) |
+| 11:00 | Les échecs de papi (55, un dimanche : 13/12) ; les autres jours Le mémoire (11) ; ~~La recette de maman (56)~~ faite |
+| 14:00 | La cabane (44, **mercredi 09/12**) ; les autres jours L'oral d'éloquence (67), puis La salle de sport (5) ; ~~Le don du sang (64)~~ fait |
+| 18:00 | ~~Le tutorat (59)~~ fait ; Le chat de la coloc (61), puis La dernière soirée (68) |
 | 21:00 | La raclette (58), puis Le pari (60) |
 | 00:00 | Tous les écrans (63) |
+
+Revu le 07/12 (analyse de 12:50) : 56, 59, 62 et 64 faites ; 4 lignes ajoutées (65 à 68) pour que 08:00, 14:00 et
+18:00 aient encore une ligne. Toutes avec un hook « Tag … » (test de la semaine) et quelqu'un qui compte sur lui.
 
 Si aucune ligne ne correspond au créneau libre, prendre la première de la liste.
 En dernier : Le mémoire (11), puis La salle de sport (5). À date fixe : Le cadeau de Noël (35, du 14 au 22/12) et
@@ -92,6 +95,10 @@ Preuve du jour pour la règle « un être vivant qui attend » : sur @welockin.s
 | 62 | Le dernier cours | le dernier cours de son vieux prof d'histoire avant la retraite, la promo a préparé une carte : scrolle au dernier rang, rate les applaudissements, la carte passe sans sa signature / téléphone verrouillé, il est au premier rang, il signe, le prof lui serre la main ; la photo de promo avec le prof : sans lui / à côté du prof — viser **08:00** ; hook « Tag le prof qui t'a donné envie. » ; un prof, comme La permanence | **fait** : video-77 (FR 07/12 08:00, EN YouTube 13/12 02:00) |
 | 63 | Tous les écrans | la veille du partiel, il révise sur son PC : il a bloqué son téléphone mais ouvre des vidéos sur son PC, trois heures passent / une session WeLockIn verrouille d'un coup son téléphone et son PC Windows, il finit le chapitre ; au partiel : page blanche sur la question du chapitre / il la remplit, son binôme l'attend à la sortie — viser **00:00** ; hook « Tag le pote qui bloque son tel, pas son PC. » ; notre différence produit (une session verrouille tous les appareils, iOS, macOS, Windows : `facts.md`) | à faire (ajoutée le 06/12, bilan) |
 | 64 | Le don du sang | la collecte de sang du campus, sa pote a peur des aiguilles, « Tu viens avec moi ? » : scrolle, « La prochaine fois », elle n'y va pas / téléphone verrouillé, il l'accompagne, elle lui serre la main pendant le prélèvement ; après : la chaise vide / les deux pansements et les biscuits — viser **14:00** ; hook « Tag le pote qui a peur des aiguilles. » ; une amie compte sur lui, humour et entraide | **fait** : video-79 (FR 07/12 14:00, EN YouTube 13/12 23:00) |
+| 65 | Le premier Noël loin | le 23/12, Matteo, son pote Erasmus venu d'Italie, ne rentre pas pour Noël, « Tu fais quoi le 24 ? » : scrolle et ne répond pas, Matteo mange seul dans la cuisine vide de la résidence / téléphone verrouillé, il finit ses révisions à temps et l'emmène chez ses parents, sa mère ajoute une assiette ; au Nouvel An : un « Buon anno » resté sans réponse / la photo de famille, Matteo au milieu — viser **08:00**, **avant le 24/12** ; hook « Tag le pote qui passe Noël loin de chez lui. » ; quelqu'un qui attend + Noël en famille (La patinoire 1 794 et La tablette de mamie 1 254 sur Instagram) ; frame 0 = Matteo seul à la table de la cuisine, le message à l'écran | à faire (ajoutée le 07/12) |
+| 66 | La lettre au Père Noël | sa petite sœur (6 ans) veut écrire sa lettre, « Tu m'aides ? Je sais pas écrire trottinette » : scrolle, elle gribouille seule, la lettre reste sur la table sans timbre / téléphone verrouillé, il l'aide à écrire, ils la postent ensemble ; le matin de Noël : elle demande pourquoi le Père Noël n'a pas répondu / elle lit la réponse qu'il a écrite en cachette — viser **08:00**, **avant le 20/12** ; hook « Tag le grand frère qui écrivait au Père Noël. » ; frame 0 = la petite sœur qui lui tend la feuille et le crayon | à faire (ajoutée le 07/12) |
+| 67 | L'oral d'éloquence | sa pote passe la finale du concours d'éloquence de la fac et veut répéter devant lui, « Tu m'écoutes une fois ? » : scrolle, elle répète seule devant le miroir, sur scène elle se fige / téléphone verrouillé, il l'écoute trois fois et lui montre où respirer ; sur scène, elle gagne et le montre du doigt dans la salle — viser **14:00** ; hook « Tag le pote qui t'a fait répéter. » ; une amie compte sur lui (Le tutorat, La permanence 1 361 sur Instagram) | à faire (ajoutée le 07/12) |
+| 68 | La dernière soirée | son coloc part six mois en échange demain à 6 h, « Une dernière partie de cartes ? » : scrolle dans sa chambre, au matin un mot sur le frigo « Salut, à dans six mois » / téléphone verrouillé, ils cuisinent et jouent jusqu'à minuit, il l'accompagne au bus ; un mois après : un message vu, sans réponse / un colis de Montréal avec une carte « Pour ma revanche » — viser **18:00** ; hook « Tag le coloc qui va te manquer. » ; une coloc (La coloc en pleurs 1 305, 27,6 % de zappeurs, le plus bas de la semaine) | à faire (ajoutée le 07/12) |
 | 11 | Le mémoire | les mois de rédaction : scrolle / écrit ; soutenance : page blanche, jury perplexe / applaudissements | à faire |
 | 5 | La salle de sport | scrolle entre les séries / s'entraîne ; six mois après, la différence se voit | à faire (descendue le 27/11 : règle « objet ou système » de `docs/performance-notes.md`) |
 | 34 | Le chat | son chat veut jouer, la ficelle dans la gueule : scrolle, le chat abandonne et s'endort seul / téléphone verrouillé, ils jouent ; un mois après : chat qui boude / chat sur ses genoux — viser **17:00** ; hook « Ton chat t'a vu lever les yeux aujourd'hui ? » — un être vivant qui attend | fait (video-57), programmé 01/12 17:00 (YouTube EN 05/12 02:00) |
