@@ -268,7 +268,7 @@ publication à venir à moins de 3 h (07/12 11:00 → 14:00 ; YouTube : 13/12 05
 
 | Date | Vidéo | Réseaux | Id Metricool | Lien |
 |---|---|---|---|---|
-| 2026-12-07 14:00 | video-79 « Le don du sang » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 457268371 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=912273019132790102 |
+| 2026-12-07 14:00 | video-79 « Le don du sang » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 457268371 — **publié** : https://www.tiktok.com/@welockin.study/video/7716548542411590951 · https://www.instagram.com/reel/DgpgO44hL-p/ · https://facebook.com/reel/1932913341413448 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=912273019132790102 |
 | 2026-12-13 23:00 | video-79 « Le don du sang » v1 (EN) | YouTube Short | 457268384 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=8068545177900237117 |
 
 **07/12 03:15 : video-78 « La recette de maman » v1** (passe automatique de 02:36). Vu à ce passage : 24 dernières
