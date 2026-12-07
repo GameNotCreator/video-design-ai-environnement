@@ -82,3 +82,31 @@ It’s your last night at home. Would you put your phone down to learn your mom�
 In the bottom scene, he locks his phone, cooks with her and writes down the recipe. A month later, he makes her gratin for his flatmates. WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows and macOS at welock.in
 
 #studentlife #cooking #pixelart #lockin
+
+
+## Passage de 09 h
+
+Metricool confirme la publication de « Same mom, two dinners. Top or bottom? » au créneau de 09 h, ID 457207831. [Short](https://www.youtube.com/shorts/2e_nIvJNCFM) · [Planificateur](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=8780997472381519360)
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut | Planificateur |
+|---|---|---|---|---|
+| 7 décembre à 12 h | YouTube, Short anglais de 24,2 s | Same friend, two afternoons. Top or bottom? | `PENDING`, ID 457333771 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=5533469438727963609) |
+| 7 décembre à 10 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média prêt localement, créneau libre | |
+
+Le calendrier Welockin2 (8497660) confirme la publication automatique sur la chaîne `UCpZ6rMCtIjkvEBMBrAxe12A`, avec trois heures entre le créneau de 09 h et celui de midi. Le MP4 épinglé renvoie HTTP 200 et correspond au master contrôlé en H.264 1080×1920.
+
+Les réglages TikTok, la fiche de marque et le planificateur affichent `@mystudyskills.ger`. Le rapport indique `@welockin.germany` pour les cinq mêmes identifiants de publication. Le pseudo public actuel reste à confirmer. Le créneau vidéo de 10 h reste libre après le dernier carrousel publié le 4 décembre à 16 h. La v43 est intacte et conserve « Acid Rain (Slowed) » de lucii. et les bruitages du studio. Le test préparé porte sur la première phrase de la légende, « Die Leine hat er schon im Maul. » [Adaptation v43](../2026-12-04/suivi.md#der-hund-wartet-auf-seine-runde)
+
+Le rapport YouTube totalise 19 702 vues sur 25 Shorts mesurés et 325 abonnés. À environ 75 h, deux Shorts de 24,2 s diffusés à 06 h en écran partagé ont donné 1 108 vues et 13 s de visionnage moyen pour « Same exam, two results » le 4 décembre, et 1 029 vues et 9 s pour « Same sister, two housewarmings » le 3 décembre au relevé effectué au même âge. La valeur cumulée actuelle de ce dernier est 1 085 vues. Les courbes de rétention restent indisponibles. Les vues quotidiennes de la chaîne sont de 4 858, 6 752 et 8 245 du 2 au 4 décembre.
+
+Le rapport TikTok indique 12 vues sur sept posts le 2 décembre, 16 sur cinq des sept posts le 3 et zéro sur les cinq posts confirmés du 4. À environ 74 h pour le créneau de 07 h, la vidéo du 4 affiche zéro vue, une seconde de visionnage moyen, zéro compte touché et zéro « Pour toi » et complétion. Le chiffre de visionnage associé à zéro vue reste incohérent. La vidéo du 2 affichait deux vues, deux comptes touchés et cinq secondes. Le carrousel du 3 affichait deux vues, un compte touché et une seconde. Les deux affichaient zéro trafic « Pour toi ». Les carrousel et vidéo de 04 h et 07 h du 4 ont dépassé 72 h avec zéro vue. Le calendrier confirme leur publication et aucune inéligibilité n’est signalée. La comparaison des totaux sur trois jours au même âge reste incomplète.
+
+### Le don du sang
+
+Vidéo 79 de Claude, master anglais `video/video-79/output/video-79_v1_en.mp4` au commit `90da804af0c1ebdcfebd08e10576b804ee8e3265`. Image, montage, durée, écran de marque et mix anglais conservés. « GALAXY! » d’IMPXSTR, catalogue fourni par le propriétaire, et bruitages synthétisés du studio. Reprise musicale à 7,7 s sur « 15 MIN LATER ». −14,02 LUFS et −4,99 dBTP. Tester la question directe « Will you come with me? » dès l’ouverture et comparer les vues et le visionnage moyen à 24 h et 72 h avec des Shorts de 24,2 s en écran partagé. Si la courbe de rétention remonte, relever la tenue au saut de 15 minutes. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/c13883f24ef38cd8507e3ffb03dbb1631bf97e33/welockin2/2026-12-07/youtube-1200/video-79-v1-en-studio-mix.mp4) · [Crédits du studio](https://github.com/GameNotCreator/video-design-ai-environnement/blob/90da804af0c1ebdcfebd08e10576b804ee8e3265/video/video-79/CREDITS)
+
+“Will you come with me?” She’s nervous about needles and doesn’t want to go to the blood drive alone.
+
+In the bottom scene, he locks his phone and takes her hand. Afterward, they share biscuits. WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#friendship #studentlife #pixelart #lockin
