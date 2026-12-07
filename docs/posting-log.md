@@ -237,6 +237,23 @@ la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication
 | 2026-12-05 21:00 | video-71 « La coloc en pleurs » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 451916825 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2575675434731683712 |
 | 2026-12-11 02:00 | video-71 « La coloc en pleurs » v1 (EN) | YouTube Short | 451916859 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=9015677814768355438 |
 
+**07/12 23:10 : video-83 « Le premier Noël loin » v1** (passe automatique de 22:36). Vu à ce passage : 24 dernières
+heures sans erreur (FR 06/12 21:00 à 07/12 21:00 publiés sur les trois réseaux, dont La raclette 21:00 : TikTok
+7716668129497173287, Instagram DgqVLoOu4-d, Facebook 1881416063206633 ; YouTube 06/12 23:00, 07/12 02:00 et 05:00
+publiés). **Impact** (Metricool toujours arrêté au 06/12 23:05 UTC) : meilleures TikTok La tablette de mamie 743,
+Instagram La patinoire 1 794, Facebook Le permis 5 924 ; TikTok public : Le tutorat 625 en 5 h, La raclette 224 en
+1,7 h, toutes les vidéos du 07/12 entre 615 et 670 ; YouTube Same neighbor 949, Same dog 931 ; les 4 Shorts non publics
+le sont toujours (Same idea, Same test, Same trip, Same application). Choix : plan du 07/12, créneau 08:00 → ligne 65
+(quelqu'un qui attend + Noël en famille, avant le 24/12). Hook écrit « Seul à Noël. / Sauf si tu réponds. » 2,9 s,
+6 mots (« Matteo passe Noël seul. … » faisait 3,6 s) ; hook EN « Matteo spends Christmas alone. / Unless you answer. »
+80,8. Musique #6 (la moins utilisée récemment), sa montée (14,42 s) sur le saut au 24/12. Readcheck FR et EN sans
+BAD ; preflight 37 PASS ; −13,9 LUFS, crête −2,9 dBFS (mix), 3,0 Mo FR et EN. `check_spacing.py` avant et après : 0 publication à venir à moins de 3 h (08/12 00:00 → 08:00 ; YouTube : 14/12 23:00 → 15/12 02:00).
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-08 08:00 | video-83 « Le premier Noël loin » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 458512613 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=5521065374724475320 |
+| 2026-12-15 02:00 | video-83 « Le premier Noël loin » v1 (EN) | YouTube Short | 458512638 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2462657766341653442 |
+
 **07/12 19:40 : video-82 « Tous les écrans » v1** (passe automatique de 18:36). Vu à ce passage : 24 dernières heures
 sans erreur (FR 06/12 21:00 à 07/12 18:00 publiés sur les trois réseaux, dont Le tutorat 18:00 : TikTok
 7716616560986639655, Instagram Dgp-BXYS_5M, Facebook 1631862194892758 ; YouTube 06/12 23:00, 07/12 02:00 et 05:00
