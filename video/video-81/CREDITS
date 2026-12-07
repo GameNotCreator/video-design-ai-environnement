@@ -1,0 +1,29 @@
+video-81 "La raclette" — third-party material and licences
+
+Music
+- "Nightcrawler (Instrumental)" — fam0uz (catalogue row 3), https://www.youtube.com/watch?v=aQkfOkFvx2U — supplied by the
+  client (catalogue assets/music); licence not stated on YouTube: rights not verified. Used in mix.py from the top of the
+  track: its quiet intro (lifted x1.8) under Friday evening, its first big hit (track 7.70 s) on the cut to 21:00 (film
+  7.70), the group photo 12 beats later (film 13.55, 123 BPM).
+
+Code
+- px.js, kit.js, fx.js, post_ts.js, tools/render_range.mjs: from Lemo-Opuscar by Lemomo (LemoLab), styles/hd-2d/demo,
+  https://github.com/lemomo-ai/lemo-opuscar — MIT License, Copyright (c) 2026 Lemomo (LemoLab).
+- people.js, scene.js, ui.js, extra.js: written for this studio, after the techniques of the same demo.
+- three.js r170 (MIT) and the lemo-opuscar core render tools (MIT), loaded from the library at render time.
+
+Fonts (SIL Open Font License 1.1, licence texts in fonts/)
+- Cinzel — Natanael Gama · EB Garamond — Georg Duffner, Octavio Pardo · Figtree — Erik Kennedy
+  Source: https://github.com/google/fonts/tree/main/ofl
+
+Images
+- assets/logo-mascot.png: the WeLockIn logo, from welock.in (the client's own brand).
+- The lock card, the speech bubbles, the close up of the raclette pan, the camera's viewfinder, the living room of the
+  flat (wallpaper, snowy window, sofa, door, checked tablecloth, raclette grill, cheese board, pot of pasta, potatoes,
+  paper bag, camera on a tripod), him, Léa and Sami: drawn in code (extra.js, scene.js, people.js); a generic lock, not
+  any real app's UI, and no brand on the bag or the grill.
+
+Sound effects
+- room tone, padlock click, the sofa, steps, the front door, the wooden board, chairs, the grill's switch and its
+  sizzle, the lid of the pot, rise, the camera's self-timer beeps and shutter: synthesized in mix.py (numpy,
+  tools/mixkit.py, lemo-opuscar core/audio/sfx.py, MIT).
