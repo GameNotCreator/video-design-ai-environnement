@@ -59,8 +59,8 @@ Une vidéo n'est livrée que si **tout** ceci est vrai (`references/niveau-quali
    le moment fort, −14 LUFS, true peak ≤ −1 dBTP.
 8. **Lisible sur un téléphone** : boîtes de dialogue en serif italique ≥ 58 px, hook ≥ 72 px, `readcheck` OK dans les
    **deux** langues.
-9. **Fin** : « Même X. Deux Y. » puis « Haut ou bas ? » sur noir, puis la carte crème `#F5F0E8` avec le vrai logo,
-   « welock.in » et « iOS · Windows · macOS », tenue 2,5–3,2 s.
+9. **Fin** : « Même X. Deux Y. » puis « Haut ou bas ? » sur noir, puis l'écran de fin (client, 08/12) : fond sombre,
+   l'icône de l'app seule au centre (vrai logo sur carré crème arrondi), aucun texte, tenue 2,5–3,2 s.
 10. **Revue honnête** : chaque plan noté /10 (lisibilité, rythme, continuité, branding, hook), tout ce qui est ≤ 7
     corrigé, 2 à 4 rounds. Le test « une phrase sans le son » passe.
 

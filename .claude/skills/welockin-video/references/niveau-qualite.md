@@ -41,8 +41,9 @@ Une vidéo part quand chaque ligne est vraie. Ce qui ne se mesure pas se regarde
 
 ## Fin
 
-- « Même X. / Deux Y. » puis « Haut ou bas ? » sur noir (1 s chacun au moins), puis carte crème `#F5F0E8` avec le vrai
-  logo (`assets/logo-mascot.png`, jamais redessiné), « welock.in », la ligne et « iOS · Windows · macOS ».
+- « Même X. / Deux Y. » puis « Haut ou bas ? » sur noir (1 s chacun au moins), puis l'écran de fin du client (08/12) :
+  fond sombre, l'icône de l'app seule au centre (vrai logo `assets/logo-mascot.png` sur carré crème arrondi, jamais
+  redessiné), ombre douce, lueur rouge légère dessous, aucun texte.
 - La carte tient 2,5–3,2 s. Pas de « follow for more ».
 
 ## Revue

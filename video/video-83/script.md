@@ -48,3 +48,7 @@ bottom? » · « Block your distractions. »
 ## Journal des versions
 
 - v1 (07/12) : première version, FR (TikTok, Facebook, Instagram) et EN (YouTube).
+- v2 (08/12) : demande du client « règle l'écran de fin comme ça » (image de référence) : la carte crème avec
+  « Bloque tes distractions. » et « iOS · Windows · macOS » devient un écran sombre avec l'icône de l'app seule au centre
+  (vrai logo sur carré crème arrondi, ombre douce, lueur rouge légère), sans texte. Seules les 3,2 dernières secondes
+  (21,0 → 24,2 s) sont refaites, en FR et en EN ; image, son et durée identiques avant 21,0 s. Description reprise de la v1.

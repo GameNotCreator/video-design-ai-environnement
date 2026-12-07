@@ -2,7 +2,7 @@
 
 | File | What it is | Use |
 |---|---|---|
-| `logo-mascot.png` | 512×512, mascot in red fez peeking over the `welock.in` wordmark, cream background | end card, last 2–3 s of every video (real image, never redrawn) |
+| `logo-mascot.png` | 512×512, mascot in red fez peeking over the `welock.in` wordmark, cream background | end card, last 2–3 s of every video, as the app icon on a dark screen (real image, never redrawn) |
 | `app-icon.png` | 180×180 app icon | small device / app-icon moments |
 | `images/og-card.png` | 1200×630 social card: lock icon + wordmark + tagline + mascot | reference for wordmark and type |
 | `images/peep.webp` | the mascot alone, transparent | reference for the pixel sprite of the mascot |
@@ -43,5 +43,7 @@ These follow from the style's own rules (`STYLE.md` §3, §8); the story of each
   (every device locking at once: Mac, iPhone, iPad, Windows PC); *shadows jump when a light is lit* (the session starts);
   *RPG grammar* (a "Nuclear Lock" chapter card, a dialogue box for the inner voice that wants to scroll).
 - UI metal: gold or copper plate + cream paper white (`#F5F0E8`) text over the dark translucent plate.
-- End card: cut or fade to the cream `#F5F0E8` plate, `logo-mascot.png` centred, "welock.in" + platforms line
-  (iOS · macOS · Windows) in Figtree, ink `#1A1714`. This is the one place the film leaves the diorama.
+- End card (client, 08/12, from a reference image): fade from black to a dark screen (near black, soft radial
+  lift around the icon), `logo-mascot.png` on its cream rounded square (the app icon, ~344 px in 1080, corner radius
+  22 %, centre y ≈ 820), soft drop shadow, a faint red glow below. **No text.** This is the one place the film leaves
+  the diorama.

@@ -1,7 +1,7 @@
 // Canvas2D overlay (1080x1920): RPG dialogue boxes, wrapped text cards, WeLockIn end card.
 import * as ST from './story.js';
 import { extra, extraTexts } from './extra.js';
-const { T, LINES, TXT1, TXT2, LINE, PLAT, CAPTION, SERIES } = ST;
+const { T, LINES, TXT1, TXT2, CAPTION, SERIES } = ST;
 // optional big counter (clock, year, battery, countdown): COUNTER = [[t, text], ...]; CNT = { end, y0, y1, size, alert: [a, b] }
 const COUNTER = ST.COUNTER || [], CNT = ST.CNT || {};
 const clockAt = t => { let s = COUNTER.length ? COUNTER[0][1] : ''; for (const [a, v] of COUNTER) if (t >= a) s = v; return typeof s === 'function' ? s(t) : s; };
@@ -85,20 +85,25 @@ function textCards(g, t) {
     L2.forEach((l, i) => spaced(g, l, W / 2, y + 92 + i * 72 + (1 - eo(seg(t, T.txt2, T.txt2 + .5))) * 12, 4)); g.restore(); }
 }
 
-// —— End card: cream plate, real logo, Download now, platforms ——
+// —— End card (client, 08/12: « règle l'écran de fin comme ça »): dark screen, the real logo on its cream rounded
+// square (the app icon), alone, slightly above the centre; a soft shadow and a faint red glow below. No text. ——
+const ICON = { cx: 540, cy: 820, s: 344, r: .22 };
 function endCard(g, t) {
   if (t < T.card) return;
-  g.fillStyle = LOGO_BG; g.fillRect(0, 0, W, H);
-  const la = ss(seg(t, T.logo, T.logo + .45)), ls = lerp(.97, 1, eo(seg(t, T.logo, T.logo + .6))), S = 640 * ls;
-  g.save(); g.globalAlpha = la; g.imageSmoothingQuality = 'high'; g.drawImage(logo, W / 2 - S / 2, 740 - S / 2, S, S); g.restore();
-  const pa = ss(seg(t, T.line, T.line + .35)), py = 1170 + (1 - eo(seg(t, T.line, T.line + .45))) * 12;
-  if (pa > 0) { g.save(); g.globalAlpha = pa; g.font = '800 52px Figtree'; g.fillStyle = INK; g.textAlign = 'center'; g.textBaseline = 'middle';
-    wrap(g, LINE, 860).forEach((l, i) => g.fillText(l, W / 2, py + i * 66)); g.restore(); }
-  const qa = ss(seg(t, T.plat, T.plat + .35)), qy = 1360;
-  if (qa > 0) { g.save(); g.globalAlpha = qa; g.font = '700 40px Figtree'; const tw = g.measureText(PLAT).width, pw = tw + 120, ph = 96;
-    g.fillStyle = INK; g.beginPath(); g.roundRect(W / 2 - pw / 2, qy - ph / 2, pw, ph, ph / 2); g.fill();
-    g.fillStyle = RED; g.beginPath(); g.arc(W / 2 - pw / 2 + 46, qy, 9, 0, Math.PI * 2); g.fill();
-    g.fillStyle = CREAM; g.textAlign = 'left'; g.textBaseline = 'middle'; g.fillText(PLAT, W / 2 - pw / 2 + 74, qy + 2); g.restore(); }
+  const { cx, cy } = ICON;
+  const bg = g.createRadialGradient(cx, cy - 60, 30, cx, cy, 1300);
+  bg.addColorStop(0, '#151215'); bg.addColorStop(.4, '#0C0A0C'); bg.addColorStop(1, '#040304');
+  g.fillStyle = bg; g.fillRect(0, 0, W, H);
+  const la = ss(seg(t, T.logo, T.logo + .45)), S = ICON.s * lerp(.97, 1, eo(seg(t, T.logo, T.logo + .6))), R = S * ICON.r;
+  const gl = g.createRadialGradient(cx, cy + 250, 10, cx, cy + 250, 320);
+  gl.addColorStop(0, `rgba(140,20,22,${.18 * la})`); gl.addColorStop(1, 'rgba(140,20,22,0)');
+  g.fillStyle = gl; g.fillRect(0, cy - 120, W, 760);
+  g.save(); g.globalAlpha = la;
+  g.shadowColor = 'rgba(0,0,0,.8)'; g.shadowBlur = 80; g.shadowOffsetY = 20;
+  g.fillStyle = LOGO_BG; g.beginPath(); g.roundRect(cx - S / 2, cy - S / 2, S, S, R); g.fill();
+  g.shadowColor = 'rgba(0,0,0,0)'; g.shadowBlur = 0; g.shadowOffsetY = 0;
+  g.beginPath(); g.roundRect(cx - S / 2, cy - S / 2, S, S, R); g.clip();
+  g.imageSmoothingQuality = 'high'; g.drawImage(logo, cx - S / 2, cy - S / 2, S, S); g.restore();
   const fin = seg(t, T.card, T.card + .3); if (fin < 1) { g.fillStyle = `rgba(0,0,0,${1 - ss(fin)})`; g.fillRect(0, 0, W, H); }
 }
 
@@ -133,7 +138,6 @@ export function texts(t) {
   for (const L of LINES) if (t >= L.a && t < L.b) out.push({ id: L.id, text: L.text, x0: BOX.x, y0: L.y ?? BOX.y, x1: BOX.x + BOX.w, y1: (L.y ?? BOX.y) + BOX.h });
   if (t >= T.txt && t < T.txtOut) out.push({ id: 't1', text: TXT1, x0: 110, y0: 510, x1: 970, y1: 680 });
   if (TXT2 && t >= T.txt2 && t < T.txtOut) out.push({ id: 't2', text: TXT2, x0: 140, y0: 720, x1: 940, y1: 900 });
-  if (t >= T.line) out.push({ id: 'line', text: LINE, x0: 160, y0: 1130, x1: 920, y1: 1270 });
-  if (t >= T.plat) out.push({ id: 'pl', text: PLAT, x0: 150, y0: 1312, x1: 930, y1: 1408 });
+  // the end card has no text since 08/12 (the wordmark is part of the logo)
   return out;
 }

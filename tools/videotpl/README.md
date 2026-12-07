@@ -5,7 +5,7 @@
 - **story.js** : la source unique de vérité. `DUR`, `T` (au minimum `capOut`, `txt`, `txt2`, `txtOut`, `card`, `logo`,
   `line`, `plat`), `SHOTS` + `shotAt` (`room` / `black` / `card`), `CAPTION` (hook écrit, une ligne), `LINES`
   (`{ id, who, text, a, b, y? }` : boîtes de dialogue, `y` pour placer la boîte), `COUNTER` + `CNT` (horloge / âge /
-  jour en haut, facultatif), `EVENTS` (sons, lus par mix.py), `TXT1`, `TXT2`, `LINE`, `PLAT`.
+  jour en haut, facultatif), `EVENTS` (sons, lus par mix.py), `TXT1`, `TXT2` (`LINE` et `PLAT` ne s'affichent plus depuis le 08/12 : l'écran de fin n'a plus de texte).
   Langue : `export const EN = new URLSearchParams(globalThis.location?.search || '').get('lang') === 'en'` puis
   `EN ? '…' : '…'` pour chaque texte → version anglaise avec `--q 'ss=1&lang=en'` (exemple : video-34).
 - **scene.js** : `build()` → `{ scene, update(t, shot, cam, post, renderer) }` ; personnages `makePerson(look, frames)`

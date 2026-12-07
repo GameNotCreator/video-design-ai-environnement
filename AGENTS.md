@@ -272,7 +272,9 @@ pas** : elle est remplacée par la charte WeLockIn (`brand/welockin/BRAND.md`) e
   (bas du texte au-dessus de y = 1480). Le texte de hook à l'écran : Cinzel ou la serif, ≥ 72 px.
 - **Cadrage vertical du style** : le héros fait 1/12–1/8 de la hauteur dans les plans larges (règle du style), mais les
   moments clés le montrent à ≥ 1/4 de la hauteur (DIRECTOR.md §8) : plongée basse et proche, *dive low and close*.
-- **Fin** : carte crème `#F5F0E8` avec le logo réel, "welock.in", "iOS · macOS · Windows", tenue ≥ 2 s. Pas de
+- **Fin** : écran sombre, l'icône de l'app au centre (le vrai logo `logo-mascot.png` sur son carré crème aux coins arrondis,
+  ~344 px, centre à y ≈ 820), une ombre douce et une lueur rouge très légère dessous, **aucun texte** (demande du client
+  du 08/12, image de référence ; le modèle `tools/videotpl/ui.js` le fait), tenue ≥ 2 s. Pas de
   "follow for more".
 - **Export propre** : pas de filigrane, pas de crédit LemoLab, jamais "HD-2D" ni un jeu de référence nommé à l'écran.
 
