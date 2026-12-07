@@ -237,6 +237,22 @@ la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication
 | 2026-12-05 21:00 | video-71 « La coloc en pleurs » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 451916825 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2575675434731683712 |
 | 2026-12-11 02:00 | video-71 « La coloc en pleurs » v1 (EN) | YouTube Short | 451916859 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=9015677814768355438 |
 
+**07/12 11:20 : video-80 « Le tutorat » v1** (passe automatique de 10:36). Vu à ce passage : 24 dernières heures
+sans erreur (FR 06/12 11:00 à 07/12 11:00 publiés, dont 07/12 08:00 et 11:00 sur les trois réseaux ; YouTube 06/12
+23:00, 07/12 02:00 et 05:00 publiés). **Impact** (Metricool en retard d'un jour, arrêté au 06/12 23:05 UTC) : meilleure
+vidéo TikTok La tablette de mamie 743 ; Instagram La patinoire 1 794 ; Facebook Le permis 5 924 ; YouTube Same dog 860
+vues en 5,5 h (Same idea et Same test à 0 : encore un seul Short par nuit qui décolle, ce qui va dans le sens de la
+question du 06/12, 3 → 2 par nuit). Choix : plan du 06/12, créneau 18:00 → ligne 59 (adaptée : il est déjà à la table de
+la BU en haut aussi, l'écart se joue sur la réponse). Hook écrit « Partiel de maths. / Tu as promis de l'aider. » 2,9 s ;
+hook EN réécrit « Math exam. / You can't bail on her. » 81,4 (47 avant). Musique #2, son premier coup sur « 1 h après ».
+Readcheck FR et EN exit 0 ; preflight 37 PASS. `check_spacing.py` avant et après : 0 publication à venir à moins de 3 h
+(07/12 14:00 → 18:00 ; YouTube : 13/12 23:00 → 14/12 02:00).
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-07 18:00 | video-80 « Le tutorat » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 457483709 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8303492399798531729 |
+| 2026-12-14 02:00 | video-80 « Le tutorat » v1 (EN) | YouTube Short | 457483751 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=5958750861720372369 |
+
 **07/12 07:40 : video-79 « Le don du sang » v1** (passe automatique de 06:36). Vu à ce passage : 24 dernières
 heures sans erreur (FR 06/12 08:00, 11:00, 14:00, 18:00, 21:00 et 07/12 00:00 publiés ; YouTube 06/12 23:00, 07/12
 02:00 et 05:00 publiés ; FR 07/12 08:00 et 11:00 en attente). **Impact** (Metricool, Instagram et Facebook jusqu'au
