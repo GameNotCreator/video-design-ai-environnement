@@ -237,6 +237,25 @@ la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication
 | 2026-12-05 21:00 | video-71 « La coloc en pleurs » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 451916825 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2575675434731683712 |
 | 2026-12-11 02:00 | video-71 « La coloc en pleurs » v1 (EN) | YouTube Short | 451916859 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=9015677814768355438 |
 
+**07/12 19:40 : video-82 « Tous les écrans » v1** (passe automatique de 18:36). Vu à ce passage : 24 dernières heures
+sans erreur (FR 06/12 21:00 à 07/12 18:00 publiés sur les trois réseaux, dont Le tutorat 18:00 : TikTok
+7716616560986639655, Instagram Dgp-BXYS_5M, Facebook 1631862194892758 ; YouTube 06/12 23:00, 07/12 02:00 et 05:00
+publiés). **Impact** (Metricool toujours arrêté au 06/12 23:05 UTC) : meilleures TikTok La tablette de mamie 743,
+Instagram La patinoire 1 794, Facebook Le permis 5 924 ; TikTok public : Le télescope 717, Le dernier cours 670, Le don
+du sang 656 en 5 h, Le tutorat 25 en 1 h ; YouTube Same neighbor 949, Same dog 940 ; **4 Shorts à 0 vue ne sont plus
+publics** (Same idea, Same test, Same trip, Same application : oembed 404, absents de la liste de la chaîne ; 4 musiques
+différentes, cause inconnue, à vérifier dans YouTube Studio). Choix : plan du 07/12, créneau 00:00 → ligne 63 (la
+différence produit : une session verrouille le téléphone et le PC d'un coup, `facts.md`). Hook écrit « Tu bloques ton
+tel. / Mais pas ton PC ? » 2,9 s, 8 mots ; hook EN « You lock your phone. / But not your PC? » 65,8 (35,4 avant).
+Musique #1, sa pleine pulsation sur « Le partiel, 8 h ». Readcheck FR et EN exit 0 (carte « Verrouillé » prolongée à
+3,15 s : 2,10 s < 2,17 s au premier essai) ; preflight 37 PASS ; −13,8 LUFS, crête −2,2 dBFS. `check_spacing.py` avant
+et après : 0 publication à venir à moins de 3 h (07/12 21:00 → 08/12 00:00 ; YouTube : 14/12 05:00 → 23:00).
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-08 00:00 | video-82 « Tous les écrans » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 458226846 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=7303406464987188882 |
+| 2026-12-14 23:00 | video-82 « Tous les écrans » v1 (EN) | YouTube Short | 458226878 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-4480897675982320600 |
+
 **07/12 15:30 : video-81 « La raclette » v1** (passe automatique de 14:36). Vu à ce passage : 24 dernières heures
 sans erreur (FR 06/12 18:00 à 07/12 14:00 publiés sur les trois réseaux ; YouTube 06/12 23:00, 07/12 02:00 et 05:00
 publiés). **Impact** (Metricool en retard d'un jour, arrêté au 06/12 23:05 UTC) : meilleure vidéo TikTok La tablette de
