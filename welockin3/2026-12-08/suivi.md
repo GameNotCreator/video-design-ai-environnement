@@ -76,3 +76,43 @@ WeLockIn으로 공부를 방해하는 앱을 차단해 보세요. 학생이 학�
 WeLockIn은 공부를 방해하는 앱을 차단해요. 학생이 학생을 위해 만들었어요. welock.in
 
 #광고 #시험공부 #대학생활 #집중 #픽셀아트 #WeLockIn
+
+
+## Passage de 06 h à Séoul
+
+Metricool confirme « La raclette » sur YouTube au créneau de 03 h et sur TikTok au créneau de 04 h. Le Short « Le tutorat » est publié au créneau de 06 h. La vidéo TikTok de 07 h reste programmée à l’heure du contrôle. [Premier Short](https://www.youtube.com/shorts/eWr0z7jBb9U) · [Premier carrousel](https://www.tiktok.com/@mystudyskills/video/7716654638585416980) · [Short de 06 h](https://www.youtube.com/shorts/8RgaKM68Pbk) · [Vidéo de 07 h](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-6294532380761240347)
+
+| Créneau à Séoul | Créneau à Zurich | Publication | Format | Statut au contrôle |
+|---|---|---|---|---|
+| 8 décembre à 09 h | 8 décembre à 01 h | 같은 밤, 두 장의 시험지. 넌 어느 쪽? | Short coréen de 24,2 s | `PENDING`, ID 458434293. [Metricool](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-6308786687034110693) |
+| 8 décembre à 10 h | 8 décembre à 02 h | 폰은 잠갔는데, PC는? | Carrousel de cinq images en coréen | `PENDING`, ID 458434430. [Metricool](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=8572417945872060358) |
+
+Les deux identités Welockin3 (8650494) sont vérifiées dans les réglages Metricool, YouTube `UCTfh9F_XTrBTDltXp8s69-g` et TikTok `@mystudyskills`. Le calendrier confirme publication automatique, visibilité publique et espacement de trois heures sur chaque réseau. Le carrousel suit la vidéo TikTok programmée à 07 h.
+
+### Tous les écrans
+
+Vidéo 82 de Claude, master source `video/video-82/output/video-82_v1_en.mp4` au commit `6400675908abb55aff382992f0887ccc8dadd373`. Scènes, montage, cadrage, animation et durée de 24,2 s conservés. Accroche, dialogues, moniteurs dans la scène et en gros plan, cahier, compteurs, copies d’examen, verdict et appel à l’action sont en coréen. L’écran de marque et les noms de plateformes sont conservés.
+
+« Stranger Things Main Theme » par L’Orchestra Cinématique vient du catalogue fourni par le propriétaire et les bruitages viennent du studio. La pulsation revient à 13,55 s sur l’examen. Le flux AAC est identique à celui de la source. Le MP4 H.264 vertical de 1080×1920 à 30 i/s a passé le décodage complet et le contrôle visuel. L’URL épinglée renvoie HTTP 200 et le fichier contrôlé. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/4896163ab546f5c29635cf3fa1f1f8fee658223c/welockin3/2026-12-08/video-82-v1-ko-studio-mix.mp4) · [Crédits du studio](https://github.com/GameNotCreator/video-design-ai-environnement/blob/6400675908abb55aff382992f0887ccc8dadd373/video/video-82/CREDITS)
+
+Les cinq JPEG TikTok proviennent du montage coréen à 1,433, 4,700, 9,700, 14,600 et 22,700 s. Ils sont en 1080×1920 et les cinq téléchargements ont renvoyé HTTP 200 et les images contrôlées. Couverture index 0 et promotion de notre marque confirmées. Le paramètre `autoAddMusic:false` a été transmis. Le planificateur omet ce champ dans sa réponse. [Image 1](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/4896163ab546f5c29635cf3fa1f1f8fee658223c/welockin3/2026-12-08/tiktok-video-82-ecrans/01.jpg) · [Image 2](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/4896163ab546f5c29635cf3fa1f1f8fee658223c/welockin3/2026-12-08/tiktok-video-82-ecrans/02.jpg) · [Image 3](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/4896163ab546f5c29635cf3fa1f1f8fee658223c/welockin3/2026-12-08/tiktok-video-82-ecrans/03.jpg) · [Image 4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/4896163ab546f5c29635cf3fa1f1f8fee658223c/welockin3/2026-12-08/tiktok-video-82-ecrans/04.jpg) · [Image 5](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/4896163ab546f5c29635cf3fa1f1f8fee658223c/welockin3/2026-12-08/tiktok-video-82-ecrans/05.jpg)
+
+Le suivi des contenus coréens ne contient encore aucune mesure de vues, portée, « Pour toi » ou complétion. Le dernier relevé affiche deux abonnés YouTube et 25 abonnés TikTok. Les deux vidéos TikTok antérieures en anglais totalisent 761 vues cumulées. Le test porte sur l’accroche qui demande si le PC est aussi verrouillé. Relever à 24 h et 72 h les vues et la durée moyenne des Shorts coréens de 24,2 s. Sur TikTok, comparer le carrousel au premier carrousel coréen, à âge égal.
+
+#### Légende YouTube
+
+휴대폰만 잠그면 집중할 수 있을까요? 시험 전날, 컴퓨터에는 아직 볼 영상이 남아 있어요.
+
+아래 장면에선 폰과 PC를 한 번에 잠그고 5단원을 마저 공부해요. 다음 날, 두 시험지는 어떻게 달라졌을까요?
+
+WeLockIn으로 연결된 기기에서 공부를 방해하는 앱과 사이트를 차단해 보세요. 학생이 학생을 위해 만들었어요. iOS, Windows, macOS에서 사용할 수 있어요. welock.in
+
+#시험공부 #대학생 #공부집중 #픽셀아트 #WeLockIn
+
+#### Légende TikTok
+
+폰은 내려놨는데 PC에서 또 “영상 하나만.” 위 장면에선 자정까지 영상만 보고, 아래 장면에선 폰과 PC를 함께 잠근 뒤 5단원 복습을 끝냈어요. 다음 날, 같은 문제인데 답안지는 달라졌어요. 여러분은 어느 쪽인가요?
+
+WeLockIn으로 연결된 기기에서 공부를 방해하는 앱을 차단해 보세요. iOS, Windows, macOS에서 사용할 수 있어요. welock.in
+
+#광고 #시험기간 #시험공부 #대학생활 #집중 #WeLockIn
