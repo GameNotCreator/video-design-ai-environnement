@@ -1,0 +1,29 @@
+video-83 "Le premier Noël loin" — third-party material and licences
+
+Music
+- "you lost - Scheming (Instrumental Slowed) (song for sad edit)" — Gijuri Drop (catalogue row 6),
+  https://www.youtube.com/watch?v=BYGz4ttihm8 — supplied by the client (catalogue assets/music); licence not stated on
+  YouTube: rights not verified. Used in mix.py from track 6.72 s, so its rise (track 14.42 s) lands on the jump to
+  Christmas Eve (film 7.70).
+
+Code
+- px.js, kit.js, fx.js, post_ts.js, tools/render_range.mjs: from Lemo-Opuscar by Lemomo (LemoLab), styles/hd-2d/demo,
+  https://github.com/lemomo-ai/lemo-opuscar — MIT License, Copyright (c) 2026 Lemomo (LemoLab).
+- people.js, scene.js, ui.js, extra.js: written for this studio, after the techniques of the same demo.
+- three.js r170 (MIT) and the lemo-opuscar core render tools (MIT), loaded from the library at render time.
+
+Fonts (SIL Open Font License 1.1, licence texts in fonts/)
+- Cinzel — Natanael Gama · EB Garamond — Georg Duffner, Octavio Pardo · Figtree — Erik Kennedy
+  Source: https://github.com/google/fonts/tree/main/ofl
+
+Images
+- assets/logo-mascot.png: the WeLockIn logo, from welock.in (the client's own brand).
+- The lock card, the speech bubbles, Matteo's phone (a generic chat screen, no app's UI, no name), the viewfinder, the
+  kitchen and the dining room (tiles, counter, fridge, fluorescent tube, table, chairs, the Christmas tree and its
+  presents, candles, plates, the roast, the camera on its tripod), him, Matteo and his mother: drawn in code (extra.js,
+  scene.js, people.js); no brand on screen.
+
+Sound effects
+- room tone, fridge hum, padlock click, the phone on the table, claps, sleigh bells, the chat pop, the plate, steps, the
+  chair, rise, the camera's timer beeps and shutter: synthesized in mix.py (numpy, tools/mixkit.py, lemo-opuscar
+  core/audio/sfx.py, MIT).
