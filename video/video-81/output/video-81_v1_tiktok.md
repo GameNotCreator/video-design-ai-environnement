@@ -22,7 +22,7 @@ Same night, same roommate. Downstairs, he locked his phone, went to get the chee
 - Viewer: PUBLIC_TO_EVERYONE
 - Comments: on · Duet: off · Stitch: off
 - Content disclosure: "Your brand" on (commercialContent + brandOrganic: on promeut notre propre produit)
-- Cover: 1,0 s (le même salon deux fois, Léa qui lui tend la planche vide, le cadenas « Verrouillé » en bas, le hook écrit), output/video-81_v1_poster.jpg ; cover avec le hook (13,0 s, pâtes en haut, raclette en bas, « Le fromage. Haut ou bas ? ») : output/video-81_v1_cover.jpg — à régler à la main sur chaque plateforme : sinon YouTube prend souvent la carte de fin (logo)
+- Cover: 1,0 s (le même salon deux fois, Léa qui lui tend la planche vide, le cadenas « Verrouillé » en bas, le hook écrit), output/video-81_v1_poster.jpg ; cover avec le hook (13,45 s, pâtes en haut, raclette en bas, « Haut ou bas ? T'as ramené le fromage ? ») : output/video-81_v1_cover.jpg — à régler à la main sur chaque plateforme : sinon YouTube prend souvent la carte de fin (logo)
 - Sound: original audio (contient la piste fournie par le client "Nightcrawler (Instrumental)", fam0uz, droits non vérifiés)
 - Premier commentaire (Metricool, Instagram et Facebook) : « Haut ou bas ? Un seul mot. »
 - Créneau : lundi 07/12 21:00 (FR) ; YouTube : lundi 14/12 05:00
