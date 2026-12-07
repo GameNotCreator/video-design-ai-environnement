@@ -54,3 +54,31 @@ He just wants you to throw the ball.
 The dog waits by the ball. His owner keeps scrolling. By the time he looks up, the bed is empty. WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows and macOS at welock.in
 
 #dogsoftiktok #screentime #pixelart #lockin
+
+
+## Passage de 06 h
+
+Metricool confirme la publication de « Fetch » au créneau de 06 h, ID 457089725. [Short](https://www.youtube.com/shorts/D7re64yg9Ig) · [Planificateur](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-8864316649185589658)
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut | Planificateur |
+|---|---|---|---|---|
+| 7 décembre à 09 h | YouTube, Short anglais de 24,2 s | Same mom, two dinners. Top or bottom? | `PENDING`, ID 457207831 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=8780997472381519360) |
+| 7 décembre à 07 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média prêt localement, créneau libre | |
+
+La publication automatique est confirmée sur la chaîne `UCpZ6rMCtIjkvEBMBrAxe12A` de Welockin2 (8497660), trois heures après « Fetch ». Le MP4 épinglé répond HTTP 200 et correspond au master contrôlé en H.264 1080×1920.
+
+TikTok affiche `@mystudyskills.ger` dans les réglages, la fiche de marque et le planificateur. Le rapport affiche `@welockin.germany` pour les cinq mêmes identifiants de publication. Le pseudo public actuel reste à confirmer. Le créneau vidéo de 07 h reste libre après le dernier carrousel publié le 4 décembre à 16 h. Le test préparé pour la vidéo v43 en allemand porte sur la première phrase de la légende, « Die Leine hat er schon im Maul. » Le fichier conserve « Acid Rain (Slowed) » de lucii. et les bruitages du studio. [Adaptation v43](../2026-12-04/suivi.md#der-hund-wartet-auf-seine-runde)
+
+YouTube affiche 19 702 vues sur 25 Shorts mesurés et 325 abonnés. Les relevés quotidiens de la chaîne indiquent 4 858 vues le 2 décembre, 6 752 le 3 et 8 245 le 4. Le rapport ne fournit pas encore de nouvelles données par Short ni de courbes de rétention.
+
+TikTok affiche 12 vues sur sept posts le 2 décembre, 16 sur cinq des sept posts publiés le 3, dont huit pour la vidéo du train, et zéro sur les cinq posts publiés le 4. À 04 h vers 74 h, le carrousel du 4 décembre est à zéro vue, zéro portée et zéro complétion. La part « Pour toi » affichée pour ce post est incompatible avec zéro vue. Le carrousel du 2 décembre au même âge avait deux vues, deux comptes touchés et 1 s de visionnage moyen. La vidéo du 3 avait deux vues, un compte touché et 3 s. Les deux relevés antérieurs affichent 0 % de complétion et de trafic « Pour toi ». Le calendrier confirme les cinq mises en ligne du 4 et le rapport ne fournit aucun signal d’inéligibilité. La comparaison des totaux à 72 h reste incomplète puisque seul le premier post du 4 a atteint cet âge. Le total du compte du 4 affiche séparément trois vues.
+
+### La recette de maman
+
+Vidéo 78 de Claude, master anglais `video/video-78/output/video-78_v1_en.mp4` livré au commit `6cb7a444eba2f26d12dfeb03dce40431b6ed5522`. Image, durée, montage, écran de marque et mix conservés. « I’ll Do It (Instrumental) » de lucii., catalogue fourni par le propriétaire, et bruitages du studio. Accent musical sur le saut d’un mois à 7,7 s. −14,05 LUFS et −1,58 dBTP. Le test porte sur l’accroche où la mère propose de transmettre sa recette. Comparer les vues et le visionnage moyen à 24 h et 72 h avec « Same teacher, two photos » et « Same telescope, two skies », deux Shorts de 24,2 s à écran partagé. Si la courbe remonte, relever la rétention avant et après le saut dans le temps. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/8e4a2e871995e635ed27ad03441654d726815441/welockin2/2026-12-07/youtube-0900/video-78-v1-en-studio-mix.mp4) · [Crédits du studio](https://github.com/GameNotCreator/video-design-ai-environnement/blob/6cb7a444eba2f26d12dfeb03dce40431b6ed5522/video/video-78/CREDITS)
+
+It’s your last night at home. Would you put your phone down to learn your mom’s recipe?
+
+In the bottom scene, he locks his phone, cooks with her and writes down the recipe. A month later, he makes her gratin for his flatmates. WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#studentlife #cooking #pixelart #lockin
