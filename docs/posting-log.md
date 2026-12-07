@@ -237,6 +237,24 @@ la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication
 | 2026-12-05 21:00 | video-71 « La coloc en pleurs » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 451916825 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2575675434731683712 |
 | 2026-12-11 02:00 | video-71 « La coloc en pleurs » v1 (EN) | YouTube Short | 451916859 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=9015677814768355438 |
 
+**07/12 03:15 : video-78 « La recette de maman » v1** (passe automatique de 02:36). Vu à ce passage : 24 dernières
+heures sans erreur (FR 06/12 08:00, 11:00, 14:00, 18:00, 21:00 et 07/12 00:00 publiés ; YouTube 06/12 23:00 et 07/12
+02:00 publiés). **Impact** (Metricool, Instagram et Facebook jusqu'au 06/12 23:05 UTC, TikTok toujours arrêté au 05/12
+23:04 UTC) : meilleure vidéo Instagram La patinoire 1 794 (06/12 11:00, première percée à 11:00, puis La tablette de
+mamie 1 254 et Le spectacle de Noël 1 272, à 14:00 et 08:00 : moins de 48 h, à confirmer au bilan) ; TikTok La fête
+surprise 717 ; Facebook Le permis 5 916 (03/12) ; YouTube Same neighbor 882. Choix : plan du 06/12, créneau 11:00 =
+« Les échecs de papi (55, un dimanche), puis La recette de maman (56) » ; lundi → ligne 56 (la 55 attend dimanche 13/12 ;
+numéro réservé d'abord sous le titre de la 55, CLAIM retitré). Hook écrit raccourci pour tenir en 3 s (« Dernier soir. /
+Ta mère t'apprend sa recette. », 7 mots, 2,9 s) ; hook EN « Mom's showing you her recipe. / Tonight only. » 77,8.
+Musique #5 (la moins récemment utilisée avec la #4), son drop (0:17,0) sur « Un mois après ». Readcheck FR et EN exit 0,
+preflight 37 PASS. `check_spacing.py` avant et après : 0 publication à venir à moins de 3 h (07/12 08:00 → 11:00 ;
+YouTube : 13/12 02:00 → 05:00).
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-07 11:00 | video-78 « La recette de maman » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 457092136 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=2725785355044865212 |
+| 2026-12-13 05:00 | video-78 « La recette de maman » v1 (EN) | YouTube Short | 457095374 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-1020419460186420466 |
+
 **06/12 23:35 : video-77 « Le dernier cours » v1** (passe automatique de 22:36). Vu à ce passage : 24 dernières
 heures sans erreur (FR 06/12 08:00, 11:00, 14:00 publiés ; YouTube 06/12 02:00, 05:00 et 23:00 publiés). **Impact**
 (Metricool, toujours arrêté au 05/12 23:04 UTC, aucune donnée nouvelle depuis le bilan) : meilleure vidéo TikTok La fête
