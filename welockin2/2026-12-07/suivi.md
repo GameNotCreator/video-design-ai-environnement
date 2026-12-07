@@ -168,3 +168,33 @@ Four names on the slide. Three people did the work.
 He says he’ll make the intro slide tonight. On presentation day, the professor asks one question. WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows and macOS at welock.in
 
 #groupproject #studentlife #pixelart #lockin
+
+
+## Passage de 18 h
+
+« Group Project », ID 457796279, était au statut `PENDING` à 18 h 07, sans lien public ni erreur affichée. [Planificateur](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=7709313713330079744)
+
+Metricool confirme la publication de « Same exam, two grades. Top or bottom? » au créneau de 15 h, ID 457540808. [Short de 15 h](https://www.youtube.com/shorts/u_yvfozX8yI)
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut | Planificateur |
+|---|---|---|---|---|
+| 7 décembre à 21 h | YouTube, Short anglais de 24,2 s | Same night, two photos. Top or bottom? | `PENDING`, ID 458086691 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-5170458453559588313) |
+| 7 décembre à 19 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média prêt localement, créneau libre | |
+
+La programmation automatique du Short de 21 h est confirmée sur la chaîne `UCpZ6rMCtIjkvEBMBrAxe12A` de Welockin2 (8497660), à trois heures du créneau précédent. Le téléchargement du MP4 épinglé renvoie HTTP 200 et correspond au master contrôlé en H.264 1080×1920.
+
+Les réglages TikTok, la fiche de marque et le planificateur affichent `@mystudyskills.ger`. Les liens statistiques affichent `@welockin.germany` pour les mêmes cinq identifiants de publication. Le pseudo public actuel reste à confirmer. Le créneau vidéo de 19 h reste libre après le dernier carrousel, publié le 4 décembre à 16 h. La v43 allemande conserve le mix « Acid Rain (Slowed) » de lucii. Le test préparé porte sur la première phrase de la légende, « Die Leine hat er schon im Maul. » [Adaptation v43](../2026-12-04/suivi.md#der-hund-wartet-auf-seine-runde)
+
+YouTube affiche 19 702 vues sur 25 Shorts mesurés et 325 abonnés. Au créneau de 15 h, vers 75 h, « Same chores » du 4 décembre affiche 914 vues et 6 s de visionnage moyen, et « Same rink » du 3 affichait 674 vues et 8 s au même âge. Le rapport quotidien affiche 4 858, 6 752 et 8 245 vues du 2 au 4 décembre. Les courbes de rétention et les résultats par Short du 7 ne remontent pas encore.
+
+Les cinq TikToks du 4 décembre ont dépassé 72 h et affichent zéro vue et zéro compte touché. Metricool les marque publiés et ne signale aucune inéligibilité. La part « Pour toi » renseignée sur deux lignes avec zéro vue est inexploitable. À environ 74 h, au créneau de 16 h, le carrousel du 4 affiche zéro vue, zéro portée et 1 s de visionnage moyen dans le rapport. Celui du 2 affichait deux vues, deux comptes touchés et 2 s, avec 0 % de complétion et de trafic « Pour toi ». La publication du 3 au même créneau est confirmée et ses statistiques restent absentes. Sur les trois journées, le rapport affiche 12 vues sur sept posts le 2, 16 sur cinq des sept posts le 3 et zéro sur cinq le 4. Les totaux couvrent des nombres de posts différents. Pour les trois créneaux communs de 04 h, 07 h et 13 h mesurés vers 74 h, les posts des 2, 3 et 4 décembre totalisent respectivement 6, 6 et 0 vues, soit 2, 2 et 0 vues par post. Les formats et sujets varient selon la date.
+
+### La raclette
+
+Vidéo 81 de Claude, master anglais `video/video-81/output/video-81_v1_en.mp4` au commit `392a3b1661ea005bf54ab6e39be383bd96c5b566`. Image, montage, durée, écran de marque et mix conservés. « Nightcrawler (Instrumental) » de fam0uz vient du catalogue fourni par le propriétaire. Premier accent sur la coupe de 21 h à 7,7 s, puis photo du groupe à 13,55 s. Bruitages du studio. −14,09 LUFS et −1,68 dBTP. Le test porte sur la demande concrète d’aller chercher le fromage dès l’ouverture. Comparer les vues et le visionnage moyen à 24 h et 72 h à « Same mom, two dinners », un autre épisode de 24,2 s à écran partagé qui s’ouvre sur la préparation d’un repas. Relever la rétention au moment de la photo si la courbe remonte. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/762bf9bd9bfe037bdae6e0b210d9de56a8ae99f0/welockin2/2026-12-07/youtube-2100/video-81-v1-en-studio-mix.mp4) · [Crédits du studio](https://github.com/GameNotCreator/video-design-ai-environnement/blob/392a3b1661ea005bf54ab6e39be383bd96c5b566/video/video-81/CREDITS)
+
+It’s raclette night. Your flatmates are counting on you to bring the cheese.
+
+In the bottom scene, he locks his phone, goes to get the cheese and makes it back for dinner and the group photo. WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#roommates #raclette #pixelart #lockin
