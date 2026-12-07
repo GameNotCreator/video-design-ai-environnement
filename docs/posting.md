@@ -12,7 +12,8 @@ planificateur Metricool avant son heure (lien `plannerUrl` donné à chaque fois
 | Facebook | page 1426570190546010 | oui, en Reel, en français |
 | YouTube | @welockin-students (UCESYUmes8WTPj_a0-2hPmYw) | oui, en Short, **toujours en anglais** (public anglophone ; jamais de français, 28/11) |
 | Instagram | welock.in | oui, en Reel, en français (autorisé par le client le 26/11) |
-| comptes perso (TikTok « Hedi Fourati », Threads), LinkedIn | — | **jamais** sans demande explicite |
+| LinkedIn | page entreprise WeLockIn (`urn:li:organization:146995699`, reliée par le client le 07/12 : « tu peux l'exploiter ») | oui, en français, une vidéo par jour ouvré à 11:00 (`docs/strategie.md` §7) |
+| comptes perso (TikTok « Hedi Fourati », Threads, profils LinkedIn) | — | **jamais** sans demande explicite |
 
 ## Rythme (demandes du client le 26/11 : « 4 vidéos par jour », puis « pas assez » et « un à 8 h du matin puis
 3 heures entre chaque vidéo »)
@@ -25,9 +26,11 @@ planificateur Metricool avant son heure (lien `plannerUrl` donné à chaque fois
 - Les stats et l'analyse (évolution, impact, prochains scripts) ne se font pas aux passages de publication : tâches
   « Analyse quotidienne » (12:47) et « Bilan de la semaine » (dimanche 20:13), procédure dans `docs/analyse.md`.
 - **YouTube : la nuit, pour les États-Unis** (demande du client le 28/11) : les versions anglaises partent en YouTube
-  Short **3 fois par nuit, à 23:00, 02:00 et 05:00** (heure suisse, depuis le 02/12 ; 17 h, 20 h et 23 h à New York, 14 h, 17 h et 20 h à
-  Los Angeles), sur YouTube seulement. TikTok, Facebook et Instagram restent en français aux créneaux de jour. Les vidéos
-  sortent plus vite (6 par jour) que YouTube n'en prend (3 par nuit) : la file anglaise s'étend sur les nuits suivantes.
+  Short **2 fois par nuit, à 02:00 et 05:00** (heure suisse, depuis le 07/12 ; 20 h et 23 h à New York, 17 h et 20 h à
+  Los Angeles ; 23:00 abandonné, il ne prenait presque plus de vues), sur YouTube seulement. TikTok, Facebook et Instagram restent en français aux créneaux de jour. Les vidéos
+  sortent plus vite (6 par jour) que YouTube n'en prend (2 par nuit) : la file anglaise s'étend sur les nuits suivantes.
+- **LinkedIn : la page WeLockIn, à 11:00 du lundi au vendredi** (autorisée le 07/12) : la vidéo FR du passage, avec une
+  légende écrite pour LinkedIn, si le premier 11:00 de jour ouvré libre tombe dans les 48 h (`docs/strategie.md` §7).
 - **Seulement des vidéos neuves** (demande du client le 27/11 : « ne poste plus les anciennes vidéos, mets que les
   nouvelles ») : plus de remakes FR des vidéos anglaises. Les 4 remakes encore en attente ce jour-là (Lifeguard, Train,
   1 %, Class of) sont passés en **brouillon** dans Metricool (l'API ne supprime pas) : un post `draft: true` ne publie
@@ -66,7 +69,7 @@ reprogrammer quand ça remarche (ils n'ont jamais été vus).
 ## Plan Metricool Starter (payé par le client le 01/12 : « utilise-le à notre avantage »)
 
 - **Plus de limite mensuelle** à surveiller (la limite gratuite avait bloqué 16 publications les 29–30/11) : 6 vidéos FR
-  par jour + 3 Shorts par nuit + les republications TikTok, sans risque de blocage. Continuer quand même à vérifier les
+  par jour + 2 Shorts par nuit + 1 post LinkedIn par jour ouvré, sans risque de blocage. Continuer quand même à vérifier les
   statuts `ERROR` à chaque passage.
 - **Meilleures heures** (`getBestTimeToPostByNetwork`, relevé du 01/12) : TikTok culmine à 10:00, 12:00 et 18:00
   (08:00 et 23:00 faibles) ; Instagram à 10:00–12:00 et 18:00 (23:00 faible). Nos chiffres disent l'inverse pour

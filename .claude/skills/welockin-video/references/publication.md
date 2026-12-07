@@ -50,7 +50,9 @@ game-changer, booster, optimiser). Vérifier avec `python3 .claude/skills/ig-cap
    `python3 tools/check_spacing.py <fichiers>`.
 2. Créneau FR : le premier libre parmi 08:00, 11:00, 14:00, 18:00, 21:00, 00:00, au moins 3 h après maintenant **et**
    à au moins 3 h de tout post non brouillon (publié ou à venir) sur TikTok, Instagram et Facebook.
-3. Créneau YouTube : le premier libre parmi 23:00, 02:00, 05:00, à au moins 3 h de tout autre Short.
+3. Créneau YouTube : le premier libre parmi 02:00 et 05:00 (2 par nuit depuis le 07/12), à au moins 3 h de tout autre Short.
+   Créneau LinkedIn (page WeLockIn) : le premier 11:00 du lundi au vendredi sans post LinkedIn, s'il tombe dans les 48 h ;
+   sinon rien sur LinkedIn (`docs/strategie.md` §7).
 4. URL du média : `https://raw.githubusercontent.com/<owner>/<repo>/<sha du commit>/video/video-N/output/<fichier>.mp4`,
    vérifiée en HTTP 200.
 5. `createScheduledPost` : FR = un post sur TikTok + Facebook (Reel) + Instagram (Reel), `firstCommentText`
@@ -58,4 +60,4 @@ game-changer, booster, optimiser). Vérifier avec `python3 .claude/skills/ig-cap
 6. Relancer `check_spacing.py` : 0 écart à venir. Noter les deux posts dans `docs/posting-log.md` (id, uuid, lien du
    planner), cocher la ligne de `docs/backlog.md`, commit + push.
 
-Jamais : LinkedIn, les comptes perso, une ancienne vidéo, un post à moins de 3 h d'un autre sur le même compte.
+Jamais : un profil LinkedIn perso ou les autres comptes perso, une ancienne vidéo, un post à moins de 3 h d'un autre sur le même compte.

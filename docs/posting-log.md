@@ -221,7 +221,7 @@ verdict. `check_spacing.py` avant et après : 0 publication à venir à moins de
 | Date | Vidéo | Réseaux | Id Metricool | Lien |
 |---|---|---|---|---|
 | 2026-12-05 18:00 | video-70 « Le pote du lycée » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 451716407 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=4462885822369712118 |
-| 2026-12-10 23:00 | video-70 « Le pote du lycée » v1 (EN) | YouTube Short | 451716496 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-3257246984691495706 |
+| 2026-12-10 23:00 | video-70 « Le pote du lycée » v1 (EN) | YouTube Short | 451716496 → 458580324 — **déplacé au 16/12 05:00** (2 Shorts par nuit, 07/12) | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-3257246984691495706 |
 
 **03/12 03:24 : video-71 « La coloc en pleurs » v1** (passage de 02:36). Vu à ce passage : Minuit (03/12 00:00) publié,
 322 vues TikTok en 1 h. **Impact** : TikTok Le binôme 723, Le dîner 689 (15 likes, le plus aimé), Le footing 674 ;
@@ -236,6 +236,26 @@ la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication
 |---|---|---|---|---|
 | 2026-12-05 21:00 | video-71 « La coloc en pleurs » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 451916825 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2575675434731683712 |
 | 2026-12-11 02:00 | video-71 « La coloc en pleurs » v1 (EN) | YouTube Short | 451916859 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=9015677814768355438 |
+
+**08/12 00:10 : YouTube à 2 Shorts par nuit, premier post LinkedIn** (demandes du client du 07/12 : « Oui, passe
+YouTube à 2 Shorts par nuit » et « J'ai ajouté LinkedIn à Metricool, tu peux l'exploiter »). Les 7 Shorts prévus à 23:00
+du 08 au 14/12 sont déplacés, dans le même ordre, sur les créneaux 02:00 et 05:00 libres après la file (15/12 05:00 →
+18/12 05:00) ; les autres Shorts ne bougent pas. Le Short du 07/12 23:00 (450862718) était déjà en cours de publication.
+LinkedIn : page entreprise WeLockIn (`urn:li:organization:146995699`), une vidéo FR par jour ouvré à 11:00 (meilleure
+heure Metricool, du lundi au vendredi) ; premier post video-83, légende écrite pour LinkedIn (vouvoiement, question à
+la fin, lien en premier commentaire ; `detect.py` FINGERPRINT 100, SLOP 100). `check_spacing.py` après : 0 publication à
+venir à moins de 3 h sur chaque réseau (YouTube 08/12 02:00 → 18/12 05:00 toutes les 3 h ou plus, LinkedIn seul).
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-08 11:00 | video-83 « Le premier Noël loin » v1 (FR) | **LinkedIn**, page WeLockIn (premier commentaire « L'appli : welock.in (iOS, Windows, macOS) », cover video-83_v1_cover.jpg) | 458582148 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=491398117678992619 |
+| 2026-12-15 05:00 | « Same dorm, two neighbors » (EN) | YouTube Short | 450862805 → 458580299 — **déplacé** depuis le 08/12 23:00 (2 Shorts par nuit) | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=6788697560030334155 |
+| 2026-12-16 02:00 | « Same match, two Saturdays » (EN) | YouTube Short | 450862948 → 458580312 — **déplacé** depuis le 09/12 23:00 (2 Shorts par nuit) | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-4020775056702487041 |
+| 2026-12-16 05:00 | « Same friend, two Fridays » (EN) | YouTube Short | 451716496 → 458580324 — **déplacé** depuis le 10/12 23:00 (2 Shorts par nuit) | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-3257246984691495706 |
+| 2026-12-17 02:00 | « Same rink, two Sundays » (EN) | YouTube Short | 452301717 → 458580348 — **déplacé** depuis le 11/12 23:00 (2 Shorts par nuit) | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=7893771629882394498 |
+| 2026-12-17 05:00 | « Same telescope, two skies » (EN) | YouTube Short | 456734735 → 458580371 — **déplacé** depuis le 12/12 23:00 (2 Shorts par nuit) | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-3870617065475782907 |
+| 2026-12-18 02:00 | « Same friend, two afternoons » (EN) | YouTube Short | 457268384 → 458580382 — **déplacé** depuis le 13/12 23:00 (2 Shorts par nuit) | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=8068545177900237117 |
+| 2026-12-18 05:00 | « Same night, two exam papers » (EN) | YouTube Short | 458226878 → 458580397 — **déplacé** depuis le 14/12 23:00 (2 Shorts par nuit) | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-4480897675982320600 |
 
 **07/12 23:10 : video-83 « Le premier Noël loin » v1** (passe automatique de 22:36). Vu à ce passage : 24 dernières
 heures sans erreur (FR 06/12 21:00 à 07/12 21:00 publiés sur les trois réseaux, dont La raclette 21:00 : TikTok
@@ -271,7 +291,7 @@ et après : 0 publication à venir à moins de 3 h (07/12 21:00 → 08/12 00:00 
 | Date | Vidéo | Réseaux | Id Metricool | Lien |
 |---|---|---|---|---|
 | 2026-12-08 00:00 | video-82 « Tous les écrans » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 458226846 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=7303406464987188882 |
-| 2026-12-14 23:00 | video-82 « Tous les écrans » v1 (EN) | YouTube Short | 458226878 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-4480897675982320600 |
+| 2026-12-14 23:00 | video-82 « Tous les écrans » v1 (EN) | YouTube Short | 458226878 → 458580397 — **déplacé au 18/12 05:00** (2 Shorts par nuit, 07/12) | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-4480897675982320600 |
 
 **07/12 15:30 : video-81 « La raclette » v1** (passe automatique de 14:36). Vu à ce passage : 24 dernières heures
 sans erreur (FR 06/12 18:00 à 07/12 14:00 publiés sur les trois réseaux ; YouTube 06/12 23:00, 07/12 02:00 et 05:00
@@ -322,7 +342,7 @@ publication à venir à moins de 3 h (07/12 11:00 → 14:00 ; YouTube : 13/12 05
 | Date | Vidéo | Réseaux | Id Metricool | Lien |
 |---|---|---|---|---|
 | 2026-12-07 14:00 | video-79 « Le don du sang » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 457268371 — **publié** : https://www.tiktok.com/@welockin.study/video/7716548542411590951 · https://www.instagram.com/reel/DgpgO44hL-p/ · https://facebook.com/reel/1932913341413448 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=912273019132790102 |
-| 2026-12-13 23:00 | video-79 « Le don du sang » v1 (EN) | YouTube Short | 457268384 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=8068545177900237117 |
+| 2026-12-13 23:00 | video-79 « Le don du sang » v1 (EN) | YouTube Short | 457268384 → 458580382 — **déplacé au 18/12 02:00** (2 Shorts par nuit, 07/12) | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=8068545177900237117 |
 
 **07/12 03:15 : video-78 « La recette de maman » v1** (passe automatique de 02:36). Vu à ce passage : 24 dernières
 heures sans erreur (FR 06/12 08:00, 11:00, 14:00, 18:00, 21:00 et 07/12 00:00 publiés ; YouTube 06/12 23:00 et 07/12
@@ -370,7 +390,7 @@ ciel de nuit) au créneau de minuit. Musique #7 (coup à 0:24 sur Saturne). Read
 | Date | Vidéo | Réseaux | Id Metricool | Lien |
 |---|---|---|---|---|
 | 2026-12-07 00:00 | video-76 « Le télescope » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 456734717 — **publié** : https://www.tiktok.com/@welockin.study/video/7716330906797083937 · https://facebook.com/reel/2231177887746902 · https://www.instagram.com/reel/Dgn_g-Axpia/ | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8902124470511382956 |
-| 2026-12-12 23:00 | video-76 « Le télescope » v1 (EN) | YouTube Short | 456734735 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-3870617065475782907 |
+| 2026-12-12 23:00 | video-76 « Le télescope » v1 (EN) | YouTube Short | 456734735 → 458580371 — **déplacé au 17/12 05:00** (2 Shorts par nuit, 07/12) | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-3870617065475782907 |
 
 **03/12 19:16 : video-75 « Le spectacle de Noël » v1** (passage de 18:36). **Impact** : TikTok Le binôme 723 vues
 (toujours le meilleur), Le permis 665 en 8,5 h, mais L'idée (14:00, un objet, personne qui attend) seulement 24 vues en
@@ -432,7 +452,7 @@ preflight 36 PASS + 1 WARN (hook FR 9 mots). `check_spacing.py` avant et après 
 | Date | Vidéo | Réseaux | Id Metricool | Lien |
 |---|---|---|---|---|
 | 2026-12-06 08:00 | video-73 « La patinoire » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 452301607 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=3246833448245085217 |
-| 2026-12-11 23:00 | video-73 « La patinoire » v1 (EN) | YouTube Short | 452301717 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=7893771629882394498 |
+| 2026-12-11 23:00 | video-73 « La patinoire » v1 (EN) | YouTube Short | 452301717 → 458580348 — **déplacé au 17/12 02:00** (2 Shorts par nuit, 07/12) | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=7893771629882394498 |
 
 **03/12 07:22 : video-72 « La permanence » v1** (passage de 06:37). Vu à ce passage : les Shorts EN de 02:00 et 05:00
 (03/12) publiés, Minuit à 423 vues TikTok en 6 h, aucune erreur en 24 h. **Impact** : TikTok Le binôme 723 (le meilleur),

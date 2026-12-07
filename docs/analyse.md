@@ -31,7 +31,8 @@ Une ligne par vidéo publiée **et par relevé** (on ajoute, on n'écrase pas) :
 Lire à **24 h, 48 h et 7 j** (une vidéo de moins de 48 h n'est pas jugée) et comparer, toujours à âge égal :
 - les formats : série « Deux trajectoires » / histoires de perte (Premiers pas, Fais un vœu) / remakes FR des vidéos anglaises ;
 - les plateformes et les langues (FR TikTok-Facebook-Instagram, EN YouTube) ;
-- les créneaux 08:00 / 11:00 / 14:00 / 17:00 / 20:00 / 23:00 ;
+- les créneaux FR 08:00 / 11:00 / 14:00 / 18:00 / 21:00 / 00:00, YouTube 02:00 / 05:00 ;
+- LinkedIn (page WeLockIn, 11:00 en semaine, depuis le 08/12) : impressions, vues de la vidéo, réactions, commentaires ;
 - la cadence : à 6 vidéos par jour, les vues par vidéo baissent-elles ? (règle « Cadence » de `docs/performance-notes.md`).
 
 ## 3. Impact et règles (chaque jour)

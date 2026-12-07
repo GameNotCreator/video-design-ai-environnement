@@ -36,10 +36,11 @@ On parle au client **en français**.
 4. **Style** : 2.5D pixel art (`hd-2d`), un seul accent saturé : le rouge fez `#C41919`, porté par le héros.
 5. **Concurrents** (Opal, Brainrot) : jamais nommés, montrés ni comparés, ni à l'écran ni dans une légende.
 6. **Publication** : **au moins 3 h entre deux posts sur un même compte**, tous agents et formats confondus. Créneaux
-   FR 08:00, 11:00, 14:00, 18:00, 21:00, 00:00 ; YouTube 23:00, 02:00, 05:00 (heure de Zurich). Que des vidéos neuves.
+   FR 08:00, 11:00, 14:00, 18:00, 21:00, 00:00 ; YouTube 02:00, 05:00 ; page LinkedIn WeLockIn 11:00 en semaine
+   (heure de Zurich). Que des vidéos neuves.
 7. **Le texte du client** n'est jamais réécrit : on dérive le texte à l'écran ; un problème se signale en une ligne.
 8. **Pas d'aller-retour** : un script reçu = une vidéo livrée. Une demande de modif = appliquée telle quelle, version suivante.
-9. Jamais LinkedIn ni les comptes perso ; jamais publier ou répondre à un commentaire sans accord.
+9. Jamais les comptes perso (la page LinkedIn WeLockIn est permise) ; jamais publier ou répondre à un commentaire sans accord.
 
 ## 2. Le niveau de qualité (ce qui fait la différence)
 

@@ -1,4 +1,4 @@
-# Stratégie et instructions de publication (mise à jour du 06/12/2026)
+# Stratégie et instructions de publication (mise à jour du 07/12/2026)
 
 Ce fichier regroupe les **instructions en vigueur** pour la production et la publication automatiques. Il complète
 `AGENTS.md` (le studio) et `docs/posting.md` (la procédure Metricool) ; en cas de conflit, la demande du client la plus
@@ -19,7 +19,8 @@ aucune vue. Efface les mauvais trucs. » Le 02/12, @welockin.study avait reçu 4
   venir est à moins de 3 h du précédent. Contrôle du 02/12 à 13:10 : 0 écart de moins de 3 h à venir jusqu'au 13/12.
 - Créneaux FR : **08:00, 11:00, 14:00, 18:00, 21:00, 00:00** (20:00 → 21:00 et 23:00 → 00:00, pour garder 18:00
   demandé le 01/12 et 6 vidéos par jour).
-- YouTube : **23:00, 02:00, 05:00** (17 h, 20 h, 23 h à New York).
+- YouTube : **02:00 et 05:00** (20 h et 23 h à New York), 2 Shorts par nuit depuis le 07/12 (§1b).
+- LinkedIn (page WeLockIn, depuis le 07/12) : **11:00, du lundi au vendredi**, un seul post par jour (§1b).
 - Plus aucune publication TikTok seule entre les créneaux (12:30, 16:00) : les 10 republications et variantes du
   02 au 07/12 sont passées en **brouillon** dans Metricool le 02/12 (rien n'a été supprimé). Les carrousels de Codex
   du 02/12 21:30 aussi (TikTok et Instagram). Avec 6 vidéos FR à 3 h d'écart, la journée est pleine : un carrousel ou
@@ -36,8 +37,15 @@ aucune vue. Efface les mauvais trucs. » Le 02/12, @welockin.study avait reçu 4
 | « Décale 17:00 à 18:00 » | créneaux FR : 08:00, 11:00, 14:00, 18:00, 20:00, 23:00 (devenus **08:00, 11:00, 14:00, 18:00, 21:00, 00:00** le 02/12, §0) |
 | « Les concurrents sont Opal et Brainrot » | suivi et comparaison chaque semaine (§5) |
 
+## 1b. Demandes du client du 07/12
+
+| Demande | Ce que ça change |
+|---|---|
+| « Oui, passe YouTube à 2 Shorts par nuit » (réponse à la proposition du bilan du 06/12, §6) | YouTube : **02:00 et 05:00** (23:00 abandonné). Les 7 Shorts prévus à 23:00 du 08 au 14/12 ont été déplacés le 08/12 à 00:09 sur 15/12 05:00 → 18/12 05:00 (02:00 et 05:00), dans le même ordre ; rien d'autre n'a bougé |
+| « J'ai ajouté LinkedIn à Metricool, tu peux l'exploiter » | LinkedIn = **la page entreprise WeLockIn** (`urn:li:organization:146995699`), jamais un profil perso. Une vidéo FR par jour ouvré à **11:00** (meilleure heure Metricool : 11:00, du lundi au vendredi ; samedi et dimanche 4 fois plus faibles), légende écrite pour LinkedIn (§7). Premier post : video-83 le 08/12 à 11:00 |
+
 Demandes plus anciennes toujours en vigueur : 6 vidéos FR par jour, nouvelles vidéos seulement (jamais d'ancienne vidéo
-ni de remake), YouTube toujours en anglais (3 par nuit), jamais LinkedIn ni les comptes perso (TikTok « Hedi Fourati »,
+ni de remake), YouTube toujours en anglais (2 par nuit depuis le 07/12), LinkedIn seulement sur la page WeLockIn, jamais les comptes perso (TikTok « Hedi Fourati »,
 Threads), analyser l'impact à chaque passage, aucun fait inventé (`brand/welockin/facts.md`).
 
 ## 2. Calendrier
@@ -45,7 +53,8 @@ Threads), analyser l'impact à chaque passage, aucun fait inventé (`brand/weloc
 | Quoi | Où | Quand (heure de Zurich) |
 |---|---|---|
 | Vidéo FR du jour (une nouvelle vidéo par créneau) | TikTok @welockin.study + Facebook Reel + Instagram Reel, un seul post | **08:00, 11:00, 14:00, 18:00, 21:00, 00:00** (au moins 3 h d'écart, §0) |
-| Version anglaise de chaque vidéo | YouTube Short @welockin-students | **23:00, 02:00, 05:00** (3 par nuit, public US, 3 h d'écart) |
+| Version anglaise de chaque vidéo | YouTube Short @welockin-students | **02:00, 05:00** (2 par nuit depuis le 07/12, public US, 3 h d'écart) |
+| Une vidéo FR par jour ouvré (la plus récente, pas encore sur LinkedIn) | page LinkedIn WeLockIn | **11:00, du lundi au vendredi** (depuis le 08/12, §7) |
 | ~~Republications et tests TikTok seuls~~ | ~~TikTok @welockin.study~~ | supprimé le 02/12 (règle des 3 h, §0) |
 
 - **Changé au bilan du 06/12** : les concepts les plus forts vont à **18:00, 21:00, 00:00 ou 08:00**, jamais à 11:00
@@ -64,17 +73,20 @@ Threads), analyser l'impact à chaque passage, aucun fait inventé (`brand/weloc
 | Instagram | welock.in | FR |
 | Facebook | page Welockin (1426570190546010) | FR |
 | YouTube | @welockin-students | **EN uniquement** |
+| LinkedIn | page entreprise WeLockIn (`urn:li:organization:146995699`, reliée par le client le 07/12) | FR |
 
 ## 4. Metricool Starter : comment on s'en sert
 
-1. **Pas de limite mensuelle** : on garde la cadence complète (6 FR + 3 Shorts par jour, rien en plus : §0)
+1. **Pas de limite mensuelle** : on garde la cadence complète (6 FR + 2 Shorts par jour, + 1 post LinkedIn en semaine : §0, §1b)
    sans craindre un blocage comme celui des 29–30/11. On vérifie quand même les statuts `ERROR` à chaque passage.
 2. **Meilleures heures** (`getBestTimeToPostByNetwork`), relevées le 01/12 puis le 06/12 (pour le 07 au 13/12, heure
    de Zurich) :
    - TikTok : 10:00, 12:00 et 18:00 (mercredi et jeudi les plus forts) ;
    - Instagram : 10:00 à 12:00, puis 18:00 ;
    - Facebook : 10:00 et 12:00, puis 17:00 ;
-   - YouTube : 15:00 à 17:00.
+   - YouTube : 15:00 à 17:00 ;
+   - LinkedIn (relevé du 08/12 pour le 08 au 14/12) : 11:00 très au-dessus du reste (2 000 à 2 900 contre 1 000 à
+     1 400 à 10:00, 12:00 et 13:00), du lundi au vendredi ; samedi et dimanche environ 4 fois plus faibles.
 
    À relever de nouveau chaque dimanche. Nos chiffres priment : sur Instagram, aucune percée à 11:00 ni à 14:00 malgré
    ces pics, et les créneaux restent ceux du client.
@@ -121,9 +133,35 @@ Ce qu'on en tire (sans jamais les nommer ni les comparer à l'écran : pas de pu
 
 - **À chaque passage** : statut des publications (ERROR ?), impact rapide (Metricool 4 jours), une ligne au client.
 - **YouTube (bilan du 06/12)** : un seul Short est poussé par nuit (600 à 1 100 vues). Les deux autres font 100 à 500
-  vues, et depuis le 04/12 seulement 0 ou 1 vue. **Proposé au client** : 2 Shorts par nuit (02:00 et 05:00) au lieu de
-  3. Rien ne change sans son accord.
+  vues, et depuis le 04/12 seulement 0 ou 1 vue. **Accepté par le client le 07/12** : 2 Shorts par nuit (02:00 et 05:00)
+  au lieu de 3 (§1b).
 - **Chaque jour à 12:47** : relevé complet (Metricool, Windsor, stats publiques), `docs/stats/evolution.md`,
   `docs/performance-notes.md`, backlog.
 - **Chaque dimanche à 20:13** : bilan de la semaine + **comparaison avec Opal et Brainrot** (Metricool Concurrents dès
   qu'ils sont ajoutés) + meilleures heures relevées de nouveau + scripts de la semaine suivante.
+
+## 7. LinkedIn : la page WeLockIn (depuis le 07/12)
+
+Le client, le 07/12 : « J'ai ajouté LinkedIn à Metricool, tu peux l'exploiter ». Compte : la **page entreprise**
+WeLockIn (`urn:li:organization:146995699`, marque Metricool 8360223). Jamais un profil perso.
+
+- **Rythme** : une vidéo par jour ouvré, à **11:00** (heure de Zurich). Une page LinkedIn est vue par peu de monde en
+  organique : un post par jour suffit, et la régularité compte plus que le volume.
+- **Quelle vidéo** : à chaque passage, si le premier 11:00 de jour ouvré sans post LinkedIn tombe dans les 48 h, y mettre
+  la vidéo FR qu'on vient de produire ; sinon rien sur LinkedIn à ce passage. Seulement des vidéos neuves.
+- **Langue** : français, comme TikTok, Facebook et Instagram (la vidéo a ses sous-titres français). Si le client préfère
+  l'anglais, la version `_en.mp4` existe pour chaque vidéo.
+- **Légende** (skill `social-media-skills:linkedin-post-writer`) : on vouvoie ; la première ligne donne envie d'ouvrir
+  « … voir plus » (≤ 140 caractères, pas la phrase du hook TikTok mot pour mot) ; l'histoire du film en 3 ou 4 phrases
+  courtes ; une phrase sur WeLockIn (faits de `facts.md`) ; une **vraie question** à la fin, pas « D'accord ? » ;
+  3 ou 4 hashtags (#etudiants + 2 ou 3 du sujet). **Pas de lien dans le texte** (LinkedIn le pénalise) :
+  `firstCommentText` « L'appli : welock.in (iOS, Windows, macOS) ». Contrôle : `ig-human/detect.py`, FINGERPRINT et SLOP
+  à 100.
+- **Post Metricool** : `providers` `[{"network":"linkedin"}]`, `linkedinData` `{"type":"post","previewIncluded":true,
+  "publishImagesAsPDF":false}`, `media` = la même vidéo que le post FR (son URL `static.metricool.com` une fois
+  programmée, sinon l'URL brute GitHub épinglée), `videoThumbnailUrl` = la cover `output/video-N_v1_cover.jpg` (URL
+  brute épinglée, vérifiée en 200).
+- **Ce qui fait la portée sur LinkedIn**, que nous ne faisons pas (comptes perso) : que les fondateurs repartagent le
+  post depuis leur profil, avec une phrase à eux, dans l'heure qui suit. À proposer au client, jamais fait à sa place.
+- **Mesure** : impressions, vues de la vidéo, réactions, commentaires et abonnés de la page (Metricool), dans
+  l'analyse quotidienne et le bilan du dimanche.
