@@ -198,3 +198,33 @@ It’s raclette night. Your flatmates are counting on you to bring the cheese.
 In the bottom scene, he locks his phone, goes to get the cheese and makes it back for dinner and the group photo. WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows and macOS at welock.in
 
 #roommates #raclette #pixelart #lockin
+
+
+## Passage de 21 h
+
+« Group Project », ID 457796279, est confirmé publié au créneau de 18 h. [Short de 18 h](https://www.youtube.com/shorts/jY3XAsRmsKQ)
+
+« Same night, two photos. Top or bottom? », ID 458086691, était au statut `PUBLISHING` à 21 h 09, sans lien public ni erreur affichée. [Planificateur](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-5170458453559588313)
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut | Planificateur |
+|---|---|---|---|---|
+| 8 décembre à 00 h | YouTube, Short anglais de 24,2 s | Same night, two exam papers. Top or bottom? | `PENDING`, ID 458356665 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-7842367608786828946) |
+| 7 décembre à 22 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média prêt localement, créneau libre | |
+
+Le calendrier Welockin2 (8497660) confirme la publication automatique sur `UCpZ6rMCtIjkvEBMBrAxe12A`, trois heures après le créneau de 21 h. Le MP4 épinglé répond HTTP 200 et correspond au master contrôlé en H.264 1080×1920.
+
+Le planificateur et les réglages TikTok affichent `@mystudyskills.ger`. Les liens statistiques affichent `@welockin.germany` pour les mêmes cinq identifiants. Le pseudo public actuel reste à confirmer. Le créneau vidéo de 22 h reste libre après le dernier carrousel du 4 décembre à 16 h. Le master allemand v43 est intact et conserve « Acid Rain (Slowed) » de lucii. Le test préparé porte sur la première phrase de la légende, « Die Leine hat er schon im Maul. » [Adaptation v43](../2026-12-04/suivi.md#der-hund-wartet-auf-seine-runde)
+
+Metricool affiche 19 702 vues sur 25 Shorts mesurés et 325 abonnés. Les vues de la chaîne sont de 4 858, 6 752 et 8 245 du 2 au 4 décembre. À environ 75 h au créneau de 18 h, « Same night, two mornings » du 4 décembre affiche 1 055 vues et 7 s de visionnage moyen. « Same dad, two sons » du 3 affichait 932 vues et 8 s au même âge. Les courbes de rétention restent indisponibles.
+
+TikTok affiche 12 vues sur sept posts le 2 décembre, 16 sur cinq des sept posts confirmés le 3 et zéro sur les cinq posts confirmés du 4, dont trois carrousels et deux vidéos. À 24 h puis au-delà de 72 h, le rapport affiche zéro vue et zéro portée pour les cinq posts du 4. Aux mêmes créneaux de 04 h, 07 h et 13 h, les trois journées ont totalisé respectivement 6, 6 et 0 vues vers 74 h. Les cinq mises en ligne du 4 sont confirmées. Aucune inéligibilité n’est signalée.
+
+### Tous les écrans
+
+Vidéo 82 de Claude, master anglais `video/video-82/output/video-82_v1_en.mp4` au commit `6400675908abb55aff382992f0887ccc8dadd373`. Image, durée, montage, écran de marque et mix d’origine conservés. « Stranger Things Main Theme » par L’Orchestra Cinématique vient du catalogue fourni par le propriétaire, avec les bruitages synthétisés du studio. La pulsation du morceau revient sur l’examen à 13,55 s. −14,04 LUFS et −2,20 dBTP. Le test porte sur l’ouverture qui demande ce qui reste ouvert sur le PC. Comparer vues et visionnage moyen à 24 h et 72 h aux autres Shorts sur les examens de 24,2 s, puis relever la rétention à la révélation des copies si elle remonte. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/efb87b9bf9d90ff2907e7d47b20211bb4a64c61b/welockin2/2026-12-08/youtube-0000/video-82-v1-en-studio-mix.mp4) · [Crédits du studio](https://github.com/GameNotCreator/video-design-ai-environnement/blob/6400675908abb55aff382992f0887ccc8dadd373/video/video-82/CREDITS)
+
+You put your phone away. What’s still open on your PC?
+
+In the bottom scene, he starts one focus session on his phone and PC, then finishes chapter 5 before the exam. WeLockIn blocks distracting apps and sites across your connected devices. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#studytok #finals #pixelart #lockin
