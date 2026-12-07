@@ -22,7 +22,7 @@ Same exam, same student. Downstairs, he locked his phone, explained integrals at
 - Viewer: PUBLIC_TO_EVERYONE
 - Comments: on · Duet: off · Stitch: off
 - Content disclosure: "Your brand" on (commercialContent + brandOrganic: on promeut notre propre produit)
-- Cover: 1,0 s (la même salle de la BU deux fois, Inès qui lui tend le café, le cadenas « Verrouillé » en bas, le hook écrit), output/video-80_v1_poster.jpg ; cover avec le hook (11,6 s, le tableau en gros plan) : output/video-80_v1_cover.jpg — à régler à la main sur chaque plateforme : sinon YouTube prend souvent la carte de fin (logo)
+- Cover: 1,0 s (la même salle de la BU deux fois, Inès qui lui tend le café, le cadenas « Verrouillé » en bas, le hook écrit), output/video-80_v1_poster.jpg ; cover avec le hook (7,2 s, « Les intégrales. Haut ou bas ? ») : output/video-80_v1_cover.jpg — à régler à la main sur chaque plateforme : sinon YouTube prend souvent la carte de fin (logo)
 - Sound: original audio (contient la piste fournie par le client "Can You Hear The Music", Ludwig Göransson, droits non vérifiés)
 - Premier commentaire (Metricool, Instagram et Facebook) : « Haut ou bas ? Un seul mot. »
 - Créneau : lundi 07/12 18:00 (FR) ; YouTube : lundi 14/12 02:00
