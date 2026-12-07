@@ -38,3 +38,41 @@ WeLockIn은 집중을 방해하는 앱을 차단해요. 학생이 학생을 위�
 ### Premier relevé
 
 Avant lancement, Metricool rapporte deux abonnés YouTube et 25 abonnés TikTok au dernier relevé TikTok disponible. Les deux vidéos TikTok antérieures mesurées en anglais affichent 557 et 204 vues cumulées, avec une fenêtre de croissance différente. Les premiers contenus en coréen sont programmés. Le test porte sur la demande d’aller chercher le fromage affichée dès l’ouverture. Comparer à 24 h et 72 h à des épisodes coréens de format et de durée comparables.
+
+
+## Passage de 03 h à Séoul
+
+Le premier Short coréen du créneau de 03 h à Séoul est au statut `PUBLISHING` à 19 h 12 à Zurich, sans lien public ni erreur affichée. [Planificateur](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=5004824283593133487) Le carrousel du créneau de 04 h à Séoul reste programmé et son horaire est encore à venir au contrôle. [Planificateur TikTok](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=4178347188711998377)
+
+| Créneau à Séoul | Créneau à Zurich | Publication | Format | Statut au contrôle |
+|---|---|---|---|---|
+| 8 décembre à 06 h | 7 décembre à 22 h | 같은 시험, 두 가지 성적. 넌 어느 쪽? | Short coréen de 24,2 s | `PENDING`, ID 458190674. [Metricool](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-3377067881286447406) |
+| 8 décembre à 07 h | 7 décembre à 23 h | 같은 시험, 두 가지 성적 | Vidéo TikTok coréenne de 24,2 s | `PENDING`, ID 458190799. [Metricool](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-6294532380761240347) |
+
+Les comptes de Welockin3 `8650494` sont vérifiés dans les réglages Metricool, YouTube `UCTfh9F_XTrBTDltXp8s69-g` et TikTok `@mystudyskills`. La publication automatique et la visibilité publique sont confirmées au calendrier pour les deux créneaux. Les deux posts sont espacés de trois heures de la publication précédente du même réseau. Sur TikTok, la vidéo suit le carrousel coréen de cinq images.
+
+### Le tutorat
+
+Vidéo 80 de Claude, master source `video/video-80/output/video-80_v1_en.mp4` au commit `e6baead5db9dae89c160a71a5a699d643600b49a`. La v82 n’avait encore aucun master au moment du choix. La version coréenne conserve scènes, montage, durée, fin de marque, formules et notes. Dialogues intégrés, indication horaire, SMS, intitulé de la copie et appel à l’action sont en coréen. Les lampes derrière les titres horaires reproduisent leur géométrie dans le rendu 3D source.
+
+Piste originale « Can You Hear The Music » de Ludwig Göransson, catalogue fourni par le propriétaire, et bruitages du studio. Accents synchronisés à 7,7 s et 13,7 s. Le flux AAC est identique à la source. Taille de l’image 1080×1920, H.264, 30 images par seconde, 24,2 s. Décodage complet et inspection visuelle réussis, URL brute épinglée HTTP 200 et octets identiques au fichier contrôlé. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/cb3860450ee3a9fd87920cf0badf2dd8c2ca1959/welockin3/2026-12-08/video-80-v1-ko-studio-mix.mp4) · [Crédits du studio](https://github.com/GameNotCreator/video-design-ai-environnement/blob/e6baead5db9dae89c160a71a5a699d643600b49a/video/video-80/CREDITS)
+
+Le test porte sur la question d’ouverture « 적분 좀 설명해 줄래? » et la tenue au saut d’une heure. Sur YouTube, comparer vues et durée moyenne à 24 h et 72 h avec le premier Short coréen, également de 24,2 s et en écran partagé. Les résultats de portée, trafic « Pour toi » et complétion des publications coréennes restent indisponibles. YouTube affiche deux abonnés et TikTok 25 au dernier relevé. Les deux anciennes vidéos TikTok en anglais affichent 557 et 204 vues cumulées.
+
+#### Légende YouTube
+
+“적분 좀 설명해 줄래?” 수학 시험을 앞둔 이네스가 친구에게 도움을 청해요.
+
+아래 장면에선 친구가 폰을 잠그고 칠판 앞에서 적분 문제를 같이 풀어요. 시험 결과가 나온 날, 이네스가 성적표를 보여 줘요.
+
+WeLockIn으로 공부를 방해하는 앱을 차단해 보세요. 학생이 학생을 위해 만들었어요. iOS, Windows, macOS에서 사용할 수 있어요. welock.in
+
+#시험공부 #대학생 #집중 #픽셀아트 #WeLockIn
+
+#### Légende TikTok
+
+“적분 좀 설명해 줄래?” 시험을 앞둔 친구가 내민 커피 한 잔. 위에선 “미안, 내일은 어때?”, 아래에선 폰을 잠그고 칠판 앞으로. 여러분이라면 어느 쪽인가요?
+
+WeLockIn은 공부를 방해하는 앱을 차단해요. 학생이 학생을 위해 만들었어요. welock.in
+
+#광고 #시험공부 #대학생활 #집중 #픽셀아트 #WeLockIn
