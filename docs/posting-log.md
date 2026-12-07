@@ -270,7 +270,7 @@ cheese. » 81,4 (47 avant). Musique #3, son premier coup sur « 21:00 ». Readch
 
 | Date | Vidéo | Réseaux | Id Metricool | Lien |
 |---|---|---|---|---|
-| 2026-12-07 21:00 | video-81 « La raclette » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 457836054 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-6537038685749818172 |
+| 2026-12-07 21:00 | video-81 « La raclette » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 457836054 — **publié** : https://www.tiktok.com/@welockin.study/video/7716668129497173287 · https://www.instagram.com/reel/DgqVLoOu4-d/ · https://facebook.com/reel/1881416063206633 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-6537038685749818172 |
 | 2026-12-14 05:00 | video-81 « La raclette » v1 (EN) | YouTube Short | 457844037 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-5850218551465194913 |
 
 **07/12 11:20 : video-80 « Le tutorat » v1** (passe automatique de 10:36). Vu à ce passage : 24 dernières heures
