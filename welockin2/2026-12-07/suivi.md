@@ -138,3 +138,33 @@ Vidéo 80 de Claude, master anglais `video/video-80/output/video-80_v1_en.mp4` a
 In the bottom scene, he locks his phone and works through the problem with her at the whiteboard. On results day, she has something to show him. WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows and macOS at welock.in
 
 #studytok #math #pixelart #lockin
+
+
+## Passage de 15 h
+
+« Same exam, two grades. Top or bottom? », ID 457540808, était au statut `PUBLISHING` à 15 h 07, sans lien public ni erreur affichée. [Planificateur](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-8948277083035382176)
+
+Metricool confirme aussi la publication de « Same friend, two afternoons. Top or bottom? » au créneau de midi, ID 457333771. [Short de midi](https://www.youtube.com/shorts/JKvDyAtrl60)
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut | Planificateur |
+|---|---|---|---|---|
+| 7 décembre à 18 h | YouTube, Short anglais de 24,3 s | Group Project | `PENDING`, ID 457796279 | [Publication](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=7709313713330079744) |
+| 7 décembre à 16 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média prêt localement, créneau libre | |
+
+Le calendrier confirme la programmation automatique de « Group Project » sur la chaîne `UCpZ6rMCtIjkvEBMBrAxe12A` de Welockin2 (8497660), trois heures après le créneau de 15 h. L’URL brute épinglée renvoie HTTP 200 et correspond au master H.264 1080×1920 contrôlé. La v81 « La raclette » était encore en production sans MP4 anglais à la dernière lecture de la branche par défaut. La v19 était le master anglais disponible le plus récent et inédit sur Welockin2 à ce passage.
+
+Les réglages TikTok, la fiche de marque et le planificateur affichent `@mystudyskills.ger`. Les liens statistiques affichent `@welockin.germany` pour les cinq mêmes identifiants de publication. Le pseudo public actuel reste à confirmer. Le créneau vidéo de 16 h reste libre, après le dernier carrousel du 4 décembre à 16 h. La v43 allemande conserve « Acid Rain (Slowed) » de lucii. et les bruitages du studio. Le test préparé porte sur la première phrase de la légende, « Die Leine hat er schon im Maul. » [Adaptation v43](../2026-12-04/suivi.md#der-hund-wartet-auf-seine-runde)
+
+YouTube affiche 19 702 vues sur 25 Shorts mesurés, 325 abonnés et 8 245 vues sur la journée du 4 décembre. À environ 75 h, les Shorts de midi des 3 et 4 décembre affichent 1 068 et 1 038 vues et 8 s de visionnage moyen chacun. Les courbes de rétention et les données par Short pour le 7 décembre restent indisponibles.
+
+TikTok affiche 12 vues sur sept publications le 2 décembre, 16 sur cinq des sept publiées le 3 et zéro sur les cinq publiées le 4. À environ 74 h au créneau de 13 h, la vidéo du 4 est à zéro vue, zéro compte touché et zéro seconde de visionnage moyen. Le carrousel du 3 affichait deux vues, une personne touchée et 1 s. La vidéo du 2 affichait deux vues, deux personnes touchées et zéro seconde dans le rapport. La complétion et la part « Pour toi » sont à zéro pour les trois. Quatre des cinq posts du 4 ont dépassé 72 h. Le cinquième, à 16 h, atteindra cet âge à 16 h 18. Metricool confirme les cinq publications et ne signale aucune inéligibilité. La comparaison des totaux des trois journées au même âge reste incomplète.
+
+### Group Project
+
+Vidéo 19 de Claude, master anglais `video/video-19/output/video-19_v1.mp4` au commit `bad395b54172678a57edf58de7a472d03ff9d11d`. Image, durée, montage, écran de marque et mix conservés. « I’ll Do It (Instrumental) » de lucii. vient du catalogue fourni par le propriétaire. Les bruitages sont ceux du studio. Montée musicale à 10,4 s au jour de l’exposé et coupure à 12 s sur la question du professeur. −13,84 LUFS et −1,56 dBTP. Le test porte sur le compte à rebours du travail de groupe dès l’ouverture. Comparer les vues et le visionnage moyen à 24 h et 72 h à la v48 « Same project, two presentations », un épisode de 24,2 s en écran partagé qui a obtenu 969 vues et 8 s de visionnage moyen vers 75 h. Relever la rétention à l’arrivée devant la classe si la courbe remonte. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/faf65dd595785f9e38d9bcd742f776c77188f3a5/welockin2/2026-12-07/youtube-1800/video-19-v1-en-studio-mix.mp4) · [Crédits du studio](https://github.com/GameNotCreator/video-design-ai-environnement/blob/bad395b54172678a57edf58de7a472d03ff9d11d/video/video-19/CREDITS)
+
+Four names on the slide. Three people did the work.
+
+He says he’ll make the intro slide tonight. On presentation day, the professor asks one question. WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#groupproject #studentlife #pixelart #lockin
