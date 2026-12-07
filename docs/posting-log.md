@@ -248,7 +248,7 @@ venir à moins de 3 h sur chaque réseau (YouTube 08/12 02:00 → 18/12 05:00 to
 
 | Date | Vidéo | Réseaux | Id Metricool | Lien |
 |---|---|---|---|---|
-| 2026-12-08 11:00 | video-83 « Le premier Noël loin » v1 (FR) | **LinkedIn**, page WeLockIn (premier commentaire « L'appli : welock.in (iOS, Windows, macOS) », cover video-83_v1_cover.jpg) | 458582148 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=491398117678992619 |
+| 2026-12-08 11:00 | video-83 « Le premier Noël loin » v1 (FR) | **LinkedIn**, page WeLockIn (premier commentaire « L'appli : welock.in (iOS, Windows, macOS) », cover video-83_v1_cover.jpg) | 458582148 → 458591062 (v2 : nouvel écran de fin, 08/12 00:19) | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=491398117678992619 |
 | 2026-12-15 05:00 | « Same dorm, two neighbors » (EN) | YouTube Short | 450862805 → 458580299 — **déplacé** depuis le 08/12 23:00 (2 Shorts par nuit) | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=6788697560030334155 |
 | 2026-12-16 02:00 | « Same match, two Saturdays » (EN) | YouTube Short | 450862948 → 458580312 — **déplacé** depuis le 09/12 23:00 (2 Shorts par nuit) | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-4020775056702487041 |
 | 2026-12-16 05:00 | « Same friend, two Fridays » (EN) | YouTube Short | 451716496 → 458580324 — **déplacé** depuis le 10/12 23:00 (2 Shorts par nuit) | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-3257246984691495706 |
@@ -271,8 +271,8 @@ BAD ; preflight 37 PASS ; −13,9 LUFS, crête −2,9 dBFS (mix), 3,0 Mo FR et E
 
 | Date | Vidéo | Réseaux | Id Metricool | Lien |
 |---|---|---|---|---|
-| 2026-12-08 08:00 | video-83 « Le premier Noël loin » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 458512613 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=5521065374724475320 |
-| 2026-12-15 02:00 | video-83 « Le premier Noël loin » v1 (EN) | YouTube Short | 458512638 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2462657766341653442 |
+| 2026-12-08 08:00 | video-83 « Le premier Noël loin » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 458512613 → 458591020 (v2 : nouvel écran de fin, 08/12 00:19) | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=5521065374724475320 |
+| 2026-12-15 02:00 | video-83 « Le premier Noël loin » v1 (EN) | YouTube Short | 458512638 → 458591041 (v2 : nouvel écran de fin, 08/12 00:19) | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2462657766341653442 |
 
 **07/12 19:40 : video-82 « Tous les écrans » v1** (passe automatique de 18:36). Vu à ce passage : 24 dernières heures
 sans erreur (FR 06/12 21:00 à 07/12 18:00 publiés sur les trois réseaux, dont Le tutorat 18:00 : TikTok
