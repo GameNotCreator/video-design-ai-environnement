@@ -10,7 +10,7 @@ export const EN = new URLSearchParams(globalThis.location?.search || '').get('la
 // the jumps: midnight, then the exam (the track's pulse comes back on the verdict)
 export const JUMPS = [7.7, 13.55];
 export const T = {
-  capOut: 4.35, lock: .8, lockEnd: 3.0, toss: .8, tossEnd: 1.2,
+  capOut: 4.35, lock: .8, lockEnd: 3.15, toss: .8, tossEnd: 1.2,
   wave: 1.3, yGo: 1.6, door: 2.15, gone: 2.5,
   click: 3.4, play: 4.0, back: 5.8, rep: 4.4, repEnd: 7.25,
   next: 7.7, tick: 8.9, nbEnd: 10.0, stand: 10.15, lampOff: 10.55, toBed: 10.7, lie: 11.6,

@@ -11,7 +11,7 @@ case "${1:-master}" in
   stills) node core/render/still.mjs "$HERE" ${STILLS:-0.0 2.4 5.6 8.6 9.6 11.5 14.2 15.1 16.0} --size 1080x1920 --q ss=$SS --out "$HERE/stills" ;;
   draft)  node core/render/video.mjs "$HERE" --size 540x960 --fps 30 --q ss=1 --out "$HERE/out/draft.mp4" ;;
   master) node core/render/events.mjs "$HERE" --size 1080x1920
-          node core/render/readcheck.mjs "$HERE" --size 1080x1920
+          node core/render/readcheck.mjs "$HERE" --size 1080x1920 --q ss=1 --step 0.1
           node core/render/video.mjs "$HERE" --size 1080x1920 --fps "$FPS" --workers 3 --q ss=$SS --out "$HERE/out/video.mp4"
           "$LIB/.venv/bin/python" "$HERE/mix.py"
           sh core/render/mux.sh "$HERE/out/video.mp4" "$HERE/out/mix.wav" "$HERE/out/master.mp4" "$FPS" 0 ;;
