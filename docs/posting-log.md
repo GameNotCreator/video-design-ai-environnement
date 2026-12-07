@@ -267,7 +267,7 @@ Readcheck FR et EN exit 0 ; preflight 37 PASS. `check_spacing.py` avant et aprè
 
 | Date | Vidéo | Réseaux | Id Metricool | Lien |
 |---|---|---|---|---|
-| 2026-12-07 18:00 | video-80 « Le tutorat » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 457483709 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8303492399798531729 |
+| 2026-12-07 18:00 | video-80 « Le tutorat » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 457483709 — **publié** : https://www.tiktok.com/@welockin.study/video/7716616560986639655 · https://www.instagram.com/reel/Dgp-BXYS_5M/ · https://facebook.com/reel/1631862194892758 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8303492399798531729 |
 | 2026-12-14 02:00 | video-80 « Le tutorat » v1 (EN) | YouTube Short | 457483751 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=5958750861720372369 |
 
 **07/12 07:40 : video-79 « Le don du sang » v1** (passe automatique de 06:36). Vu à ce passage : 24 dernières
