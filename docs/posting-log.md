@@ -237,6 +237,25 @@ la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication
 | 2026-12-05 21:00 | video-71 « La coloc en pleurs » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 451916825 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2575675434731683712 |
 | 2026-12-11 02:00 | video-71 « La coloc en pleurs » v1 (EN) | YouTube Short | 451916859 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=9015677814768355438 |
 
+**08/12 07:20 : video-85 « L'oral d'éloquence » v1** (passe automatique de 06:36). Vu à ce passage : 24 dernières
+heures sans erreur (FR 07/12 08:00 à 08/12 00:00 publiés sur les trois réseaux ; YouTube 07/12 23:00 tOaMrduC3hM,
+08/12 02:00 FoOtc7F2JQk et 05:00 KpJNnOrSByw publiés). **Impact** (Metricool toujours à jour au 07/12 23:09 UTC) :
+Instagram La patinoire 1 796 en tête, Le dernier cours 1 568, La raclette 1 542, La recette de maman 1 206, Tous les
+écrans 154 ; TikTok à plat (617–743 sur Metricool), Tous les écrans 668 en public ; Facebook 207–289 ; YouTube Same hike
+324 en 7,6 h, Same flu 59 en 4,6 h, Same neighbor 949, Same dog 936. Choix : plan du backlog, créneau 14:00 « les autres
+jours » → ligne 67, une amie qui compte sur lui (règle du 07/12). Hook écrit « Finale d'éloquence demain. / Son seul
+public : toi. » 2,9 s, 8 mots ; hook EN « Speech final tomorrow. / You're her only listener. » 77,8. Musique #7 Acid Rain
+(la moins récemment utilisée, video-76), premier gros coup sur le passage à la finale, puis un coup par mesure sur
+10,45 / 12,95 (verdict) / 15,45 (elle le montre du doigt). Readcheck FR et EN sans BAD ; preflight 37 PASS ; −14,0 LUFS,
+crête −1,7 dBFS ; 2,8 Mo FR et EN, 23,6 s. Pas de LinkedIn (prochain 11:00 de semaine libre : jeudi 10/12, à plus de
+48 h). `check_spacing.py` avant et après : 0 publication à venir à moins de 3 h (TikTok, Facebook, Instagram 11:00 →
+14:00 ; YouTube 19/12 02:00 → 05:00).
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-08 14:00 | video-85 « L'oral d'éloquence » v1 (FR) | TikTok + Facebook Reel + Instagram Reel | 458894318 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=4626999774553785203 |
+| 2026-12-19 05:00 | video-85 « L'oral d'éloquence » v1 (EN) | YouTube Short | 458894334 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=8458102275802023345 |
+
 **08/12 03:15 : video-84 « Le mémoire » v1** (passe automatique de 02:36). Vu à ce passage : 24 dernières heures
 sans erreur (FR 07/12 08:00 à 08/12 00:00 publiés sur les trois réseaux, dont Tous les écrans 00:00 : TikTok
 7716702466418445607, Instagram Dgqkj7izA8I, Facebook 2683025328881333 ; YouTube 07/12 23:00 tOaMrduC3hM et 08/12 02:00
