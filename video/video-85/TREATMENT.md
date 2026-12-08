@@ -50,4 +50,4 @@ touches x 980 (no text there); him in the audience at x 75–235.
 **Review** (stills 0.3, 2.0, 4.9, 6.3, 9.6, 10.8, 12.0, 14.2, 15.95): round 1, the two of them touched in the room (8 →
 moved apart, the lamp between them), the jury's writing arm met her hand at the lectern (6 → downstairs she speaks to
 the audience, facing him); round 2: readability 9, rhythm 9, continuity 9, branding 9, hook 9.
-**Checks**: readcheck FR and EN 0 BAD; beats.py: FR hook 8 words, 2.9 s; hookscore (EN) 77.8 (7 words).
+**Checks**: readcheck FR and EN 0 BAD; beats.py: FR hook 8 words, 2.9 s; hookscore (EN) 77.8 (7 words); preflight 37 PASS; −14.0 LUFS, peak −1.7 dBFS; 2.8 MB FR and EN, 23.6 s, 1080×1920 30 fps.
