@@ -291,3 +291,10 @@ Metricool ; Instagram et Facebook = Metricool ; YouTube = stats publiques + Wind
 | 08/12 18:40 | L'oral d'éloquence (video-85) | TikTok | FR | 08/12 14:00 | 4,6 | 0 | 0 | 1 | 0 | 0 | – | – |
 | 08/12 18:40 | Le chat de la coloc (video-86) | TikTok | FR | 08/12 18:00 | 0,6 | 0 | 0 | 1 | 0 | 0 | – | – |
 | 08/12 18:40 | YouTube (public) : Same hike 362, Same tree 195, Same flu 88 ; Instagram et Facebook : Metricool toujours au 07/12 23:09 UTC (Raclette 1 542, Dernier cours 1 568, Recette 1 206) | YouTube | EN | 23:00 / 02:00 / 05:00 | 19,6 / 16,6 / 13,6 | 362 / 88 / 195 | 3 / 1 / 1 | – | – | – | – | – |
+| 08/12 22:40 | Le mémoire (video-84) | TikTok | FR | 08/12 11:00 | 11,6 | 679 | 6 | 1 | 0 | 0 | – | – |
+| 08/12 22:40 | Le premier Noël loin (video-83) | TikTok | FR | 08/12 08:00 | 14,6 | 668 | 2 | 1 | 0 | 0 | – | – |
+| 08/12 22:40 | L'oral d'éloquence (video-85) | TikTok | FR | 08/12 14:00 | 8,6 | 1 | 0 | 1 | 0 | 0 | – | – |
+| 08/12 22:40 | Le chat de la coloc (video-86) | TikTok | FR | 08/12 18:00 | 4,6 | 0 | 0 | 1 | 0 | 0 | – | – |
+| 08/12 22:40 | Le gala (video-87) | TikTok | FR | 08/12 21:00 | 1,6 | 0 | 0 | 1 | 0 | 0 | – | – |
+| 08/12 22:40 | **Alerte TikTok** : les trois posts de 14:00, 18:00 et 21:00 sont à 1, 0 et 0 vue (ceux de 08:00 et 11:00 avaient 230–340 vues après 3 h) ; distribution bloquée depuis 14:00 (vidéo en examen ou compte limité ?) : à vérifier dans l'appli TikTok | TikTok | FR | 14:00 / 18:00 / 21:00 | 8,6 / 4,6 / 1,6 | 1 / 0 / 0 | – | – | – | – | – | – |
+| 08/12 22:40 | YouTube (public) : Same dog 1 023 (07/12 05:00), Same hike 365, Same tree 194, Same flu 88 ; Instagram et Facebook : Metricool toujours au 07/12 23:09 UTC (Le dernier cours 1 568, La raclette 1 542) | YouTube | EN | 23:00 / 02:00 / 05:00 | 23,6 / 20,6 / 17,6 | 365 / 88 / 194 | – | – | – | – | – | – |

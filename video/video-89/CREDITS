@@ -1,0 +1,29 @@
+video-89 "La lettre au Père Noël" — third-party material and licences
+
+Music
+- "Acid Rain (Slowed)" — lucii. (catalogue row 7), https://www.youtube.com/watch?v=A9hzqHsocEA
+  — supplied by the client (catalogue assets/music); rights not verified. Used in mix.py from track 16.8 s so its first
+  big hit (track 24.5 s) lands on the cut to Christmas morning (film 7.70).
+
+Code
+- px.js, kit.js, fx.js, post_ts.js, tools/render_range.mjs: from Lemo-Opuscar by Lemomo (LemoLab), styles/hd-2d/demo,
+  https://github.com/lemomo-ai/lemo-opuscar — MIT License, Copyright (c) 2026 Lemomo (LemoLab).
+- people.js, scene.js, ui.js, extra.js: written for this studio, after the techniques of the same demo.
+- three.js r170 (MIT) and the lemo-opuscar core render tools (MIT), loaded from the library at render time.
+
+Fonts (SIL Open Font License 1.1, licence texts in fonts/)
+- Cinzel — Natanael Gama · EB Garamond — Georg Duffner, Octavio Pardo · Figtree — Erik Kennedy
+  Source: https://github.com/google/fonts/tree/main/ofl
+
+Images
+- assets/logo-mascot.png: the WeLockIn logo, from welock.in (the client's own brand).
+- assets/app-store-badge.svg: Apple's official "Download on the App Store" badge (English), path data from the npm
+  package app-store-badge 1.2.0 (MIT); used unaltered, per Apple's App Store marketing guidelines.
+- The lock card, the "Mots bien écrits / Words spelled right" card (a generic pencil icon, no app's UI), the speech
+  bubbles, the living room (tree, baubles, lights, presents, sofa, stool, floor lamp, window), the letter, the envelope,
+  the answer, him and Lou: drawn in code (extra.js, scene.js, people.js); no brand on screen.
+
+Sound effects
+- room tones, padlock click, the phone slid into a pocket, the sofa, the pencil, steps, the envelope, the rise before the
+  answer, the bell on his wink, her claps: synthesized in mix.py (numpy, tools/mixkit.py, lemo-opuscar core/audio/sfx.py,
+  MIT).
