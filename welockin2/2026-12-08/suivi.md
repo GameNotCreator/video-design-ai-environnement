@@ -214,3 +214,39 @@ WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows 
 Metricool affiche 19 702 vues sur 25 Shorts mesurés du 2 au 8 décembre et 325 abonnés YouTube. Au même créneau de 15 h, les relevés à environ 72–75 h du 2 au 4 décembre sont de 208 vues et 2 s, 674 vues et 8 s, puis 914 vues et 6 s. Le Short du 5 décembre à 15 h et les courbes de rétention sont absents du rapport.
 
 Aux créneaux TikTok communs de 04 h, 07 h et 13 h, les 2, 3 et 4 décembre totalisent 3, 6 et 0 vues vers 24 h, puis 6, 6 et 0 vers 74 h. Les cinq posts du 4 sont confirmés publiés et affichent zéro vue et zéro portée après 72 h. Metricool rapporte une mention J’aime sur la vidéo de 07 h, valeur isolée sur une ligne à zéro vue. Aucun signal d’inéligibilité relevé. Les données disponibles de complétion et de trafic « Pour toi » ne permettent pas de comparer les formats.
+
+
+## Passage de 18 h
+
+« Same waltz, two galas. Top or bottom? » est confirmé public à 18 h à Zurich, ID Metricool 459379824. [Short publié](https://www.youtube.com/shorts/Y_pd5qhQ9RA) · [Metricool](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-4517438868105441673)
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut vérifié | Planificateur |
+|---|---|---|---|---|
+| 8 décembre à 21 h | YouTube, Short anglais de 24,3 s | Same snow, two nights. Top or bottom? | `PENDING`, publication automatique active, ID 459728385 | [Metricool](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=4116201964139398389) |
+| 8 décembre à 19 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média prêt localement, créneau laissé libre | [Adaptation v43](../2026-12-04/suivi.md#der-hund-wartet-auf-seine-runde) |
+
+Les réglages Welockin2 `8497660` confirment la chaîne YouTube `UCpZ6rMCtIjkvEBMBrAxe12A` et le fuseau Europe/Zurich. Le calendrier confirme le Short public de 21 h, à trois heures de celui du gala.
+
+Les réglages et le planificateur TikTok affichent `@mystudyskills.ger`. Le rapport statistique utilise `@welockin.germany` pour les cinq mêmes identifiants du 4 décembre. Le créneau de 19 h est resté libre. Le MP4 allemand v43 est prêt avec « Acid Rain (Slowed) » de lucii. et les bruitages du studio. Le test préparé porte sur « Die Leine hat er schon im Maul. » en première phrase de la légende.
+
+### La première neige
+
+Vidéo 88 de Claude, master anglais `video/video-88/output/video-88_v1_en.mp4` au commit `a9c3742450f119580cfe4199bc79ba1ab33f5e5d`, livré par le studio à 19 h 17. Le fichier natif conserve scènes, cadrage, montage, durée et écran final au logo sur fond sombre. L’export H.264 1080×1920 à 30 i/s dure 24,3 s, soit 729 images. Décodage complet et contrôle visuel réussis. L’URL brute épinglée renvoie HTTP 200 et les 3 844 809 octets du fichier contrôlé. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/77c167bf95920b62d4c0d23977861ee52ed1e441/welockin2/2026-12-08/youtube-2100/video-88-v1-en-studio-mix.mp4)
+
+« you lost - Scheming (Instrumental Slowed) » de Gijuri Drop vient du catalogue fourni par le propriétaire, piste 6 dans `assets/music/`. Sa montée coïncide avec le passage dans la cour à 7,7 s. Le flux AAC et les bruitages du studio sont conservés. Les crédits du studio indiquent que la licence du morceau reste à vérifier. [Crédits du studio](https://github.com/GameNotCreator/video-design-ai-environnement/blob/a9c3742450f119580cfe4199bc79ba1ab33f5e5d/video/video-88/CREDITS)
+
+Le test porte sur la première phrase de la légende, la boule de neige qui frappe la fenêtre. À 24 h et 72 h, relever vues et durée moyenne à âge comparable à « Same night, two photos », un épisode à écran partagé de durée proche qui finit aussi sur une photo de groupe. Relever la rétention au passage dans la cour et au moment de la photo si elle devient disponible.
+
+A snowball hits your window at midnight. “It’s snowing! Coming down?”
+
+In the bottom scene, he locks his phone and joins Léo and Sarah outside. They throw snowballs, build a snowman and get all three friends in the photo.
+
+WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#firstsnow #winter #pixelart #lockin
+
+### Relevé organique
+
+Metricool affiche 19 702 vues sur 25 Shorts mesurés du 2 au 8 décembre et 325 abonnés. Au créneau de 18 h, vers 75 h, les Shorts des 2, 3 et 4 décembre avaient respectivement 725 vues et 4 s, 932 vues et 8 s, puis 1 055 vues et 7 s. Le relevé de 72 h du 5 décembre et les courbes de rétention ne remontent pas.
+
+Aux créneaux TikTok communs de 04 h, 07 h et 13 h, les 2, 3 et 4 décembre totalisent 3, 6 et 0 vues vers 24 h, puis 6, 6 et 0 vers 74 h. Les cinq posts du 4 sont confirmés publics, à zéro vue et zéro portée après 72 h. Le seul écart du rapport est une mention J’aime sur la vidéo de 07 h malgré zéro vue. Aucune inéligibilité signalée. La part « Pour toi » et la complétion ne permettent pas de comparer les formats sur ces données.
