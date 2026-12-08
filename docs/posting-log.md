@@ -237,6 +237,25 @@ la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication
 | 2026-12-05 21:00 | video-71 « La coloc en pleurs » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 451916825 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2575675434731683712 |
 | 2026-12-11 02:00 | video-71 « La coloc en pleurs » v1 (EN) | YouTube Short | 451916859 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=9015677814768355438 |
 
+**08/12 03:15 : video-84 « Le mémoire » v1** (passe automatique de 02:36). Vu à ce passage : 24 dernières heures
+sans erreur (FR 07/12 08:00 à 08/12 00:00 publiés sur les trois réseaux, dont Tous les écrans 00:00 : TikTok
+7716702466418445607, Instagram Dgqkj7izA8I, Facebook 2683025328881333 ; YouTube 07/12 23:00 tOaMrduC3hM et 08/12 02:00
+FoOtc7F2JQk publiés, 05:00 en attente). **Impact** (Metricool à jour au 07/12 23:05 UTC) : Instagram Le dernier cours
+1 568 (08:00), La raclette 1 542 (21:00), La recette de maman 1 206 (11:00), meilleure La patinoire 1 796 ; TikTok à
+plat (617–743) ; Facebook 207–250 ; YouTube Same neighbor 949, Same dog 936, Same hike 255 en 4,6 h. Choix : plan du
+06/12, créneau 11:00 un jour de semaine → ligne 11, avec quelqu'un qui compte sur lui (sa mère, à la porte en mars, au
+premier rang en juin). Hook écrit « Mémoire : page 1. / Soutenance en juin. » 2,2 s, 6 mots ; hook EN « Page 1 of your
+thesis. / Defense in 3 months. » 58,4 (« Thesis: page 1. / Defense in June. » faisait 50,6). Musique #2 (dernière fois
+video-80), la même coupe que video-80 (premier coup sur le saut en juin, montée sur le verdict). Readcheck FR et EN sans
+BAD ; −14,0 LUFS, crête −1,6 dBFS ; 3,1 Mo. `check_spacing.py` avant et après : 0 publication à venir à moins de 3 h
+(TikTok, Facebook, Instagram 08:00 → 11:00 ; LinkedIn 08/12 11:00 → 09/12 11:00 ; YouTube 18/12 05:00 → 19/12 02:00).
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-08 11:00 | video-84 « Le mémoire » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 458728201 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-9159962041244891671 |
+| 2026-12-09 11:00 | video-84 « Le mémoire » v1 (FR) | **LinkedIn**, page WeLockIn (premier commentaire « L'appli : welock.in (iOS, Windows, macOS) », cover video-84_v1_cover.jpg) | 458728306 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=8189140375773466037 |
+| 2026-12-19 02:00 | video-84 « Le mémoire » v1 (EN) | YouTube Short | à programmer (rendu anglais en cours) | |
+
 **08/12 00:10 : YouTube à 2 Shorts par nuit, premier post LinkedIn** (demandes du client du 07/12 : « Oui, passe
 YouTube à 2 Shorts par nuit » et « J'ai ajouté LinkedIn à Metricool, tu peux l'exploiter »). Les 7 Shorts prévus à 23:00
 du 08 au 14/12 sont déplacés, dans le même ordre, sur les créneaux 02:00 et 05:00 libres après la file (15/12 05:00 →
