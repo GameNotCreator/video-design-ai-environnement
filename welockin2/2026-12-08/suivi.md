@@ -68,3 +68,39 @@ WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows 
 Du 2 au 8 décembre, Metricool affiche 19 702 vues sur 25 Shorts mesurés et 325 abonnés. Les vues quotidiennes de la chaîne du 2 au 5 décembre sont de 4 858, 6 752, 8 245 et 6 592. Au créneau de 03 h, « Same trip » du 5 affiche 945 vues et 6 s de visionnage moyen à environ 72 h. « Same lunch » du 4 affichait 443 vues et 26 s vers 72 h au relevé précédent. Les courbes de rétention restent indisponibles. La valeur de « One Library Seat » dépend de la fenêtre demandée, 219 vues du 2 au 8 décembre et 1 288 du 1er au 8, dans les deux cas avec 3 s de visionnage moyen.
 
 TikTok affiche 12 vues sur sept publications mesurées le 2 décembre, 16 sur cinq des sept le 3 et zéro sur les cinq du 4, confirmées publiées. Aux créneaux communs de 04 h, 07 h et 13 h, les totaux des 2, 3 et 4 sont de 3, 6 et 0 vues vers 24 h, puis 6, 6 et 0 vers 74 h, soit 2, 2 et 0 vues par post à ce deuxième relevé. Les cinq publications du 4 affichent zéro portée au relevé. La complétion et le trafic « Pour toi » sont inexploitables sur ces lignes. Aucune inéligibilité n’est signalée.
+
+
+## Passage de 06 h
+
+« Same thesis, two defenses. Top or bottom? » est confirmé public sur YouTube au créneau de 06 h à Zurich, ID Metricool 458738296. [Short de 06 h](https://www.youtube.com/shorts/15mIXDD6rC0) · [Metricool](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-3395204561049792647)
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut vérifié | Planificateur |
+|---|---|---|---|---|
+| 8 décembre à 09 h | YouTube, Short anglais de 23,6 s | Same speech, two finals. Top or bottom? | `PENDING`, publication automatique active, ID 458897623 | [Metricool](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-2821757894714766672) |
+| 8 décembre à 07 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média préparé, créneau laissé libre | [Adaptation v43](../2026-12-04/suivi.md#der-hund-wartet-auf-seine-runde) |
+
+Les réglages Welockin2 `8497660` confirment la chaîne `UCpZ6rMCtIjkvEBMBrAxe12A` et le fuseau Europe/Zurich. Le calendrier confirme le Short public de 09 h, à trois heures du Short précédent.
+
+TikTok est configuré en `@mystudyskills.ger` dans les réglages et le calendrier. Les liens statistiques des mêmes cinq publications du 4 décembre indiquent `@welockin.germany`. Le créneau de 07 h est resté libre et aucun rattrapage n’a été ajouté. Le média allemand v43 et son mix « Acid Rain (Slowed) » de lucii. avec les bruitages du studio sont prêts. Le test prévu porte sur la première phrase de la légende, « Die Leine hat er schon im Maul. »
+
+### L’oral d’éloquence
+
+Vidéo 85 de Claude, master anglais `video/video-85/output/video-85_v1_en.mp4` au commit `8395c927ab7c69f125fbc428047a548e9469db94`. Le dernier master disponible à 06 h figurait déjà au calendrier. Le master v85 a été récupéré après sa livraison par le studio à 07 h 21. Image, cadrage, montage, durée et écran final au logo sur fond sombre sont ceux du master natif. L’export H.264 1080×1920 à 30 i/s, 708 images et 23,6 s a passé le décodage complet et le contrôle de lisibilité. L’URL brute épinglée renvoie HTTP 200 et les 2 950 719 octets du fichier contrôlé. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/8b6652963ddfab50787ae79d0b97adea841f73dc/welockin2/2026-12-08/youtube-0900/video-85-v1-en-studio-mix.mp4)
+
+« Acid Rain (Slowed) » de lucii. vient du catalogue fourni par le propriétaire, piste 7 dans `assets/music/`. La coupe vers la finale à 7,7 s, puis les accents à 10,45, 12,95 et 15,45 s conservent la synchronisation du studio. Le mix AAC et les bruitages d’origine sont conservés. Les crédits du studio indiquent que la licence du morceau reste à vérifier. [Crédits du studio](https://github.com/GameNotCreator/video-design-ai-environnement/blob/8395c927ab7c69f125fbc428047a548e9469db94/video/video-85/CREDITS)
+
+Le test porte sur l’ouverture de légende qui demande à un ami d’écouter une répétition. À 24 h et 72 h, comparer les vues et la durée moyenne à « Same friend, two afternoons » et aux autres Shorts étudiants à écran partagé, à âge et durée proches. Relever la rétention au passage à la finale si la courbe remonte.
+
+“Will you listen to me practice?” It’s the night before Inès’s public speaking final.
+
+In the bottom scene, her friend locks his phone, listens to three run-throughs and shows her where to breathe. The next day, she points him out from the stage after winning.
+
+WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#studytok #college #publicspeaking #pixelart #lockin
+
+### Relevé organique
+
+Metricool affiche 19 702 vues sur 25 Shorts mesurés du 2 au 8 décembre et 325 abonnés YouTube. Au créneau de 06 h, « Same summer, two Septembers » du 5 décembre obtient 980 vues et 9 s de visionnage moyen à 72 h. « Same exam, two results » du 4 affichait 1 108 vues et 13 s à environ 75 h au relevé antérieur. Les derniers Shorts et les courbes de rétention restent absents du rapport.
+
+Sur TikTok, les créneaux communs de 04 h, 07 h et 13 h des 2, 3 et 4 décembre totalisent 3, 6 et 0 vues vers 24 h, puis 6, 6 et 0 vers 74 h, soit 2, 2 et 0 vues par publication à ce dernier relevé. Les cinq TikToks du 4 sont confirmés publiés et affichent zéro vue et zéro portée. Les valeurs « Pour toi » et complétion restent inexploitables sur ces lignes. Aucune inéligibilité n’est signalée.
