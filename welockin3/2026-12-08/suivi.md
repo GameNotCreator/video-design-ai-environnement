@@ -160,3 +160,49 @@ WeLockIn으로 집중을 방해하는 앱을 차단해 보세요. iOS, Windows, 
 Les publications coréennes sont trop récentes pour les relevés à 24 h et 72 h. Metricool n’affiche encore ni vues par post, ni portée, ni trafic « Pour toi », ni complétion ni durée moyenne pour ces publications. Le dernier relevé affiche deux abonnés YouTube et 25 sur TikTok. Deux vidéos TikTok antérieures en anglais affichent 557 et 204 vues cumulées. La vidéo de 07 h reste en attente de confirmation et aucun statut d’inéligibilité n’est signalé.
 
 Test sur la première phrase des légendes, la question que pose Matteo à son ami sur le réveillon. À 24 h et 72 h, relever les vues et la durée moyenne du Short face aux autres épisodes coréens de 24,2 s. Pour TikTok, comparer à une vidéo coréenne à heure et durée proches, puis suivre le format et les totaux journaliers séparément dès que trois journées comparables sont disponibles.
+
+
+## Passage de 12 h à Séoul
+
+Le Short du créneau de 12 h à Séoul est confirmé public. Le carrousel TikTok de 10 h est également public et la vidéo TikTok de 13 h reste programmée lors du contrôle. [Short de 12 h](https://www.youtube.com/shorts/KQ-tDh7fqss) · [Carrousel de 10 h](https://www.tiktok.com/@welockin.korea/video/7716732516987702536) · [Programmation TikTok de 13 h](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-8160934314372151814)
+
+| Créneau à Séoul | Créneau à Zurich | Publication | Format | Statut au contrôle |
+|---|---|---|---|---|
+| 8 décembre à 15 h | 8 décembre à 07 h | 같은 졸업논문, 다른 심사 결과. 넌 어느 쪽? | Short coréen de 24,2 s | `PENDING`, ID 458771133. [Metricool](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-4774268730291173181) |
+| 8 décembre à 16 h | 8 décembre à 08 h | 같은 졸업논문, 다른 심사 결과 | Carrousel coréen de cinq images | Média prêt localement, créneau libre |
+
+Les réglages Welockin3 `8650494` confirment la chaîne YouTube `UCTfh9F_XTrBTDltXp8s69-g` et le fuseau Europe/Zurich. Le calendrier confirme un Short public en publication automatique, à trois heures du Short précédent.
+
+Metricool affiche désormais `@welockin.korea` dans les réglages, les liens publics du planificateur et les statistiques. L’autorisation de l’automatisation indique `@mystudyskills`. Aucune nouvelle programmation TikTok. Le carrousel v84 est conservé localement pour le premier créneau libre de 16 h. Il suit dans l’alternance la vidéo déjà programmée à 13 h. Les cinq JPEG 1080×1920 proviennent du master coréen à 1,500, 7,233, 9,200, 16,433 et 22,700 s. Ils se trouvent dans `/workspace/work/welockin3-ko-20261208-1600/tiktok-photo-v84-local/`.
+
+### Le mémoire
+
+Vidéo 84 de Claude, master anglais `video/video-84/output/video-84_v1_en.mp4` épinglé au commit `63abe05701f7b8ac08f746fd4d646ef73bba8ab5`. L’adaptation localise l’accroche, les dialogues écrits, les compteurs de pages, les cartons et le verdict. Les scènes, le cadrage et les horodatages des 726 images sont conservés. L’écran final officiel garde le logo seul sur fond sombre. Le MP4 de 24,2 s, encodé en H.264 1080×1920 à 30 i/s, a passé le contrôle visuel et le décodage complet. L’URL brute épinglée renvoie HTTP 200 et les 3 970 773 octets du fichier contrôlé. [MP4 coréen](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/511bad9f845e45592b959160e15fcaf8f70a0c25/welockin3/2026-12-08/video-84-v1-ko-studio-mix.mp4)
+
+Le flux AAC est identique à celui de Claude. « Can You Hear The Music » de Ludwig Göransson est la piste 2 du catalogue fourni par le propriétaire. La coupe à 7,7 s et la montée à 13,7 s gardent leur synchronisation avec la soutenance et le verdict. Les bruitages du studio sont conservés. Les crédits du studio indiquent que la licence musicale reste à vérifier. [Crédits du studio](https://github.com/GameNotCreator/video-design-ai-environnement/blob/63abe05701f7b8ac08f746fd4d646ef73bba8ab5/video/video-84/CREDITS)
+
+#### Légende YouTube
+
+“엄마는 맨 앞줄에서 볼게.” 3월, 논문은 아직 첫 페이지예요.
+
+아래 장면에선 폰을 잠그고 다시 논문을 써요. 석 달 뒤, 발표를 마치자 엄마가 자리에서 일어나 박수를 쳐요.
+
+WeLockIn으로 집중을 방해하는 앱을 차단해 보세요. 학생이 학생을 위해 만들었어요. iOS, Windows, macOS에서 사용할 수 있어요. welock.in
+
+#졸업논문 #논문심사 #대학생활 #집중 #픽셀아트 #WeLockIn
+
+#### Légende TikTok préparée
+
+“엄마는 맨 앞줄에서 볼게.” 심사까지 석 달, 논문은 아직 첫 페이지예요.
+
+위 장면에선 폰만 보다가 심사 날 빈 슬라이드를 띄워요. 아래 장면에선 폰을 잠그고 석 달 동안 64쪽을 써요. 심사 날, 엄마는 자리에서 일어나 박수를 보내요.
+
+WeLockIn으로 집중을 방해하는 앱을 차단해 보세요. 학생이 학생을 위해 만들었어요. iOS, Windows, macOS에서 사용할 수 있어요. welock.in
+
+#광고 #졸업논문 #논문심사 #대학생활 #집중 #WeLockIn
+
+#### Suivi
+
+Au relevé vers 12 h à Séoul, Metricool affiche 115 vues sur le carrousel de 04 h et une vue sur celui de 10 h. Le rapport attribue 65 vues à une vidéo au texte identique à celui du post de 07 h et indique l’identifiant `7716686347074948353`. Pour ce créneau, le planificateur reste au statut `AWAITING_CONFIRMATION` avec un autre identifiant `7716686313541699602`. Les vues du rapport sont relevées avec cette réserve. [Carrousel de 04 h](https://www.tiktok.com/@welockin.korea/video/7716654638585416980) · [Vidéo dans le rapport](https://www.tiktok.com/@welockin.korea/video/7716686347074948353) · [Planificateur de 07 h](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-6294532380761240347)
+
+Les trois observations proviennent d’âges différents. La portée, la part « Pour toi », la complétion et le temps de visionnage restent indisponibles. YouTube affiche deux abonnés et TikTok 25, sans données par Short coréen au relevé. Le test du v84 porte sur la réplique de la mère en ouverture de légende. Comparer à 24 h et 72 h les vues et la durée moyenne face aux autres Shorts coréens d’examen de 24,2 s. Trois journées comparables ne sont pas encore disponibles.
