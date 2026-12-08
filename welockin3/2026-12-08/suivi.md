@@ -116,3 +116,47 @@ WeLockIn으로 연결된 기기에서 공부를 방해하는 앱과 사이트를
 WeLockIn으로 연결된 기기에서 공부를 방해하는 앱을 차단해 보세요. iOS, Windows, macOS에서 사용할 수 있어요. welock.in
 
 #광고 #시험기간 #시험공부 #대학생활 #집중 #WeLockIn
+
+
+## Passage de 09 h à Séoul
+
+Le Short du créneau de 09 h à Séoul (01 h à Zurich) est public. Le carrousel de 04 h est aussi public. Pour la vidéo TikTok de 07 h, Metricool affiche `AWAITING_CONFIRMATION` et a reçu l’identifiant TikTok `7716686313541699602`. L’URL publique est encore absente. Le carrousel de 10 h reste programmé. [Short de 09 h](https://www.youtube.com/shorts/aC7T6RRfCDA) · [Carrousel de 04 h](https://www.tiktok.com/@mystudyskills/video/7716654638585416980) · [TikTok de 07 h](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-6294532380761240347) · [Carrousel de 10 h](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=8572417945872060358)
+
+| Créneau à Séoul | Créneau à Zurich | Publication | Format | Statut au contrôle |
+|---|---|---|---|---|
+| 8 décembre à 12 h | 8 décembre à 04 h | 같은 크리스마스이브, 다른 식탁. 넌 어느 쪽? | Short coréen de 24,2 s | `PENDING`, ID 458641039. [Metricool](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=3855298362686065831) |
+| 8 décembre à 13 h | 8 décembre à 05 h | 같은 크리스마스이브, 다른 식탁 | Vidéo TikTok coréenne de 24,2 s | `PENDING`, ID 458641148. [Metricool](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-8160934314372151814) |
+
+Les réglages de Welockin3 `8650494` confirment YouTube `UCTfh9F_XTrBTDltXp8s69-g`, TikTok `@mystudyskills` et le fuseau Europe/Zurich. Le calendrier confirme la publication automatique, la visibilité publique et un espacement de trois heures sur chaque réseau. TikTok alterne avec le carrousel de 10 h. La vidéo déclare la promotion de notre propre marque.
+
+### Le premier Noël loin
+
+Vidéo 83 v2 de Claude. Le master anglais `video/video-83/output/video-83_v2_en.mp4` est épinglé au commit `eaea4c59c1b73f678f8034b9f73fe6ebeb4c890f`. L’ouverture, les dialogues, les horaires, la discussion sur le téléphone et le verdict sont en coréen. La version garde les scènes, le cadrage et le minutage des 726 images. La nouvelle fin de marque conserve le logo seul sur fond sombre. [Source de l’écran de fin](https://github.com/GameNotCreator/video-design-ai-environnement/commit/f47639a4c2772c5cf57afe545695aa5b0bdd93a4)
+
+« you lost - Scheming (Instrumental Slowed) » de Gijuri Drop, piste 6 du catalogue du propriétaire, accompagne la coupe vers le réveillon à 7,70 s. Bruitages du studio et flux AAC conservés à l’identique. La documentation du studio indique que la licence du morceau reste à vérifier. Décodage complet et contrôle visuel réussis. Le MP4 H.264 1080×1920 à 30 i/s fait 24,2 s. Son URL épinglée répond HTTP 200 avec les 4 082 824 octets du fichier contrôlé. [MP4 coréen](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/04aef63de57c947a0e53e1171068f0f7d03d9853/welockin3/2026-12-08/video-83-v2-ko-studio-mix.mp4) · [Crédits du studio](https://github.com/GameNotCreator/video-design-ai-environnement/blob/eaea4c59c1b73f678f8034b9f73fe6ebeb4c890f/video/video-83/CREDITS)
+
+#### Légende YouTube
+
+“24일에 뭐 해?” 교환학생 마테오는 크리스마스에 고향에 못 가요.
+
+아래 장면에선 친구가 폰을 내려놓고 마테오를 가족 저녁 식사에 초대해요. 식탁에 자리 하나가 더 생겼어요.
+
+WeLockIn으로 집중을 방해하는 앱을 차단해 보세요. 학생이 학생을 위해 만들었어요. iOS, Windows, macOS에서 사용할 수 있어요. welock.in
+
+#크리스마스이브 #교환학생 #대학생 #픽셀아트 #WeLockIn
+
+#### Légende TikTok
+
+“24일에 뭐 해?” 크리스마스에 고향에 못 가는 마테오가 물어요.
+
+위 장면에선 메시지를 읽고도 답이 없어요. 아래 장면에선 친구가 폰을 잠그고 마테오를 가족 저녁 식사에 초대해요. 여러분이라면 뭐라고 답할 건가요?
+
+WeLockIn으로 집중을 방해하는 앱을 차단해 보세요. iOS, Windows, macOS에서 사용할 수 있어요. welock.in
+
+#광고 #크리스마스이브 #교환학생 #대학생활 #집중 #WeLockIn
+
+#### Suivi
+
+Les publications coréennes sont trop récentes pour les relevés à 24 h et 72 h. Metricool n’affiche encore ni vues par post, ni portée, ni trafic « Pour toi », ni complétion ni durée moyenne pour ces publications. Le dernier relevé affiche deux abonnés YouTube et 25 sur TikTok. Deux vidéos TikTok antérieures en anglais affichent 557 et 204 vues cumulées. La vidéo de 07 h reste en attente de confirmation et aucun statut d’inéligibilité n’est signalé.
+
+Test sur la première phrase des légendes, la question que pose Matteo à son ami sur le réveillon. À 24 h et 72 h, relever les vues et la durée moyenne du Short face aux autres épisodes coréens de 24,2 s. Pour TikTok, comparer à une vidéo coréenne à heure et durée proches, puis suivre le format et les totaux journaliers séparément dès que trois journées comparables sont disponibles.
