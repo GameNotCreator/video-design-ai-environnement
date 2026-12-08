@@ -247,14 +247,14 @@ La raclette 1 542). Choix : plan du backlog, créneau 08:00 → ligne 66 (avant 
 moment qui ne reviendra pas (règle du 08/12). Hook écrit « Elle a 6 ans. / Sa lettre au Père Noël. » 2,2 s, 6 mots ;
 hook EN « She's six. / Her letter to Santa. » 50,6. Musique #7 Acid Rain (dernière utilisation video-85), son premier gros
 temps sur le matin de Noël. Premier film avec l'écran de fin « call to action » (icône, « Télécharge maintenant », badge
-App Store). Readcheck FR et EN sans BAD ; −14,0 LUFS ; 3,2 Mo FR, 24,4 s. Pas de LinkedIn (09/12 et 10/12 11:00 déjà
+App Store). Readcheck FR et EN sans BAD ; −14,0 LUFS ; preflight 37 PASS ; 3,2 Mo FR, 3,2 Mo EN, 24,4 s. Pas de LinkedIn (09/12 et 10/12 11:00 déjà
 pris). `check_spacing.py` avant et après : 0 publication à venir à moins de 3 h (TikTok, Facebook, Instagram 00:00 →
 08:00 ; YouTube 21/12 02:00 → 05:00).
 
 | Date | Vidéo | Réseaux | Id Metricool | Lien |
 |---|---|---|---|---|
 | 2026-12-09 08:00 | video-89 « La lettre au Père Noël » v1 (FR) | TikTok + Facebook Reel + Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 460022379 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=4094644001584270071 |
-| 2026-12-21 05:00 | video-89 « La lettre au Père Noël » v1 (EN) | YouTube Short | (en attente du rendu EN) | – |
+| 2026-12-21 05:00 | video-89 « La lettre au Père Noël » v1 (EN) | YouTube Short | 460031511 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=9174040876827888394 |
 
 **08/12 19:20 : video-88 « La première neige » v1** (passe automatique de 18:36). Vu à ce passage : 24 dernières
 heures sans erreur (FR 08/12 00:00 à 18:00 publiés sur les trois réseaux, dont Le chat de la coloc à 18:00 ; YouTube
