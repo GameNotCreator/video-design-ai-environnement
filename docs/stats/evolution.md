@@ -286,3 +286,8 @@ Metricool ; Instagram et Facebook = Metricool ; YouTube = stats publiques + Wind
 | 08/12 14:40 | Le mémoire (video-84) | TikTok | FR | 08/12 11:00 | 3,6 | 341 | 3 | 1 | 0 | 0 | – | – |
 | 08/12 14:40 | L'oral d'éloquence (video-85) | TikTok | FR | 08/12 14:00 | 0,6 | 0 | 0 | 1 | 0 | 0 | – | – |
 | 08/12 14:40 | YouTube (public) : Same tree 160 (05:00, 9,6 h), Same hike 351, Same flu 86 ; Same dog 978 reste la meilleure ; Instagram et Facebook : Metricool toujours au 07/12 23:09 UTC | YouTube | EN | 23:00 / 02:00 / 05:00 | 15,6 / 12,6 / 9,6 | 351 / 86 / 160 | 3 / 1 / 1 | – | – | – | – | – |
+| 08/12 18:40 | Le mémoire (video-84) | TikTok | FR | 08/12 11:00 | 7,6 | 677 | 6 | 1 | 0 | 0 | – | – |
+| 08/12 18:40 | Le premier Noël loin (video-83) | TikTok | FR | 08/12 08:00 | 10,6 | 668 | 2 | 1 | 0 | 0 | – | – |
+| 08/12 18:40 | L'oral d'éloquence (video-85) | TikTok | FR | 08/12 14:00 | 4,6 | 0 | 0 | 1 | 0 | 0 | – | – |
+| 08/12 18:40 | Le chat de la coloc (video-86) | TikTok | FR | 08/12 18:00 | 0,6 | 0 | 0 | 1 | 0 | 0 | – | – |
+| 08/12 18:40 | YouTube (public) : Same hike 362, Same tree 195, Same flu 88 ; Instagram et Facebook : Metricool toujours au 07/12 23:09 UTC (Raclette 1 542, Dernier cours 1 568, Recette 1 206) | YouTube | EN | 23:00 / 02:00 / 05:00 | 19,6 / 16,6 / 13,6 | 362 / 88 / 195 | 3 / 1 / 1 | – | – | – | – | – |

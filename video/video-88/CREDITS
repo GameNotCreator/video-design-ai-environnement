@@ -1,0 +1,27 @@
+video-88 "La première neige" — third-party material and licences
+
+Music
+- "you lost - Scheming (Instrumental Slowed)" — Gijuri Drop (catalogue row 6), https://www.youtube.com/watch?v=BYGz4ttihm8
+  — supplied by the client (catalogue assets/music); rights not verified. Used in mix.py so its rise (track 14.42 s)
+  lands on the cut to the yard (film 7.70).
+
+Code
+- px.js, kit.js, fx.js, post_ts.js, tools/render_range.mjs: from Lemo-Opuscar by Lemomo (LemoLab), styles/hd-2d/demo,
+  https://github.com/lemomo-ai/lemo-opuscar — MIT License, Copyright (c) 2026 Lemomo (LemoLab).
+- people.js, scene.js, ui.js, extra.js: written for this studio, after the techniques of the same demo.
+- three.js r170 (MIT) and the lemo-opuscar core render tools (MIT), loaded from the library at render time.
+
+Fonts (SIL Open Font License 1.1, licence texts in fonts/)
+- Cinzel — Natanael Gama · EB Garamond — Georg Duffner, Octavio Pardo · Figtree — Erik Kennedy
+  Source: https://github.com/google/fonts/tree/main/ofl
+
+Images
+- assets/logo-mascot.png: the WeLockIn logo, from welock.in (the client's own brand).
+- The lock card, the "Dans la neige / In the snow" card (a generic snowflake icon, no app's UI), the speech bubbles,
+  his room (bed, window with the night and the falling snow, desk and lamp, door), the yard (the residence's façade,
+  lamp post, snow, the snowman), him, Léo and Sarah: drawn in code (extra.js, scene.js, people.js); no brand on screen.
+
+Sound effects
+- room tone, winter wind, snowballs bursting, padlock click, the phone slid into a pocket, the bed, steps, the door,
+  snowballs thrown, the snowman rolled in the snow, the rise before the photo, the shutter, the claps, snow thrown in
+  the air: synthesized in mix.py (numpy, tools/mixkit.py, lemo-opuscar core/audio/sfx.py, MIT).

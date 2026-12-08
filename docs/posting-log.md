@@ -272,7 +272,7 @@ après : 0 publication à venir à moins de 3 h (TikTok, Facebook, Instagram 14:
 
 | Date | Vidéo | Réseaux | Id Metricool | Lien |
 |---|---|---|---|---|
-| 2026-12-08 18:00 | video-86 « Le chat de la coloc » v1 (FR) | TikTok + Facebook Reel + Instagram Reel | 459096514 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-123748288901396120 |
+| 2026-12-08 18:00 | video-86 « Le chat de la coloc » v1 (FR) | TikTok + Facebook Reel + Instagram Reel | 459096514 — **publié** : https://www.tiktok.com/@study_lock.in/video/7716980661826915617 · https://facebook.com/reel/1505949948085338 · https://www.instagram.com/reel/DgsgDirB2NT/ | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-123748288901396120 |
 | 2026-12-20 02:00 | video-86 « Le chat de la coloc » v1 (EN) | YouTube Short | 459096535 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=1648972650988651334 |
 
 **08/12 07:20 : video-85 « L'oral d'éloquence » v1** (passe automatique de 06:36). Vu à ce passage : 24 dernières
