@@ -37,7 +37,7 @@ Premier commentaire : « L'appli : welock.in (iOS, Windows, macOS) »
 - Viewer: PUBLIC_TO_EVERYONE
 - Comments: on · Duet: off · Stitch: off
 - Content disclosure: "Your brand" on (commercialContent + brandOrganic: on promeut notre propre produit)
-- Cover: 1,0 s (la même chambre deux fois, Lucie en robe qui lui tend la main, le téléphone dans sa main en haut, le cadenas « Verrouillé » en bas, le hook écrit), output/video-87_v1_poster.jpg ; cover avec le hook (16,3 s, en haut elle assise seule et lui sur son téléphone, en bas ils valsent et les invités applaudissent, « Haut ou bas ? La dernière valse ») : output/video-87_v1_cover.jpg — à régler à la main sur chaque plateforme : sinon YouTube prend souvent la carte de fin (logo)
+- Cover: 1,0 s (la même chambre deux fois, Lucie en robe qui lui tend la main, le téléphone dans sa main en haut, le cadenas « Verrouillé » en bas, le hook écrit), output/video-87_v1_poster.jpg ; cover avec le hook (17,0 s, en haut elle assise seule et lui sur son téléphone, en bas ils se sourient sous le lustre, « Haut ou bas ? La dernière valse ») : output/video-87_v1_cover.jpg — à régler à la main sur chaque plateforme : sinon YouTube prend souvent la carte de fin (logo)
 - Sound: original audio (contient la piste fournie par le client "Can You Hear The Music", Ludwig Göransson, droits non vérifiés)
 - Premier commentaire (Metricool, Instagram et Facebook) : « Haut ou bas ? Un seul mot. »
 - Créneau : mardi 08/12 21:00 (FR) ; LinkedIn : jeudi 10/12 11:00 ; YouTube : dimanche 20/12 05:00
