@@ -1,0 +1,29 @@
+video-84 "Le mémoire" — third-party material and licences
+
+Music
+- "Can You Hear The Music" — Ludwig Göransson (catalogue row 2), https://www.youtube.com/watch?v=4JZ-o3iAJv4 —
+  supplied by the client (catalogue assets/music); licence not stated on YouTube: rights not verified. Used in mix.py
+  from track 11.3 s, so its first hit (track 19.0 s) lands on the cut to June (film 7.70) and its rise (track 25.0 s)
+  on the verdict (film 13.70).
+
+Code
+- px.js, kit.js, fx.js, post_ts.js, tools/render_range.mjs: from Lemo-Opuscar by Lemomo (LemoLab), styles/hd-2d/demo,
+  https://github.com/lemomo-ai/lemo-opuscar — MIT License, Copyright (c) 2026 Lemomo (LemoLab).
+- people.js, scene.js, ui.js, extra.js: written for this studio, after the techniques of the same demo.
+- three.js r170 (MIT) and the lemo-opuscar core render tools (MIT), loaded from the library at render time.
+
+Fonts (SIL Open Font License 1.1, licence texts in fonts/)
+- Cinzel — Natanael Gama · EB Garamond — Georg Duffner, Octavio Pardo · Figtree — Erik Kennedy
+  Source: https://github.com/google/fonts/tree/main/ofl
+
+Images
+- assets/logo-mascot.png: the WeLockIn logo, from welock.in (the client's own brand).
+- The lock card, the document card (a generic sheet icon, no app's UI), the speech bubbles, his room (bed, books,
+  window, desk, lamp, laptop with a generic word processor page, the pile of pages, the door), the defence room (the
+  slides: a blank page, a bar chart, a curve; the clock, the jury table, chairs), him, his mother and the jury: drawn in
+  code (extra.js, scene.js, people.js); no brand on screen.
+
+Sound effects
+- room tone, padlock click, the phone on the desk, the keyboard, steps, the door, the laptop's sleep notes, the slide
+  remote, pens on paper, rise, applause, the chair: synthesized in mix.py (numpy, tools/mixkit.py, lemo-opuscar
+  core/audio/sfx.py, MIT).

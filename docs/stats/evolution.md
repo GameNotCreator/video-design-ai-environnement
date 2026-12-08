@@ -245,3 +245,17 @@ Metricool ; Instagram et Facebook = Metricool ; YouTube = stats publiques + Wind
 | 07/12 22:40 | Le tutorat (video-80) | TikTok | FR | 07/12 18:00 | 5 | 625 | 5 | 1 | 1 | 1 | – | – |
 | 07/12 22:40 | Metricool toujours au 06/12 23:05 UTC (rien du 07/12) : meilleures inchangées, TikTok La tablette de mamie 743, Instagram La patinoire 1 794, Facebook Le permis 5 924 ; TikTok public : Le tutorat 625 en 5 h (25 à 1 h), La raclette 224 en 1,7 h ; toutes les vidéos du 07/12 entre 615 et 670 | TikTok, Instagram, Facebook | FR | – | – | – | – | – | – | – | – | – |
 | 07/12 22:40 | YouTube (public) : Same dog 931, Same neighbor 949 ; les 4 Shorts devenus non publics ne reviennent pas | YouTube | EN | – | – | – | – | – | – | – | – | – |
+| 08/12 02:45 | Le dernier cours (video-77) | Instagram | FR | 07/12 08:00 | 19 | 1 568 | 10 | – | – | – | skip 34,0 % | 12,9 s |
+| 08/12 02:45 | La recette de maman (video-78) | Instagram | FR | 07/12 11:00 | 16 | 1 206 | 9 | – | – | – | skip 36,0 % | 11,5 s |
+| 08/12 02:45 | Le don du sang (video-79) | Instagram | FR | 07/12 14:00 | 13 | 165 | 2 | – | – | – | skip 47,1 % | 8,1 s |
+| 08/12 02:45 | Le tutorat (video-80) | Instagram | FR | 07/12 18:00 | 8 | 145 | 2 | – | – | – | skip 53,5 % | 6,6 s |
+| 08/12 02:45 | La raclette (video-81) | Instagram | FR | 07/12 21:00 | 6 | 1 542 | 14 | – | – | – | skip 31,7 % | 13,9 s |
+| 08/12 02:45 | Tous les écrans (video-82) | Instagram | FR | 08/12 00:00 | 2,6 | 154 | 0 | – | – | – | skip 40,6 % | 9,5 s |
+| 08/12 02:45 | Le dernier cours (video-77) | TikTok | FR | 07/12 08:00 | 19 | 670 | 11 | – | – | – | vus en entier 1,94 % | 5 s |
+| 08/12 02:45 | La recette de maman (video-78) | TikTok | FR | 07/12 11:00 | 16 | 617 | 14 | – | – | – | vus en entier 0,60 % | 3 s |
+| 08/12 02:45 | Le don du sang (video-79) | TikTok | FR | 07/12 14:00 | 13 | 658 | 6 | – | – | – | vus en entier 0,44 % | 3 s |
+| 08/12 02:45 | Le tutorat (video-80) | TikTok | FR | 07/12 18:00 | 8 | 676 | 5 | – | – | – | vus en entier 0,56 % | 2 s |
+| 08/12 02:45 | La raclette (video-81) | TikTok | FR | 07/12 21:00 | 6 | 678 | 8 | – | – | – | vus en entier 0,84 % | 4 s |
+| 08/12 02:45 | Tous les écrans (video-82) | TikTok | FR | 08/12 00:00 | 2,6 | 342 | 1 | – | – | – | vus en entier 0,31 % | 2 s |
+| 08/12 02:45 | Facebook (Metricool, à jour au 07/12 23:05 UTC) : toujours plat, 207–250 vues pour les 5 Reels du 07/12 en journée (Tous les écrans 31 en 2,6 h) ; meilleur récent 289 (05/12 08:00) | Facebook | FR | 07/12 | 2–19 | 207–250 | – | – | – | – | – | – |
+| 08/12 02:45 | YouTube (public) : Same hike 255 en 4,6 h (07/12 23:00), Same flu 4 (08/12 02:00, frais) ; Same neighbor 949, Same dog 936 | YouTube | EN | 23:00 / 02:00 | 4,6 / 0,7 | 255 / 4 | 3 / 0 | – | – | – | – | – |
