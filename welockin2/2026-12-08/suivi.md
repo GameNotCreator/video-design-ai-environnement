@@ -104,3 +104,39 @@ WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows 
 Metricool affiche 19 702 vues sur 25 Shorts mesurés du 2 au 8 décembre et 325 abonnés YouTube. Au créneau de 06 h, « Same summer, two Septembers » du 5 décembre obtient 980 vues et 9 s de visionnage moyen à 72 h. « Same exam, two results » du 4 affichait 1 108 vues et 13 s à environ 75 h au relevé antérieur. Les derniers Shorts et les courbes de rétention restent absents du rapport.
 
 Sur TikTok, les créneaux communs de 04 h, 07 h et 13 h des 2, 3 et 4 décembre totalisent 3, 6 et 0 vues vers 24 h, puis 6, 6 et 0 vers 74 h, soit 2, 2 et 0 vues par publication à ce dernier relevé. Les cinq TikToks du 4 sont confirmés publiés et affichent zéro vue et zéro portée. Les valeurs « Pour toi » et complétion restent inexploitables sur ces lignes. Aucune inéligibilité n’est signalée.
+
+
+## Passage de 09 h
+
+« Same speech, two finals. Top or bottom? » est confirmé public à 09 h à Zurich, ID Metricool 458897623. [Short publié](https://www.youtube.com/shorts/6UIgmEPlqag) · [Metricool](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-2821757894714766672)
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut vérifié | Planificateur |
+|---|---|---|---|---|
+| 8 décembre à 12 h | YouTube, Short anglais de 24,2 s | Same cat, two homecomings. Top or bottom? | `PENDING`, publication automatique active, ID 459098827 | [Metricool](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-8034838917784452868) |
+| 8 décembre à 10 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média prêt, créneau laissé libre | [Adaptation v43](../2026-12-04/suivi.md#der-hund-wartet-auf-seine-runde) |
+
+Les réglages Welockin2 `8497660` confirment la chaîne `UCpZ6rMCtIjkvEBMBrAxe12A` et le fuseau Europe/Zurich. Le calendrier confirme un Short public de 12 h, à trois heures du Short précédent.
+
+Les réglages et le planificateur TikTok identifient `@mystudyskills.ger`. Les liens du rapport TikTok pour les cinq mêmes publications du 4 décembre indiquent `@welockin.germany`. Le créneau de 10 h est resté libre. Le MP4 v43 est prêt et maintient « Acid Rain (Slowed) » de lucii. avec les bruitages du studio. Le test préparé porte sur la première phrase de la légende, « Die Leine hat er schon im Maul. »
+
+### Le chat de la coloc
+
+Vidéo 86 de Claude, master anglais `video/video-86/output/video-86_v1_en.mp4` au commit `b2844233a21059ac9f98183cbe91ca291d7e8f0c`. Le studio a livré le fichier à 11 h 20. Montage, cadrage, durée et écran final officiel au logo sur fond sombre sont ceux du master natif. L’export H.264 1080×1920 à 30 i/s comprend 726 images sur 24,2 s. Décodage complet et contrôle de lisibilité réussis. L’URL brute épinglée renvoie HTTP 200 et les 3 186 418 octets du fichier contrôlé. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/ff6ed50484ec81c098d2fbc5801bfbe52ad3c682/welockin2/2026-12-08/youtube-1200/video-86-v1-en-studio-mix.mp4)
+
+« I’ll Do It (Instrumental) » de lucii. vient du catalogue fourni par le propriétaire, piste 5 dans `assets/music/`. La montée sur le retour de Chloé à 13,0 s et les bruitages du studio sont conservés. Les crédits du studio indiquent que la licence du morceau reste à vérifier. [Crédits du studio](https://github.com/GameNotCreator/video-design-ai-environnement/blob/b2844233a21059ac9f98183cbe91ca291d7e8f0c/video/video-86/CREDITS)
+
+Le test porte sur la première phrase de la légende, qui confie au spectateur la garde du chat pendant trois jours. Comparer les vues et la durée moyenne à 24 h et 72 h à des Shorts étudiant et animal à écran partagé de durée proche, dont « Fetch ». Si la courbe est disponible, relever la rétention à l’ouverture et au retour de Chloé à 13 s.
+
+Your flatmate’s away for three days. You’re looking after her cat.
+
+In the bottom scene, he locks his phone, plays with Moka and fills his bowl. By the time Chloé gets back, Moka’s asleep on his lap.
+
+WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#cat #roommates #pixelart #lockin
+
+### Relevé organique
+
+Metricool affiche 19 702 vues sur 25 Shorts mesurés du 2 au 8 décembre et 325 abonnés YouTube. Le canal affiche 4 858, 6 752, 8 245 et 6 592 vues du 2 au 5 décembre. Les données du Short du 5 décembre à 09 h ne remontent pas encore. Le rapport antérieur pour le créneau de 09 h du 4 affichait 969 vues et 8 s de visionnage moyen à environ 75 h. Les courbes de rétention sont indisponibles.
+
+Aux créneaux TikTok communs de 04 h, 07 h et 13 h, les 2, 3 et 4 décembre totalisent respectivement 3, 6 et 0 vues vers 24 h, puis 6, 6 et 0 vers 74 h, soit 2, 2 et 0 par publication au second relevé. Les cinq TikToks du 4 sont confirmés publiés et affichent zéro vue et zéro portée. Aucun signal d’inéligibilité. Les valeurs « Pour toi » et de complétion des lignes à zéro vue ne permettent pas de comparer les formats.
