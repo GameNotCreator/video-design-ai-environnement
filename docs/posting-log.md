@@ -237,6 +237,24 @@ la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication
 | 2026-12-05 21:00 | video-71 « La coloc en pleurs » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 451916825 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2575675434731683712 |
 | 2026-12-11 02:00 | video-71 « La coloc en pleurs » v1 (EN) | YouTube Short | 451916859 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=9015677814768355438 |
 
+**08/12 11:25 : video-86 « Le chat de la coloc » v1** (passe automatique de 10:36). Vu à ce passage : 24 dernières
+heures sans erreur (FR 07/12 11:00 à 08/12 08:00 publiés sur les trois réseaux ; YouTube 07/12 23:00, 08/12 02:00 et
+05:00 publiés). **Impact** (Metricool toujours à jour au 07/12 23:09 UTC ; stats.py à 10:40) : Instagram La patinoire
+1 796 en tête, Le dernier cours 1 568, La raclette 1 542, La recette de maman 1 206 ; TikTok Le premier Noël loin 395 en
+3,5 h en public, Tous les écrans et La raclette 685, Metricool à plat (617–743) ; Facebook 207–289 ; YouTube Same tree
+115 en 5,6 h, Same flu 80, Same hike 339, Same dog 936. Choix : plan du backlog, créneau 18:00 → ligne 61, un être vivant
+qui compte sur lui (règle du 07/12). Hook écrit « Elle part 3 jours. / Tu gardes son chat. » 2,9 s, 8 mots ; hook EN
+« She's gone 3 days. / You're watching her cat. » 58,4. Musique #5 I'll Do It (dernière fois video-78), sa montée sur le
+retour de Chloé (13,0). Readcheck FR et EN sans BAD ; preflight 37 PASS ; −14,0 LUFS, crête −1,8 dBFS ; 3,0 Mo FR et EN,
+24,2 s. Pas de LinkedIn (prochain 11:00 de semaine libre : jeudi 10/12, à plus de 48 h). `check_spacing.py` avant et
+après : 0 publication à venir à moins de 3 h (TikTok, Facebook, Instagram 14:00 → 18:00 ; YouTube 19/12 05:00 → 20/12
+02:00).
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-08 18:00 | video-86 « Le chat de la coloc » v1 (FR) | TikTok + Facebook Reel + Instagram Reel | 459096514 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-123748288901396120 |
+| 2026-12-20 02:00 | video-86 « Le chat de la coloc » v1 (EN) | YouTube Short | 459096535 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=1648972650988651334 |
+
 **08/12 07:20 : video-85 « L'oral d'éloquence » v1** (passe automatique de 06:36). Vu à ce passage : 24 dernières
 heures sans erreur (FR 07/12 08:00 à 08/12 00:00 publiés sur les trois réseaux ; YouTube 07/12 23:00 tOaMrduC3hM,
 08/12 02:00 FoOtc7F2JQk et 05:00 KpJNnOrSByw publiés). **Impact** (Metricool toujours à jour au 07/12 23:09 UTC) :
