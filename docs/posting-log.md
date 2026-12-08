@@ -251,8 +251,8 @@ pris). `check_spacing.py` avant et après : 0 publication à venir à moins de 3
 
 | Date | Vidéo | Réseaux | Id Metricool | Lien |
 |---|---|---|---|---|
-| 2026-12-09 00:00 | video-88 « La première neige » v1 (FR) | TikTok + Facebook Reel + Instagram Reel | 459714298 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-3103694761267213905 |
-| 2026-12-21 02:00 | video-88 « La première neige » v1 (EN) | YouTube Short | 459724691 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-6412905610049336187 |
+| 2026-12-09 00:00 | video-88 « La première neige » **v2** (FR, écran de fin call to action, remplacé le 08/12 22:39) | TikTok + Facebook Reel + Instagram Reel | 459714298 → 459974843 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-3103694761267213905 |
+| 2026-12-21 02:00 | video-88 « La première neige » **v2** (EN, écran de fin call to action, remplacé le 08/12 22:40) | YouTube Short | 459724691 → 459976241 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-6412905610049336187 |
 
 **08/12 15:20 : video-87 « Le gala » v1** (passe automatique de 14:36). Vu à ce passage : 24 dernières heures sans
 erreur (FR 07/12 18:00 à 08/12 14:00 publiés sur les trois réseaux, dont L'oral d'éloquence 14:00 : TikTok
