@@ -237,6 +237,23 @@ la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication
 | 2026-12-05 21:00 | video-71 « La coloc en pleurs » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 451916825 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2575675434731683712 |
 | 2026-12-11 02:00 | video-71 « La coloc en pleurs » v1 (EN) | YouTube Short | 451916859 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=9015677814768355438 |
 
+**08/12 19:20 : video-88 « La première neige » v1** (passe automatique de 18:36). Vu à ce passage : 24 dernières
+heures sans erreur (FR 08/12 00:00 à 18:00 publiés sur les trois réseaux, dont Le chat de la coloc à 18:00 ; YouTube
+08/12 02:00 et 05:00 publiés). **Impact** : TikTok public Le mémoire 677 (7,6 h), Le premier Noël loin 668, L'oral
+d'éloquence encore 0 à 4,6 h, Le chat de la coloc 0 à 0,6 h ; YouTube Same hike 362, Same tree 195, Same flu 88 ;
+Instagram et Facebook : Metricool toujours au 07/12 23:09 UTC (Raclette 1 542, Dernier cours 1 568). Choix : plan du
+backlog, créneau 00:00 → ligne 74, un moment qui ne reviendra pas et des potes qui l'attendent (règle du 08/12). Hook
+écrit « Minuit. Première neige. / Toi, t'es au lit. » 2,9 s, 7 mots ; hook EN « Midnight. First snow. / You're in
+bed. » 84,4. Musique #6 Scheming (dernière utilisation video-83), sa montée sur le passage à la cour. Readcheck FR et EN
+sans BAD ; preflight 37 PASS ; −13,9 LUFS ; 3,6 Mo FR, 3,7 Mo EN, 24,3 s. Pas de LinkedIn (09/12 et 10/12 11:00 déjà
+pris). `check_spacing.py` avant et après : 0 publication à venir à moins de 3 h (TikTok, Facebook, Instagram 21:00 →
+00:00 ; YouTube 20/12 05:00 → 21/12 02:00).
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-09 00:00 | video-88 « La première neige » v1 (FR) | TikTok + Facebook Reel + Instagram Reel | 459714298 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-3103694761267213905 |
+| 2026-12-21 02:00 | video-88 « La première neige » v1 (EN) | YouTube Short | 459724691 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-6412905610049336187 |
+
 **08/12 15:20 : video-87 « Le gala » v1** (passe automatique de 14:36). Vu à ce passage : 24 dernières heures sans
 erreur (FR 07/12 18:00 à 08/12 14:00 publiés sur les trois réseaux, dont L'oral d'éloquence 14:00 : TikTok
 7716918826562063655, Instagram DgsElU7hBeU, Facebook 1876020437082657 ; LinkedIn 08/12 11:00 publié ; YouTube 08/12
