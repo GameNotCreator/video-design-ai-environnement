@@ -237,6 +237,26 @@ la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication
 | 2026-12-05 21:00 | video-71 « La coloc en pleurs » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 451916825 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2575675434731683712 |
 | 2026-12-11 02:00 | video-71 « La coloc en pleurs » v1 (EN) | YouTube Short | 451916859 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=9015677814768355438 |
 
+**08/12 15:20 : video-87 « Le gala » v1** (passe automatique de 14:36). Vu à ce passage : 24 dernières heures sans
+erreur (FR 07/12 18:00 à 08/12 14:00 publiés sur les trois réseaux, dont L'oral d'éloquence 14:00 : TikTok
+7716918826562063655, Instagram DgsElU7hBeU, Facebook 1876020437082657 ; LinkedIn 08/12 11:00 publié ; YouTube 08/12
+02:00 et 05:00 publiés). **Impact** (stats.py à 14:40 ; Metricool toujours au 07/12 23:09 UTC) : TikTok en public Le
+premier Noël loin 668 en 6,6 h, Le mémoire 341 en 3,6 h ; Instagram (au 07/12) La patinoire 1 796, Le dernier cours
+1 568, La raclette 1 542 ; Facebook 185–259 ; YouTube Same dog 978, Same hike 351, Same tree 160. Choix : plan du
+backlog, créneau 21:00 → ligne 73, un soir qui ne reviendra pas et une amie qui compte sur lui (analyse du 08/12). Hook
+écrit raccourci en « Gala samedi. / Ta cavalière ne valse pas. » 2,9 s, 7 mots (la version du backlog prenait 3,3 s) ;
+hook EN « Gala on Saturday. / Your date can't waltz. » 80,8. Musique #2 Can You Hear The Music (la plus adaptée à un bal,
+dernière fois video-84), premier coup sur le passage au gala (7,7), montée sur la dernière valse (13,7). Readcheck FR et
+EN sans BAD ; preflight 37 PASS ; −14,0 LUFS ; 3,6 Mo FR et EN, 24,3 s. LinkedIn : jeudi 10/12 11:00 (le 09/12 11:00
+porte Le mémoire). `check_spacing.py` avant et après : 0 publication à venir à moins de 3 h (TikTok, Facebook,
+Instagram 18:00 → 21:00 ; YouTube 20/12 02:00 → 05:00 ; LinkedIn 09/12 → 10/12 11:00).
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-08 21:00 | video-87 « Le gala » v1 (FR) | TikTok + Facebook Reel + Instagram Reel | 459377415 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-4764665812165177661 |
+| 2026-12-10 11:00 | video-87 « Le gala » v1 (FR) | page LinkedIn WeLockIn | 459377461 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-7091985087022938644 |
+| 2026-12-20 05:00 | video-87 « Le gala » v1 (EN) | YouTube Short | 459377437 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=5423769888346556726 |
+
 **08/12 11:25 : video-86 « Le chat de la coloc » v1** (passe automatique de 10:36). Vu à ce passage : 24 dernières
 heures sans erreur (FR 07/12 11:00 à 08/12 08:00 publiés sur les trois réseaux ; YouTube 07/12 23:00, 08/12 02:00 et
 05:00 publiés). **Impact** (Metricool toujours à jour au 07/12 23:09 UTC ; stats.py à 10:40) : Instagram La patinoire
