@@ -140,3 +140,41 @@ WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows 
 Metricool affiche 19 702 vues sur 25 Shorts mesurés du 2 au 8 décembre et 325 abonnés YouTube. Le canal affiche 4 858, 6 752, 8 245 et 6 592 vues du 2 au 5 décembre. Les données du Short du 5 décembre à 09 h ne remontent pas encore. Le rapport antérieur pour le créneau de 09 h du 4 affichait 969 vues et 8 s de visionnage moyen à environ 75 h. Les courbes de rétention sont indisponibles.
 
 Aux créneaux TikTok communs de 04 h, 07 h et 13 h, les 2, 3 et 4 décembre totalisent respectivement 3, 6 et 0 vues vers 24 h, puis 6, 6 et 0 vers 74 h, soit 2, 2 et 0 par publication au second relevé. Les cinq TikToks du 4 sont confirmés publiés et affichent zéro vue et zéro portée. Aucun signal d’inéligibilité. Les valeurs « Pour toi » et de complétion des lignes à zéro vue ne permettent pas de comparer les formats.
+
+
+## Passage de 12 h
+
+« Same cat, two homecomings. Top or bottom? » est confirmé public à 12 h à Zurich, ID Metricool 459098827. [Short publié](https://www.youtube.com/shorts/JrZZ6XdZDaI) · [Metricool](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-8034838917784452868)
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut vérifié | Planificateur |
+|---|---|---|---|---|
+| 8 décembre à 15 h | YouTube, Short anglais de 24,9 s | She only takes her first steps once | `PENDING`, publication automatique active, ID 459148219 | [Metricool](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-209262155653232678) |
+| 8 décembre à 13 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média prêt localement, créneau libre | [Adaptation v43](../2026-12-04/suivi.md#der-hund-wartet-auf-seine-runde) |
+
+Les réglages Welockin2 `8497660` confirment la chaîne `UCpZ6rMCtIjkvEBMBrAxe12A` et le fuseau Europe/Zurich. Le calendrier confirme le Short public de 15 h, à trois heures du Short précédent.
+
+Les réglages et le planificateur TikTok affichent `@mystudyskills.ger`. Les liens du rapport statistique utilisent `@welockin.germany` pour les mêmes identifiants de publication. Le créneau de 13 h reste libre. Le MP4 allemand v43 est prêt avec « Acid Rain (Slowed) » de lucii. et les bruitages d’origine. Le test prévu porte sur « Die Leine hat er schon im Maul. » en première phrase de la légende.
+
+### Premiers pas
+
+La v86 était le dernier master anglais livré et figure déjà sur Welockin2. « Premiers pas », v31 de Claude livrée en français le 25 novembre, est le plus récent épisode inédit admissible trouvé pour une première adaptation anglaise. La v32 a été écartée par le client dans l’historique du studio. Le master source `video/video-31/output/video-31_v1.mp4` est épinglé au commit `c8a388ffe5d6efd528b3093564a4964791666924`.
+
+L’accroche, les dialogues écrits, les âges, le verdict et le texte de l’écran final ont été localisés dans une copie isolée. Les scènes, le cadrage, le minutage des 747 images et le design de fin sont conservés. Le MP4 H.264 1080×1920 à 30 i/s dure 24,9 s. Le décodage complet et le contrôle visuel ont réussi. L’URL brute épinglée renvoie HTTP 200 et les 8 081 996 octets du fichier contrôlé. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/97ab4325d4d39b00be9bd26953da4b23e16780ff/welockin2/2026-12-08/youtube-1500/video-31-v1-en-localized-studio-mix.mp4)
+
+Le flux AAC du master français sans voix est conservé à l’identique. « you lost - Scheming (Instrumental Slowed) » de Gijuri Drop vient du catalogue fourni par le propriétaire. La montée au premier saut d’âge à 5,7 s, la reprise sur le carton à 17,6 s et les bruitages du studio sont conservés. Les crédits du studio indiquent que la licence du morceau reste à vérifier. [Crédits du studio](https://github.com/GameNotCreator/video-design-ai-environnement/blob/c8a388ffe5d6efd528b3093564a4964791666924/video/video-31/CREDITS)
+
+Le test porte sur la question au spectateur en première phrase de la légende, « Do you look up? ». Relever à 24 h et 72 h les vues et la durée de visionnage moyenne à âge comparable aux histoires familiales du studio. Suivre la rétention au premier saut d’âge si la courbe devient disponible.
+
+Her first steps are toward you. Do you look up?
+
+She takes her first steps, shows him a drawing and says goodbye. He’s still scrolling when the door closes.
+
+WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#screentime #pixelart #family #lockin
+
+### Relevé organique
+
+Metricool affiche 19 702 vues sur 25 Shorts mesurés du 2 au 8 décembre et 325 abonnés YouTube. Au créneau de midi, les Shorts des 2, 3 et 4 décembre ont enregistré 1 070 vues et 4 s, 1 068 vues et 8 s, puis 1 038 vues et 8 s vers 72–75 h. Le relevé comparable du 5 décembre et les courbes de rétention restent indisponibles.
+
+Sur 19 TikToks confirmés publics du 2 au 8 décembre, 17 ont des lignes statistiques, avec 28 vues au total. Sept vidéos cumulent 15 vues et dix carrousels 13 vues à des âges différents. Sur les trois créneaux communs (04 h, 07 h, 13 h), les 2, 3 et 4 décembre totalisent 3, 6 et 0 vues vers 24 h, puis 6, 6 et 0 vers 74 h. Les cinq posts du 4 affichent zéro vue et zéro portée après 72 h, sans signalement d’inéligibilité. Le trafic « Pour toi » et la complétion disponibles ne permettent pas de départager les formats.
