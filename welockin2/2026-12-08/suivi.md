@@ -178,3 +178,39 @@ WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows 
 Metricool affiche 19 702 vues sur 25 Shorts mesurés du 2 au 8 décembre et 325 abonnés YouTube. Au créneau de midi, les Shorts des 2, 3 et 4 décembre ont enregistré 1 070 vues et 4 s, 1 068 vues et 8 s, puis 1 038 vues et 8 s vers 72–75 h. Le relevé comparable du 5 décembre et les courbes de rétention restent indisponibles.
 
 Sur 19 TikToks confirmés publics du 2 au 8 décembre, 17 ont des lignes statistiques, avec 28 vues au total. Sept vidéos cumulent 15 vues et dix carrousels 13 vues à des âges différents. Sur les trois créneaux communs (04 h, 07 h, 13 h), les 2, 3 et 4 décembre totalisent 3, 6 et 0 vues vers 24 h, puis 6, 6 et 0 vers 74 h. Les cinq posts du 4 affichent zéro vue et zéro portée après 72 h, sans signalement d’inéligibilité. Le trafic « Pour toi » et la complétion disponibles ne permettent pas de départager les formats.
+
+
+## Passage de 15 h
+
+« She only takes her first steps once » est confirmé public à 15 h à Zurich, ID Metricool 459148219. [Short publié](https://www.youtube.com/shorts/3bdKjRWaSlE) · [Metricool](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-209262155653232678)
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut vérifié | Planificateur |
+|---|---|---|---|---|
+| 8 décembre à 18 h | YouTube, Short anglais de 24,3 s | Same waltz, two galas. Top or bottom? | `PENDING`, publication automatique active, ID 459379824 | [Metricool](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-4517438868105441673) |
+| 8 décembre à 16 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média prêt localement, créneau libre | [Adaptation v43](../2026-12-04/suivi.md#der-hund-wartet-auf-seine-runde) |
+
+Les réglages Welockin2 `8497660` confirment la chaîne `UCpZ6rMCtIjkvEBMBrAxe12A` et le fuseau Europe/Zurich. Le calendrier confirme le Short public de 18 h, à trois heures du Short précédent.
+
+Les réglages et le planificateur TikTok affichent `@mystudyskills.ger`. Le rapport statistique utilise `@welockin.germany` pour les cinq mêmes identifiants de publication du 4 décembre. Le créneau vidéo de 16 h reste libre. Le MP4 allemand v43 est prêt avec « Acid Rain (Slowed) » de lucii. et les bruitages du studio. Le test prévu porte sur la première phrase de la légende, « Die Leine hat er schon im Maul. »
+
+### Le gala
+
+Vidéo 87 de Claude, master anglais `video/video-87/output/video-87_v1_en.mp4` au commit `3c838fe3096e2e398c0bf24c0e9fa0b0f39ae587`, livré par le studio à 15 h 15. Scènes, montage, durée et écran final officiel au logo sur fond sombre conservés. L’export H.264 1080×1920 à 30 i/s dure 24,3 s et comprend 729 images. Le décodage complet et le contrôle visuel ont réussi. L’URL brute épinglée renvoie HTTP 200 et les 3 830 553 octets du fichier contrôlé. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/9b81c5ec1b9a90b46d2a802560e68c96eb8816ad/welockin2/2026-12-08/youtube-1800/video-87-v1-en-studio-mix.mp4)
+
+« Can You Hear The Music » de Ludwig Göransson vient du catalogue fourni par le propriétaire, piste 2 dans `assets/music/`. Les accents à 7,7 s au passage au gala et à 13,7 s sur la dernière valse sont synchronisés avec le montage. La piste AAC et les bruitages sont ceux de Claude. Les crédits du studio indiquent que la licence du morceau reste à vérifier. [Crédits du studio](https://github.com/GameNotCreator/video-design-ai-environnement/blob/3c838fe3096e2e398c0bf24c0e9fa0b0f39ae587/video/video-87/CREDITS)
+
+Le test porte sur la première phrase de la légende, l’invitation de Lucie à répéter la valse. Relever vues et durée moyenne à 24 h et 72 h à âge comparable à « Same speech, two finals », qui ouvre avec une autre demande de répétition et utilise le même format à écran partagé. Relever la rétention autour de la dernière valse si la courbe est disponible.
+
+“Can we practise tonight?” Lucie holds out her hand before their school gala.
+
+In the bottom scene, he locks his phone and rehearses the waltz with her. At the gala, they dance together and the room applauds.
+
+WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#college #gala #waltz #pixelart #lockin
+
+### Relevé organique
+
+Metricool affiche 19 702 vues sur 25 Shorts mesurés du 2 au 8 décembre et 325 abonnés YouTube. Au même créneau de 15 h, les relevés à environ 72–75 h du 2 au 4 décembre sont de 208 vues et 2 s, 674 vues et 8 s, puis 914 vues et 6 s. Le Short du 5 décembre à 15 h et les courbes de rétention sont absents du rapport.
+
+Aux créneaux TikTok communs de 04 h, 07 h et 13 h, les 2, 3 et 4 décembre totalisent 3, 6 et 0 vues vers 24 h, puis 6, 6 et 0 vers 74 h. Les cinq posts du 4 sont confirmés publiés et affichent zéro vue et zéro portée après 72 h. Metricool rapporte une mention J’aime sur la vidéo de 07 h, valeur isolée sur une ligne à zéro vue. Aucun signal d’inéligibilité relevé. Les données disponibles de complétion et de trafic « Pour toi » ne permettent pas de comparer les formats.
