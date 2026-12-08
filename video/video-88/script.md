@@ -50,3 +50,6 @@ Hook « Midnight. First snow. / You're in bed. » (hookscore 84,4) · LÉO « It
 ## Journal des versions
 
 - v1 (08/12) : première version, FR (TikTok, Facebook, Instagram) et EN (YouTube).
+- v2 (08/12 au soir) : demande du client « Pourquoi y a pas de download now dans ta CTA de fin, le but c'est un call to
+  action, faut le bouton Apple » → l'écran de fin montre l'icône, « Télécharge maintenant » (EN « Download now ») et le
+  badge officiel App Store ; seul l'écran de fin (21,1–24,3 s) est re-rendu, le reste du film est inchangé.

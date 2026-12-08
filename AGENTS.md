@@ -272,10 +272,12 @@ pas** : elle est remplacée par la charte WeLockIn (`brand/welockin/BRAND.md`) e
   (bas du texte au-dessus de y = 1480). Le texte de hook à l'écran : Cinzel ou la serif, ≥ 72 px.
 - **Cadrage vertical du style** : le héros fait 1/12–1/8 de la hauteur dans les plans larges (règle du style), mais les
   moments clés le montrent à ≥ 1/4 de la hauteur (DIRECTOR.md §8) : plongée basse et proche, *dive low and close*.
-- **Fin** : écran sombre, l'icône de l'app au centre (le vrai logo `logo-mascot.png` sur son carré crème aux coins arrondis,
-  ~344 px, centre à y ≈ 820), une ombre douce et une lueur rouge très légère dessous, **aucun texte** (demande du client
-  du 08/12, image de référence ; le modèle `tools/videotpl/ui.js` le fait), tenue ≥ 2 s. Pas de
-  "follow for more".
+- **Fin = call to action** : écran sombre, l'icône de l'app (le vrai logo `logo-mascot.png` sur son carré crème aux coins
+  arrondis, ~320 px, centre à y ≈ 690), une ombre douce et une lueur rouge très légère dessous, puis **« Télécharge
+  maintenant »** (EN : « Download now ») et le **badge officiel « Download on the App Store »** d'Apple
+  (`brand/welockin/app-store-badge.svg`, jamais redessiné) ; demande du client du 08/12 au soir (« le but c'est un call
+  to action, faut le bouton Apple »), qui remplace l'écran sans texte du 08/12 ; le modèle `tools/videotpl/ui.js` le fait,
+  tenue ≥ 2 s. Pas de "follow for more".
 - **Export propre** : pas de filigrane, pas de crédit LemoLab, jamais "HD-2D" ni un jeu de référence nommé à l'écran.
 
 ---

@@ -47,3 +47,10 @@ These follow from the style's own rules (`STYLE.md` §3, §8); the story of each
   lift around the icon), `logo-mascot.png` on its cream rounded square (the app icon, ~344 px in 1080, corner radius
   22 %, centre y ≈ 820), soft drop shadow, a faint red glow below. **No text.** This is the one place the film leaves
   the diorama.
+
+## App Store badge (end card, client 08/12 evening)
+
+- `app-store-badge.svg`: Apple's official black "Download on the App Store" badge (English artwork, path data taken from
+  the MIT npm package `app-store-badge` 1.2.0, which reproduces Apple's badge; grey #A6A6A6 border as in Apple's file).
+  Use it as is, never redraw or recolour it; at least ~40 px high on screen. The French badge ("Télécharger dans l'App
+  Store") comes from tools.applemarketingtools.com, not reachable from the studio's network yet.

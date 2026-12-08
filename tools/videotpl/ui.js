@@ -9,7 +9,9 @@ import { seg, ss, eo, eio, clamp, lerp } from '/core/lib.js';
 
 const W = 1080, H = 1920;
 const LOGO_BG = '#F9EBDE', GOLD = '#d8c28e', PAPER = '#f6f0e2', CREAM = '#F5F0E8', INK = '#1A1714', GREY = '#6F6759', RED = '#C8402F';
-let logo = null;
+let logo = null, badge = null;
+// the call to action under the app icon (client, 08/12 evening: « le but c'est un call to action, faut le bouton Apple »)
+const CTA = ST.CTA || (ST.EN ? 'Download now' : 'Télécharge maintenant');
 export async function overlayReady() {
   await Promise.all([
     document.fonts.load('700 80px Cinzel'), document.fonts.load('500 30px Cinzel'),
@@ -17,6 +19,7 @@ export async function overlayReady() {
   ]);
   await document.fonts.ready;
   logo = new Image(); logo.src = 'assets/logo-mascot.png'; await logo.decode();
+  badge = new Image(); badge.src = 'assets/app-store-badge.svg'; await badge.decode();   // Apple's official badge, never redrawn
 }
 
 function spaced(g, text, x, y, track) {   // centred text with letter spacing
@@ -85,9 +88,10 @@ function textCards(g, t) {
     L2.forEach((l, i) => spaced(g, l, W / 2, y + 92 + i * 72 + (1 - eo(seg(t, T.txt2, T.txt2 + .5))) * 12, 4)); g.restore(); }
 }
 
-// —— End card (client, 08/12: « règle l'écran de fin comme ça »): dark screen, the real logo on its cream rounded
-// square (the app icon), alone, slightly above the centre; a soft shadow and a faint red glow below. No text. ——
-const ICON = { cx: 540, cy: 820, s: 344, r: .22 };
+// —— End card (client, 08/12): dark screen, the real logo on its cream rounded square (the app icon), a soft shadow and a
+// faint red glow below; under it the call to action « Télécharge maintenant » / « Download now » and Apple's official
+// « Download on the App Store » badge (client, 08/12 evening). ——
+const ICON = { cx: 540, cy: 690, s: 320, r: .22 }, CTA_Y = 1000, BADGE = { w: 440, y: 1062 };
 function endCard(g, t) {
   if (t < T.card) return;
   const { cx, cy } = ICON;
@@ -95,7 +99,7 @@ function endCard(g, t) {
   bg.addColorStop(0, '#151215'); bg.addColorStop(.4, '#0C0A0C'); bg.addColorStop(1, '#040304');
   g.fillStyle = bg; g.fillRect(0, 0, W, H);
   const la = ss(seg(t, T.logo, T.logo + .45)), S = ICON.s * lerp(.97, 1, eo(seg(t, T.logo, T.logo + .6))), R = S * ICON.r;
-  const gl = g.createRadialGradient(cx, cy + 250, 10, cx, cy + 250, 320);
+  const gl = g.createRadialGradient(cx, cy + 240, 10, cx, cy + 240, 320);
   gl.addColorStop(0, `rgba(140,20,22,${.18 * la})`); gl.addColorStop(1, 'rgba(140,20,22,0)');
   g.fillStyle = gl; g.fillRect(0, cy - 120, W, 760);
   g.save(); g.globalAlpha = la;
@@ -104,6 +108,13 @@ function endCard(g, t) {
   g.shadowColor = 'rgba(0,0,0,0)'; g.shadowBlur = 0; g.shadowOffsetY = 0;
   g.beginPath(); g.roundRect(cx - S / 2, cy - S / 2, S, S, R); g.clip();
   g.imageSmoothingQuality = 'high'; g.drawImage(logo, cx - S / 2, cy - S / 2, S, S); g.restore();
+  // the call to action, then the App Store badge, each rising softly into place
+  const ka = ss(seg(t, T.logo + .3, T.logo + .7)), kb = ss(seg(t, T.logo + .5, T.logo + .9));
+  g.save(); g.globalAlpha = ka; g.fillStyle = CREAM; g.textAlign = 'center'; g.textBaseline = 'alphabetic';
+  g.font = '800 66px Figtree'; g.fillText(CTA, W / 2, CTA_Y + (1 - eo(seg(t, T.logo + .3, T.logo + .8))) * 14); g.restore();
+  const bw = BADGE.w, bh = bw * 40 / 135;
+  g.save(); g.globalAlpha = kb; g.imageSmoothingQuality = 'high';
+  g.drawImage(badge, W / 2 - bw / 2, BADGE.y + (1 - eo(seg(t, T.logo + .5, T.logo + 1.0))) * 14, bw, bh); g.restore();
   const fin = seg(t, T.card, T.card + .3); if (fin < 1) { g.fillStyle = `rgba(0,0,0,${1 - ss(fin)})`; g.fillRect(0, 0, W, H); }
 }
 
@@ -138,6 +149,6 @@ export function texts(t) {
   for (const L of LINES) if (t >= L.a && t < L.b) out.push({ id: L.id, text: L.text, x0: BOX.x, y0: L.y ?? BOX.y, x1: BOX.x + BOX.w, y1: (L.y ?? BOX.y) + BOX.h });
   if (t >= T.txt && t < T.txtOut) out.push({ id: 't1', text: TXT1, x0: 110, y0: 510, x1: 970, y1: 680 });
   if (TXT2 && t >= T.txt2 && t < T.txtOut) out.push({ id: 't2', text: TXT2, x0: 140, y0: 720, x1: 940, y1: 900 });
-  // the end card has no text since 08/12 (the wordmark is part of the logo)
+  if (t >= T.logo + .3) out.push({ id: 'cta', text: CTA, x0: 100, y0: CTA_Y - 70, x1: 980, y1: CTA_Y + 20 });
   return out;
 }
