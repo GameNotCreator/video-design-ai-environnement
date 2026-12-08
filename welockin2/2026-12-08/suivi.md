@@ -259,3 +259,40 @@ Aux créneaux TikTok communs de 04 h, 07 h et 13 h, les 2, 3 et 4 décembre tota
 L’écran final reprend le logo et le fond sombre du master Claude v88 et ajoute « Download now » et le badge Apple « Download on the App Store », en fondu à partir de 21,6 s. Les 638 premières images sont identiques au master, les 729 horodatages et les 24,3 s sont préservés, et le flux AAC d’origine est identique. Le fichier 1080×1920 H.264 a passé le décodage intégral. L’URL brute répond HTTP 200 et renvoie les 3 934 082 octets contrôlés. [MP4 révisé](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/1b6ad3cd9e8bde925d6d85ed3ed40e13631e7ede/welockin2/2026-12-08/youtube-2100/video-88-v1-en-app-store-cta.mp4) · [Badge Apple source](https://raw.githubusercontent.com/Lakr233/NotchDrop/e70b3d715a99e47de6eb823540282eafc7401a3a/Resources/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg)
 
 La consigne d’ajouter ce CTA a été enregistrée dans l’automatisation des prochains Shorts anglais de Welockin2.
+
+
+
+## Passage de 21 h
+
+« Same snow, two nights. Top or bottom? » est confirmé public le 8 décembre à 21 h, heure de Zurich, ID Metricool 459844840. Ce Short utilise l’écran révisé avec « Download now » et le badge App Store. [Short publié](https://www.youtube.com/shorts/oJP4eveRja8) · [Metricool](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=4116201964139398389)
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut vérifié | Planificateur |
+|---|---|---|---|---|
+| 9 décembre à 00 h | YouTube, Short anglais de 24,4 s | Same letter, two Christmases. Top or bottom? | `PENDING`, publication automatique active, ID 460035370 | [Metricool](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-8719514966491181579) |
+| 8 décembre à 22 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Média prêt localement, créneau laissé libre | [Adaptation v43](../2026-12-04/suivi.md#der-hund-wartet-auf-seine-runde) |
+
+Les réglages de Welockin2 `8497660` confirment la chaîne YouTube `UCpZ6rMCtIjkvEBMBrAxe12A` et le fuseau Europe/Zurich. Le calendrier confirme le Short de minuit à trois heures du précédent, avec le média enregistré dans la fiche. La récupération directe de la copie hébergée par Metricool depuis Cloud est bloquée au proxy. Le fichier source a été vérifié intégralement via GitHub.
+
+Les réglages et le planificateur TikTok affichent `@mystudyskills.ger`. Le rapport statistique utilise `@welockin.germany` pour les cinq mêmes identifiants de publication du 4 décembre. Le créneau est resté libre à cause de cette divergence. Le MP4 allemand v43, reconstruit après le redémarrage Cloud, est contrôlé et conservé localement dans `/workspace/work/welockin2-v43-recovery/video-43_v1_de.mp4`. SHA-256 `5ce5f293a8ab3319ab0d4fdd257c0f6641bc7886108d547166043eeeb6f69860`. Le test préparé garde « Die Leine hat er schon im Maul. » en première phrase de la légende.
+
+### La lettre au Père Noël
+
+Vidéo 89 de Claude, master anglais `video/video-89/output/video-89_v1_en.mp4` au commit `dd580a313465511edd1b6b049ae641b971e4d0f8`. Le master natif contient le logo, « Download now » et le badge Apple officiel « Download on the App Store ». Leur lisibilité a été contrôlée sur l’export. Le MP4 H.264 1080×1920 à 30 i/s dure 24,4 s et comprend 732 images. Le décodage complet a réussi. L’URL brute épinglée renvoie HTTP 200 et les 3 361 289 octets du master, SHA-256 `d03d45427627388ad0baaae072a5de68855d3b9053fcdb7a0cd08afaa426c728`. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/c3277f6a7320754c50719c4180c5b7064136fb0f/welockin2/2026-12-09/youtube-0000/video-89-v1-en-studio-mix.mp4)
+
+Le mix original sans voix utilise « Acid Rain (Slowed) » de lucii., piste 7 du catalogue fourni par le propriétaire. Le premier accent tombe sur le matin de Noël à 7,7 s. La piste AAC, le montage et les bruitages de Claude sont conservés. Les crédits du studio indiquent que la licence du morceau reste à vérifier. [Crédits du studio](https://github.com/GameNotCreator/video-design-ai-environnement/blob/dd580a313465511edd1b6b049ae641b971e4d0f8/video/video-89/CREDITS)
+
+Le test porte sur la première phrase de la légende, la demande d’aide de Lou pour écrire « scooter ». Comparer les vues et la durée moyenne à 24 h et 72 h à « Same question, two Christmas Eves », épisode familial à écran partagé de 24,2 s, en tenant compte du créneau différent. Suivre la rétention au passage au matin de Noël si elle devient disponible.
+
+“Can you help? I can’t spell ‘scooter’.” Lou is writing her letter to Santa.
+
+In the bottom scene, her brother locks his phone and helps her write it. On Christmas morning, she finds a reply waiting for her in the tree.
+
+WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#christmas #lettertosanta #pixelart #lockin
+
+### Relevé organique
+
+Metricool affiche 26 305 vues sur 32 Shorts mesurés du 2 au 8 décembre et 325 abonnés. Au créneau de 21 h, vers 75 h, les Shorts des 3 et 4 décembre ont obtenu 1 100 vues et 8 s de durée moyenne, puis 994 vues et 10 s. Le relevé comparable du 5 décembre et les courbes de rétention restent indisponibles.
+
+Sur TikTok, les créneaux communs de 04 h, 07 h et 13 h des 2, 3 et 4 décembre totalisent 3, 6 et 0 vues vers 24 h, puis 6, 6 et 0 vers 74 h, soit 2, 2 et 0 par publication à ce second relevé. Sur l’ensemble des lignes de chaque jour, les totaux sont de 12 vues pour sept posts, 16 pour cinq posts mesurés sur sept, et zéro pour cinq posts. Les cinq posts du 4 sont confirmés publics, avec zéro vue et zéro portée et sans signalement d’inéligibilité. Les données disponibles du trafic « Pour toi » et de complétion ne départagent pas les formats.
