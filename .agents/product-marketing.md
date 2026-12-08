@@ -1,7 +1,7 @@
 # Product Marketing Context
 
-**Document version:** v1
-**Last updated:** 2026-12-02
+**Document version:** v3
+**Last updated:** 2026-12-08
 
 Read by the `marketingskills` skills (`.claude/skills/<name>/`) before they ask anything. Sources: `brand/welockin/facts.md`
 (the only facts a post may state), `brand/welockin/BRAND.md`, `docs/strategie.md`, `docs/performance-notes.md`.
@@ -105,7 +105,8 @@ B2C, one persona: French-speaking university student (TikTok, Instagram, Faceboo
 *Decisions and tested lessons. Newest first. Keep it to about 20 active entries. Full log: `docs/performance-notes.md`.*
 | Date | Learning | Evidence | Applies to | Status |
 |------|----------|----------|------------|--------|
-| 2026-12-06 | Instagram: no strong concept at 11:00 or 14:00; the strongest go at 18:00, 21:00, 00:00 or 08:00. | 0 of 10 Reels broke 1,000 at 11:00/14:00 (week of 30/11); 4 Reels at 00:00 older than 48 h stayed under 300; breakouts at 08:00 and 21:00. | Instagram | active |
+| 2026-12-08 | Instagram: the slot does not decide a breakout; any of the six slots can break out. Judge a Reel by its skip rate (breakouts ≤ 36 %). | Since 05/12 18:00, 10 of 12 "Tag …" Reels above 1,200 at all six slots, incl. La tablette (11:00) 1,263 and Le spectacle (14:00) 1,273 at 48 h, La permanence (00:00) 1,362; all at 27.7–36.0 % skip. | Instagram | active |
+| 2026-12-06 | Instagram: no strong concept at 11:00 or 14:00; the strongest go at 18:00, 21:00, 00:00 or 08:00. | 0 of 10 Reels broke 1,000 at 11:00/14:00 (week of 30/11); 4 Reels at 00:00 older than 48 h stayed under 300; breakouts at 08:00 and 21:00. | Instagram | retired 2026-12-08 |
 | 2026-12-06 | Test for a week: "Tag …" hooks (a friend, a flatmate, a teacher). | 4 of the 5 Instagram breakouts of the week; only one is older than 48 h. | hooks, captions | watch |
 | 2026-12-06 | Frame 0 on an object or a text gets skipped. | Most-skipped Reels show an object or text (54–58 %) vs 27–35 % for the breakouts. | video scripts | active |
 | 2026-12-02 | At least 3 h between two posts on one account, all formats and agents. | Client rule; 4 TikToks in 4 h 30 got 0–63 views vs 646–692 the day before. | all networks | active |
@@ -118,5 +119,6 @@ B2C, one persona: French-speaking university student (TikTok, Instagram, Faceboo
 
 ## Changelog
 *Newest first. One line per revision: what changed and why.*
+- v3 (2026-12-08) — Daily analysis: Instagram slot rule retired (breakouts at all six slots since 05/12 18:00); skip rate is the signal.
 - v2 (2026-12-06) — Weekly review: Instagram slot rule changed, "Tag" hook test, frame 0 object/text rule.
 - v1 (2026-12-02) — Initial context, from facts.md, BRAND.md, strategie.md and performance-notes.md.

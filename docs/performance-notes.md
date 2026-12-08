@@ -1,6 +1,6 @@
 # Ce qui marche — stats réelles et règles qui en découlent
 
-Mise à jour : **2026-12-07** (analyse quotidienne ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
+Mise à jour : **2026-12-08** (analyse quotidienne ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
 - **stats privées Windsor.ai** (TikTok Studio + YouTube Studio : rétention seconde par seconde, pays, sources de
   trafic) → `docs/stats/2026-11-25/windsor_*.csv`, procédure `docs/stats/windsor.md` ;
 - stats publiques (`python3 tools/stats.py`) → `docs/stats/2026-11-25/youtube.csv`, `tiktok.csv`.
@@ -11,6 +11,36 @@ Instagram `mystudy.skills`, Facebook `Welockin` (Instagram et Facebook : reliés
 Limites : petits volumes (quelques centaines de vues), une vidéo par concept. Ce sont des tendances à confirmer, pas
 des lois. Une vidéo de moins de 48 h n'est pas encore jugée (video-17, video-22 au 25/11). Les chiffres YouTube de
 Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
+
+## Analyse du 08/12 (12:50) : sur Instagram, le créneau ne décide plus rien ; c'est la vidéo
+
+Sources : Metricool toujours arrêté au 07/12 23:09 UTC (rien du 08/12) ; Windsor TikTok à jour (08/12 12:45) ; Windsor
+YouTube au 06/12 ; stats publiques du 08/12 12:50. LinkedIn : premier post publié à 11:00 (Le premier Noël loin), pas
+encore de chiffres.
+
+- **Instagram, règle tranchée** : La tablette de mamie (06/12 11:00) 1 263 et Le spectacle de Noël (06/12 14:00) 1 273
+  ont 48 h (chiffres Metricool pris à 34–37 h ; des vues Instagram ne redescendent pas), et La recette de maman (07/12
+  11:00) fait 1 206 en 13 h. Depuis le 05/12 18:00, **10 Reels « Tag … » sur 12 dépassent 1 200, à tous les créneaux**
+  (08:00, 11:00, 14:00, 18:00, 21:00, 00:00 : La permanence 1 362 et Le télescope 1 283 à 00:00). La règle « pas de
+  concept fort à 11:00 ni à 14:00 » est retirée (règles ci-dessous).
+- **Ce qui sépare une percée d'un échec, c'est la vidéo** : les 10 percées ont 27,7 à 36,0 % de zappeurs ; les deux
+  échecs, Le don du sang 165 (47,1 %) et Le tutorat 145 (53,5 %), sont aussi les deux temps moyens les plus bas du
+  07/12 sur TikTok (3,4 s et 2,6 s, contre 3,7 à 5,8 s). Deux plateformes, même verdict : ce n'est pas l'heure. Leur
+  frame 0 a la même structure que les percées ; ce qui change, c'est le sujet du hook écrit (« Don du sang. Ta pote flippe
+  des aiguilles. », « Partiel de maths. Tu as promis de l'aider. ») contre un moment de vie (« 40 ans de cours.
+  Aujourd'hui, le dernier. », « Dernier soir. Ta mère t'apprend sa recette. », « Soirée raclette. »). Hypothèse à suivre,
+  pas encore une règle (aucun des deux n'a 48 h ; La permanence, sujet maths, a percé) : **un moment de vie qui ne
+  reviendra pas bat une corvée d'études**.
+- **TikTok** : toujours au premier lot, 617 à 743 vues par vidéo. Temps moyen : meilleur Le dernier cours 5,8 s
+  (1,94 % vus en entier), pire Le tutorat 2,6 s. Les deux du matin du 08/12 démarrent bas (Le premier Noël loin 3,1 s,
+  Le mémoire 2,5 s en 2 h) : à relire demain.
+- **Facebook** : plat, 185 à 259 vues par Reel du 05 au 07/12.
+- **YouTube** : la nuit du 08/12 avait encore 3 Shorts (Same hike 351 à 23:00, Same flu 86, Same tree 115) ; à partir de
+  ce soir, 2 par nuit (02:00, 05:00) : à juger le 10/12. Windsor (au 06/12) : 55 à 69 % de la durée regardée.
+- **Total du 07/12** (6 vidéos, 00:00 à 21:00 ; Metricool à 23:09 UTC, Windsor pour TikTok) : Instagram 5 909 (dont La
+  raclette 1 542 en 3 h), TikTok 4 024, Facebook 1 375 ; YouTube, nuit du 08/12 : 552.
+- **Contrôle des 3 h** : planning relu dans Metricool du 08/12 12:00 au 11/12 12:00, et jusqu'au 20/12 d'après
+  l'instantané du jour : 0 publication à venir à moins de 3 h d'une autre.
 
 ## Analyse du 07/12 (12:50) : TikTok retient mieux, Instagram perce à tous les créneaux
 
@@ -449,13 +479,12 @@ Historique (20/11) : le pixel 2.5D écrase le motion design plat (48 vues contre
 - **Cover** : régler à la main la miniature sur le poster (frame 0) sur chaque plateforme.
 - **Format par défaut : la série « Deux trajectoires »** (confirmé le 29/11 à 48 h : elle bat ou égale les histoires
   de perte sur TikTok et Instagram ; les histoires de perte ont un skip de 73–77 % sur Instagram).
-- **Instagram : pas de concept fort à 11:00 ni à 14:00 (changée le 06/12).** Les concepts les plus forts vont à
-  18:00, 21:00, 00:00 ou 08:00. La règle du 30/11 (« le plus fort à 23:00 », d'après Le sommeil 1 354 et L'été 1 281)
-  est retirée : 4 Reels publiés à 00:00, tous âgés de plus de 48 h, sont restés sous 300 vues (Le voisin 132,
-  Minuit 163, Le petit frère 172, Le Nuclear lock 280). Les percées sont venues à 08:00 (La rando avec papa 1 442) et à
-  21:00 (La fête surprise 1 638). À 11:00 et 14:00 : aucune percée en deux semaines.
-  **Remise en question le 07/12** : La tablette de mamie (06/12 11:00) 1 254 et Le spectacle de Noël (06/12 14:00)
-  1 272, à 13–16 h. À trancher le 08/12 (48 h) ; d'ici là on garde la règle.
+- **Instagram : tous les créneaux peuvent percer (changée le 08/12).** Depuis le 05/12 18:00, 10 Reels « Tag … » sur 12
+  dépassent 1 200 vues, aux six créneaux (La tablette de mamie 11:00 1 263 et Le spectacle de Noël 14:00 1 273 à 48 h ;
+  La permanence 00:00 1 362). On ne réserve plus de créneau aux concepts forts : on suit le plan du backlog. Ce qui
+  compte, c'est le taux de zappeurs (percées : ≤ 36 % ; échecs : ≥ 40 %), donc la frame 0 et le hook écrit.
+  Ancienne règle (06/12, retirée le 08/12) : « pas de concept fort à 11:00 ni à 14:00 », d'après 0 percée sur 10 à ces
+  créneaux la semaine du 30/11 et 4 Reels à 00:00 sous 300 vues ; le compte a changé depuis le 05/12 au soir.
 - **Hook « Tag … » (test du 07 au 13/12)** : 4 des 5 percées Instagram de la semaine du 30/11. Une seule a plus de 48 h
   (La fête surprise) : c'est un test, pas encore une règle. Au 07/12 : 6 Reels « Tag … » de suite au-dessus de 1 250 sur Instagram
   depuis le 05/12 18:00 ; mais 3 « Tag … » du 04/12 sous 200 ; sur TikTok, aucune différence de vues.

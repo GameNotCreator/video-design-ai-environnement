@@ -267,3 +267,18 @@ Metricool ; Instagram et Facebook = Metricool ; YouTube = stats publiques + Wind
 | 08/12 10:40 | TikTok (public, stats.py) : Le premier Noël loin (video-83) 395 vues en 3,5 h ; Tous les écrans (video-82) 685, La raclette (video-81) 685 ; Metricool toujours plat à 617–743 | TikTok | FR | 08/12 08:00 | 3,5 | 395 | – | – | – | – | – | – |
 | 08/12 10:40 | Facebook (Metricool) : 207–289 pour les Reels récents, rien de neuf depuis 06:40 | Facebook | FR | 07/12–08/12 | – | 207–289 | – | – | – | – | – | – |
 | 08/12 10:40 | YouTube (public) : Same tree 115 en 5,6 h, Same flu 80 en 8,6 h, Same hike 339 en 11,6 h ; Same dog 936 reste la meilleure récente | YouTube | EN | 05:00 / 02:00 / 23:00 | 5,6 / 8,6 / 11,6 | 115 / 80 / 339 | – | – | – | – | – | – |
+| 08/12 12:50 | La patinoire (video-73) | TikTok | FR | 06/12 08:00 | 53 | 722 | 21 | – | – | – | vus en entier 1,29 % | 5,3 s |
+| 08/12 12:50 | La tablette de mamie (video-74) | TikTok | FR | 06/12 11:00 | 50 | 743 | 10 | – | – | – | vus en entier 1,40 % | 4,9 s |
+| 08/12 12:50 | Le spectacle de Noël (video-75) | TikTok | FR | 06/12 14:00 | 47 | 658 | 8 | – | – | – | vus en entier 1,00 % | 3,7 s |
+| 08/12 12:50 | **Le dernier cours (video-77)** | TikTok | FR | 07/12 08:00 | 29 | 670 | 11 | – | – | – | **vus en entier 1,94 %** | **5,8 s** |
+| 08/12 12:50 | La recette de maman (video-78) | TikTok | FR | 07/12 11:00 | 26 | 617 | 14 | 1 | 1 | 3 | vus en entier 0,60 % | 3,7 s |
+| 08/12 12:50 | Le don du sang (video-79) | TikTok | FR | 07/12 14:00 | 23 | 658 | 7 | 1 | 0 | 0 | vus en entier 0,43 % | 3,4 s |
+| 08/12 12:50 | Le tutorat (video-80) | TikTok | FR | 07/12 18:00 | 19 | 677 | 6 | 1 | 1 | 1 | vus en entier 0,56 % | **2,6 s** (le plus bas de la semaine) |
+| 08/12 12:50 | La raclette (video-81) | TikTok | FR | 07/12 21:00 | 16 | 685 | 8 | 1 | 0 | 0 | vus en entier 0,83 % | 4,9 s |
+| 08/12 12:50 | Tous les écrans (video-82) | TikTok | FR | 08/12 00:00 | 13 | 685 | 4 | 1 | 0 | 0 | vus en entier 1,67 % | 4,0 s |
+| 08/12 12:50 | Le premier Noël loin (video-83) | TikTok | FR | 08/12 08:00 | 5 | 665 | 2 | 1 | 0 | 0 | vus en entier 0,58 % | 3,1 s |
+| 08/12 12:50 | Le mémoire (video-84) | TikTok | FR | 08/12 11:00 | 2 | 234 | 1 | 1 | 0 | 0 | vus en entier 0 % | 2,5 s |
+| 08/12 12:50 | Instagram (Metricool, toujours au 07/12 23:09 UTC, rien du 08/12) : depuis le 05/12 18:00, **10 Reels « Tag … » sur 12 au-dessus de 1 200**, à tous les créneaux (08:00 Le dernier cours 1 568, 11:00 La tablette 1 263 et La recette 1 206, 14:00 Le spectacle 1 273, 18:00 Le pote du lycée 1 463, 21:00 La raclette 1 542 en 3 h, 00:00 La permanence 1 362 et Le télescope 1 283), tous à 27,7–36,0 % de zappeurs ; les deux exceptions, Le don du sang 165 (47,1 %) et Le tutorat 145 (53,5 %), sont aussi les deux temps moyens les plus bas sur TikTok le 07/12 | Instagram | FR | 05/12–07/12 | – | 145–1 796 | – | – | – | – | zappeurs 27,7–53,5 % | 6,6–13,9 s |
+| 08/12 12:50 | Facebook (Metricool, au 07/12 23:09 UTC) : plat, 185–259 vues par Reel du 05 au 07/12 (Tous les écrans 31 en 1 h) ; rien au-dessus de 400 depuis Le permis (03/12 11:00, 5 925) | Facebook | FR | 05/12–07/12 | – | 185–259 | – | – | – | – | – | 2–4 s |
+| 08/12 12:50 | YouTube (public) : nuit du 08/12 (encore 3 Shorts) Same hike 351 (23:00, 14,8 h) / Same flu 86 (02:00) / Same tree 115 (05:00) ; Same dog 978 (07/12 05:00) reste la meilleure de la semaine ; Windsor (au 06/12) : 55–69 % de la durée regardée | YouTube | EN | 23:00 / 02:00 / 05:00 | 14,8 / 11,8 / 8,8 | 351 / 86 / 115 | 3 / 1 / 1 | – | – | – | – | – |
+| 08/12 12:50 | LinkedIn (page WeLockIn) : premier post publié, Le premier Noël loin (video-83) à 11:00 ; pas encore de chiffres | LinkedIn | FR | 08/12 11:00 | 2 | – | – | – | – | – | – | – |

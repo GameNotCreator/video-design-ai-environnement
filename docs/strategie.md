@@ -88,8 +88,9 @@ Threads), analyser l'impact à chaque passage, aucun fait inventé (`brand/weloc
    - LinkedIn (relevé du 08/12 pour le 08 au 14/12) : 11:00 très au-dessus du reste (2 000 à 2 900 contre 1 000 à
      1 400 à 10:00, 12:00 et 13:00), du lundi au vendredi ; samedi et dimanche environ 4 fois plus faibles.
 
-   À relever de nouveau chaque dimanche. Nos chiffres priment : sur Instagram, aucune percée à 11:00 ni à 14:00 malgré
-   ces pics, et les créneaux restent ceux du client.
+   À relever de nouveau chaque dimanche. Nos chiffres priment, et les créneaux restent ceux du client. Sur Instagram,
+   depuis le 05/12 au soir, les percées arrivent aux six créneaux (règle « pas de concept fort à 11:00 ni à 14:00 »
+   retirée le 08/12, `docs/performance-notes.md`).
 3. **Premier commentaire** (`firstCommentText`) sur chaque publication FR : « Haut ou bas ? Un seul mot. » (Instagram et
    Facebook ; TikTok ne le prend pas par l'API).
 4. **Concurrents** (connecteur `competitors` : Instagram, Facebook, YouTube) : le client ajoute Opal et Brainrot dans
