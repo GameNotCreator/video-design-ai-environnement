@@ -282,3 +282,7 @@ Metricool ; Instagram et Facebook = Metricool ; YouTube = stats publiques + Wind
 | 08/12 12:50 | Facebook (Metricool, au 07/12 23:09 UTC) : plat, 185–259 vues par Reel du 05 au 07/12 (Tous les écrans 31 en 1 h) ; rien au-dessus de 400 depuis Le permis (03/12 11:00, 5 925) | Facebook | FR | 05/12–07/12 | – | 185–259 | – | – | – | – | – | 2–4 s |
 | 08/12 12:50 | YouTube (public) : nuit du 08/12 (encore 3 Shorts) Same hike 351 (23:00, 14,8 h) / Same flu 86 (02:00) / Same tree 115 (05:00) ; Same dog 978 (07/12 05:00) reste la meilleure de la semaine ; Windsor (au 06/12) : 55–69 % de la durée regardée | YouTube | EN | 23:00 / 02:00 / 05:00 | 14,8 / 11,8 / 8,8 | 351 / 86 / 115 | 3 / 1 / 1 | – | – | – | – | – |
 | 08/12 12:50 | LinkedIn (page WeLockIn) : premier post publié, Le premier Noël loin (video-83) à 11:00 ; pas encore de chiffres | LinkedIn | FR | 08/12 11:00 | 2 | – | – | – | – | – | – | – |
+| 08/12 14:40 | Le premier Noël loin (video-83) | TikTok | FR | 08/12 08:00 | 6,6 | 668 | 2 | 1 | 0 | 0 | – | – |
+| 08/12 14:40 | Le mémoire (video-84) | TikTok | FR | 08/12 11:00 | 3,6 | 341 | 3 | 1 | 0 | 0 | – | – |
+| 08/12 14:40 | L'oral d'éloquence (video-85) | TikTok | FR | 08/12 14:00 | 0,6 | 0 | 0 | 1 | 0 | 0 | – | – |
+| 08/12 14:40 | YouTube (public) : Same tree 160 (05:00, 9,6 h), Same hike 351, Same flu 86 ; Same dog 978 reste la meilleure ; Instagram et Facebook : Metricool toujours au 07/12 23:09 UTC | YouTube | EN | 23:00 / 02:00 / 05:00 | 15,6 / 12,6 / 9,6 | 351 / 86 / 160 | 3 / 1 / 1 | – | – | – | – | – |

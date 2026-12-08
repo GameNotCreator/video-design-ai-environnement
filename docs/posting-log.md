@@ -271,7 +271,7 @@ crête −1,7 dBFS ; 2,8 Mo FR et EN, 23,6 s. Pas de LinkedIn (prochain 11:00 de
 
 | Date | Vidéo | Réseaux | Id Metricool | Lien |
 |---|---|---|---|---|
-| 2026-12-08 14:00 | video-85 « L'oral d'éloquence » v1 (FR) | TikTok + Facebook Reel + Instagram Reel | 458894318 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=4626999774553785203 |
+| 2026-12-08 14:00 | video-85 « L'oral d'éloquence » v1 (FR) | TikTok + Facebook Reel + Instagram Reel | 458894318 — **publié** : https://www.tiktok.com/@welockin.study/video/7716918826562063655 · https://facebook.com/reel/1876020437082657 · https://www.instagram.com/reel/DgsElU7hBeU/ | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=4626999774553785203 |
 | 2026-12-19 05:00 | video-85 « L'oral d'éloquence » v1 (EN) | YouTube Short | 458894334 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=8458102275802023345 |
 
 **08/12 03:15 : video-84 « Le mémoire » v1** (passe automatique de 02:36). Vu à ce passage : 24 dernières heures

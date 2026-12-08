@@ -1,0 +1,28 @@
+video-87 "Le gala" — third-party material and licences
+
+Music
+- "Can You Hear The Music" — Ludwig Goransson (catalogue row 2), https://www.youtube.com/watch?v=4JZ-o3iAJv4 — supplied
+  by the client (catalogue assets/music); rights not verified. Used in mix.py from track 11.3 s, so its first hit
+  (track 19.0 s) lands on the cut to the gala (film 7.70) and its rise (track 25.0 s) on the last waltz (film 13.70).
+
+Code
+- px.js, kit.js, fx.js, post_ts.js, tools/render_range.mjs: from Lemo-Opuscar by Lemomo (LemoLab), styles/hd-2d/demo,
+  https://github.com/lemomo-ai/lemo-opuscar — MIT License, Copyright (c) 2026 Lemomo (LemoLab).
+- people.js, scene.js, ui.js, extra.js: written for this studio, after the techniques of the same demo.
+- three.js r170 (MIT) and the lemo-opuscar core render tools (MIT), loaded from the library at render time.
+
+Fonts (SIL Open Font License 1.1, licence texts in fonts/)
+- Cinzel — Natanael Gama · EB Garamond — Georg Duffner, Octavio Pardo · Figtree — Erik Kennedy
+  Source: https://github.com/google/fonts/tree/main/ofl
+
+Images
+- assets/logo-mascot.png: the WeLockIn logo, from welock.in (the client's own brand).
+- The lock card, the "Ils ont répété / They practised" card (a generic music-note icon, no app's UI), the speech
+  bubbles, his room (bed, window, chair, the gala poster with no words, floor lamp, mirror), the ballroom (green
+  panelled walls, windows, parquet, chandelier, the guests' table, the lone chair), him, Lucie and the two guests:
+  drawn in code (extra.js, scene.js, people.js); no brand on screen.
+
+Sound effects
+- room tone, ballroom tone, padlock click, the phone slid into a pocket, the chair, steps on the floor, the stamp on the
+  parquet, the guests' whisper, the rise before the last waltz, the applause: synthesized in mix.py (numpy,
+  tools/mixkit.py, lemo-opuscar core/audio/sfx.py, MIT).
