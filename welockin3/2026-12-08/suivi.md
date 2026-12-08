@@ -213,3 +213,39 @@ Les trois observations proviennent d’âges différents. La portée, la part «
 Le Short coréen « 같은 졸업논문, 다른 심사 결과. 넌 어느 쪽? » de Welockin3 a échoué au créneau du 8 décembre à 15 h à Séoul (07 h à Zurich). Metricool a affiché `ERROR` sur l’ID 458771133, avec l’erreur YouTube Data API `Video Uploads per day` pour le projet Google Cloud appelant et sans identifiant de vidéo ni lien public. [Quotas YouTube Data API](https://developers.google.com/youtube/v3/determine_quota_cost)
 
 La fiche existante a été déplacée au **8 décembre à 18 h à Séoul (10 h à Zurich)**, après le renouvellement quotidien documenté des quotas à minuit, heure du Pacifique (17 h à Séoul, 09 h à Zurich). Le calendrier confirme une seule fiche au statut `PENDING`, ID 458948519, avec le même UUID `-4774268730291173181`, le même média, le même titre et la même légende. La publication automatique est active. [Planificateur](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-4774268730291173181)
+
+
+## Passage de 21 h à Séoul
+
+Le Short « 같은 졸업논문, 다른 심사 결과. 넌 어느 쪽? » est confirmé public au créneau de reprise de 18 h à Séoul (10 h à Zurich), ID Metricool 458948519. Le TikTok « 같은 크리스마스이브, 다른 식탁 », programmé au passage précédent pour 13 h à Séoul, est aussi confirmé public. [Short de 18 h](https://www.youtube.com/shorts/jo175XBYtBY) · [TikTok de 13 h](https://www.tiktok.com/@welockin.korea/video/7716778693909122325)
+
+| Créneau à Séoul | Créneau à Zurich | Publication | Format | Statut au contrôle |
+|---|---|---|---|---|
+| 9 décembre à 00 h | 8 décembre à 16 h | 같은 고양이, 다른 결말. 넌 어느 쪽? | Short coréen de 24,2 s | `PENDING`, ID 459207237. [Metricool](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-621438698100799514) |
+| 8 décembre à 22 h | 8 décembre à 14 h | 같은 졸업논문, 다른 심사 결과 | Carrousel de cinq images en coréen | Média prêt localement, créneau libre |
+
+Le créneau YouTube de 21 h était à moins de trois minutes au début du passage. Le prochain créneau laissant la marge de contrôler le média était minuit à Séoul. La chaîne `UCTfh9F_XTrBTDltXp8s69-g`, le fuseau Europe/Zurich, le Short public et sa publication automatique sont confirmés dans Metricool `8650494`.
+
+Les réglages TikTok affichent toujours `@welockin.korea`. La cible autorisée par l’automatisation est `@mystudyskills`. Le créneau de 22 h reste libre. La dernière vidéo du compte, publiée au créneau de 13 h, appelle un carrousel de cinq images dans l’alternance. Les cinq JPEG coréens 1080×1920 de la v84 restent prêts dans `/workspace/work/welockin3-ko-20261208-1600/tiktok-photo-v84-local/`.
+
+### Le chat de la coloc
+
+Vidéo 86 de Claude, master anglais `video/video-86/output/video-86_v1_en.mp4` au commit `b2844233a21059ac9f98183cbe91ca291d7e8f0c`. La localisation coréenne couvre l’accroche, les dialogues écrits, les états des gamelles, les jours, le miaulement et le verdict. Le cadrage, les scènes, la fin de marque sombre et les horodatages des 726 images sont conservés. Le MP4 H.264 1080×1920 à 30 i/s dure 24,2 s. Décodage complet et contrôle visuel réussis. L’URL brute épinglée renvoie HTTP 200 et les 4 143 416 octets du fichier contrôlé. [MP4 coréen](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/70556a0cccc03baa0351c19fc6802500b1da3d46/welockin3/2026-12-09/video-86-v1-ko-studio-mix.mp4)
+
+Le flux AAC d’origine est identique au master Claude. « I’ll Do It (Instrumental) » de lucii., piste 5 du catalogue fourni par le propriétaire, conserve sa montée synchronisée au retour de Chloé à 13 s avec les bruitages du studio. Les crédits du studio indiquent que la licence musicale reste à vérifier. [Crédits du studio](https://github.com/GameNotCreator/video-design-ai-environnement/blob/b2844233a21059ac9f98183cbe91ca291d7e8f0c/video/video-86/CREDITS)
+
+#### Légende YouTube
+
+룸메이트가 사흘 동안 집을 비워요. 그동안 고양이 모카를 돌봐야 해요.
+
+아래 장면에선 폰을 잠그고 모카와 놀아 주고 밥도 챙겨요. 클로에가 돌아왔을 땐 모카가 친구 무릎에서 잠들어 있어요.
+
+WeLockIn으로 집중을 방해하는 앱을 차단해 보세요. 학생이 학생을 위해 만들었어요. iOS, Windows, macOS에서 사용할 수 있어요. welock.in
+
+#고양이 #룸메이트 #대학생활 #픽셀아트 #WeLockIn
+
+#### Suivi
+
+Le rapport TikTok conserve 115, 65 et 1 vue sur les trois premiers contenus coréens, à des âges différents. Les statistiques de la vidéo de 13 h, la portée, le trafic « Pour toi », la complétion et la durée moyenne restent indisponibles. Le planificateur conserve `AWAITING_CONFIRMATION` pour la vidéo de 07 h. Le rapport associe 65 vues à une vidéo au même texte et à un identifiant différent, déjà documenté au passage précédent. Aucun relevé comparable à 24 h ou 72 h pour les posts coréens, et aucun signal d’inéligibilité au contrôle.
+
+YouTube affiche deux abonnés et aucun relevé de vues ou de durée moyenne exploitable par Short coréen. Le test porte sur l’ouverture de la légende qui confie la garde de Moka pendant trois jours. Comparer les vues et la durée moyenne vers 24 h et 72 h aux autres épisodes coréens à écran partagé de 24,2 s. Suivre la rétention autour du retour de Chloé si la courbe devient disponible.
