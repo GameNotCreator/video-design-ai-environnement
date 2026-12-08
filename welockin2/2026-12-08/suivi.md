@@ -250,3 +250,12 @@ WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows 
 Metricool affiche 19 702 vues sur 25 Shorts mesurés du 2 au 8 décembre et 325 abonnés. Au créneau de 18 h, vers 75 h, les Shorts des 2, 3 et 4 décembre avaient respectivement 725 vues et 4 s, 932 vues et 8 s, puis 1 055 vues et 7 s. Le relevé de 72 h du 5 décembre et les courbes de rétention ne remontent pas.
 
 Aux créneaux TikTok communs de 04 h, 07 h et 13 h, les 2, 3 et 4 décembre totalisent 3, 6 et 0 vues vers 24 h, puis 6, 6 et 0 vers 74 h. Les cinq posts du 4 sont confirmés publics, à zéro vue et zéro portée après 72 h. Le seul écart du rapport est une mention J’aime sur la vidéo de 07 h malgré zéro vue. Aucune inéligibilité signalée. La part « Pour toi » et la complétion ne permettent pas de comparer les formats sur ces données.
+
+
+### Écran de fin App Store pour le Short de 21 h
+
+« Same snow, two nights. Top or bottom? » conserve son créneau du 8 décembre à 21 h, heure de Zurich. La fiche Metricool a été mise à jour avec le MP4 révisé. Le calendrier confirme une seule publication en `PENDING`, ID 459844840, à l’UUID d’origine `4116201964139398389`. [Metricool](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=4116201964139398389)
+
+L’écran final reprend le logo et le fond sombre du master Claude v88 et ajoute « Download now » et le badge Apple « Download on the App Store », en fondu à partir de 21,6 s. Les 638 premières images sont identiques au master, les 729 horodatages et les 24,3 s sont préservés, et le flux AAC d’origine est identique. Le fichier 1080×1920 H.264 a passé le décodage intégral. L’URL brute répond HTTP 200 et renvoie les 3 934 082 octets contrôlés. [MP4 révisé](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/1b6ad3cd9e8bde925d6d85ed3ed40e13631e7ede/welockin2/2026-12-08/youtube-2100/video-88-v1-en-app-store-cta.mp4) · [Badge Apple source](https://raw.githubusercontent.com/Lakr233/NotchDrop/e70b3d715a99e47de6eb823540282eafc7401a3a/Resources/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg)
+
+La consigne d’ajouter ce CTA a été enregistrée dans l’automatisation des prochains Shorts anglais de Welockin2.
