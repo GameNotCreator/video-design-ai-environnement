@@ -237,6 +237,31 @@ la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication
 | 2026-12-05 21:00 | video-71 « La coloc en pleurs » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 451916825 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2575675434731683712 |
 | 2026-12-11 02:00 | video-71 « La coloc en pleurs » v1 (EN) | YouTube Short | 451916859 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=9015677814768355438 |
 
+**09/12 09:30 : préparation jusqu'au dimanche 13/12** (demande du client : « on n'a plus beaucoup de tokens. Donc je
+veux que tu prépares tout jusqu'à dimanche […] même s'il n'y a plus de tokens pour pouvoir faire des prompts, tu as tout
+préparé »). Choix : **2 vidéos FR par jour, à 08:00 et 21:00** (dans le « 2-3 max » du client du même matin), six
+nouvelles vidéos de la série « Deux trajectoires » tirées du backlog (lignes 68, 70, 60, 72, 69, 55), toutes avec
+l'écran de fin « call to action » ; le samedi 12/12 21:00 reste vide (pas de septième vidéo). Leurs versions EN vont
+dans la file YouTube (2 par nuit, 23/12 → 25/12). La tâche planifiée « Post WeLockIn » est **en pause** (enabled=false)
+depuis le 09/12 : plus rien n'est produit ni programmé automatiquement après dimanche tant qu'elle n'est pas relancée.
+Chaque vidéo : readcheck FR et EN sans BAD, −14 LUFS, preflight PASS, hook FR ≤ 3 s, hook EN ≥ 50 (hookscore),
+`check_spacing.py` à 0 écart de moins de 3 h et 0 jour au-dessus de 3. Pas de LinkedIn (la page a déjà le 11/12).
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-10 21:00 | video-92 v1 « La dernière soirée » (FR) | TikTok, Facebook Reel, Instagram Reel | 460476172 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-1926276150720902198 |
+| 2026-12-11 08:00 | video-93 v1 « La maison de famille » (FR) | TikTok, Facebook Reel, Instagram Reel | 460507890 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-595585964154273786 |
+| 2026-12-11 21:00 | video-94 v1 « Le pari » (FR) | TikTok, Facebook Reel, Instagram Reel | 460576757 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-3403055023568633849 |
+| 2026-12-12 08:00 | video-95 v1 « Le marché de Noël » (FR) | TikTok, Facebook Reel, Instagram Reel | 460590959 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=797912699645870169 |
+| 2026-12-13 08:00 | video-97 v1 « Le dernier match de papa » (FR) | TikTok, Facebook Reel, Instagram Reel | 460618592 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-1417903243014092100 |
+| 2026-12-13 21:00 | video-96 v1 « Les échecs de papi » (FR) | TikTok, Facebook Reel, Instagram Reel | 460605986 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=328387586148745699 |
+| 2026-12-23 02:00 | video-92 v1 « La dernière soirée » (EN) | YouTube Short | 460476282 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=2713381278975937408 |
+| 2026-12-23 05:00 | video-93 v1 « La maison de famille » (EN) | YouTube Short | 460507915 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-5743953501854675338 |
+| 2026-12-24 02:00 | video-94 v1 « Le pari » (EN) | YouTube Short | 460576788 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=1423181885316221384 |
+| 2026-12-24 05:00 | video-95 v1 « Le marché de Noël » (EN) | YouTube Short | 460590986 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=8372446806865235606 |
+| 2026-12-25 02:00 | video-96 v1 « Les échecs de papi » (EN) | YouTube Short | 460606006 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-7422362426039907269 |
+| 2026-12-25 05:00 | video-97 v1 « Le dernier match de papa » (EN) | YouTube Short | à programmer dès la fin du rendu EN | |
+
 **09/12 08:30 : rythme baissé à 3 vidéos FR par jour** (demande du client : « baisse un peu le rythme du nombre de
 vidéos par jour, genre fais 2-3 max », TikTok et YouTube à 0 vue ; `docs/strategie.md` §0b). Créneaux FR **08:00, 14:00,
 21:00** ; YouTube reste à 2 Shorts par nuit au maximum (02:00, 05:00) ; LinkedIn inchangé. video-90 « Le meilleur ami de
