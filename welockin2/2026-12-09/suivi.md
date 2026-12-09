@@ -109,3 +109,21 @@ WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows 
 Metricool affiche 26 305 vues sur 32 Shorts renseignés du 2 au 9 décembre et 325 abonnés. À 72 h, au créneau de 06 h, « The Mirror » atteint 351 vues et 9 s de visionnage moyen, et « Same summer, two Septembers » du 5 décembre affichait 980 vues et 9 s à cet âge. « Same exam, two results » du 4 affichait 1 108 vues et 13 s vers 75 h. La rétention et les statistiques des derniers Shorts restent indisponibles. [The Mirror](https://www.youtube.com/shorts/6kpvMJah6js) · [Same summer, two Septembers](https://www.youtube.com/shorts/24Ps18WFQ64)
 
 Les trois créneaux TikTok communs de 04 h, 07 h et 13 h des 2, 3 et 4 décembre totalisent 3, 6 et 0 vues vers 24 h, puis 6, 6 et 0 vers 74 h. Les totaux journaliers mesurés sont de 12 sur sept posts, 16 sur cinq des sept posts et zéro sur cinq posts. Les cinq posts du 4 sont confirmés publics, avec zéro vue et zéro portée après 72 h, sans signalement d’inéligibilité. Le compte affiche 12 abonnés. Les données de trafic « Pour toi » et de complétion restent insuffisantes pour départager les formats.
+
+
+
+## Reprise à deux publications par compte
+
+L’automatisation conserve deux passages quotidiens. Plafond de deux publications par jour sur chaque compte, avec au moins neuf heures entre deux publications. Pour l’Allemagne, les créneaux sont 09 h et 18 h sur YouTube, 10 h et 19 h sur TikTok, en heure de Zurich.
+
+« Same tree, two memories. Top or bottom? » a été déplacé du 9 décembre à 09 h au **10 décembre à 09 h**, car trois Shorts étaient déjà publics aujourd’hui. Le calendrier confirme `PENDING`, ID 460426186 et UUID inchangé `5673468325473307758`, avec le même média et la publication automatique active. [Metricool](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=5673468325473307758)
+
+Le propriétaire demande de reprendre WeLockIn Germany. Les rapports attribuent les 17 vidéos mesurées au même compte par identifiant public, avec le nom actuel `@welockin.germany`. Les réglages et le calendrier utilisent encore `@mystudyskills.ger`. La correspondance des identifiants a été contrôlée avant écriture. [Même identifiant dans le rapport](https://www.tiktok.com/@welockin.germany/video/7715468614949752103) · [Même identifiant dans le calendrier](https://www.tiktok.com/@mystudyskills.ger/video/7715468614949752103)
+
+**« Der Hund wartet auf seine Runde »** est vérifié en `PENDING` sur TikTok le 9 décembre à **10 h Zurich**, ID 460427481. Le dernier format publié était un carrousel et la reprise est une vidéo. La publicité pour la marque est déclarée dans Metricool. Aucun statut d’erreur active ou d’inéligibilité n’apparaît au contrôle. Le connecteur ne fournit pas le statut des sanctions. [Metricool](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=1739426516073335997)
+
+Vidéo 43 de Claude, master `video/video-43/output/video-43_v1_en.mp4` au commit `41595a652f0027769631e2a214f87267dd9d2ace`. Textes localisés en allemand. Le mix AAC conserve « Acid Rain (Slowed) » de lucii. et les bruitages studio, avec la montée au verdict à 14 s. Les crédits du studio signalent que la licence du morceau reste à vérifier. H.264 1080×1920, 30 images/s, 726 images, 24,2 s. Décodage et contrôle visuel validés. L’URL épinglée renvoie HTTP 200 et les 3 621 746 octets du fichier vérifié. SHA-256 `5ce5f293a8ab3319ab0d4fdd257c0f6641bc7886108d547166043eeeb6f69860`. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/aa49e69f1bc8f60384cd3aa4c2bc8ccf852bbe68/welockin2/2026-12-09/tiktok-1000/video-43-v1-de-studio-mix.mp4) · [Crédits du studio](https://github.com/GameNotCreator/video-design-ai-environnement/blob/41595a652f0027769631e2a214f87267dd9d2ace/video/video-43/CREDITS)
+
+Le test de reprise porte sur « Die Leine hat er schon im Maul. » en première phrase de légende. Les relevés à 24 h et 72 h serviront à comparer avec les vidéos précédentes en tenant compte de l’intervalle de publication et du créneau.
+
+Die Leine hat er schon im Maul. Oben bleibt sein Besitzer am Handy. Unten gehen die beiden raus. Sechs Monate später fällt der Schwester der Unterschied auf. Oben oder unten? Werbung für WeLockIn. #Hund #Gassirunde #WenigerScrollen #WeLockIn
