@@ -150,3 +150,13 @@ WeLockIn으로 집중을 방해하는 앱을 차단해 보세요. 학생이 학�
 Le test porte sur la première phrase narrative de la légende, centrée sur le geste de Léa avec la couverture. Elle sera comparée à l’ouverture dialoguée du Short de 15 h, en tenant compte de l’heure et du sujet. Relever vues, durée moyenne et rétention autour du passage au soir à 24 h et 72 h si ces données deviennent disponibles. Le rapport YouTube contient sept fiches et deux abonnés, avec les champs de vues et durée moyenne encore vides. [Short de référence](https://www.youtube.com/shorts/nzCUsh_e1ys)
 
 Les quatre TikToks totalisent 1 130 vues au dernier relevé. Le premier carrousel affiche 440 vues à environ 34 h, la première vidéo 463 à 32 h, le second carrousel 117 à 29 h et la seconde vidéo 110 à 26 h. Les quatre ont dépassé 24 h et aucun n’a atteint 72 h. Les âges diffèrent et les champs de portée, trafic « Pour toi » et complétion sont vides. La fiche de 07 h reste `AWAITING_CONFIRMATION` alors que le rapport associe 463 vues à un autre identifiant avec le même texte. [Fiche de 07 h](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-6294532380761240347)
+
+
+
+## Reprise à deux publications par compte
+
+L’automatisation conserve deux passages quotidiens. Plafond de deux publications par jour sur chaque compte, avec au moins neuf heures entre deux publications. En heure de Séoul, les créneaux sont 09 h et 18 h sur YouTube, 10 h et 19 h sur TikTok.
+
+« 같은 수요일, 다른 추억. 넌 어느 쪽? » a été déplacé du 9 décembre à 18 h au **10 décembre à 09 h Séoul / 01 h Zurich**. Quatre Shorts étaient déjà publics le 9 décembre selon la date de Séoul. Le calendrier confirme `PENDING`, ID 460426250 et UUID inchangé `-6659991793854823416`, avec le même média et la publication automatique active. [Metricool](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-6659991793854823416)
+
+TikTok Korea reste relié à `@welockin.korea`. L’autorisation pour ce compte désigne `@mystudyskills`, donc aucune fiche TikTok Korea n’est programmée. Les cinq JPEG coréens v84 sont disponibles localement. L’échec YouTube antérieur concernait le quota quotidien de l’API. La relance a réussi et aucune erreur active n’apparaît au contrôle. Le connecteur ne fournit pas le statut des sanctions.
