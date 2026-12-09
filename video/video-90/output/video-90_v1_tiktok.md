@@ -23,7 +23,7 @@ His grandpa had been looking for his best friend since 1965, an old class photo 
 - Comments: on · Duet: off · Stitch: off
 - Content disclosure: "Your brand" on (commercialContent + brandOrganic: on promeut notre propre produit)
 - Titre TikTok : « Même photo, deux fins. Haut ou bas ? »
-- Cover: 1,0 s (le même salon deux fois, papi qui tend la photo de classe, le téléphone dans sa main en haut, le cadenas « Verrouillé » en bas, le hook écrit), output/video-90_v1_poster.jpg ; cover avec le hook (16,4 s, en haut papi seul dans son fauteuil, en bas les deux vieux amis dans les bras l'un de l'autre sur le quai, « Haut ou bas ? Le meilleur ami de papi ») : output/video-90_v1_cover.jpg — à régler à la main sur chaque plateforme : sinon YouTube prend souvent la carte de fin (logo)
+- Cover: 1,0 s (le même salon deux fois, papi qui tend la photo de classe, le téléphone dans sa main en haut, le cadenas « Verrouillé » en bas, le hook écrit), output/video-90_v1_poster.jpg ; cover avec le hook (17,05 s, en haut papi seul dans son fauteuil, en bas les deux vieux amis dans les bras l'un de l'autre sur le quai, « Haut ou bas ? Le meilleur ami de papi ») : output/video-90_v1_cover.jpg — à régler à la main sur chaque plateforme : sinon YouTube prend souvent la carte de fin (logo)
 - Sound: original audio (contient la piste fournie par le client "Can You Hear The Music", Ludwig Goransson, droits non vérifiés)
 - Premier commentaire (Metricool, Instagram et Facebook) : « Haut ou bas ? Un seul mot. »
 - Créneau : mercredi 09/12 11:00 (FR) ; YouTube : mardi 22/12 02:00 ; LinkedIn : pas de créneau libre dans les 48 h à cette passe
