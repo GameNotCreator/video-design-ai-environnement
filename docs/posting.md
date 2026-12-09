@@ -18,7 +18,7 @@ planificateur Metricool avant son heure (lien `plannerUrl` donné à chaque fois
 ## Rythme (demandes du client le 26/11 : « 4 vidéos par jour », puis « pas assez » et « un à 8 h du matin puis
 3 heures entre chaque vidéo »)
 
-- **6 vidéos par jour et par plateforme** : **08:00, 11:00, 14:00, 18:00, 21:00, 00:00** (02/12 : **au moins 3 h entre deux publications sur un même compte**, tous agents et formats confondus ; plus de publications TikTok seules entre les créneaux ; tout est dans `docs/strategie.md` §0)
+- **3 vidéos FR par jour au maximum** depuis le 09/12 (demande du client : TikTok et YouTube à 0 vue ; `docs/strategie.md` §0b) : **08:00, 14:00, 21:00** ; ~~6 par jour à 08:00, 11:00, 14:00, 18:00, 21:00, 00:00~~ jusqu'au 09/12 (02/12 : **au moins 3 h entre deux publications sur un même compte**, tous agents et formats confondus ; plus de publications TikTok seules entre les créneaux ; tout est dans `docs/strategie.md` §0)
   (Europe/Zurich). La même vidéo part en français sur TikTok + Facebook Reel + Instagram Reel et sa version anglaise
   en YouTube Short sur le premier créneau de nuit libre (ci-dessous).
 - La tâche programmée tourne 6 fois par jour (02:36, 06:36, 10:36, 14:36, 18:36, 22:36) ; chaque passage produit
@@ -28,7 +28,7 @@ planificateur Metricool avant son heure (lien `plannerUrl` donné à chaque fois
 - **YouTube : la nuit, pour les États-Unis** (demande du client le 28/11) : les versions anglaises partent en YouTube
   Short **2 fois par nuit, à 02:00 et 05:00** (heure suisse, depuis le 07/12 ; 20 h et 23 h à New York, 17 h et 20 h à
   Los Angeles ; 23:00 abandonné, il ne prenait presque plus de vues), sur YouTube seulement. TikTok, Facebook et Instagram restent en français aux créneaux de jour. Les vidéos
-  sortent plus vite (6 par jour) que YouTube n'en prend (2 par nuit) : la file anglaise s'étend sur les nuits suivantes.
+  sortent plus vite (3 par jour depuis le 09/12, 6 avant) que YouTube n'en prend (2 par nuit) : la file anglaise s'étend sur les nuits suivantes.
 - **LinkedIn : la page WeLockIn, à 11:00 du lundi au vendredi** (autorisée le 07/12) : la vidéo FR du passage, avec une
   légende écrite pour LinkedIn, si le premier 11:00 de jour ouvré libre tombe dans les 48 h (`docs/strategie.md` §7).
 - **Seulement des vidéos neuves** (demande du client le 27/11 : « ne poste plus les anciennes vidéos, mets que les

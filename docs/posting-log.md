@@ -237,6 +237,14 @@ la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication
 | 2026-12-05 21:00 | video-71 « La coloc en pleurs » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 451916825 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2575675434731683712 |
 | 2026-12-11 02:00 | video-71 « La coloc en pleurs » v1 (EN) | YouTube Short | 451916859 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=9015677814768355438 |
 
+**09/12 08:30 : rythme baissé à 3 vidéos FR par jour** (demande du client : « baisse un peu le rythme du nombre de
+vidéos par jour, genre fais 2-3 max », TikTok et YouTube à 0 vue ; `docs/strategie.md` §0b). Créneaux FR **08:00, 14:00,
+21:00** ; YouTube reste à 2 Shorts par nuit au maximum (02:00, 05:00) ; LinkedIn inchangé. video-90 « Le meilleur ami de
+papi » déplacée de 09/12 11:00 au **10/12 08:00** (Metricool id 460423186, même lien), pour que le 09/12 reste à 3
+(00:00, 08:00 déjà sorties, 14:00 La cabane) ; 21:00 reste vide ce jour-là. Tâche « Post WeLockIn » : 3 passages par jour
+(02:36, 08:36, 14:36) au lieu de 6 ; `tools/check_spacing.py` signale aussi un jour à venir à plus de 3 posts (TikTok,
+Facebook, Instagram). Contrôle après le déplacement : 0 écart de moins de 3 h, 0 jour au-dessus de 3.
+
 **09/12 07:20 : video-91 « La cabane » v1** (passe automatique de 06:36). Vu à ce passage (06:40) : **alerte TikTok
 toujours là**, L'oral, Le chat, Le gala et La première neige à 0–1 vue (6,6 à 16,6 h), alors que Le mémoire (679) et Le
 premier Noël loin (668) restent les meilleurs : distribution bloquée, à vérifier par le client dans l'appli ; Instagram et
@@ -272,7 +280,7 @@ YouTube 21/12 05:00 → 22/12 02:00).
 
 | Date | Vidéo | Réseaux | Id Metricool | Lien |
 |---|---|---|---|---|
-| 2026-12-09 11:00 | video-90 « Le meilleur ami de papi » v1 (FR) | TikTok + Facebook Reel + Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 460216531 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-3686143349649487147 |
+| ~~2026-12-09 11:00~~ 2026-12-10 08:00 (déplacée le 09/12, rythme à 3 par jour) | video-90 « Le meilleur ami de papi » v1 (FR) | TikTok + Facebook Reel + Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 460216531 → 460423186 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-3686143349649487147 |
 | 2026-12-22 02:00 | video-90 « Same photo, two endings » v1 (EN) | YouTube Short | 460216551 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=1876927480221025316 |
 
 **08/12 23:25 : video-89 « La lettre au Père Noël » v1** (passe automatique de 22:36). Vu à ce passage : 24 dernières

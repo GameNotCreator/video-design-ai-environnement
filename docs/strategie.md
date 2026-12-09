@@ -1,4 +1,4 @@
-# Stratégie et instructions de publication (mise à jour du 07/12/2026)
+# Stratégie et instructions de publication (mise à jour du 09/12/2026)
 
 Ce fichier regroupe les **instructions en vigueur** pour la production et la publication automatiques. Il complète
 `AGENTS.md` (le studio) et `docs/posting.md` (la procédure Metricool) ; en cas de conflit, la demande du client la plus
@@ -17,8 +17,8 @@ aucune vue. Efface les mauvais trucs. » Le 02/12, @welockin.study avait reçu 4
   Outil : enregistrer la sortie de `getScheduledPosts` (fenêtres de 2–3 jours, sinon elle déborde) et lancer
   `python3 tools/check_spacing.py <fichiers.json>` : il liste chaque post par réseau et sort en erreur si un post à
   venir est à moins de 3 h du précédent. Contrôle du 02/12 à 13:10 : 0 écart de moins de 3 h à venir jusqu'au 13/12.
-- Créneaux FR : **08:00, 11:00, 14:00, 18:00, 21:00, 00:00** (20:00 → 21:00 et 23:00 → 00:00, pour garder 18:00
-  demandé le 01/12 et 6 vidéos par jour).
+- Créneaux FR : ~~08:00, 11:00, 14:00, 18:00, 21:00, 00:00~~ (6 vidéos par jour jusqu'au 09/12) → **08:00, 14:00,
+  21:00**, 3 par jour au maximum depuis le 09/12 (§0b).
 - YouTube : **02:00 et 05:00** (20 h et 23 h à New York), 2 Shorts par nuit depuis le 07/12 (§1b).
 - LinkedIn (page WeLockIn, depuis le 07/12) : **11:00, du lundi au vendredi**, un seul post par jour (§1b).
 - Plus aucune publication TikTok seule entre les créneaux (12:30, 16:00) : les 10 republications et variantes du
@@ -26,6 +26,25 @@ aucune vue. Efface les mauvais trucs. » Le 02/12, @welockin.study avait reçu 4
   du 02/12 21:30 aussi (TikTok et Instagram). Avec 6 vidéos FR à 3 h d'écart, la journée est pleine : un carrousel ou
   une republication ne peut prendre que la place d'une vidéo, sur demande du client.
 - Un post déjà publié ne se supprime pas par l'API Metricool : il se supprime dans l'appli du réseau.
+
+## 0b. Règle du 09/12 (prioritaire) : 3 vidéos FR par jour au maximum
+
+Le client, le 09/12 vers 08:30 : « baisse un peu le rythme du nombre de vidéos par jour, genre fais 2-3 max. Parce que
+j'ai l'impression que sur TikTok et sur YouTube, […] on fait du 0 vue. […] Facebook, il n'y a pas eu de problème, mais
+Insta, il n'y a pas eu de problème. » Depuis le 08/12 14:00, les posts TikTok étaient à 0–1 vue (620–740 avant) ; sur
+YouTube, un seul Short par nuit dépasse ~1 000, l'autre reste à 0–10.
+
+- **3 vidéos FR par jour au maximum** (un post TikTok + Facebook Reel + Instagram Reel compte pour une), créneaux
+  **08:00, 14:00, 21:00** (11:00, 18:00 et 00:00 abandonnés ; 6 à 7 h d'écart). Un jour = de 00:00 à 23:59, heure
+  suisse ; une publication déjà sortie ce jour-là compte.
+- YouTube : **2 Shorts par nuit au maximum** (02:00, 05:00), inchangé : c'est déjà dans la limite. La file anglaise
+  s'étire d'une nuit de plus par jour (3 vidéos produites, 2 Shorts publiés).
+- LinkedIn (page WeLockIn) : inchangé, une vidéo par jour ouvré à 11:00 (un autre compte).
+- La tâche « Post WeLockIn » passe de 6 à **3 passages par jour (02:36, 08:36, 14:36)**, chacun pour le prochain créneau
+  libre (08:00, 14:00, 21:00).
+- Appliqué le 09/12 à 08:30 : video-90 « Le meilleur ami de papi » déplacée de 09/12 11:00 au **10/12 08:00**, pour que
+  le 09/12 reste à 3 (00:00 La première neige et 08:00 La lettre au Père Noël déjà sorties, 14:00 La cabane) ; 21:00 reste vide ce
+  jour-là.
 
 ## 1. Demandes du client du 01/12
 
@@ -44,7 +63,7 @@ aucune vue. Efface les mauvais trucs. » Le 02/12, @welockin.study avait reçu 4
 | « Oui, passe YouTube à 2 Shorts par nuit » (réponse à la proposition du bilan du 06/12, §6) | YouTube : **02:00 et 05:00** (23:00 abandonné). Les 7 Shorts prévus à 23:00 du 08 au 14/12 ont été déplacés le 08/12 à 00:09 sur 15/12 05:00 → 18/12 05:00 (02:00 et 05:00), dans le même ordre ; rien d'autre n'a bougé |
 | « J'ai ajouté LinkedIn à Metricool, tu peux l'exploiter » | LinkedIn = **la page entreprise WeLockIn** (`urn:li:organization:146995699`), jamais un profil perso. Une vidéo FR par jour ouvré à **11:00** (meilleure heure Metricool : 11:00, du lundi au vendredi ; samedi et dimanche 4 fois plus faibles), légende écrite pour LinkedIn (§7). Premier post : video-83 le 08/12 à 11:00 |
 
-Demandes plus anciennes toujours en vigueur : 6 vidéos FR par jour, nouvelles vidéos seulement (jamais d'ancienne vidéo
+Demandes plus anciennes toujours en vigueur : ~~6 vidéos FR par jour~~ (3 au maximum depuis le 09/12, §0b), nouvelles vidéos seulement (jamais d'ancienne vidéo
 ni de remake), YouTube toujours en anglais (2 par nuit depuis le 07/12), LinkedIn seulement sur la page WeLockIn, jamais les comptes perso (TikTok « Hedi Fourati »,
 Threads), analyser l'impact à chaque passage, aucun fait inventé (`brand/welockin/facts.md`).
 
@@ -52,7 +71,7 @@ Threads), analyser l'impact à chaque passage, aucun fait inventé (`brand/weloc
 
 | Quoi | Où | Quand (heure de Zurich) |
 |---|---|---|
-| Vidéo FR du jour (une nouvelle vidéo par créneau) | TikTok @welockin.study + Facebook Reel + Instagram Reel, un seul post | **08:00, 11:00, 14:00, 18:00, 21:00, 00:00** (au moins 3 h d'écart, §0) |
+| Vidéo FR du jour (une nouvelle vidéo par créneau) | TikTok @welockin.study + Facebook Reel + Instagram Reel, un seul post | **08:00, 14:00, 21:00**, 3 par jour au maximum depuis le 09/12 (§0b ; au moins 3 h d'écart, §0) |
 | Version anglaise de chaque vidéo | YouTube Short @welockin-students | **02:00, 05:00** (2 par nuit depuis le 07/12, public US, 3 h d'écart) |
 | Une vidéo FR par jour ouvré (la plus récente, pas encore sur LinkedIn) | page LinkedIn WeLockIn | **11:00, du lundi au vendredi** (depuis le 08/12, §7) |
 | ~~Republications et tests TikTok seuls~~ | ~~TikTok @welockin.study~~ | supprimé le 02/12 (règle des 3 h, §0) |

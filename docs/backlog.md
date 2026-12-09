@@ -13,7 +13,8 @@ de perte sur 3 épisodes, le dire au client et proposer autre chose.
 « pas de concept fort à 11:00 ni à 14:00 » est retirée le 08/12 (percées Instagram aux six créneaux depuis le 05/12 au soir) :
 le créneau ne compte plus que pour le sujet à son heure. Ce qui compte : un moment de vie qui ne reviendra pas plutôt qu'une
 corvée d'études (Le don du sang 165 et Le tutorat 145 sur Instagram, les deux temps moyens TikTok les plus bas du 07/12).
-Prendre la ligne qui correspond au créneau libre, dans cet ordre :
+Prendre la ligne qui correspond au créneau libre, dans cet ordre. **Depuis le 09/12, 3 créneaux seulement (08:00, 14:00,
+21:00 ; `docs/strategie.md` §0b)** : les lignes de 11:00 vont à 14:00, celles de 18:00 et 00:00 à 21:00.
 
 | Créneau | Lignes |
 |---|---|

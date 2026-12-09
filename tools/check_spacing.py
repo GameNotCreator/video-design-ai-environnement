@@ -1,14 +1,17 @@
 #!/usr/bin/env python3
-"""Check the client's rule: at least 3 h between two posts on the same account (AGENTS.md §8, 02/12).
+"""Check the client's rules: at least 3 h between two posts on the same account (AGENTS.md §8, 02/12), and at most
+3 posts a day on TikTok, Facebook and Instagram (docs/strategie.md §0b, 09/12).
 
 Input: one or more JSON files saved from Metricool `getScheduledPosts` (blogId 8360223, Europe/Zurich),
 either the raw `{"data": [...]}` or a tool-result wrapper that contains it. Drafts are ignored.
 
-    python3 tools/check_spacing.py sched1.json sched2.json [--hours 3] [--from 2026-12-02T13:00]
+    python3 tools/check_spacing.py sched1.json sched2.json [--hours 3] [--per-day 3] [--from 2026-12-02T13:00]
 
 Prints every non-draft post per network and each pair closer than the limit. Exit 1 if a pair is too
 close and its later post is still to come (after --from, default now in Europe/Zurich): that one must
 be moved or drafted before it goes out. Pairs where both posts are already published only get listed.
+Also exit 1 if a day (Europe/Zurich, 00:00-23:59) still to come has more than --per-day posts on TikTok, Facebook or
+Instagram (published posts of that day count).
 """
 import argparse
 import json
@@ -38,6 +41,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("files", nargs="+")
     ap.add_argument("--hours", type=float, default=3.0)
+    ap.add_argument("--per-day", type=int, default=3, help="max posts a day on tiktok, facebook, instagram (09/12)")
     ap.add_argument("--from", dest="start", help="ISO local time (Europe/Zurich); default: now")
     a = ap.parse_args()
     tz = ZoneInfo("Europe/Zurich")
@@ -68,7 +72,17 @@ def main():
                 flag = "  <-- TOO CLOSE" + (" (to fix)" if future else " (already out)")
             print(f"  {when:%d/%m %H:%M}  {gap:>8}  {status:<9} {pid}  {label}{flag}")
     print(f"\n{bad_future} upcoming post(s) closer than {a.hours:g} h to the previous one on the same network.")
-    return 1 if bad_future else 0
+    bad_days = 0
+    for net in ("tiktok", "facebook", "instagram"):
+        days = {}
+        for when, pid, status, label in per_net.get(net, []):
+            days.setdefault(when.date(), []).append(when)
+        for day, whens in sorted(days.items()):
+            if len(whens) > a.per_day and max(whens) > now:
+                bad_days += 1
+                print(f"  {net} {day:%d/%m}: {len(whens)} posts ({', '.join(f'{w:%H:%M}' for w in sorted(whens))})  <-- MORE THAN {a.per_day} A DAY (to fix)")
+    print(f"{bad_days} upcoming day(s) over {a.per_day} posts on TikTok, Facebook or Instagram.")
+    return 1 if bad_future or bad_days else 0
 
 
 if __name__ == "__main__":
