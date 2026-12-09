@@ -71,3 +71,41 @@ WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows 
 Metricool affiche 26 305 vues sur 32 Shorts mesurés du 2 au 9 décembre et 325 abonnés. Au créneau de 03 h, « World Record » atteint 892 vues et 8 s de visionnage moyen à 72 h. Les relevés historiques des 3, 4 et 5 décembre au même créneau vers 72 h étaient de 1 035 vues et 10 s, 443 et 26 s, puis 945 et 6 s. Les courbes de rétention et le relevé du Short du dortoir tout juste publié restent indisponibles. [World Record](https://www.youtube.com/shorts/aIjhoNQH0DQ)
 
 Sur TikTok, les créneaux communs de 04 h, 07 h et 13 h des 2, 3 et 4 décembre totalisent 3, 6 et 0 vues vers 24 h, puis 6, 6 et 0 vers 74 h. Les totaux mesurés sont de 12 vues sur sept posts, 16 sur cinq des sept posts, et zéro sur cinq posts. Les cinq publications du 4 sont confirmées publiques, à zéro vue et zéro portée, sans signalement d’inéligibilité. Les données de complétion et de trafic « Pour toi » ne permettent pas de départager les formats. Le compte affiche 12 abonnés au dernier relevé.
+
+
+
+## Passage de 06 h
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut vérifié | Liens |
+|---|---|---|---|---|
+| 9 décembre à 06 h | YouTube, Short anglais de 24,4 s | Same photo, two endings. Top or bottom? | `PUBLISHED`, ID 460218091 | [Short](https://www.youtube.com/shorts/rL4-yILxdsU) · [Metricool](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-1738108463145991358) |
+| 9 décembre à 09 h | YouTube, Short anglais de 24,2 s | Same tree, two memories. Top or bottom? | `PENDING`, publication automatique active, ID 460326019 | [Metricool](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=5673468325473307758) · [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/4c4be366487b2e05191ee4ed1226d0add7973b40/welockin2/2026-12-09/youtube-0900/video-63-v1-en-app-store-cta.mp4) |
+| 9 décembre à 07 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Master vérifié localement, créneau libre | [Suivi v43](../2026-12-08/suivi.md#passage-de-21-h) |
+
+Les réglages de Welockin2 `8497660` confirment la chaîne `UCpZ6rMCtIjkvEBMBrAxe12A` et le fuseau Europe/Zurich. Le Short de 06 h est public, sans erreur de quota. Le calendrier confirme une seule fiche active à 09 h, à trois heures de la précédente.
+
+Pour les cinq mêmes identifiants TikTok du 4 décembre, les réglages et le calendrier affichent `@mystudyskills.ger` et les rapports `@welockin.germany`. Le dernier format publié est un carrousel à 16 h. Le créneau vidéo de 07 h reste libre. Le MP4 allemand v43 a repassé le décodage complet dans `/workspace/work/welockin2-v43-recovery/video-43_v1_de.mp4`. Il conserve le mix « Acid Rain (Slowed) » de lucii. et les bruitages d’origine. Le test préparé ouvre la légende sur « Die Leine hat er schon im Maul. ».
+
+### Le sapin
+
+Vidéo 63 de Claude, master anglais `video/video-63/output/video-63_v1_en.mp4` livré le 1er décembre à 19 h 23, commit `274bcb511a5b973e98679f9bef2f2da9287c6668`. C’est le master anglais inédit le plus récent trouvé sur cette chaîne, lors d’un passage où le projet studio suivant n’avait pas encore commencé. L’adaptation allemande de cet épisode est sortie en carrousel. La version anglaise est déjà publique sur la marque d’origine `8360223`, et son relevé de vues par Short est indisponible au contrôle. [Master source](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/274bcb511a5b973e98679f9bef2f2da9287c6668/video/video-63/output/video-63_v1_en.mp4) · [Short de la marque d’origine](https://www.youtube.com/shorts/KpJNnOrSByw)
+
+Le carton crème conserve le logo et le slogan du studio. La pastille des plateformes a été remplacée par « Download now » et le badge officiel « Download on the App Store ». Le H.264 1080×1920 à 30 i/s conserve les 726 horodatages vidéo et dure 24,2 s. Les 635 premières images décodées sont identiques au master. Le décodage intégral et le contrôle de lisibilité ont réussi. L’URL brute épinglée renvoie HTTP 200 et les 3 542 528 octets du fichier contrôlé. SHA-256 `188abfb3390f733b391e2d90706ee6c4bd512131f540eb26860ad7f1def0d880`. [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/4c4be366487b2e05191ee4ed1226d0add7973b40/welockin2/2026-12-09/youtube-0900/video-63-v1-en-app-store-cta.mp4) · [Badge Apple source](https://raw.githubusercontent.com/Lakr233/NotchDrop/e70b3d715a99e47de6eb823540282eafc7401a3a/Resources/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg)
+
+Le flux AAC d’origine est conservé. « Can You Hear The Music » de Ludwig Göransson vient du catalogue fourni par le propriétaire, piste 2. La montée est synchronisée avec le verdict à 14,0 s. Les bruitages studio sont conservés. Les crédits indiquent que les droits musicaux restent à vérifier. [Crédits du studio](https://github.com/GameNotCreator/video-design-ai-environnement/blob/274bcb511a5b973e98679f9bef2f2da9287c6668/video/video-63/CREDITS)
+
+Le test porte sur la question au spectateur en première phrase de la légende, « Who puts the star on your Christmas tree? ». Comparer vues et durée moyenne à 24 h et 72 h avec « Same letter, two Christmases », une autre histoire familiale de Noël à écran partagé de 24,4 s et à un créneau différent. Relever la rétention au verdict si elle devient disponible. [Short de référence](https://www.youtube.com/shorts/HFcwKvKbifA)
+
+Who puts the star on your Christmas tree?
+
+His little sister holds out the star. In the bottom scene, he locks his phone and brings over a stool so she can put it on top herself.
+
+WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#christmastree #family #pixelart #lockin
+
+### Relevé organique
+
+Metricool affiche 26 305 vues sur 32 Shorts renseignés du 2 au 9 décembre et 325 abonnés. À 72 h, au créneau de 06 h, « The Mirror » atteint 351 vues et 9 s de visionnage moyen, et « Same summer, two Septembers » du 5 décembre affichait 980 vues et 9 s à cet âge. « Same exam, two results » du 4 affichait 1 108 vues et 13 s vers 75 h. La rétention et les statistiques des derniers Shorts restent indisponibles. [The Mirror](https://www.youtube.com/shorts/6kpvMJah6js) · [Same summer, two Septembers](https://www.youtube.com/shorts/24Ps18WFQ64)
+
+Les trois créneaux TikTok communs de 04 h, 07 h et 13 h des 2, 3 et 4 décembre totalisent 3, 6 et 0 vues vers 24 h, puis 6, 6 et 0 vers 74 h. Les totaux journaliers mesurés sont de 12 sur sept posts, 16 sur cinq des sept posts et zéro sur cinq posts. Les cinq posts du 4 sont confirmés publics, avec zéro vue et zéro portée après 72 h, sans signalement d’inéligibilité. Le compte affiche 12 abonnés. Les données de trafic « Pour toi » et de complétion restent insuffisantes pour départager les formats.
