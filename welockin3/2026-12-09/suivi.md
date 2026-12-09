@@ -74,3 +74,41 @@ WeLockIn으로 집중을 방해하는 앱을 차단해 보세요. 학생이 학�
 YouTube affiche deux abonnés, avec des lignes de métadonnées sur trois Shorts et des vues, durées moyennes et données de rétention absentes. Le test compare la première phrase narrative autour du mot « 킥보드 » à l’ouverture dialoguée de « 같은 크리스마스이브, 다른 식탁 », également diffusé à midi à Séoul, quand les indicateurs seront disponibles à 24 h et à 72 h. [Short de référence](https://www.youtube.com/shorts/KQ-tDh7fqss)
 
 TikTok affiche 25 abonnés. Le premier carrousel et la première vidéo affichent respectivement 115 et 65 vues dans le dernier rapport, observé après environ 28 h et 26 h. Le deuxième carrousel affiche 1 vue près de 23 h. Les compteurs sont identiques au relevé précédent. Aucune des trois publications n’a atteint 72 h. La portée, le trafic « Pour toi », la complétion et la durée moyenne restent absents. La vidéo coréenne du 8 décembre à 13 h est confirmée publique, et sa ligne statistique n’est pas encore disponible. La fiche de 07 h reste `AWAITING_CONFIRMATION` et le rapport indique un contenu au texte identique sous un autre identifiant. [Fiche de 07 h](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-6294532380761240347)
+
+
+
+## Passage de 12 h à Séoul
+
+Les réglages de Welockin3 `8650494` confirment la chaîne `UCTfh9F_XTrBTDltXp8s69-g` et le fuseau Europe/Zurich. Le calendrier vérifie le premier créneau YouTube libre à 15 h à Séoul, à trois heures du Short de midi.
+
+| Créneau à Séoul | Créneau à Zurich | Titre et format | Statut vérifié | Liens |
+|---|---|---|---|---|
+| 9 décembre à 12 h | 9 décembre à 04 h | 같은 편지, 다른 크리스마스. 넌 어느 쪽? · Short coréen | `PUBLISHED`, ID 460117630, sans erreur de quota | [Short](https://www.youtube.com/shorts/YSStDm1zsEg) · [Metricool](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-7075263872395360462) |
+| 9 décembre à 15 h | 9 décembre à 07 h | 같은 사진, 다른 결말. 넌 어느 쪽? · Short coréen, 24,4 s | `PENDING`, publication automatique active, ID 460249427 | [Metricool](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=7069370833933584595) · [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/654928d763a0b871f75e0a0fa3982c33bdce971d/welockin3/2026-12-09/video-90-v1-ko-studio-mix.mp4) |
+| 9 décembre à 13 h | 9 décembre à 05 h | 같은 졸업논문, 다른 심사 결과 · Carrousel coréen de cinq images | Média prêt localement, créneau libre | [Dernière vidéo TikTok](https://www.tiktok.com/@welockin.korea/video/7716778693909122325) |
+
+TikTok relie `@welockin.korea` dans les réglages, le calendrier et les statistiques. L’automatisation autorise `@mystudyskills`. Le premier créneau libre reste vacant. Les cinq JPEG 1080×1920 du carrousel v84, restaurés depuis le master coréen lors du passage précédent, ont repassé le décodage complet. Ils sont conservés dans `/workspace/work/welockin3-v84-photo-recovery/tiktok/`. Parmi les posts confirmés, le dernier format est la vidéo du 8 décembre à 13 h. Le carrousel respecte donc l’alternance prévue.
+
+### Le meilleur ami de papi
+
+Vidéo 90 de Claude, `video/video-90/output/video-90_v1_en.mp4` au commit `343e2d271152fc1a6fd338f3040b61df89017d7d`. Accroche, dialogues, compteur de pistes, marqueur « 일주일 뒤 », verdict et appel à l’action composés en coréen dans les emplacements du studio. Le carton final conserve le logo, le fond sombre et son minutage. Il affiche « 지금 다운로드 » et le badge officiel App Store coréen. [Master source](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/343e2d271152fc1a6fd338f3040b61df89017d7d/video/video-90/output/video-90_v1_en.mp4) · [Badge Apple coréen](https://raw.githubusercontent.com/letswiftconf/letswift.kr/11b48b83fd05a29e0c955352bbf04201d96e6a3b/2020/images/app/Download_on_the_App_Store_Badge_KR_RGB_blk_100317.svg) · [Référence de la marque d’origine](https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=1876927480221025316)
+
+L’export H.264 1080×1920 dure 24,4 s, à 30 i/s. Le décodage complet et la revue du texte à l’image ont réussi. Les 732 horodatages vidéo et le flux AAC correspondent au master. L’URL brute épinglée renvoie HTTP 200 et les 3 731 722 octets contrôlés, SHA-256 `925427ec2fa268ac87736122642bf828c4e311c71159adaa0a11817ebcb3dd05`. [MP4 coréen](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/654928d763a0b871f75e0a0fa3982c33bdce971d/welockin3/2026-12-09/video-90-v1-ko-studio-mix.mp4)
+
+« Can You Hear The Music » de Ludwig Göransson vient du catalogue fourni par le propriétaire, piste 2. Le mix d’origine, sans dialogue parlé, conserve les bruitages studio et les accents sur le saut d’une semaine à 7,7 s et les retrouvailles à 13,7 s. Les droits musicaux restent non vérifiés selon les crédits. [Crédits](https://github.com/GameNotCreator/video-design-ai-environnement/blob/343e2d271152fc1a6fd338f3040b61df89017d7d/video/video-90/CREDITS)
+
+#### Légende YouTube
+
+“이 친구 좀 찾아 줄래?” 할아버지가 오래된 단체 사진을 내밀어요. 단짝과는 1965년에 연락이 끊겼어요.
+
+아래 장면에선 손자가 폰을 잠그고 할아버지와 함께 친구를 찾아요. 일주일 뒤, 할아버지는 기차역에서 오랜 친구를 다시 만나요.
+
+WeLockIn으로 집중을 방해하는 앱을 차단해 보세요. 학생이 학생을 위해 만들었어요. iOS, Windows, macOS에서 사용할 수 있어요. welock.in
+
+#할아버지 #우정 #기차역 #픽셀아트 #WeLockIn
+
+#### Suivi
+
+Le test porte sur « 이 친구 좀 찾아 줄래? » en première phrase de la légende, une ouverture dialoguée à comparer à l’ouverture narrative du Short de midi. Relever les vues et la durée moyenne à 24 h et 72 h, en tenant compte du créneau et du sujet. Le rapport YouTube contient sept fiches de Shorts et deux abonnés, sans vues ni durée moyenne par Short. Les courbes de rétention sont indisponibles.
+
+TikTok affiche 1 130 vues cumulées sur quatre posts et 25 abonnés. Observés vers midi à Séoul, le premier carrousel affiche 440 vues à 31 h, la vidéo suivante 463 à 29 h, le deuxième carrousel 117 à 26 h et la vidéo de 13 h 110 à 23 h. Ces âges différents et l’absence d’un relevé à 72 h ne permettent pas de départager les formats. La portée, le trafic « Pour toi » et la complétion ne remontent pas. Le rapport associe les 463 vues à une vidéo au texte identique à la fiche de 07 h, toujours `AWAITING_CONFIRMATION` avec un autre identifiant. [Fiche de 07 h](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-6294532380761240347)
