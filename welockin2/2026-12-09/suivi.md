@@ -35,3 +35,39 @@ WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows 
 Metricool affiche 26 305 vues sur 32 Shorts mesurés du 2 au 9 décembre et 325 abonnés. « Desert Island », au créneau de minuit, atteint 593 vues et 3 s de visionnage moyen à 72 h. Aux passages précédents, « Same test, two drivers » affichait 603 vues et 29 s vers 75 h et « Same star, two shows » 512 vues et 3 s au même âge. Au créneau de 03 h, « World Record » atteint 892 vues et 8 s vers 69 h. Les courbes de rétention et les statistiques du Short de minuit tout juste publié restent indisponibles. [Desert Island](https://www.youtube.com/shorts/Ek5hvIOzjzY)
 
 Sur TikTok, les trois créneaux communs de 04 h, 07 h et 13 h des 2, 3 et 4 décembre totalisent 3, 6 et 0 vues vers 24 h, puis 6, 6 et 0 vers 74 h. Les totaux journaliers mesurés sont de 12 vues sur sept posts, 16 sur cinq des sept posts, et zéro sur cinq posts. Les cinq publications du 4 sont confirmées publiques. Elles affichent zéro vue et zéro portée après 72 h, sans signalement d’inéligibilité. Les relevés du trafic « Pour toi » et de la complétion ne permettent pas de comparer les formats.
+
+
+
+## Passage de 03 h
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut vérifié | Liens |
+|---|---|---|---|---|
+| 9 décembre à 03 h | YouTube, Short anglais de 24,2 s | Same dorm, two neighbors. Top or bottom? | `PUBLISHED`, ID 460074286 | [Short](https://www.youtube.com/shorts/RjzdU53oZ5A) · [Metricool](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-8580790031048028769) |
+| 9 décembre à 06 h | YouTube, Short anglais de 24,4 s | Same photo, two endings. Top or bottom? | `PENDING`, publication automatique active, ID 460218091 | [Metricool](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-1738108463145991358) · [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/f5b9dcb111fa12e61407ab7ac18c76ed62cea7a4/welockin2/2026-12-09/youtube-0600/video-90-v1-en-studio-mix.mp4) |
+| 9 décembre à 04 h | TikTok Allemagne, vidéo allemande de 24,2 s | Der Hund wartet auf seine Runde | Master vérifié localement, créneau libre | [Suivi v43](../2026-12-08/suivi.md#passage-de-21-h) |
+
+Les réglages de Welockin2 `8497660` confirment la chaîne `UCpZ6rMCtIjkvEBMBrAxe12A` et le fuseau Europe/Zurich. Le calendrier de Welockin2 confirme un seul Short automatique à 06 h, à trois heures de celui du dortoir. Les deux derniers Shorts sont publics. Aucune erreur de quota n’apparaît sur ces fiches.
+
+Pour les cinq mêmes identifiants TikTok du 4 décembre, les réglages et le planificateur affichent `@mystudyskills.ger`, et les statistiques `@welockin.germany`. Le dernier post est le carrousel de 16 h. Le créneau vidéo de 04 h reste libre. Le master allemand v43 a repassé le décodage complet. Il est conservé localement dans `/workspace/work/welockin2-v43-recovery/video-43_v1_de.mp4` avec « Acid Rain (Slowed) » de lucii. et les bruitages d’origine. Le test prévu conserve « Die Leine hat er schon im Maul. » en première phrase de légende.
+
+### Le meilleur ami de papi
+
+Vidéo 90 de Claude, master anglais `video/video-90/output/video-90_v1_en.mp4` au commit `343e2d271152fc1a6fd338f3040b61df89017d7d`. Le master est arrivé à 03 h 17. Le fichier natif contient le logo du studio, « Download now » et le badge officiel « Download on the App Store ». Image, cadrage, montage, durée et mix sont ceux du master natif. Le H.264 1080×1920 à 30 i/s dure 24,4 s, soit 732 images. Le contrôle de lisibilité et le décodage complet ont réussi. L’URL brute épinglée renvoie HTTP 200 et les 2 958 361 octets du fichier vérifié. SHA-256 `799fb534d9b0d9ae835ac71d5d5b2228b17d93093578c3d256fc1a7526bec139`. [Master](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/f5b9dcb111fa12e61407ab7ac18c76ed62cea7a4/welockin2/2026-12-09/youtube-0600/video-90-v1-en-studio-mix.mp4)
+
+Le mix sans voix conserve « Can You Hear The Music » de Ludwig Göransson, piste 2 du catalogue fourni par le propriétaire. Le premier accent marque le saut d’une semaine à 7,7 s et la montée accompagne les retrouvailles à 13,7 s. La piste AAC et les bruitages du studio sont conservés. Les crédits indiquent que la licence musicale reste à vérifier. [Crédits du studio](https://github.com/GameNotCreator/video-design-ai-environnement/blob/343e2d271152fc1a6fd338f3040b61df89017d7d/video/video-90/CREDITS)
+
+Le test porte sur la première phrase de légende, « Can you help me find him? ». À 24 h et 72 h, comparer les vues et la durée moyenne avec « Same sister, two housewarmings », un récit familial à écran partagé de 24,2 s au même créneau. Relever la rétention au saut d’une semaine et aux retrouvailles si elle est disponible. [Short de référence](https://www.youtube.com/shorts/_p8Ok6KUgLY)
+
+“Can you help me find him?” Grandpa holds out an old class photo. He hasn’t seen his best friend since 1965.
+
+In the bottom scene, his grandson locks his phone and they search together. A week later, they’re waiting at the train station.
+
+WeLockIn blocks distracting apps. Built by students, for students. iOS, Windows and macOS at welock.in
+
+#grandpa #friendship #pixelart #lockin
+
+### Relevé organique
+
+Metricool affiche 26 305 vues sur 32 Shorts mesurés du 2 au 9 décembre et 325 abonnés. Au créneau de 03 h, « World Record » atteint 892 vues et 8 s de visionnage moyen à 72 h. Les relevés historiques des 3, 4 et 5 décembre au même créneau vers 72 h étaient de 1 035 vues et 10 s, 443 et 26 s, puis 945 et 6 s. Les courbes de rétention et le relevé du Short du dortoir tout juste publié restent indisponibles. [World Record](https://www.youtube.com/shorts/aIjhoNQH0DQ)
+
+Sur TikTok, les créneaux communs de 04 h, 07 h et 13 h des 2, 3 et 4 décembre totalisent 3, 6 et 0 vues vers 24 h, puis 6, 6 et 0 vers 74 h. Les totaux mesurés sont de 12 vues sur sept posts, 16 sur cinq des sept posts, et zéro sur cinq posts. Les cinq publications du 4 sont confirmées publiques, à zéro vue et zéro portée, sans signalement d’inéligibilité. Les données de complétion et de trafic « Pour toi » ne permettent pas de départager les formats. Le compte affiche 12 abonnés au dernier relevé.
