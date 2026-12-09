@@ -1,0 +1,29 @@
+video-93 "La maison de famille" — third-party material and licences
+
+Music
+- "Stranger Things Main Theme" — L'Orchestra Cinématique (catalogue row 1), https://www.youtube.com/watch?v=01qStKYB7ts —
+  supplied by the client (catalogue assets/music); licence not stated on YouTube: rights not verified. Used in mix.py as
+  in video-82: track 56.0 s on the verdict (film 12.95).
+
+Code
+- px.js, kit.js, fx.js, post_ts.js, tools/render_range.mjs: from Lemo-Opuscar by Lemomo (LemoLab), styles/hd-2d/demo,
+  https://github.com/lemomo-ai/lemo-opuscar — MIT License, Copyright (c) 2026 Lemomo (LemoLab).
+- people.js, scene.js, ui.js, extra.js: written for this studio, after the techniques of the same demo.
+- three.js r170 (MIT) and the lemo-opuscar core render tools (MIT), loaded from the library at render time.
+
+Fonts (SIL Open Font License 1.1, licence texts in fonts/)
+- Cinzel — Natanael Gama · EB Garamond — Georg Duffner, Octavio Pardo · Figtree — Erik Kennedy
+  Source: https://github.com/google/fonts/tree/main/ofl
+
+Images
+- assets/logo-mascot.png: the WeLockIn logo, from welock.in (the client's own brand).
+- assets/app-store-badge.svg: Apple's official "Download on the App Store" badge (English), path data from the npm
+  package app-store-badge 1.2.0 (MIT); used unaltered, per Apple's App Store marketing guidelines.
+- The lock card, the "Souvenirs / Memories" card (a sheet of paper with a child's house, no app's UI), the speech
+  bubbles, the attic (cardboard boxes, a sofa under a sheet, roof beams, skylight, bare bulb, three children's drawings
+  and a framed one), him and his mother: drawn in code (extra.js, scene.js, people.js); no brand on screen.
+
+Sound effects
+- room tone, padlock click, the pocket, steps, the kneel, cardboard thumps and flaps, paper, tape, laughter, the rise
+  before the answer, the bell on his wink, the claps: synthesized in mix.py (numpy, tools/mixkit.py, lemo-opuscar
+  core/audio/sfx.py, MIT).
