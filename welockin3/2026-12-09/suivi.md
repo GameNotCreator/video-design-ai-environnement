@@ -34,3 +34,43 @@ WeLockIn으로 집중을 방해하는 앱을 차단해 보세요. 학생이 학�
 YouTube affiche deux abonnés et aucun relevé exploitable de vues, de durée moyenne ou de rétention par Short coréen. TikTok affiche 25 abonnés. Les trois premiers contenus du 8 décembre sont toujours à 115, 65 et 1 vue dans le rapport, à des âges différents. La première publication atteint 24 h vers 05 h 01 à Séoul, selon son horodatage analytique. Les mesures de portée, trafic « Pour toi », complétion et durée moyenne restent indisponibles. La vidéo de 07 h le 8 décembre reste `AWAITING_CONFIRMATION` au calendrier. Une vidéo au texte identique affiche 65 vues dans le rapport, avec un autre identifiant. [Planificateur de la vidéo de 07 h](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-6294532380761240347)
 
 Le test porte sur la première phrase de légende, l’invitation de Lucie à répéter la valse. Comparer les vues et la durée moyenne à environ 24 h et 72 h face à des Shorts coréens à écran partagé de durée proche. Suivre la rétention au passage au gala si la courbe devient disponible.
+
+
+
+## Passage de 09 h à Séoul
+
+Les réglages de Welockin3 `8650494` confirment la chaîne YouTube `UCTfh9F_XTrBTDltXp8s69-g` et le fuseau Europe/Zurich. Le Short prévu à 09 h à Séoul commençait pendant la production. Midi était le premier créneau YouTube libre avec un média vérifié.
+
+| Créneau à Séoul | Créneau à Zurich | Titre et format | Statut vérifié | Liens |
+|---|---|---|---|---|
+| 9 décembre à 03 h | 8 décembre à 19 h | 같은 왈츠, 다른 무도회. 넌 어느 쪽? · Short coréen | `PUBLISHED`, ID 459442400 | [Short](https://www.youtube.com/shorts/n2WrNZGlsPM) · [Metricool](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=4022522001611508398) |
+| 9 décembre à 12 h | 9 décembre à 04 h | 같은 편지, 다른 크리스마스. 넌 어느 쪽? · Short coréen, 24,4 s | `PENDING`, publication automatique active, ID 460117630 | [Metricool](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-7075263872395360462) · [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/14f50abdd82468847391bf46db93041b15534e9e/welockin3/2026-12-09/video-89-v1-ko-studio-mix.mp4) |
+| 9 décembre à 10 h | 9 décembre à 02 h | 같은 졸업논문, 다른 심사 결과 · Carrousel coréen de cinq images | Média prêt localement, créneau libre | [Dernière vidéo TikTok](https://www.tiktok.com/@welockin.korea/video/7716778693909122325) |
+
+Les Shorts du chat à minuit et du gala à 03 h sont publics. Le Short du mémoire, déplacé après l’erreur `Video Uploads per day`, est aussi public. Le calendrier ne présente aucune nouvelle erreur de quota sur les publications vérifiées. [Le chat](https://www.youtube.com/shorts/b_Wl72ulr7Y) · [Le mémoire](https://www.youtube.com/shorts/jo175XBYtBY)
+
+TikTok relie `@welockin.korea` dans les réglages, le calendrier et les statistiques. L’autorisation de l’automatisation désigne `@mystudyskills`, ce qui laisse libre le créneau de 10 h. Le dernier post confirmé est la vidéo du 8 décembre à 13 h à Séoul. Les cinq JPEG 1080×1920 du prochain format ont été récupérés dans `/workspace/work/welockin3-v84-photo-recovery/tiktok/` depuis le master coréen v84 au commit `511bad9f845e45592b959160e15fcaf8f70a0c25`, scènes 1,500 s, 7,233 s, 9,200 s, 16,433 s et 22,700 s. Le carrousel est sans audio et se termine au logo d’origine. L’épisode v84 du studio vient de la révision `63abe05701f7b8ac08f746fd4d646ef73bba8ab5`. Il est inédit sur TikTok. Le test préparé ouvre la légende sur « 맨 앞줄에 앉을게! », la réplique de sa mère.
+
+### La lettre au Père Noël
+
+Vidéo 89 de Claude, `video/video-89/output/video-89_v1_en.mp4` au commit `dd580a313465511edd1b6b049ae641b971e4d0f8`. Accroche, dialogues écrits, compteurs, marqueurs temporels, verdict et appel à l’action ont été composés en coréen dans les emplacements du studio. Le logo, le fond sombre et le minutage de la fin sont conservés. « 지금 다운로드 » et le badge App Store coréen ont été vérifiés sur le MP4 encodé. [Master source](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/dd580a313465511edd1b6b049ae641b971e4d0f8/video/video-89/output/video-89_v1_en.mp4) · [Badge Apple coréen](https://raw.githubusercontent.com/letswiftconf/letswift.kr/11b48b83fd05a29e0c955352bbf04201d96e6a3b/2020/images/app/Download_on_the_App_Store_Badge_KR_RGB_blk_100317.svg)
+
+L’export H.264 1080×1920 à 30 i/s dure 24,4 s et reprend les 732 horodatages du master. Le décodage complet et la vérification visuelle ont réussi. L’URL brute épinglée renvoie HTTP 200 et les 4 141 848 octets du fichier contrôlé, SHA-256 `c9fcc6aa9a4da77343633a6292cfce2bd0850839fb3dcae29f3ec6a634d802af`. [MP4 coréen](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/14f50abdd82468847391bf46db93041b15534e9e/welockin3/2026-12-09/video-89-v1-ko-studio-mix.mp4)
+
+Le mix AAC du studio est conservé bit à bit. « Acid Rain (Slowed) » de lucii. provient du catalogue du propriétaire, piste 7. Son premier accent coïncide avec le matin de Noël à 7,7 s, puis avec la lecture à 10,45 s, la réponse à 12,95 s et le clin d’œil à 15,45 s. Le studio signale que la licence du morceau reste à vérifier. [Crédits](https://github.com/GameNotCreator/video-design-ai-environnement/blob/dd580a313465511edd1b6b049ae641b971e4d0f8/video/video-89/CREDITS)
+
+#### Légende YouTube
+
+여섯 살 루가 산타에게 편지를 쓰다가 ‘킥보드’에서 막혔어요.
+
+아래 장면에선 오빠가 폰을 잠그고 루와 함께 편지를 써요. 크리스마스 아침, 루는 트리에 걸린 답장을 발견해요.
+
+WeLockIn으로 집중을 방해하는 앱을 차단해 보세요. 학생이 학생을 위해 만들었어요. iOS, Windows, macOS에서 사용할 수 있어요. welock.in
+
+#크리스마스 #산타편지 #집중 #픽셀아트 #WeLockIn
+
+#### Suivi
+
+YouTube affiche deux abonnés, avec des lignes de métadonnées sur trois Shorts et des vues, durées moyennes et données de rétention absentes. Le test compare la première phrase narrative autour du mot « 킥보드 » à l’ouverture dialoguée de « 같은 크리스마스이브, 다른 식탁 », également diffusé à midi à Séoul, quand les indicateurs seront disponibles à 24 h et à 72 h. [Short de référence](https://www.youtube.com/shorts/KQ-tDh7fqss)
+
+TikTok affiche 25 abonnés. Le premier carrousel et la première vidéo affichent respectivement 115 et 65 vues dans le dernier rapport, observé après environ 28 h et 26 h. Le deuxième carrousel affiche 1 vue près de 23 h. Les compteurs sont identiques au relevé précédent. Aucune des trois publications n’a atteint 72 h. La portée, le trafic « Pour toi », la complétion et la durée moyenne restent absents. La vidéo coréenne du 8 décembre à 13 h est confirmée publique, et sa ligne statistique n’est pas encore disponible. La fiche de 07 h reste `AWAITING_CONFIRMATION` et le rapport indique un contenu au texte identique sous un autre identifiant. [Fiche de 07 h](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-6294532380761240347)
