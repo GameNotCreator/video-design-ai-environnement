@@ -1,0 +1,30 @@
+video-90 "Le meilleur ami de papi" — third-party material and licences
+
+Music
+- "Can You Hear The Music" — Ludwig Goransson (catalogue row 2), https://www.youtube.com/watch?v=4JZ-o3iAJv4
+  — supplied by the client (catalogue assets/music); rights not verified. Used in mix.py from track 11.3 s so its first
+  hit (track 19.0 s) lands on the cut to one week later (film 7.70) and its rise (track 25.0 s) on the hug (film 13.70).
+
+Code
+- px.js, kit.js, fx.js, post_ts.js, tools/render_range.mjs: from Lemo-Opuscar by Lemomo (LemoLab), styles/hd-2d/demo,
+  https://github.com/lemomo-ai/lemo-opuscar — MIT License, Copyright (c) 2026 Lemomo (LemoLab).
+- people.js, scene.js, ui.js, extra.js: written for this studio, after the techniques of the same demo.
+- three.js r170 (MIT) and the lemo-opuscar core render tools (MIT), loaded from the library at render time.
+
+Fonts (SIL Open Font License 1.1, licence texts in fonts/)
+- Cinzel — Natanael Gama · EB Garamond — Georg Duffner, Octavio Pardo · Figtree — Erik Kennedy
+  Source: https://github.com/google/fonts/tree/main/ofl
+
+Images
+- assets/logo-mascot.png: the WeLockIn logo, from welock.in (the client's own brand).
+- assets/app-store-badge.svg: Apple's official "Download on the App Store" badge (English), path data from the npm
+  package app-store-badge 1.2.0 (MIT); used unaltered, per Apple's App Store marketing guidelines.
+- The lock card, the "Pistes / Leads" card (a generic magnifying-glass icon, no app's UI), the speech bubbles, Papi's
+  living room (sofa, armchair, coffee table, a plain laptop with no logo, bookshelf, wall clock, floor lamp, window), the
+  station platform and the train (no railway company's livery or name), the class photo, him, Papi and Michel: drawn in
+  code (extra.js, scene.js, people.js); no brand on screen.
+
+Sound effects
+- room tones, the wall clock, padlock click, the laptop, the sofa, the keys, the dings, the photo, steps, the train and
+  its brakes, the doors, the rise before the meeting, the hug, the bell on Papi's wink, the claps: synthesized in mix.py
+  (numpy, tools/mixkit.py, lemo-opuscar core/audio/sfx.py, MIT).

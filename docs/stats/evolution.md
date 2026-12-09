@@ -298,3 +298,13 @@ Metricool ; Instagram et Facebook = Metricool ; YouTube = stats publiques + Wind
 | 08/12 22:40 | Le gala (video-87) | TikTok | FR | 08/12 21:00 | 1,6 | 0 | 0 | 1 | 0 | 0 | – | – |
 | 08/12 22:40 | **Alerte TikTok** : les trois posts de 14:00, 18:00 et 21:00 sont à 1, 0 et 0 vue (ceux de 08:00 et 11:00 avaient 230–340 vues après 3 h) ; distribution bloquée depuis 14:00 (vidéo en examen ou compte limité ?) : à vérifier dans l'appli TikTok | TikTok | FR | 14:00 / 18:00 / 21:00 | 8,6 / 4,6 / 1,6 | 1 / 0 / 0 | – | – | – | – | – | – |
 | 08/12 22:40 | YouTube (public) : Same dog 1 023 (07/12 05:00), Same hike 365, Same tree 194, Same flu 88 ; Instagram et Facebook : Metricool toujours au 07/12 23:09 UTC (Le dernier cours 1 568, La raclette 1 542) | YouTube | EN | 23:00 / 02:00 / 05:00 | 23,6 / 20,6 / 17,6 | 365 / 88 / 194 | – | – | – | – | – | – |
+| 09/12 02:40 | Le premier Noël loin (video-83) | TikTok | FR | 08/12 08:00 | 18,6 | 668 | 2 | 1 | 0 | 0 | – | – |
+| 09/12 02:40 | Le mémoire (video-84) | TikTok | FR | 08/12 11:00 | 15,6 | 679 | 6 | 1 | 0 | 0 | – | – |
+| 09/12 02:40 | L'oral d'éloquence (video-85) | TikTok | FR | 08/12 14:00 | 12,6 | 1 | 0 | 1 | 0 | 0 | – | – |
+| 09/12 02:40 | Le chat de la coloc (video-86) | TikTok | FR | 08/12 18:00 | 8,6 | 0 | 0 | 1 | 0 | 0 | – | – |
+| 09/12 02:40 | Le gala (video-87) | TikTok | FR | 08/12 21:00 | 5,6 | 0 | 0 | 1 | 0 | 0 | – | – |
+| 09/12 02:40 | La première neige (video-88) | TikTok | FR | 09/12 00:00 | 2,6 | 1 | 0 | 1 | 0 | 0 | – | – |
+| 09/12 02:40 | **Alerte TikTok, 4e post de suite** : 14:00, 18:00, 21:00 et 00:00 à 0–1 vue (Windsor : portée 0 ou vide) ; avant 14:00, chaque post faisait 620–740 vues. Restriction du compte ou vidéos en examen : à vérifier par le client dans l'appli TikTok (état du compte) | TikTok | FR | 08/12 14:00 → 09/12 00:00 | – | 0–1 | – | – | – | – | – | – |
+| 09/12 02:40 | Instagram (Metricool, 4 jours) : meilleures La raclette 1 703 (07/12) et Le premier Noël loin 1 288 (08/12 08:00) ; les Reels du 08/12 après 11:00 retombent à 155–213 vues (zappeurs ≥ 37 %) ; La première neige démarre bien (27,7 % de zappeurs à 2,5 h) | Instagram | FR | 07/12–09/12 | – | 155–1 703 | – | – | – | – | – | – |
+| 09/12 02:40 | Facebook (Metricool) : plat, 200–250 vues par Reel | Facebook | FR | 06/12–08/12 | – | 200–250 | – | – | – | – | – | – |
+| 09/12 02:40 | YouTube (public) : Same dog 1 023 (07/12 05:00), Same neighbor 949 (06/12 02:00), Same hike 371, Same tree 201, Same flu 90 ; Same party 0 (09/12 02:00, 0,6 h) | YouTube | EN | 06/12–09/12 | – | 0–1 023 | – | – | – | – | – | – |
