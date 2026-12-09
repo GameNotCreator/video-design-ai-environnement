@@ -112,3 +112,41 @@ WeLockIn으로 집중을 방해하는 앱을 차단해 보세요. 학생이 학�
 Le test porte sur « 이 친구 좀 찾아 줄래? » en première phrase de la légende, une ouverture dialoguée à comparer à l’ouverture narrative du Short de midi. Relever les vues et la durée moyenne à 24 h et 72 h, en tenant compte du créneau et du sujet. Le rapport YouTube contient sept fiches de Shorts et deux abonnés, sans vues ni durée moyenne par Short. Les courbes de rétention sont indisponibles.
 
 TikTok affiche 1 130 vues cumulées sur quatre posts et 25 abonnés. Observés vers midi à Séoul, le premier carrousel affiche 440 vues à 31 h, la vidéo suivante 463 à 29 h, le deuxième carrousel 117 à 26 h et la vidéo de 13 h 110 à 23 h. Ces âges différents et l’absence d’un relevé à 72 h ne permettent pas de départager les formats. La portée, le trafic « Pour toi » et la complétion ne remontent pas. Le rapport associe les 463 vues à une vidéo au texte identique à la fiche de 07 h, toujours `AWAITING_CONFIRMATION` avec un autre identifiant. [Fiche de 07 h](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-6294532380761240347)
+
+
+
+## Passage de 15 h à Séoul
+
+Les réglages de Welockin3 `8650494` confirment la chaîne `UCTfh9F_XTrBTDltXp8s69-g` et le fuseau Europe/Zurich. Le calendrier confirme le premier créneau YouTube libre à 18 h à Séoul, à trois heures du Short précédent.
+
+| Créneau à Séoul | Créneau à Zurich | Titre et format | Statut vérifié | Liens |
+|---|---|---|---|---|
+| 9 décembre à 15 h | 9 décembre à 07 h | 같은 사진, 다른 결말. 넌 어느 쪽? · Short coréen | `PUBLISHED`, ID 460249427, sans erreur de quota | [Short](https://www.youtube.com/shorts/nzCUsh_e1ys) · [Metricool](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=7069370833933584595) |
+| 9 décembre à 18 h | 9 décembre à 10 h | 같은 수요일, 다른 추억. 넌 어느 쪽? · Short coréen, 24,4 s | `PENDING`, publication automatique active, ID 460376032 | [Metricool](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-6659991793854823416) · [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/0231ad582b535b1f86bb5f80c36c845f6108df68/welockin3/2026-12-09/video-91-v1-ko-studio-mix.mp4) |
+| 9 décembre à 16 h | 9 décembre à 08 h | 같은 졸업논문, 다른 심사 결과 · Carrousel coréen de cinq images | Média prêt localement, créneau libre | [Dernière vidéo TikTok](https://www.tiktok.com/@welockin.korea/video/7716778693909122325) |
+
+TikTok relie `@welockin.korea` dans les réglages, le calendrier et le rapport. L’automatisation autorise `@mystudyskills`. Le créneau de 16 h reste libre. La vidéo du 8 décembre à 13 h à Séoul est le dernier post public. Les cinq JPEG 1080×1920 du carrousel coréen v84 ont passé le contrôle de décodage et restent dans `/workspace/work/welockin3-v84-photo-recovery/tiktok/`. Le master localisé et les références du carrousel sont consignés au passage de 09 h. [Suivi v84](#passage-de-09-h-à-séoul)
+
+### La cabane
+
+Vidéo 91 de Claude, master anglais `video/video-91/output/video-91_v1_en.mp4` au commit `316445f725aca490148a937d2b3af50abb0ba749`, livré à 15 h 17 à Séoul. Accroche, compteur de rires, dialogues écrits, marqueur « 오후 6시 », verdict et appel à l’action composés en coréen sur les plans du studio. La durée de la fin, son fond sombre et son logo sont conservés. Le carton affiche « 지금 다운로드 » et le badge Apple coréen. [Master source](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/316445f725aca490148a937d2b3af50abb0ba749/video/video-91/output/video-91_v1_en.mp4) · [Badge Apple](https://raw.githubusercontent.com/letswiftconf/letswift.kr/11b48b83fd05a29e0c955352bbf04201d96e6a3b/2020/images/app/Download_on_the_App_Store_Badge_KR_RGB_blk_100317.svg)
+
+L’export H.264 1080×1920 à 30 i/s dure 24,4 s. Il reprend les 732 horodatages d’origine. Le texte a été contrôlé dans le MP4 encodé, notamment au passage de l’accroche aux compteurs. Le décodage complet a réussi. L’URL brute épinglée renvoie HTTP 200 et les 4 165 024 octets contrôlés, SHA-256 `d8365679963126dea7877121f1c9143372c1a087480257a5054c04e40cda9bab`. [MP4 coréen](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/0231ad582b535b1f86bb5f80c36c845f6108df68/welockin3/2026-12-09/video-91-v1-ko-studio-mix.mp4)
+
+Le mix AAC du studio est conservé bit à bit. « Nightcrawler (Instrumental) » de fam0uz est la piste 3 du catalogue fourni par le propriétaire. Son premier accent tombe sur le passage à 18 h dans l’histoire, à 7,7 s du film. Les rires, le clic de la lampe et les autres bruitages du studio restent synchronisés. Les crédits indiquent que les droits musicaux restent à vérifier. [Crédits du studio](https://github.com/GameNotCreator/video-design-ai-environnement/blob/316445f725aca490148a937d2b3af50abb0ba749/video/video-91/CREDITS)
+
+#### Légende YouTube
+
+수요일 오후, 여섯 살 레아가 담요를 들고 다가와요.
+
+아래 장면에선 사촌 오빠가 폰을 잠그고 레아와 함께 담요로 아지트를 만들어요. 안에는 작은 조명도 켜요.
+
+WeLockIn으로 집중을 방해하는 앱을 차단해 보세요. 학생이 학생을 위해 만들었어요. iOS, Windows, macOS에서 사용할 수 있어요. welock.in
+
+#사촌 #아지트 #집중 #픽셀아트 #WeLockIn
+
+#### Suivi
+
+Le test porte sur la première phrase narrative de la légende, centrée sur le geste de Léa avec la couverture. Elle sera comparée à l’ouverture dialoguée du Short de 15 h, en tenant compte de l’heure et du sujet. Relever vues, durée moyenne et rétention autour du passage au soir à 24 h et 72 h si ces données deviennent disponibles. Le rapport YouTube contient sept fiches et deux abonnés, avec les champs de vues et durée moyenne encore vides. [Short de référence](https://www.youtube.com/shorts/nzCUsh_e1ys)
+
+Les quatre TikToks totalisent 1 130 vues au dernier relevé. Le premier carrousel affiche 440 vues à environ 34 h, la première vidéo 463 à 32 h, le second carrousel 117 à 29 h et la seconde vidéo 110 à 26 h. Les quatre ont dépassé 24 h et aucun n’a atteint 72 h. Les âges diffèrent et les champs de portée, trafic « Pour toi » et complétion sont vides. La fiche de 07 h reste `AWAITING_CONFIRMATION` alors que le rapport associe 463 vues à un autre identifiant avec le même texte. [Fiche de 07 h](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-6294532380761240347)
