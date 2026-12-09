@@ -1,0 +1,30 @@
+video-97 "Le dernier match de papa" — third-party material and licences
+
+Music
+- "Acid Rain (Slowed)" — lucii. (catalogue row 7), https://www.youtube.com/watch?v=A9hzqHsocEA — supplied by the client
+  (catalogue assets/music); licence not stated on YouTube: rights not verified. Used in mix.py as in video-89: its first
+  big hit (track 24.5 s) on the final whistle (film 7.70).
+
+Code
+- px.js, kit.js, fx.js, post_ts.js, tools/render_range.mjs: from Lemo-Opuscar by Lemomo (LemoLab), styles/hd-2d/demo,
+  https://github.com/lemomo-ai/lemo-opuscar — MIT License, Copyright (c) 2026 Lemomo (LemoLab).
+- people.js (with a knitted scarf, as in video-95), scene.js, ui.js, extra.js: written for this studio, after the
+  techniques of the same demo.
+- three.js r170 (MIT) and the lemo-opuscar core render tools (MIT), loaded from the library at render time.
+
+Fonts (SIL Open Font License 1.1, licence texts in fonts/)
+- Cinzel — Natanael Gama · EB Garamond — Georg Duffner, Octavio Pardo · Figtree — Erik Kennedy
+  Source: https://github.com/google/fonts/tree/main/ofl
+
+Images
+- assets/logo-mascot.png: the WeLockIn logo, from welock.in (the client's own brand).
+- assets/app-store-badge.svg: Apple's official "Download on the App Store" badge (English), path data from the npm
+  package app-store-badge 1.2.0 (MIT); used unaltered, per Apple's App Store marketing guidelines.
+- The lock card, the "Arrêts vus / Saves seen" card (a plain goalkeeper's glove, no app's UI), the speech bubbles, the
+  football ground (fence, trees, goal and net, bench, floodlights, ball, gloves), him and his father: drawn in code
+  (extra.js, scene.js, people.js); no brand or club on screen.
+
+Sound effects
+- outdoor tone, padlock click, the pocket, steps, the kicks and saves, cheers, the referee's whistle, the rise before the
+  answer, the bell on his wink, the claps: synthesized in mix.py (numpy, tools/mixkit.py, lemo-opuscar
+  core/audio/sfx.py, MIT).
