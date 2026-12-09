@@ -237,6 +237,24 @@ la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication
 | 2026-12-05 21:00 | video-71 « La coloc en pleurs » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 451916825 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2575675434731683712 |
 | 2026-12-11 02:00 | video-71 « La coloc en pleurs » v1 (EN) | YouTube Short | 451916859 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=9015677814768355438 |
 
+**09/12 07:20 : video-91 « La cabane » v1** (passe automatique de 06:36). Vu à ce passage (06:40) : **alerte TikTok
+toujours là**, L'oral, Le chat, Le gala et La première neige à 0–1 vue (6,6 à 16,6 h), alors que Le mémoire (679) et Le
+premier Noël loin (668) restent les meilleurs : distribution bloquée, à vérifier par le client dans l'appli ; Instagram et
+Facebook : Metricool inchangé depuis 02:40 (un jour de retard probable), Instagram La raclette 1 703 et Le premier Noël
+loin 1 288 restent en tête ; YouTube Same party 0 à 4,6 h (à surveiller), Same urge 9 à 1,6 h, Same dog 1 023. Choix :
+plan du backlog, créneau 14:00 du mercredi → ligne 44 (un mercredi après-midi, Le sapin sorti la semaine d'avant),
+quelqu'un qui l'attend et un moment qui ne reviendra pas (règle du 08/12). Hook écrit « Mercredi, il garde sa cousine. /
+6 ans. » 2,9 s, 7 mots (« Elle a 6 ans. » faisait 3,6 s) ; hook EN « Wednesday, he's babysitting. / She's only six. »
+59,0. Musique #3 Nightcrawler (dernière utilisation video-81), son premier temps fort sur « 18 h ». Écran de fin « call to
+action ». Readcheck FR et EN sans BAD ; −14,1 LUFS ; preflight 37 PASS ; 3,2 Mo FR, 3,2 Mo EN, 24,4 s. Pas de LinkedIn
+(09/12 et 10/12 11:00 déjà pris, 11/12 au-delà de 48 h). `check_spacing.py` avant et après : 0 publication à venir à
+moins de 3 h (TikTok, Facebook, Instagram 11:00 → 14:00 ; YouTube 22/12 02:00 → 05:00).
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-09 14:00 | video-91 « La cabane » v1 (FR) | TikTok + Facebook Reel + Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 460374008 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-3055660245101427580 |
+| 2026-12-22 05:00 | video-91 « Same fort, two Wednesdays » v1 (EN) | YouTube Short | 460374025 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=8958341443523659214 |
+
 **09/12 03:20 : video-90 « Le meilleur ami de papi » v1** (passe automatique de 02:36). Vu à ce passage : 24 dernières
 heures sans erreur Metricool (FR 08/12 08:00 à 09/12 00:00 publiés sur les trois réseaux ; YouTube 09/12 02:00 publié).
 **Impact** : **alerte TikTok, 4e post de suite à 0–1 vue** (L'oral 14:00, Le chat 18:00, Le gala 21:00, La première neige
