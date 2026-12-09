@@ -237,6 +237,26 @@ la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication
 | 2026-12-05 21:00 | video-71 « La coloc en pleurs » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 451916825 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2575675434731683712 |
 | 2026-12-11 02:00 | video-71 « La coloc en pleurs » v1 (EN) | YouTube Short | 451916859 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=9015677814768355438 |
 
+**09/12 03:20 : video-90 « Le meilleur ami de papi » v1** (passe automatique de 02:36). Vu à ce passage : 24 dernières
+heures sans erreur Metricool (FR 08/12 08:00 à 09/12 00:00 publiés sur les trois réseaux ; YouTube 09/12 02:00 publié).
+**Impact** : **alerte TikTok, 4e post de suite à 0–1 vue** (L'oral 14:00, Le chat 18:00, Le gala 21:00, La première neige
+00:00 ; Windsor : portée 0 ou vide), alors que chaque post faisait 620–740 vues avant 14:00 : restriction du compte ou
+vidéos en examen, à vérifier par le client dans l'appli ; TikTok Le mémoire 679, Le premier Noël loin 668 ; Instagram La
+raclette 1 703, Le premier Noël loin 1 288, les Reels du 08/12 après 11:00 à 155–213, La première neige démarre bien
+(27,7 % de zappeurs à 2,5 h) ; Facebook plat (200–250) ; YouTube Same dog 1 023, Same neighbor 949. Choix : plan du
+backlog, créneau 11:00 → ligne 71 (suite de La tablette de mamie), quelqu'un qui l'attend et un moment qui ne reviendra
+pas (règle du 08/12). Hook écrit « Papi cherche son meilleur ami. / Depuis 1965. » 2,9 s, 7 mots ; hook EN « My grandpa
+lost his best friend. / In 1965. » 77,8. Musique #2 Can You Hear The Music (dernière utilisation video-87), son premier
+temps fort sur « Une semaine après », sa montée sur l'étreinte. Écran de fin « call to action ». Readcheck FR et EN sans
+BAD ; −14,1 LUFS ; preflight 37 PASS ; 2,8 Mo FR, 2,8 Mo EN, 24,4 s. Pas de LinkedIn (09/12 et 10/12 11:00 déjà pris).
+`check_spacing.py` avant et après : 0 publication à venir à moins de 3 h (TikTok, Facebook, Instagram 08:00 → 11:00 ;
+YouTube 21/12 05:00 → 22/12 02:00).
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-09 11:00 | video-90 « Le meilleur ami de papi » v1 (FR) | TikTok + Facebook Reel + Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 460216531 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-3686143349649487147 |
+| 2026-12-22 02:00 | video-90 « Same photo, two endings » v1 (EN) | YouTube Short | 460216551 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=1876927480221025316 |
+
 **08/12 23:25 : video-89 « La lettre au Père Noël » v1** (passe automatique de 22:36). Vu à ce passage : 24 dernières
 heures sans erreur Metricool (FR 08/12 08:00 à 21:00 publiés sur les trois réseaux, dont Le gala à 21:00 ; YouTube
 08/12 02:00 et 05:00 publiés). **Impact** : TikTok public Le mémoire 679 (11,6 h), Le premier Noël loin 668 ; **alerte :
