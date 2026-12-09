@@ -1,0 +1,30 @@
+video-95 "Le marché de Noël" — third-party material and licences
+
+Music
+- "you lost - Scheming (Instrumental Slowed) (song for sad edit)" — Gijuri Drop (catalogue row 6),
+  https://www.youtube.com/watch?v=BYGz4ttihm8 — supplied by the client (catalogue assets/music); licence not stated on
+  YouTube: rights not verified. Used in mix.py as in video-88: track 14.42 s on the cut to 6 p.m. (film 7.70).
+
+Code
+- px.js, kit.js, fx.js, post_ts.js, tools/render_range.mjs: from Lemo-Opuscar by Lemomo (LemoLab), styles/hd-2d/demo,
+  https://github.com/lemomo-ai/lemo-opuscar — MIT License, Copyright (c) 2026 Lemomo (LemoLab).
+- people.js (with a knitted scarf added for this film), scene.js, ui.js, extra.js: written for this studio, after the
+  techniques of the same demo.
+- three.js r170 (MIT) and the lemo-opuscar core render tools (MIT), loaded from the library at render time.
+
+Fonts (SIL Open Font License 1.1, licence texts in fonts/)
+- Cinzel — Natanael Gama · EB Garamond — Georg Duffner, Octavio Pardo · Figtree — Erik Kennedy
+  Source: https://github.com/google/fonts/tree/main/ofl
+
+Images
+- assets/logo-mascot.png: the WeLockIn logo, from welock.in (the client's own brand).
+- assets/app-store-badge.svg: Apple's official "Download on the App Store" badge (English), path data from the npm
+  package app-store-badge 1.2.0 (MIT); used unaltered, per Apple's App Store marketing guidelines.
+- The lock card, the "Ensemble / Together" card (a plain clock face, no app's UI), the speech bubbles, the market square
+  (house fronts, a wooden stall and its goods, a bench, a street lamp, string lights, cups of hot chocolate, a small
+  suitcase), him and his mother: drawn in code (extra.js, scene.js, people.js); no brand on screen.
+
+Sound effects
+- outdoor tone, padlock click, the pocket, steps, coins, laughter, the suitcase wheels, the passage door, the rise before
+  the answer, the bell on his wink, the claps: synthesized in mix.py (numpy, tools/mixkit.py, lemo-opuscar
+  core/audio/sfx.py, MIT).
