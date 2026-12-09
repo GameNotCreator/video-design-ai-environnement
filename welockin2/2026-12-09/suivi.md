@@ -127,3 +127,37 @@ Vidéo 43 de Claude, master `video/video-43/output/video-43_v1_en.mp4` au commit
 Le test de reprise porte sur « Die Leine hat er schon im Maul. » en première phrase de légende. Les relevés à 24 h et 72 h serviront à comparer avec les vidéos précédentes en tenant compte de l’intervalle de publication et du créneau.
 
 Die Leine hat er schon im Maul. Oben bleibt sein Besitzer am Handy. Unten gehen die beiden raus. Sechs Monate später fällt der Schwester der Unterschied auf. Oben oder unten? Werbung für WeLockIn. #Hund #Gassirunde #WenigerScrollen #WeLockIn
+
+
+
+## Passage de 16 h
+
+| Créneau Europe/Zurich | Réseau et format | Titre | Statut vérifié | Liens |
+|---|---|---|---|---|
+| 9 décembre à 10 h | TikTok Allemagne, vidéo allemande | Der Hund wartet auf seine Runde | `PUBLISHED`, ID 460427481, vidéo TikTok 7717227831360572705 | [Publication](https://www.tiktok.com/@mystudyskills.ger/video/7717227831360572705) · [Metricool](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=1739426516073335997) |
+| 9 décembre à 19 h | TikTok Allemagne, carrousel de cinq images | Papas letztes Spiel | `PENDING`, publication automatique active, ID 460999330 | [Metricool](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-5697320120623149796) |
+| 9 décembre à 18 h | YouTube, Short anglais | — | Créneau libre, trois Shorts déjà publics aujourd’hui | [Prochain Short, 10 décembre à 09 h](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=5673468325473307758) |
+
+Les réglages de Welockin2 `8497660` confirment la chaîne `UCpZ6rMCtIjkvEBMBrAxe12A` et le fuseau Europe/Zurich. Les anciens identifiants numériques TikTok concordent, dont les cinq du 4 décembre, entre le planificateur `@mystudyskills.ger` et le rapport `@welockin.germany`. Metricool affiche encore l’ancien nom sur le lien public de la reprise de 10 h. Le carrousel de 19 h porte à deux le nombre de TikToks du 9 décembre, avec neuf heures entre les créneaux. [Identifiant d’exemple dans les statistiques](https://www.tiktok.com/@welockin.germany/video/7715468614949752103)
+
+### Le dernier match de papa
+
+Vidéo 97 de Claude, master anglais `video/video-97/output/video-97_v1_en.mp4` au commit `05c0a48a472e160f575bb7d90e0973aea1735106`. Quatre plans du match et le carton final d’origine sont repris aux instants 0,500 s, 2,267 s, 6,900 s, 14,633 s et 22,800 s. Textes, compteurs et dialogues composés en allemand. La cinquième image conserve le logo et le fond sombre avec « Jetzt herunterladen » et le badge Apple officiel en allemand. Les cinq JPEG 1080×1920 ont passé le contrôle visuel et le décodage intégral. Chaque URL épinglée renvoie HTTP 200, `image/jpeg` et le fichier vérifié. Couverture à l’index 0 et déclaration de publicité pour la marque. Le carrousel est sans audio et la requête désactive l’ajout automatique de musique. Le master vidéo de Claude utilise « Acid Rain (Slowed) » de lucii., piste 7 du catalogue fourni, au coup de sifflet final à 7,7 s. [Master d’origine](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/05c0a48a472e160f575bb7d90e0973aea1735106/video/video-97/output/video-97_v1_en.mp4) · [Crédits](https://github.com/GameNotCreator/video-design-ai-environnement/blob/05c0a48a472e160f575bb7d90e0973aea1735106/video/video-97/CREDITS) · [Badge Apple](https://raw.githubusercontent.com/streamyfin/streamyfin/d4057cb8d888c4e3397c53c5369ba3bccd36f22c/assets/Download_on_the_App_Store_Badge_DE_RGB_blk_092917.svg)
+
+[Image 1](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/1dd2290d54cd82f58d410c1044bdf17524f3cee3/welockin2/2026-12-09/tiktok-1900/01.jpg) · [Image 2](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/1dd2290d54cd82f58d410c1044bdf17524f3cee3/welockin2/2026-12-09/tiktok-1900/02.jpg) · [Image 3](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/1dd2290d54cd82f58d410c1044bdf17524f3cee3/welockin2/2026-12-09/tiktok-1900/03.jpg) · [Image 4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/1dd2290d54cd82f58d410c1044bdf17524f3cee3/welockin2/2026-12-09/tiktok-1900/04.jpg) · [Image 5](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/1dd2290d54cd82f58d410c1044bdf17524f3cee3/welockin2/2026-12-09/tiktok-1900/05.jpg)
+
+Le test porte sur la première phrase en dialogue, « Kommst du zum Spiel? ». Comparer à 24 h et 72 h au précédent carrousel familial « Mathe mit dem kleinen Bruder », dont la première phrase décrit la scène. Les sujets et les créneaux diffèrent. [Carrousel de référence](https://www.tiktok.com/@welockin.germany/video/7715468614949752103)
+
+„Kommst du zum Spiel?“ Nach 25 Jahren im Tor spielt sein Vater zum letzten Mal.
+
+Oben schaut sein Sohn aufs Handy und verpasst alle drei Paraden. Unten sperrt er sein Handy, jubelt bei jeder Parade und bekommt nach dem Abpfiff Papas Torwarthandschuhe.
+
+Werbung für WeLockIn. Die App blockiert Ablenkungen. Mehr auf welock.in.
+
+#Fußball #Papa #WenigerScrollen #WeLockIn
+
+### Relevé organique
+
+La vidéo TikTok de 10 h est confirmée publique. Sa ligne de statistiques ne remonte pas encore, environ six heures après le créneau. Les cinq publications du 4 décembre affichent zéro vue et zéro portée après 72 h, sans signalement d’inéligibilité. Aux créneaux historiques communs de 04 h, 07 h et 13 h, les 2, 3 et 4 décembre cumulent 3, 6 et 0 vues vers 24 h, puis 6, 6 et 0 vers 74 h. Les données de complétion et du trafic « Pour toi » sont insuffisantes pour comparer les formats. Les totaux mesurés sont de 12 vues sur sept posts, 16 sur cinq des sept posts, puis zéro sur cinq posts.
+
+YouTube affiche 26 305 vues sur 32 Shorts mesurés et 325 abonnés. Les trois derniers Shorts publics n’ont pas encore de ligne de vues ni de durée moyenne exploitable. « The Mirror », contrôlé au passage de 06 h, avait 351 vues et 9 s de visionnage moyen à 72 h. Les courbes de rétention ne remontent pas.
