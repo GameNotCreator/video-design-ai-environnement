@@ -260,7 +260,7 @@ Chaque vidéo : readcheck FR et EN sans BAD, −14 LUFS, preflight PASS, hook FR
 | 2026-12-24 02:00 | video-94 v1 « Le pari » (EN) | YouTube Short | 460576788 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=1423181885316221384 |
 | 2026-12-24 05:00 | video-95 v1 « Le marché de Noël » (EN) | YouTube Short | 460590986 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=8372446806865235606 |
 | 2026-12-25 02:00 | video-96 v1 « Les échecs de papi » (EN) | YouTube Short | 460606006 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-7422362426039907269 |
-| 2026-12-25 05:00 | video-97 v1 « Le dernier match de papa » (EN) | YouTube Short | à programmer dès la fin du rendu EN | |
+| 2026-12-25 05:00 | video-97 v1 « Le dernier match de papa » (EN) | YouTube Short | 460633253 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-1140395929977403006 |
 
 **09/12 08:30 : rythme baissé à 3 vidéos FR par jour** (demande du client : « baisse un peu le rythme du nombre de
 vidéos par jour, genre fais 2-3 max », TikTok et YouTube à 0 vue ; `docs/strategie.md` §0b). Créneaux FR **08:00, 14:00,
