@@ -46,3 +46,25 @@ Du 1er au 11 décembre, YouTube affiche **28 818 vues sur 33 Shorts mesurés** e
 TikTok affiche **0 vue et 0 de portée sur quatre posts confirmés publics**. La vidéo et le carrousel du 9 décembre ont environ 46 h et 37 h, ceux du 10 environ 21 h et 12 h. Les valeurs de complétion et de trafic « Pour toi » sont inexploitables sans vue. Aucun signal d’inéligibilité ne remonte. Les journées des 9 et 10 cumulent chacune 0 vue sur deux posts mesurés et un troisième jour comparable manque. TikTok affiche 16 abonnés au dernier relevé.
 
 Le test TikTok porte sur la première phrase de légende. La v92 annonce l’heure du départ, à comparer à l’ouverture dialoguée « Eine Partie? » de la v96, aussi longue de 24,4 s et diffusée à 10 h. Les sujets diffèrent. Relever les vues, la portée et, si disponibles, le trafic « Pour toi » et la complétion à 24 h et 72 h. [Vidéo de référence](https://www.tiktok.com/@welockin.germany/video/7717598391231925543)
+
+
+## Pilote TikTok Allemagne en plein écran
+
+| Créneau Europe/Zurich | Post | Statut vérifié | Liens |
+|---|---|---|---|
+| 11 décembre à 10 h | Eine letzte Runde mit Nico · v92 | `PUBLISHED` dans Metricool · inéligible au fil « Pour toi » dans l’avis TikTok transmis par le propriétaire | [Metricool](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-674236264834511356) · [TikTok](https://www.tiktok.com/@mystudyskills.ger/video/7717969845580549415) |
+| 11 décembre à 19 h | Der 10-Minuten-Start · tutoriel animé allemand | `PENDING` · publication automatique · ID 463686022 · UUID `6105943476971193708` | [Metricool](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=6105943476971193708) · [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/9455ceb1be416695eafbe85f98e91ca47d9f4513/welockin2/2026-12-11/tiktok-1900/der-10-minuten-start-de.mp4) |
+
+L’avis TikTok classe la vidéo de Nico dans « Unoriginal, low-quality, and QR code content ». L’avis concerne la recommandation de cette vidéo. Le motif précis au sein de cette catégorie reste inconnu. Le calendrier et les rapports relient les identifiants `7717227831360572705`, `7717366704950611239`, `7717598391231925543`, `7717737914326732065` entre l’ancien nom `@mystudyskills.ger` et `@welockin.germany`. Le pilote est le deuxième TikTok du jour, neuf heures après le premier.
+
+Le nouveau format utilise un scénario et des animations originales en plein écran. Il montre comment éloigner son téléphone, régler dix minutes et commencer une tâche précise. Une narration allemande et des sous-titres synchronisés guident chaque geste. Les illustrations pédagogiques et les sons de transition ont été créés pour ce pilote. La voix synthétique utilise Piper Thorsten Medium via Sherpa ONNX. La fiche du modèle indique un corpus Thorsten-Voice sous CC0. La promotion de la marque et la voix générée sont déclarées dans la légende et confirmées dans les données de la fiche Metricool. [Voix de synthèse](https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-de_DE-thorsten-medium.tar.bz2) · [Logo et typographie](https://github.com/GameNotCreator/video-design-ai-environnement/tree/a12b946936e5b811c4e7c8b148c922134fb56ee6/brand/welockin)
+
+Le contrôle a validé 768 images à 30 i/s, 25,6 s, H.264 1080 × 1920 et audio AAC 48 kHz. Le fichier épinglé au commit `9455ceb1be416695eafbe85f98e91ca47d9f4513` répond HTTP 200 et correspond aux 1 974 461 octets contrôlés. SHA-256 `44274be957f46d074adb740cda471a8e168b0edaf28ffdf3e57226942b7615b4`. [Livraison MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/9455ceb1be416695eafbe85f98e91ca47d9f4513/welockin2/2026-12-11/tiktok-1900/der-10-minuten-start-de.mp4)
+
+Du willst lernen und landest immer wieder am Handy? Probier’s heute zehn Minuten lang. Leg dein Handy außer Reichweite, stell den Timer und fang mit einer konkreten Aufgabe an.
+
+Werbung für WeLockIn. Die App blockiert störende Apps und Websites. Mehr auf welock.in. Die Sprecherstimme ist KI-generiert.
+
+#Lerntipps #KonzentriertLernen #WenigerScrollen #WeLockIn
+
+La tâche récurrente « Publier pour Welockin2 » est mise à jour pour créer des tutoriels originaux sur TikTok Allemagne. Elle conserve les créneaux de 10 h et 19 h. Relever pour le pilote son statut public, l’éligibilité signalée, la portée, les vues et le trafic « Pour toi » à environ 24 h et 72 h. Le carrousel précédent à 19 h affiche zéro vue au dernier relevé. Le remplacement porte sur l’ensemble du format, ce qui limite l’attribution à un facteur individuel. [Carrousel de référence](https://www.tiktok.com/@welockin.germany/video/7717737914326732065)
