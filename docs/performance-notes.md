@@ -111,6 +111,9 @@ change.
 
 ## Analyse du 02/12 (12:50) : trop de posts TikTok le matin, et une rétention très basse
 
+- **Cadence à 3 par jour (11/12)** : depuis la baisse du 09/12, TikTok sort du 0 vue : La lettre au Père Noël 609 et
+  La cabane 716 à plus de 48 h, contre 0 pour les quatre posts du 08/12 14:00 → 09/12 00:00. Mais tous les posts depuis
+  le 07/12 plafonnent entre 600 et 720 vues : TikTok ne pousse plus au-delà du premier public. Garder 2–3 par jour.
 - **Cadence (confirmée par le client)** : ce matin, 4 posts TikTok en 4 h 30 (08:00, 09:30, 11:00, 12:30) ont fait
   0, 0, 63 et 30 vues, contre 646–692 pour les quatre épisodes de la veille, espacés de 2 à 6 h. Le client a fixé la
   règle le 02/12 à 12:47 : **au moins 3 h entre deux publications sur un même compte** (`docs/strategie.md` §0). Les

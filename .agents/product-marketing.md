@@ -1,6 +1,6 @@
 # Product Marketing Context
 
-**Document version:** v3
+**Document version:** v4
 **Last updated:** 2026-12-08
 
 Read by the `marketingskills` skills (`.claude/skills/<name>/`) before they ask anything. Sources: `brand/welockin/facts.md`
@@ -105,6 +105,7 @@ B2C, one persona: French-speaking university student (TikTok, Instagram, Faceboo
 *Decisions and tested lessons. Newest first. Keep it to about 20 active entries. Full log: `docs/performance-notes.md`.*
 | Date | Learning | Evidence | Applies to | Status |
 |------|----------|----------|------------|--------|
+| 2026-12-11 | TikTok: at most 3 posts a day takes the account out of zero views, but every post since 07/12 stops at 600–720 views (no push beyond the first audience). | La lettre au Père Noël 609 and La cabane 716 at 48 h+ (09/12, after the cut to 3 a day) vs 0 for the four posts of 08/12 14:00 → 09/12 00:00; 10/12–11/12 posts at 634–636. | TikTok, cadence | active |
 | 2026-12-08 | Instagram: the slot does not decide a breakout; any of the six slots can break out. Judge a Reel by its skip rate (breakouts ≤ 36 %). | Since 05/12 18:00, 10 of 12 "Tag …" Reels above 1,200 at all six slots, incl. La tablette (11:00) 1,263 and Le spectacle (14:00) 1,273 at 48 h, La permanence (00:00) 1,362; all at 27.7–36.0 % skip. | Instagram | active |
 | 2026-12-06 | Instagram: no strong concept at 11:00 or 14:00; the strongest go at 18:00, 21:00, 00:00 or 08:00. | 0 of 10 Reels broke 1,000 at 11:00/14:00 (week of 30/11); 4 Reels at 00:00 older than 48 h stayed under 300; breakouts at 08:00 and 21:00. | Instagram | retired 2026-12-08 |
 | 2026-12-06 | Test for a week: "Tag …" hooks (a friend, a flatmate, a teacher). | 4 of the 5 Instagram breakouts of the week; only one is older than 48 h. | hooks, captions | watch |
@@ -119,6 +120,7 @@ B2C, one persona: French-speaking university student (TikTok, Instagram, Faceboo
 
 ## Changelog
 *Newest first. One line per revision: what changed and why.*
+- v4 (2026-12-11) — Daily analysis: TikTok cadence learning (3 a day ends the zero-view block; posts plateau at 600–720).
 - v3 (2026-12-08) — Daily analysis: Instagram slot rule retired (breakouts at all six slots since 05/12 18:00); skip rate is the signal.
 - v2 (2026-12-06) — Weekly review: Instagram slot rule changed, "Tag" hook test, frame 0 object/text rule.
 - v1 (2026-12-02) — Initial context, from facts.md, BRAND.md, strategie.md and performance-notes.md.
