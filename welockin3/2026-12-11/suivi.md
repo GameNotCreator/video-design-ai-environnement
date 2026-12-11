@@ -73,3 +73,24 @@ YouTube affiche **4 008 vues sur cinq Shorts mesurés** et deux abonnés. La v91
 TikTok affiche **1 136 vues sur quatre contenus** et 26 abonnés. Les carrousels du 8 décembre à 04 h et 10 h à Séoul passent de 440 et 117 vues vers 31 h et 26 h à 444 et 118 vers 83 h et 78 h. Les vidéos de 07 h et 13 h donnent 463 et 110 vues vers 29 h et 23 h, puis 463 et 111 vers 81 h et 75 h. Les 463 vues sont associées dans le rapport à l’identifiant `7716686347074948353`. La fiche du calendrier porte l’identifiant `7716686313541699602` et reste en `AWAITING_CONFIRMATION`. Portée, « Pour toi », complétion et durée moyenne sont indisponibles. Les rapports ne signalent aucune inéligibilité. Il manque trois journées comparables sur la nouvelle cadence. [Fiche TikTok du 8 décembre à 07 h](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-6294532380761240347)
 
 Le test porte sur la première phrase de légende. La v95 annonce le temps limité en famille, à comparer à l’ouverture dialoguée de la v97, Short de 24,4 s également diffusé à 18 h à Séoul. Les sujets diffèrent. Relever les vues et la durée moyenne vers 24 h et 72 h, ainsi que la rétention si elle est disponible. [Short de référence](https://www.youtube.com/shorts/bWj5g74mm3w)
+
+
+## Premier TikTok WeLockIn Brasil
+
+| Créneau à São Paulo | Créneau à Zurich | Titre et format | Statut vérifié | Liens |
+|---|---|---|---|---|
+| 11 décembre à 19 h | 11 décembre à 23 h | Travou na equação? Começa assim · tutoriel original pt-BR | `PENDING` · publication automatique · ID 464530311 · UUID `2518426662452150442` | [Metricool](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=2518426662452150442) · [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/b728fff292e934dea6e15485db366c9520ee2151/welockin3/2026-12-11/tiktok-br-1900/travou-na-equacao-ptbr.mp4) |
+
+Le propriétaire a confirmé le lancement en portugais brésilien sur le TikTok actuellement relié sous `@welockin.korea`. Les réglages 8650494 et les anciens posts `7716654638585416980`, `7716732516987702536`, `7716778693909122325` confirment le compte. Le calendrier confirme le premier TikTok du jour à São Paulo, avec autopromotion et voix synthétique déclarées.
+
+Le pilote annonce `x = 5` dès la première image, puis montre un téléphone retourné et la résolution de l’équation `3x + 6 = 21`. Le cadrage en vue de dessus du bureau, les illustrations, les animations et les sons de transition sont originaux. Le visuel final utilise le logo autorisé de la marque au commit `ba5c8b0b3250bd0bab60ab5e6a0e62b255d0042d`. La narration pt-BR est synthétisée localement avec Piper Faber Medium via Sherpa ONNX. La fiche du modèle indique une licence CC0 pour le corpus. [Modèle vocal](https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-pt_BR-faber-medium.tar.bz2) · [Corpus](https://github.com/OHF-Voice/voice-datasets/tree/1692a7c509e35eceb5d3bd6a7581a104629ded0f)
+
+Le décodage intégral, la lisibilité des sous-titres et la justesse des étapes ont été vérifiés. MP4 H.264 1080 × 1920, 684 images à 30 i/s, 22,8 s. AAC mono 48 kHz, −15,6 LUFS et −1,5 dBTP. L’URL au commit `b728fff292e934dea6e15485db366c9520ee2151` répond HTTP 200 et livre les 1 580 305 octets contrôlés. SHA-256 `e5c2d982c7a57dafa7b8c6fb5a8899707867e1ce696836e7b242d37ee5e62c27`. [Livraison MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/b728fff292e934dea6e15485db366c9520ee2151/welockin3/2026-12-11/tiktok-br-1900/travou-na-equacao-ptbr.mp4)
+
+Travou na equação? Vai por uma etapa de cada vez. Primeiro, tira 6 dos dois lados. Depois, divide os dois lados por 3.
+
+Publicidade da WeLockIn. O app bloqueia apps e sites que te distraem. Narração gerada por IA. welock.in
+
+#Matemática #DicasDeEstudo #FocoNosEstudos #WeLockIn
+
+Le premier essai montre le résultat avant la méthode. Comparer avec un prochain récit pt-BR en écran partagé à âge et durée proches, en faisant tourner les créneaux. Dès publication confirmée, relever l’éligibilité, les vues, la portée, la complétion et le trafic « Pour toi » à environ 24 h et 72 h, selon les données disponibles. Les deux références Instagram du propriétaire sont enregistrées dans la tâche. Leur visionnage a été bloqué par l’accès à Instagram. [Première référence](https://www.instagram.com/p/DgrWtUgtMPc/) · [Deuxième référence](https://www.instagram.com/p/Dgy7690N2OP/)
