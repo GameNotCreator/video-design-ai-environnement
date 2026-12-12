@@ -20,10 +20,21 @@ Du 1er décembre au 12 décembre 2026 à 11 h 49, heure de Zurich, le calendrier
 
 Les deux rapports YouTube, « vidéos publiées sur la période » et « toutes les vidéos », concordent sur les 35 valeurs renseignées. Le second contient aussi deux vidéos publiées en novembre, hors périmètre. Avant d’interpréter l’effet du ralentissement, rechercher les chiffres des 31 publications encore absentes, en priorité ceux des Shorts des 10 et 11 décembre et du TikTok du 12 décembre à 10 h.
 
+## Décision du propriétaire · 12 décembre 2026
+
+Exclure ces quatre vidéos de toute nouvelle programmation sur les quatre comptes, y compris les extraits, traductions, variantes et compilations. Conserver l’historique pour le suivi. Aucune des quatre n’est en attente dans le calendrier vérifié le 12 décembre.
+
+- « Por que é tão difícil começar a estudar? » (`welockin-reel-baixe-agora.mp4`) reste un aperçu privé.
+- [Ein Satz aus dem Kopf](https://www.tiktok.com/@welockin.germany/video/7718340671907630375) a été publié le 12 décembre à 10 h à Zurich.
+- [Travou na equação?](https://www.tiktok.com/@welockin.korea/video/7718170460600552705) a été publié le 11 décembre à 19 h à São Paulo.
+- [Der 10-Minuten-Start](https://www.tiktok.com/@welockin.germany/video/7718110032604237095) a été publié le 11 décembre à 19 h à Zurich.
+
+Écarter le style de ces tutoriels et les animations génériques de remplacement. Pour les prochains essais en plein écran, partir d’une référence visionnée et préserver le récit, la voix, la musique et les bruitages du mix autorisé, selon la méthode de Claude sur « Le Peintre ».
+
 ## Prochains essais
 
-- **EN** · Garder un épisode en écran partagé comme témoin. À plus de 72 h, les sept épisodes de cette série avaient une médiane de 1 068 vues contre 213 pour quatre autres formats, avec des sujets et créneaux différents. Pour le prochain essai inédit, ouvrir sur un curseur qui clignote sur une seule ligne de candidature vide, juste avant l’heure limite. « What would you type if the deadline were in 20 seconds? » Faire entendre le compte à rebours, fermer les distractions, montrer le premier mot écrit puis la confirmation. Comparer au témoin à 18 h et à âge équivalent. [Relevé du 6 décembre](2026-12-06/suivi.md#L148)
-- **DE** · Après « Der 10-Minuten-Start » et le rappel de mémoire, tester une question visuelle en plein écran. « Welche Aufgabe würdest du zuerst streichen? » Trois tâches apparaissent sur une fiche. La main raye les deux plus vagues et entoure « Aufgabe 4a lösen ». Un seul exercice démarre. Mesurer la tenue de l’accroche face au dernier tutoriel du matin. Une nouvelle voix anglaise sera un essai séparé.
+- **EN** · Garder un épisode en écran partagé comme témoin. À plus de 72 h, les sept épisodes de cette série avaient une médiane de 1 068 vues contre 213 pour quatre autres formats, avec des sujets et créneaux différents. Comparer le prochain essai sur référence au témoin à 18 h et à âge équivalent. [Relevé du 6 décembre](2026-12-06/suivi.md#L148)
+- **DE** · Utiliser une référence visionnée distincte des aperçus privés du Brésil. Garder les sous-titres allemands et comparer la rétention avec les publications au même créneau et à âge équivalent. Laisser le créneau libre si aucun montage conforme n’est disponible.
 - **Reprise** · Revenir à deux si deux publications consécutives ultérieures du même compte atteignent chacune 50 vues ou plus à 24–72 h sans limitation active. Vérifier les dernières données à chaque passage, conserver neuf heures minimum et journaliser les changements. Les seuils sont des choix de test.
 
 ## Bibliothèque de références
