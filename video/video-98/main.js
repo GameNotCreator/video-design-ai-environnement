@@ -210,10 +210,10 @@ function fitBig(text) {
   for (let s = 88; s >= 62; s -= 2) { g.font = `900 ${s}px Figtree`; if (g.measureText(text).width <= CAP.maxW) return { s, lines: [text] }; }
   const w = text.split(' '), m = Math.ceil(w.length / 2); g.font = '900 70px Figtree'; return { s: 70, lines: [w.slice(0, m).join(' '), w.slice(m).join(' ')] };
 }
-function capAt(t) { for (let k = CLIPS.length - 1; k >= 0; k--) if (t >= CLIPS[k].a - .04) return t < capEnd(k) ? k : -1; return -1; }
+function capAt(t) { for (let k = CLIPS.length - 1; k >= 0; k--) if (t >= CLIPS[k].a - .04 || k === 0) return t < capEnd(k) ? k : -1; return -1; }   // the hook is on screen from frame 0
 function captions(t) {
   const k = capAt(t); if (k < 0) return; const c = CLIPS[k];
-  const u = eo(seg(t, c.a - .04, c.a + .1)), sc = lerp(.94, 1, u);
+  const u = k === 0 ? 1 : eo(seg(t, c.a - .04, c.a + .1)), sc = lerp(.94, 1, u);
   g.save(); g.textAlign = 'center'; g.textBaseline = 'middle';
   if (c.pill) {
     g.font = '800 25px Figtree'; const pw = g.measureText(c.pill).width + c.pill.length * 2.5 + 40;
