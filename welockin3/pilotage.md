@@ -1,0 +1,35 @@
+# WeLockIn · YouTube Corée et TikTok Brésil
+
+Décision du 12 décembre 2026, fondée sur les relevés Metricool disponibles à 11 h 49 à Zurich. Viser un million de vues organiques sur une vidéo. Le [relevé initial](2026-12-12/mesures.csv) couvre les publications du 1er au 12 décembre qui figurent dans les rapports.
+
+| Compte | Vues renseignées | Médiane | Meilleure publication | Plafond local en vigueur |
+|---|---:|---:|---|---|
+| YouTube KO | 6 735 sur 7 Shorts mesurés, 2 valeurs absentes | 1 114 | [Examen, 1 231](https://www.youtube.com/shorts/8RgaKM68Pbk) | 2 par jour à 9 h et 18 h Séoul |
+| TikTok BR | 80 sur le premier essai en portugais | 80, un seul essai | [Travou na equação?, 80](https://www.tiktok.com/@welockin.korea/video/7718170460600552705) | 2 par jour à 10 h et 19 h São Paulo |
+
+La cohorte brésilienne commence avec la vidéo 7718170460600552705. Les quatre TikToks coréens du rapport sont exclus. Le premier essai a trois mentions J’aime, la portée, le visionnage moyen, la complétion et la part Pour toi restent inconnus. « O último jogo do pai » est en attente dans le calendrier du 12 décembre à 10 h à São Paulo lors du relevé. Le calendrier confirme les deux Shorts coréens du jour.
+
+## Prochains essais
+
+- **KO** · Les deux Shorts du 10 décembre ont atteint 1 095 et 1 114 vues, avec 9 et 7 secondes de visionnage moyen. Garder les histoires en écran partagé comme témoin. Dans un essai en plein écran, montrer une page dont il ne reste qu’une case à remplir. « 딱 한 문제 남았는데, 지금 폰 볼 거야? » Faire interrompre le crayon par une vibration, reprendre le même son au moment de retourner le téléphone, puis remplir la dernière case. Comparer la durée moyenne et les vues à 24 et 72 h à celles d’un épisode de durée et de créneau proches.
+- **BR** · Pour compléter le format historique du matin, tester le soir une énigme de motivation. « Por que você volta sempre pra mesma página? » Un marque-page revient trois fois au même endroit, au rythme des notifications. Le téléphone est posé, une ligne est soulignée, puis la page tourne enfin. Comparer avec le pilote de 19 h de durée proche. Sur les essais suivants, conserver le format et varier seulement le type d’accroche sur des histoires inédites. Inverser les créneaux du témoin et de l’essai le lendemain.
+- **Rythme** · Neuf heures minimum entre publications d’un même compte. Réduire si les vues successives déclenchent les seuils de la tâche. Sous cadence réduite, retenir le créneau documenté et laisser les autres libres. Respecter toute limitation active.
+
+## Bibliothèque de références
+
+Les identifiants sont ceux des Reels Instagram. Lire la dernière révision de la branche de Claude avant le montage. Rechercher les nouveaux identifiants dans les crédits et les traitements. Pour chaque extrait visionné, noter les secondes de la première action, des changements de plan, du retournement et de l’action finale. Indiquer si l’observation vient du Reel ou d’une adaptation.
+
+| Référence | Source vérifiée au 12 décembre | Leçon à tester |
+|---|---|---|
+| [Dg04QQFOpy9](https://www.instagram.com/reel/Dg04QQFOpy9/) | [Qui frappe ?, v3](https://github.com/GameNotCreator/video-design-ai-environnement/blob/21274f0f67097b349b9d18c23f438d07dcecb6ec/video/video-98/TREATMENT.md) | Faire entendre un signal, montrer ce qui part, réutiliser le signal au moment du choix. |
+| [DgsqsdkzCQX](https://www.instagram.com/reel/DgsqsdkzCQX/) | [Le peintre au milieu, v1](https://github.com/GameNotCreator/video-design-ai-environnement/blob/aa8a2fd82b1eff4562f1290b14f69680042f1ea9/video/video-99/TREATMENT.md) | Énigme visible, coupes à 2,80 et 4,57 s, question retournée au spectateur à 5,87 s. Geste physique à 19,62 s et marque à 22,2 s. |
+
+À revoir dès que les médias deviennent accessibles, dans cet ordre · [DgNhoVnRQVQ](https://www.instagram.com/reel/DgNhoVnRQVQ/) · [DgLfAAUBb3b](https://www.instagram.com/reel/DgLfAAUBb3b/) · [DgrQXhsAZT5](https://www.instagram.com/reel/DgrQXhsAZT5/) · [DgrWtUgtMPc](https://www.instagram.com/p/DgrWtUgtMPc/) · [Dgy7690N2OP](https://www.instagram.com/p/Dgy7690N2OP/). Accès Instagram direct bloqué le 12 décembre. Les crédits de 98 v3 et 99 signalent des droits à vérifier sur les enregistrements de tiers.
+
+## Fabrication et mesure
+
+- Pour un essai, préparer un plan par action, avec un cadrage, une durée et un repère sonore. Ancrer chaque plan sur les mêmes modèles du studio. Ajouter les textes localisés sur le montage terminé et vérifier en taille téléphone la première image, le geste décisif et le carton. [Guides Scenario Labs](https://github.com/scenario-labs/skills/tree/a0dcdb3e8fddec61804d28351c930729b98ea398/skills)
+- Préserver en priorité une bonne prise autorisée. Comparer la version isolée et la prise d’origine au même volume. Vérifier les respirations, les consonnes et la musique résiduelle, puis ajuster la musique sous la voix. Sur un mix neuf, mesurer le fichier AAC final, cible −14 LUFS et crête ≤ −1 dBTP.
+- Pour les références accessibles dans Cloud, la boîte à outils locale se trouve dans `/workspace/work/welockin-tools/`. Tester `isolate_voice.py` avec `venv/bin/python`, puis, en cas de fond résiduel, `clean_dialogue.py` sur la piste obtenue. Garder la source de qualité studio pour la comparaison. La seconde passe produit du mono à 16 kHz. Les guides Scenario installés dans ce dossier documentent les méthodes. Les fonctions de génération dépendent de la connexion au service.
+- Pour les vues, prendre une seule observation par identifiant et par fenêtre. À 24 et 72 h, conserver l’âge réel, le format, la durée, l’accroche, la langue de la voix, le créneau et les indicateurs disponibles. Comparer à réseau et âge proches. Une ligne absente ou vide reste inconnue. Mesurer le record par vidéo et le cumul séparément.
+- La veille Metricool de la marque 8360223 sert à formuler des hypothèses. Sur les publications du 1er au 12 décembre, le maximum observé est de [743 vues sur TikTok](https://www.tiktok.com/@welockin.study/video/7716129609770732833), [1 796 sur un Reel Instagram](https://www.instagram.com/reel/DgmRh-NtjpU/) et [8 216 sur un Reel Facebook](https://www.facebook.com/reel/1884836729366929/). Les dates, les publics et les définitions varient. Aucune ligne dans le rapport des concurrents Instagram. Identifier [Opal](https://apps.apple.com/app/id1497465230) et [Brainrot](https://apps.apple.com/app/id6744338972) par leur éditeur avant d’attribuer une campagne.
