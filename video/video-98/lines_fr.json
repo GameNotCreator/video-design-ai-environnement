@@ -1,0 +1,121 @@
+[
+{
+"id": "fr01",
+"text": "Si un capitaine pirate frappait à ta porte,",
+"voice": "ff_siwis",
+"speed": 1.1,
+"lang": "fr-fr"
+},
+{
+"id": "fr02",
+"text": "et te proposait de rejoindre son équipage,",
+"voice": "ff_siwis",
+"speed": 1.1,
+"lang": "fr-fr"
+},
+{
+"id": "fr03",
+"text": "tu dirais oui, hein ?",
+"voice": "ff_siwis",
+"speed": 1.1,
+"lang": "fr-fr"
+},
+{
+"id": "fr04",
+"text": "Il passe demain.",
+"voice": "ff_siwis",
+"speed": 1.1,
+"lang": "fr-fr"
+},
+{
+"id": "fr05",
+"text": "Six heures du matin.",
+"voice": "ff_siwis",
+"speed": 1.1,
+"lang": "fr-fr"
+},
+{
+"id": "fr06",
+"text": "Il fait glacial.",
+"voice": "ff_siwis",
+"speed": 1.1,
+"lang": "fr-fr"
+},
+{
+"id": "fr07",
+"text": "T'as à peine dormi.",
+"voice": "ff_siwis",
+"speed": 1.1,
+"lang": "fr-fr"
+},
+{
+"id": "fr08",
+"text": "Tu l'entends frapper.",
+"voice": "ff_siwis",
+"speed": 1.1,
+"lang": "fr-fr"
+},
+{
+"id": "fr09",
+"text": "Tu lui dis : juste dix minutes.",
+"voice": "ff_siwis",
+"speed": 1.1,
+"lang": "fr-fr"
+},
+{
+"id": "fr10",
+"text": "Le temps que t'ouvres la porte,",
+"voice": "ff_siwis",
+"speed": 1.1,
+"lang": "fr-fr"
+},
+{
+"id": "fr11",
+"text": "tout ce que tu vois, c'est sa voile.",
+"voice": "ff_siwis",
+"speed": 1.1,
+"lang": "fr-fr"
+},
+{
+"id": "fr12",
+"text": "Ce sentiment-là ?",
+"voice": "ff_siwis",
+"speed": 1.1,
+"lang": "fr-fr"
+},
+{
+"id": "fr13",
+"text": "Rappelle-toi ça demain,",
+"voice": "ff_siwis",
+"speed": 1.1,
+"lang": "fr-fr"
+},
+{
+"id": "fr14",
+"text": "quand ton réveil sonnera.",
+"voice": "ff_siwis",
+"speed": 1.1,
+"lang": "fr-fr"
+},
+{
+"id": "fr15",
+"text": "C'est ton rêve qui frappe.",
+"voice": "ff_siwis",
+"speed": 1.1,
+"lang": "fr-fr"
+},
+{
+"id": "fr16",
+"text": "Sors du lit.",
+"voice": "ff_siwis",
+"speed": 1.1,
+"lang": "fr-fr"
+},
+{
+"id": "fr17",
+"text": "Ouvre la porte.",
+"voice": "ff_siwis",
+"speed": 1.1,
+"lang": "fr-fr"
+}
+]

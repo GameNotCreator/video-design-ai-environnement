@@ -1,0 +1,23 @@
+video-98 « Qui frappe ? » — third-party material and licences
+
+Reference (not included in this folder)
+- Structure, pacing and lines adapted from a reel by « The Second Frame » (instagram.com/reel/Dg04QQFOpy9), sent by the
+  client as the model to copy. None of its images, characters (One Piece / Luffy) or audio are used: the drawings, the
+  captain and the sound are made here.
+
+Music
+- "Can You Hear The Music" — Ludwig Göransson (catalogue row 2), https://www.youtube.com/watch?v=4JZ-o3iAJv4 — supplied
+  by the client (catalogue assets/music); licence not stated on YouTube: rights not verified.
+
+Voice
+- Kokoro TTS v1.0 (Apache 2.0), voices ff_siwis (FR) and am_michael (EN), run offline by the lemo-opuscar core tools.
+
+Code
+- main.js, story.js, mix.py, build.sh: written for this studio (2D canvas). Render tools: lemo-opuscar core (MIT).
+
+Fonts (SIL Open Font License 1.1, licence text in fonts/)
+- Figtree — Erik Kennedy. Source: https://github.com/google/fonts/tree/main/ofl
+
+Images
+- assets/logo-mascot.png: the WeLockIn logo, from welock.in (the client's own brand).
+- assets/app-store-badge.svg: Apple's official "Download on the App Store" badge, used unaltered.

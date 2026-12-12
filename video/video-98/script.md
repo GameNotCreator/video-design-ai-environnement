@@ -1,0 +1,27 @@
+# video-98 « Qui frappe ? » — script
+
+## Demande du client (12/12, verbatim)
+« J'aimerais que t'alternes le format qu'on a déjà avec des vidéos un peu plus originales, copie celle-là par exemple
+(exactement) https://www.instagram.com/reel/Dg04QQFOpy9/?dmpr=cm8yNWZqY2kyY2pm , et essaye de faire des vidéos similaires »
+Avec le chapitre gratuit « Trade a speech for a scene » du créateur de la référence (PDF envoyé par le client).
+
+## La référence (compte « The Second Frame », 27,5 s, 16:9), transcrite
+If Luffy knocked on your door and asked you to join his crew, you'd say yes, right? / Okay, he's coming tomorrow. /
+Six in the morning. / It's freezing. / You barely slept. / You hear him knock. / You tell him just 10 more minutes. /
+By the time you open that door, all you can see is his sail. / That feeling right there? / Remember it tomorrow when
+your alarm goes off. / That's your dream knocking. / Get out of bed. / Open the door.
+
+## Notre version (même structure, plan par plan ; le personnage d'anime remplacé par un capitaine pirate à nous)
+FR (TikTok, Instagram, Facebook) : Si un capitaine pirate frappait à ta porte, / et te proposait de rejoindre son
+équipage, / tu dirais oui, hein ? / Il passe demain. / Six heures du matin. / Il fait glacial. / T'as à peine dormi. /
+Tu l'entends frapper. / Tu lui dis : juste dix minutes. / Le temps que t'ouvres la porte, / tout ce que tu vois, c'est
+sa voile. / Ce sentiment-là ? / Rappelle-toi ça demain, / quand ton réveil sonnera. / C'est ton rêve qui frappe. /
+Sors du lit. / Ouvre la porte.
+
+EN (YouTube) : the reference's lines, « Luffy » replaced by « a pirate captain ».
+
+## Journal
+- v1 (12/12) : première vidéo du format B. Ce qui change par rapport à la référence : pas de Luffy, de chapeau de paille,
+  de second ni de musique de l'anime (pas à nous) ; un capitaine pirate au chapeau rouge (l'accent du film) ; les « dix
+  minutes » passées sur le téléphone au lit (lumière du téléphone, horloge 6:00 → 6:02 → 6:10) ; quand il se lève, son
+  téléphone se verrouille (cadenas rouge) ; vertical 9:16 ; écran de fin call to action (Télécharge maintenant + App Store).
