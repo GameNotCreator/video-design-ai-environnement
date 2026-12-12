@@ -31,6 +31,10 @@ Exclure ces quatre vidéos de toute nouvelle programmation sur les quatre compte
 
 Écarter le style de ces tutoriels et les animations génériques de remplacement. Pour les prochains essais en plein écran, partir d’une référence visionnée et préserver le récit, la voix, la musique et les bruitages du mix autorisé, selon la méthode de Claude sur « Le Peintre ».
 
+## Relevé du 12 décembre à 16 h 03
+
+[Suivi du soir](2026-12-12/suivi.md#passage-de-laprès-midi--16-h-03-à-zurich) · [mesures](2026-12-12/mesures-1603.csv). Les vues et les plafonds restent inchangés. Les deux comptes ont chacun trois résultats consécutifs à dix vues ou moins après 24 h, dont un au moins après 72 h. Conserver un seul créneau par compte. Le TikTok de 10 h est public. Le [Short 97 à 18 h](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=5626385970416534682) est programmé et reste à confirmer. Le test porte sur la question du titre, avec « Same dad, two sons » comme point de comparaison à 18 h. Les trois aperçus privés du Brésil restent hors programmation.
+
 ## Prochains essais
 
 - **EN** · Garder un épisode en écran partagé comme témoin. À plus de 72 h, les sept épisodes de cette série avaient une médiane de 1 068 vues contre 213 pour quatre autres formats, avec des sujets et créneaux différents. Comparer le prochain essai sur référence au témoin à 18 h et à âge équivalent. [Relevé du 6 décembre](2026-12-06/suivi.md#L148)
