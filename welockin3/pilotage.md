@@ -20,10 +20,21 @@ Du 1er décembre au 12 décembre 2026 à 11 h 49, heure de Zurich, le calendrier
 
 Les deux rapports YouTube, « vidéos publiées sur la période » et « toutes les vidéos », concordent sur les sept valeurs renseignées. Les Shorts [du chat](https://www.youtube.com/shorts/b_Wl72ulr7Y) et [de la valse](https://www.youtube.com/shorts/n2WrNZGlsPM) ont une ligne sans chiffre. Les six autres vidéos absentes du rapport sont celles des 9, 11 et 12 décembre à Zurich. Les quatre anciens TikToks coréens et les publications en attente sont exclus de cette couverture.
 
+## Décision du propriétaire · 12 décembre 2026
+
+Exclure ces quatre vidéos de toute nouvelle programmation sur les quatre comptes, y compris les extraits, traductions, variantes et compilations. Conserver l’historique pour le suivi. Aucune des quatre n’est en attente dans le calendrier vérifié le 12 décembre.
+
+- « Por que é tão difícil começar a estudar? » (`welockin-reel-baixe-agora.mp4`) reste un aperçu privé.
+- [Ein Satz aus dem Kopf](https://www.tiktok.com/@welockin.germany/video/7718340671907630375) a été publié le 12 décembre à 10 h à Zurich.
+- [Travou na equação?](https://www.tiktok.com/@welockin.korea/video/7718170460600552705) a été publié le 11 décembre à 19 h à São Paulo.
+- [Der 10-Minuten-Start](https://www.tiktok.com/@welockin.germany/video/7718110032604237095) a été publié le 11 décembre à 19 h à Zurich.
+
+Écarter le style de ces tutoriels et les animations génériques de remplacement. Pour les prochains essais en plein écran, partir d’une référence visionnée et préserver le récit, la voix, la musique et les bruitages du mix autorisé, selon la méthode de Claude sur « Le Peintre ».
+
 ## Prochains essais
 
-- **KO** · Les deux Shorts du 10 décembre ont atteint 1 095 et 1 114 vues, avec 9 et 7 secondes de visionnage moyen. Garder les histoires en écran partagé comme témoin. Dans un essai en plein écran, montrer une page dont il ne reste qu’une case à remplir. « 딱 한 문제 남았는데, 지금 폰 볼 거야? » Faire interrompre le crayon par une vibration, reprendre le même son au moment de retourner le téléphone, puis remplir la dernière case. Comparer la durée moyenne et les vues à 24 et 72 h à celles d’un épisode de durée et de créneau proches.
-- **BR** · Pour compléter le format historique du matin, tester le soir une énigme de motivation. « Por que você volta sempre pra mesma página? » Un marque-page revient trois fois au même endroit, au rythme des notifications. Le téléphone est posé, une ligne est soulignée, puis la page tourne enfin. Comparer avec le pilote de 19 h de durée proche. Sur les essais suivants, conserver le format et varier seulement le type d’accroche sur des histoires inédites. Inverser les créneaux du témoin et de l’essai le lendemain.
+- **KO** · Les deux Shorts du 10 décembre ont atteint 1 095 et 1 114 vues, avec 9 et 7 secondes de visionnage moyen. Garder les histoires en écran partagé comme témoin. Comparer la durée moyenne et les vues à 24 et 72 h à celles d’un épisode de durée et de créneau proches.
+- **BR** · Conserver le format historique comme témoin. Comparer les essais sur références à âge, créneau et durée proches. Faire varier une seule accroche à la fois. Pour le lot du 12 décembre, préparer séparément les aperçus privés de [DgNhoVnRQVQ](https://www.instagram.com/reel/DgNhoVnRQVQ/), [DgLfAAUBb3b](https://www.instagram.com/reel/DgLfAAUBb3b/) et [DgrQXhsAZT5](https://www.instagram.com/reel/DgrQXhsAZT5/). Les trois vidéos sources avec son manquent au 12 décembre. Conserver le mix de chaque référence, ajouter les sous-titres pt-BR et le carton WeLockIn. Garder chaque demande en attente jusqu’à la livraison du MP4 correspondant. Aucun de ces aperçus ne doit être programmé.
 - **Rythme** · Neuf heures minimum entre publications d’un même compte. Réduire si les vues successives déclenchent les seuils de la tâche. Sous cadence réduite, retenir le créneau documenté et laisser les autres libres. Respecter toute limitation active.
 
 ## Essai interne du 12 décembre · O pintor
@@ -32,7 +43,7 @@ Le quatrième Reel DgsqsdkzCQX a servi au test de montage. L’adaptation de [vi
 
 Le propriétaire a préféré « Love Me » de JMSN et trouvé le timbre de la voix isolée étrange. La deuxième version reprend directement le [mix de Claude](https://github.com/GameNotCreator/video-design-ai-environnement/blob/d03e05eee0269388bb7663d044a46f176040080b/video/video-99/output/video-99_v1.mp4). Comparaison des paquets et de leur synchronisation validée pour les 750 images brésiliennes et la piste AAC de Claude, voix, musique et bruitages compris. Durée 25 s, −14 LUFS, crête −2 dBTP.
 
-Les deux versions restent des aperçus privés. Les [crédits](https://github.com/GameNotCreator/video-design-ai-environnement/blob/d03e05eee0269388bb7663d044a46f176040080b/video/video-99/CREDITS) signalent que les droits commerciaux de l’enregistrement et du morceau restent à vérifier. Pour le prochain créneau, privilégier l’essai original du marque-page.
+Les deux versions restent des aperçus privés. Les [crédits](https://github.com/GameNotCreator/video-design-ai-environnement/blob/d03e05eee0269388bb7663d044a46f176040080b/video/video-99/CREDITS) signalent que les droits commerciaux de l’enregistrement et du morceau restent à vérifier.
 
 ## Bibliothèque de références
 
