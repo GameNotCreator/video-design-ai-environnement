@@ -46,6 +46,12 @@ YouTube, un seul Short par nuit dépasse ~1 000, l'autre reste à 0–10.
   le 09/12 reste à 3 (00:00 La première neige et 08:00 La lettre au Père Noël déjà sorties, 14:00 La cabane) ; 21:00 reste vide ce
   jour-là.
 
+## 0d. Demande du 12/12 (matin) : montrer la vidéo avant de la programmer
+
+Verbatim : « Montre moi la video avant de la scedule ». Chaque nouvelle vidéo est envoyée au client (MP4 FR et EN, et
+la description) **avant** d'être programmée ; elle n'est programmée qu'après son OK. Si elle est déjà dans Metricool,
+elle y reste en brouillon (`draft: true`) jusqu'au OK.
+
 ## 0c. Demande du 12/12 : alterner avec un format plus original
 
 Le client, le 12/12 : « J'aimerais que t'alternes le format qu'on a déjà avec des vidéos un peu plus originales, copie
