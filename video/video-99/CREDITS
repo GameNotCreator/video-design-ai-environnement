@@ -1,0 +1,22 @@
+video-99 « Le peintre au milieu » — third-party material and licences
+
+Reference (not included in this folder, except its soundtrack)
+- Structure, shots, pacing, words: a reel by « Khian | Digital Marketing Specialist » (instagram.com/reel/DgsqsdkzCQX),
+  sent by the client as a model (12/12). None of its footage is used: every image is drawn in code.
+
+Soundtrack
+- assets/reel-audio.m4a: the reference reel's own audio (its voice over its music), as it is, 0–24.03 s. Same choice
+  as video-98 v3 (client, 12/12: keep the reel's own voice and its language). Another creator's recording: rights not
+  verified.
+- Music in it: "Love Me" — JMSN (identified with Shazam in the reel). Commercial rights not verified.
+- Added on top (synthesised in mix.py): the padlock click, the phone set down, a few keys, the end chime.
+
+Code
+- main.js, story.js, mix.py, build.sh: written for this studio (2D canvas). Render tools: lemo-opuscar core (MIT).
+
+Fonts (SIL Open Font License 1.1, licence text in fonts/)
+- Figtree — Erik Kennedy. Source: https://github.com/google/fonts/tree/main/ofl
+
+Images
+- assets/logo-mascot.png: the WeLockIn logo, from welock.in (the client's own brand).
+- assets/app-store-badge.svg: Apple's official "Download on the App Store" badge, used unaltered.
