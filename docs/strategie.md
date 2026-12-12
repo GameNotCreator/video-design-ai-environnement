@@ -46,6 +46,25 @@ YouTube, un seul Short par nuit dépasse ~1 000, l'autre reste à 0–10.
   le 09/12 reste à 3 (00:00 La première neige et 08:00 La lettre au Père Noël déjà sorties, 14:00 La cabane) ; 21:00 reste vide ce
   jour-là.
 
+## 0c. Demande du 12/12 : alterner avec un format plus original
+
+Le client, le 12/12 : « J'aimerais que t'alternes le format qu'on a déjà avec des vidéos un peu plus originales, copie
+celle-là par exemple (exactement) https://www.instagram.com/reel/Dg04QQFOpy9/ , et essaye de faire des vidéos similaires ».
+
+- **Alternance** : une vidéo sur deux en « Deux trajectoires » (Haut ou bas ?), une sur deux dans le format B ci-dessous.
+- **La référence** (compte « The Second Frame », 41 652 likes, vidéo 16:9) : légende « You'd wake up at 6 AM to chase
+  Luffy's dream. Why won't you wake up to chase your own? Tomorrow morning, remember who's knocking. ⏰ ». Mécanisme :
+  l'effort qu'on faisait pour le rêve d'un héros de fiction, retourné vers son propre rêve ; une phrase finale qui
+  reviendra en tête au réveil. La vidéo elle-même n'a pas pu être téléchargée (serveurs vidéo d'Instagram bloqués,
+  puis limite des visites anonymes) : le client peut l'envoyer en fichier dans `assets/references/`.
+- **Ce qu'on copie** : la structure, le rythme, le ton, la phrase finale. **Ce qu'on ne copie pas** : les images de
+  l'anime, ses personnages (Luffy, One Piece) et la musique, qui ne sont pas à nous ; on les remplace par notre héros
+  en pixel art et nos propres décors. Pas de nom d'anime ni de personnage à l'écran ni dans la légende.
+- **Format B « Qui frappe ? »** : plein écran (pas de split), 20–25 s, aube. 05:59, réveil, on frappe à la porte ; ce qui
+  frappe, c'est ce pour quoi il se levait avant (lui enfant devant ses dessins animés, son rêve, son lui du futur) ;
+  deux cartons de texte qui retournent la phrase ; il verrouille son téléphone et s'assoit au bureau au lever du jour ;
+  phrase finale en carton, puis l'écran de fin call to action. Lignes du backlog : 80 à 84.
+
 ## 1. Demandes du client du 01/12
 
 | Demande | Ce que ça change |
