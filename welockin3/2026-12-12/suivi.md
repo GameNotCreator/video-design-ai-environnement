@@ -73,3 +73,35 @@ YouTube Corée affiche **6 735 vues sur sept Shorts mesurés** et deux abonnés.
 Le test porte sur la première phrase de légende. La v93 commence par une réplique de la mère, à comparer à l’ouverture narrative de la v95, elle aussi longue de 24,4 s et diffusée à 18 h à Séoul. Les sujets diffèrent. Comparer les vues, le visionnage moyen et la rétention à âge proche lorsqu’ils remontent. [Short de référence](https://www.youtube.com/shorts/O326G7GifTo)
 
 Le pilote TikTok pt-BR « Travou na equação? Começa assim » est public et totalise **80 vues après environ neuf heures**. Portée, trafic « Pour toi », complétion et durée moyenne indisponibles. Une seule ligne pt-BR est mesurée. [TikTok public](https://www.tiktok.com/@welockin.korea/video/7718170460600552705)
+
+
+## TikTok Brésil · passage du matin
+
+| Créneau à São Paulo | Créneau à Zurich | Titre et format | Statut vérifié | Liens |
+|---|---|---|---|---|
+| 11 décembre à 19 h | 11 décembre à 23 h | Travou na equação? Começa assim · tutoriel plein écran pt-BR | `PUBLISHED` · ID 464530311 · vidéo 7718170460600552705 | [TikTok public](https://www.tiktok.com/@welockin.korea/video/7718170460600552705) · [Metricool](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=2518426662452150442) |
+| 12 décembre à 10 h | 12 décembre à 14 h | O último jogo do pai · pixel art en écran partagé pt-BR | `PENDING` · publication automatique · ID 465022127 · UUID `-7930260954891268392` | [Metricool](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-7930260954891268392) · [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/790135daa1a8182b53d44414e1b387b1e6af2fcf/welockin3/2026-12-12/tiktok-br-1000/video-97-v1-ptbr-studio-mix.mp4) |
+
+Le passage de 07 h à São Paulo correspond à 11 h à Zurich. Les réglages de la marque `8650494` confirment `@welockin.korea`, l’identifiant du pilote public `7718170460600552705` et le fuseau Europe/Zurich. Le post de 10 h est le premier TikTok de la journée à São Paulo, quinze heures après le créneau du pilote. L’autopromotion est déclarée.
+
+### Le dernier match de papa · Claude v97
+
+Master `video/video-97/output/video-97_v1_en.mp4` au commit `05c0a48a472e160f575bb7d90e0973aea1735106`, inédit sur ce TikTok. L’accroche, les dialogues écrits, le compteur de parades, « Fim de jogo », le verdict et le carton de marque sont en portugais brésilien. Le logo d’origine précède « Baixe agora » et le badge Apple officiel pt-BR « Baixar na App Store ». Le cadrage, le montage et le style 2.5D correspondent au master. [Master studio](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/05c0a48a472e160f575bb7d90e0973aea1735106/video/video-97/output/video-97_v1_en.mp4) · [Badge Apple](https://raw.githubusercontent.com/openfoodfacts/openfoodfacts-server/80dd1a4d621264820528e5d60a0ebd071167c5b3/html/images/misc/appstore/black/appstore_PT_BR.svg) · [Fiche française](https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-1417903243014092100)
+
+Les 732 horodatages vidéo et les 1 145 paquets AAC correspondent à la source. Le contrôle de lisibilité et le décodage complet ont réussi. H.264 1080 × 1920 à 30 i/s, 24,4 s. L’URL de livraison au commit `790135daa1a8182b53d44414e1b387b1e6af2fcf` répond HTTP 200 avec les 3 934 382 octets vérifiés. SHA-256 `b1adb1e38894fee6f7704d6864a192825d16ed400ab7190954cd866c9b0b4531`. [Livraison MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/790135daa1a8182b53d44414e1b387b1e6af2fcf/welockin3/2026-12-12/tiktok-br-1000/video-97-v1-ptbr-studio-mix.mp4)
+
+Le mix studio comprend « Acid Rain (Slowed) » de lucii., piste 7 du catalogue du propriétaire, et les bruitages synchronisés. Le premier accent marque le coup de sifflet final à 7,70 s. Les droits du morceau restent à vérifier selon les crédits. [Crédits](https://github.com/GameNotCreator/video-design-ai-environnement/blob/05c0a48a472e160f575bb7d90e0973aea1735106/video/video-97/CREDITS)
+
+“Você vem me ver?” Depois de 25 anos no gol, o pai vai jogar sua última partida.
+
+Em cima, o filho passa o jogo no celular. Embaixo, ativa o bloqueio, guarda o celular e vibra a cada defesa. Depois do apito final, o pai entrega as luvas pra ele.
+
+Publicidade da WeLockIn. Bloqueie apps e sites que te distraem. welock.in
+
+#Futebol #Família #Foco #PixelArt #WeLockIn
+
+### Suivi organique
+
+« Travou na equação? Começa assim » est public et affiche **80 vues à environ 11 h 55**. Le rapport donne une publication réelle le 11 décembre à 19 h 03 min 27 s à São Paulo. Portée, complétion, durée moyenne et trafic « Pour toi » indisponibles. La lecture ne montre aucun avis d’inéligibilité pour ce post. C’est le seul contenu pt-BR mesuré. [Pilote](https://www.tiktok.com/@welockin.korea/video/7718170460600552705)
+
+Le premier contraste est le plein écran du tutoriel de mathématiques face à l’écran partagé d’une histoire familiale. Les durées sont proches (22,8 et 24,4 s). Les sujets et créneaux diffèrent. Pour comparer, relever les mêmes mesures à 24 h et 72 h et faire tourner les formats entre 10 h et 19 h à São Paulo. Les données de l’ancien public coréen concernent un autre marché.
