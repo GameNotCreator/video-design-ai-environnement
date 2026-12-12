@@ -262,6 +262,20 @@ Chaque vidéo : readcheck FR et EN sans BAD, −14 LUFS, preflight PASS, hook FR
 | 2026-12-25 02:00 | video-96 v1 « Les échecs de papi » (EN) | YouTube Short | 460606006 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-7422362426039907269 |
 | 2026-12-25 05:00 | video-97 v1 « Le dernier match de papa » (EN) | YouTube Short | 460633253 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-1140395929977403006 |
 
+**12/12 09:15 : video-98 « Qui frappe ? » v1, premier « format B »** (demande du client du 12/12 : alterner la série avec
+des vidéos plus originales, en copiant le reel « The Second Frame » de près ; `docs/strategie.md` §0c). Fond noir,
+silhouettes blanches lumineuses, chambre en trait de profil, gros sous-titres en capitales. Le capitaine du reel est
+remplacé par un capitaine pirate original au chapeau rouge ; les « dix minutes » se passent sur le téléphone au lit ;
+quand il se lève, le téléphone montre le cadenas rouge. FR 30,0 s −14,0 LUFS, EN 30,0 s −14,3 LUFS, readcheck de la
+carte de fin OK, preflight 31 PASS (le seul FAIL, `scene.js`, est propre au modèle de la série). Placée sur le créneau
+libre du samedi 12/12 21:00 (le seul post du jour était 08:00) ; EN au premier créneau libre de la file YouTube.
+`check_spacing.py` après : 0 écart de moins de 3 h, 0 jour au-dessus de 3.
+
+| Date | Vidéo | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|
+| 2026-12-12 21:00 | video-98 v1 « Qui frappe ? » (FR) | TikTok, Facebook Reel, Instagram Reel (premier commentaire « Demain 6 h, tu ouvres la porte ? Oui ou non. ») | 464952143 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-1655070774773267960 |
+| 2026-12-26 02:00 | video-98 v1 « Qui frappe ? » (EN) | YouTube Short | 464952207 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8529974206664717521 |
+
 **09/12 08:30 : rythme baissé à 3 vidéos FR par jour** (demande du client : « baisse un peu le rythme du nombre de
 vidéos par jour, genre fais 2-3 max », TikTok et YouTube à 0 vue ; `docs/strategie.md` §0b). Créneaux FR **08:00, 14:00,
 21:00** ; YouTube reste à 2 Shorts par nuit au maximum (02:00, 05:00) ; LinkedIn inchangé. video-90 « Le meilleur ami de
