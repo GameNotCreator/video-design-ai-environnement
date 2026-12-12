@@ -9,6 +9,17 @@ Décision du 12 décembre 2026, fondée sur les relevés Metricool disponibles �
 
 La cohorte brésilienne commence avec la vidéo 7718170460600552705. Les quatre TikToks coréens du rapport sont exclus. Le premier essai a trois mentions J’aime, la portée, le visionnage moyen, la complétion et la part Pour toi restent inconnus. « O último jogo do pai » est en attente dans le calendrier du 12 décembre à 10 h à São Paulo lors du relevé. Le calendrier confirme les deux Shorts coréens du jour.
 
+## Couverture du relevé initial
+
+Du 1er décembre au 12 décembre 2026 à 11 h 49, heure de Zurich, le calendrier Metricool confirme 16 publications dans le périmètre Corée YouTube et Brésil TikTok. Le rapprochement utilise le réseau et l’identifiant public exact. Les 8 vidéos chiffrées totalisent 6 815 vues. Le record vidéo mesuré est de 1 231 vues.
+
+| Compte | Publications confirmées | Avec vues renseignées | Dont zéro vue | Sans ligne statistique | Ligne sans chiffre |
+|---|---:|---:|---:|---:|---:|
+| YouTube KO | 15 | 7 | 0 | 6 | 2 |
+| TikTok BR | 1 | 1 | 0 | 0 | 0 |
+
+Les deux rapports YouTube, « vidéos publiées sur la période » et « toutes les vidéos », concordent sur les sept valeurs renseignées. Les Shorts [du chat](https://www.youtube.com/shorts/b_Wl72ulr7Y) et [de la valse](https://www.youtube.com/shorts/n2WrNZGlsPM) ont une ligne sans chiffre. Les six autres vidéos absentes du rapport sont celles des 9, 11 et 12 décembre à Zurich. Les quatre anciens TikToks coréens et les publications en attente sont exclus de cette couverture.
+
 ## Prochains essais
 
 - **KO** · Les deux Shorts du 10 décembre ont atteint 1 095 et 1 114 vues, avec 9 et 7 secondes de visionnage moyen. Garder les histoires en écran partagé comme témoin. Dans un essai en plein écran, montrer une page dont il ne reste qu’une case à remplir. « 딱 한 문제 남았는데, 지금 폰 볼 거야? » Faire interrompre le crayon par une vibration, reprendre le même son au moment de retourner le téléphone, puis remplir la dernière case. Comparer la durée moyenne et les vues à 24 et 72 h à celles d’un épisode de durée et de créneau proches.
