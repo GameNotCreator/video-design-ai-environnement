@@ -15,6 +15,12 @@ La cohorte brésilienne commence avec la vidéo 7718170460600552705. Les quatre 
 - **BR** · Pour compléter le format historique du matin, tester le soir une énigme de motivation. « Por que você volta sempre pra mesma página? » Un marque-page revient trois fois au même endroit, au rythme des notifications. Le téléphone est posé, une ligne est soulignée, puis la page tourne enfin. Comparer avec le pilote de 19 h de durée proche. Sur les essais suivants, conserver le format et varier seulement le type d’accroche sur des histoires inédites. Inverser les créneaux du témoin et de l’essai le lendemain.
 - **Rythme** · Neuf heures minimum entre publications d’un même compte. Réduire si les vues successives déclenchent les seuils de la tâche. Sous cadence réduite, retenir le créneau documenté et laisser les autres libres. Respecter toute limitation active.
 
+## Essai interne du 12 décembre · O pintor
+
+Le quatrième Reel DgsqsdkzCQX a servi au test de montage. L’adaptation de [video-99](https://github.com/GameNotCreator/video-design-ai-environnement/tree/aa8a2fd82b1eff4562f1290b14f69680042f1ea9/video/video-99) porte la question « Como ele sai daí sem pisar na tinta? ». Voix anglaise de la référence de Khian isolée localement avec MDX puis GTCRN, musique originale et bruitages synchronisés. Sous-titres pt-BR, carton « Baixe agora » et badge Apple brésilien. H.264 1080 × 1920, 750 images, 25 s, AAC stéréo 48 kHz, −14,1 LUFS, crête −1,6 dBTP.
+
+Statut au contrôle du 12 décembre · aperçu privé, aucun envoi Metricool. Les crédits du studio laissent l’autorisation d’exploitation commerciale de cette prise vocale à vérifier. Pour le prochain créneau, privilégier l’essai original du marque-page. À l’avenir, comparer une variante de voix à musique et montage contrôlés. Plusieurs paramètres changent simultanément dans cet aperçu.
+
 ## Bibliothèque de références
 
 Les identifiants sont ceux des Reels Instagram. Lire la dernière révision de la branche de Claude avant le montage. Rechercher les nouveaux identifiants dans les crédits et les traitements. Pour chaque extrait visionné, noter les secondes de la première action, des changements de plan, du retournement et de l’action finale. Indiquer si l’observation vient du Reel ou d’une adaptation.
