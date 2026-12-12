@@ -1,18 +1,18 @@
 1
-00:00:00,120 --> 00:00:01,985
-If a pirate captain knocked on your door
+00:00:00,120 --> 00:00:01,400
+If Luffy knocked on your door
 
 2
-00:00:01,985 --> 00:00:03,486
+00:00:01,400 --> 00:00:03,120
 and asked you to join his crew,
 
 3
-00:00:03,486 --> 00:00:05,300
+00:00:03,120 --> 00:00:04,740
 you'd say yes, right?
 
 4
-00:00:05,300 --> 00:00:06,640
-He's coming tomorrow.
+00:00:04,740 --> 00:00:06,640
+Okay, he's coming tomorrow.
 
 5
 00:00:06,640 --> 00:00:07,860
@@ -32,7 +32,7 @@ You hear him knock.
 
 9
 00:00:11,960 --> 00:00:14,340
-You tell him, just ten more minutes.
+You tell him just ten more minutes.
 
 10
 00:00:14,340 --> 00:00:16,240
@@ -43,25 +43,25 @@ By the time you open that door,
 all you can see is his sail.
 
 12
-00:00:18,460 --> 00:00:20,023
+00:00:18,460 --> 00:00:19,920
 That feeling right there?
 
 13
-00:00:20,023 --> 00:00:21,273
+00:00:19,920 --> 00:00:20,860
 Remember it tomorrow
 
 14
-00:00:21,273 --> 00:00:22,835
+00:00:20,860 --> 00:00:22,580
 when your alarm goes off.
 
 15
-00:00:22,835 --> 00:00:24,523
+00:00:22,580 --> 00:00:24,280
 That's your dream knocking.
 
 16
-00:00:24,523 --> 00:00:25,460
-Get out of bed.
+00:00:24,280 --> 00:00:25,620
+Get out of bed!
 
 17
-00:00:25,460 --> 00:00:26,350
-Open the door.
+00:00:25,620 --> 00:00:26,620
+Open the door!
