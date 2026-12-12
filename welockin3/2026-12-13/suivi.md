@@ -1,0 +1,48 @@
+# WeLockIn Corée · 13 décembre 2026
+
+## YouTube · 09 h à Séoul · 01 h à Zurich
+
+Passage du 12 décembre à 19 h à São Paulo. Welockin3, marque 8650494, chaîne `UCTfh9F_XTrBTDltXp8s69-g` et fuseau Europe/Zurich vérifiés dans getBrandSettings. Ce passage concerne seulement YouTube Corée.
+
+**아침 6시, 문을 열래? 10분 더 잘래?** · [Metricool 465648086](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-1167670877333600619) · [MP4 de diffusion](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/a02d2210049b303eae2728a12557fa1268576014/welockin3/2026-12-13/youtube-0900/video-98-v1-ko-studio-mix.mp4)
+
+Le 12 décembre à 22 h 03 UTC, avant écriture, 15 Shorts publics au calendrier, aucun doublon de l’épisode ni publication sur la journée coréenne du 13. Le [dernier Short](https://www.youtube.com/shorts/gC_DGj_9ODQ) est public sur le créneau du 12 à 18 h à Séoul, soit un écart de 15 h. Celui [du matin](https://www.youtube.com/shorts/90OfvUbglBM) est également public. Les statistiques des deux sont absentes.
+
+Une création pour le 13 décembre à 09 h Asia/Seoul, le 13 à 01 h Europe/Zurich, soit `2026-12-13T01:00:00+01:00`. Le calendrier relu le 12 à 22 h 04 UTC confirme un seul post, **PENDING**, UUID `-1167670877333600619`, publication automatique activée, brouillon désactivé, Short public, hors audience enfants, IA déclarée. Le 13 à Séoul compte alors une programmation et aucune publication effective. Aucune erreur d’envoi ni demande de connexion ou d’approbation. Confirmer la publication et relever l’URL publique au prochain passage.
+
+## Création et contrôle
+
+Essai plein écran du studio, « Qui frappe ? » de Claude, épisode 98 v1, 29,967 s. [Master anglais](https://github.com/GameNotCreator/video-design-ai-environnement/blob/fa8e527f08835b0d78e6306142d2ca9d0f5c999d/video/video-98/output/video-98_v1_en.mp4) à la révision `fa8e527f08835b0d78e6306142d2ca9d0f5c999d`. L’adaptation du studio, visionnée, reprend la structure du [Reel de The Second Frame](https://www.instagram.com/reel/Dg04QQFOpy9/). Dessins et son de la v1 du studio. Les trois références réservées aux aperçus privés ne sont pas utilisées.
+
+- Les 17 répliques coréennes suivent le montage de la [source](https://github.com/GameNotCreator/video-design-ai-environnement/blob/fa8e527f08835b0d78e6306142d2ca9d0f5c999d/video/video-98/story.js). Le capitaine frappe dès le début, la voile apparaît au loin vers 15,6 s. Le rappel du rêve arrive à 22,02 s, la porte s’ouvre et le carton commence à 27,27 s. Vérification des 17 textes, du logo, de « 지금 다운로드 » et du [badge coréen Apple](https://raw.githubusercontent.com/letswiftconf/letswift.kr/11b48b83fd05a29e0c955352bbf04201d96e6a3b/2020/images/app/Download_on_the_App_Store_Badge_KR_RGB_blk_100317.svg) sans déformation.
+- [Crédits du studio](https://github.com/GameNotCreator/video-design-ai-environnement/blob/fa8e527f08835b0d78e6306142d2ca9d0f5c999d/video/video-98/CREDITS) · voix anglaise de synthèse Kokoro v1.0 am_michael, bruitages et [Can You Hear The Music](https://www.youtube.com/watch?v=4JZ-o3iAJv4) de Ludwig Göransson, piste 2 du catalogue fourni par le propriétaire. Les crédits indiquent que la licence musicale externe reste à vérifier. Copie directe du mix AAC stéréo 48 kHz. Les 1 403 paquets et leurs horodatages concordent avec le master. Contrôle d’écoute après encodage, −14,3 LUFS et −1,3 dBTP.
+- H.264 1080 × 1920, 30 i/s, 899 images aux mêmes horodatages. [Commit média](https://github.com/GameNotCreator/video-design-ai-environnement/commit/a02d2210049b303eae2728a12557fa1268576014). L’URL GitHub épinglée a renvoyé HTTP 200, en-tête application/octet-stream, type réel video/mp4, 3 519 102 octets. Comparaison intégrale et décodage complet réussis. SHA-256 `01ce59c973ff8d2c06f0788bec0a6acdcc8a551b650e635fd820701564e23c1f`.
+- L’URL a été fournie dans info.media avec saveExternalMediaFiles activé. Le calendrier retourne un MP4 hébergé par Metricool. Le proxy Cloud refuse la relecture directe de cette copie avec HTTP 403. Le statut reste PENDING, sans nouvel envoi.
+
+### Description envoyée
+
+> “딱 10분만 더요.”
+>
+> 잠깐 폰을 봤을 뿐인데, 문을 열어 보니 저 멀리 돛만 보여. 내일 아침 알람이 울리면 넌 어떻게 할 거야?
+>
+> WeLockIn으로 집중을 방해하는 앱과 웹사이트를 차단해 봐. 지금 다운로드 → welock.in
+>
+> 영어 내레이션은 AI 음성으로 제작했어.
+>
+> #동기부여 #아침루틴 #집중력 #WeLockIn
+
+Mots-clés · 동기부여, 아침 루틴, 집중력, 기상 습관, 미루는 습관, 단편 애니메이션, WeLockIn.
+
+## Mesures et décision
+
+[Relevé du 12 à 22 h 01 UTC](mesures.csv) · Entre le 1er et le 12 décembre, 15 Shorts publics, 7 avec vues, 2 lignes vides et 6 absentes. Les sept valeurs concordent entre les deux rapports YouTube. Cumul mesuré **6 735**, médiane **1 114**, meilleur Short [examen](https://www.youtube.com/shorts/8RgaKM68Pbk) **1 231** vers 121 h. Les heures indiquent l’âge au relevé, la date de mise à jour des compteurs est inconnue.
+
+| Créneau de Séoul | Short mesuré | Âge | Vues | Durée moyenne |
+|---|---|---:|---:|---:|
+| 10 déc. à 18 h | [Match, v97](https://www.youtube.com/shorts/bWj5g74mm3w) | 61 h | 1 114 | 7 s |
+| 10 déc. à 09 h | [Mercredi, v91](https://www.youtube.com/shorts/C9SLDpoUSQE) | 70 h | 1 095 | 9 s |
+| 8 déc. à 18 h | [Mémoire](https://www.youtube.com/shorts/jo175XBYtBY) | 109 h | 989 | 9 s |
+
+Le plafond reste à deux par jour. Aucun seuil de baisse atteint, aucun signal de limitation dans ces données. À 09 h, vers 70 h, la v91 de 24,4 s dépasse la [v82 de 24,2 s](https://www.youtube.com/shorts/aC7T6RRfCDA), 1 vue et 7 s au [relevé du 11](../2026-12-11/suivi.md). Le thème et la cadence diffèrent. Les métriques à 24 h et les courbes de rétention manquent.
+
+La [scène du dîner](https://www.youtube.com/watch?v=JnWGTGifFhw) de la marque source, 1 068 vues et 9 s, suggère de partir d’un moment familier. Ici, le réveil est raconté à la deuxième personne. À 24 puis 72 h, comparer les vues, le visionnage moyen et si disponible la rétention à 22 s. La v91 donne un repère matinal. La durée, la voix et le format changent, ce qui empêche d’attribuer l’écart à l’accroche seule. Au prochain essai plein écran comparable, ne faire varier que la forme interrogative de l’accroche. Revenir d’abord à un épisode inédit en écran partagé.

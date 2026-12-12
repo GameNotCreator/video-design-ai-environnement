@@ -35,6 +35,12 @@ Exclure ces quatre vidéos de toute nouvelle programmation sur les quatre compte
 
 Le [film du matin](https://www.tiktok.com/@welockin.korea/video/7718402840858823944) est public. Ses statistiques sont encore absentes. Le [film du soir](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-4874251939922164710), épisode 98 v1 en plein écran, est programmé à 19 h à São Paulo, 23 h à Zurich. Il faut encore confirmer sa publication. Deux TikToks pt-BR publics, une seule mesure disponible, 80 vues à environ 21 h. Garder le plafond de deux par jour et inverser les formats demain si possible. L’épisode 98 est réservé sur ce compte, toutes versions confondues. Les trois aperçus privés restent en attente des sources. [Journal du soir](2026-12-12/suivi.md#L109)
 
+## Actualisation YouTube Corée · 13 décembre à 07 h 04 à Séoul
+
+Le [Short 98 v1](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-1167670877333600619) est programmé le 13 à 09 h à Séoul, 01 h à Zurich. Il reste en attente de publication. Réserver l’épisode 98 toutes versions confondues sur cette chaîne. Confirmer d’abord le statut de l’ID 465648086. Prochain format prévu en écran partagé avec un épisode inédit. [Journal et contrôle de livraison](2026-12-13/suivi.md) · [Mesures](2026-12-13/mesures.csv).
+
+Le plafond reste à deux Shorts par jour avec neuf heures d’écart minimum. Les trois derniers résultats mesurés sont de 1 114, 1 095 et 989 vues, à 61, 70 et 109 h. Le cumul renseigné est de 6 735 vues sur 7 des 15 Shorts publics, médiane 1 114 et maximum 1 231. Relever les résultats de la v98 vers 24 et 72 h, avec une attention au rappel sonore à 22 s. La v91 donne un repère à 09 h, de durée et de format différents.
+
 ## Prochains essais
 
 - **KO** · Les deux Shorts du 10 décembre ont atteint 1 095 et 1 114 vues, avec 9 et 7 secondes de visionnage moyen. Garder les histoires en écran partagé comme témoin. Comparer la durée moyenne et les vues à 24 et 72 h à celles d’un épisode de durée et de créneau proches.
