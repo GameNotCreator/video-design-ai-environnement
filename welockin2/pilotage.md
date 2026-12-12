@@ -1,0 +1,35 @@
+# WeLockIn · YouTube anglais et TikTok Allemagne
+
+Décision du 12 décembre 2026, fondée sur les relevés Metricool disponibles à 11 h 49 à Zurich. Viser un million de vues organiques sur une vidéo. Le [relevé initial](2026-12-12/mesures.csv) couvre les publications du 1er au 12 décembre qui figurent dans les rapports.
+
+| Compte | Vues renseignées | Médiane | Meilleure publication | Plafond local en vigueur |
+|---|---:|---:|---|---|
+| YouTube EN | 28 822 sur 35 Shorts | 965 | [One Library Seat, 1 289](https://www.youtube.com/shorts/dX5wZA8VqN8) | 1 par jour à 18 h Zurich |
+| TikTok DE | 28 sur 23 publications, dont 15 vues vidéo et 13 vues photo | 1 | [Dernier train, 8](https://www.tiktok.com/@welockin.germany/video/7715187173913333025) | 1 par jour à 10 h Zurich |
+
+Sur YouTube, les trois derniers résultats disponibles donnent 6, 1 et 2 vues. Les Shorts publics qui suivent n’ont pas encore de mesure exploitable. Sur TikTok, les onze derniers résultats disponibles sont à zéro, dont quatre vidéos et deux carrousels depuis le 9 décembre. Le compte allemand est confirmé par six identifiants identiques entre le calendrier et le rapport. Seul « Eine letzte Runde mit Nico » a une exclusion du fil Pour toi documentée. Le TikTok du 12 décembre à 10 h est déjà public et consomme le plafond du jour.
+
+## Prochains essais
+
+- **EN** · Garder un épisode en écran partagé comme témoin. À plus de 72 h, les sept épisodes de cette série avaient une médiane de 1 068 vues contre 213 pour quatre autres formats, avec des sujets et créneaux différents. Pour le prochain essai inédit, ouvrir sur un curseur qui clignote sur une seule ligne de candidature vide, juste avant l’heure limite. « What would you type if the deadline were in 20 seconds? » Faire entendre le compte à rebours, fermer les distractions, montrer le premier mot écrit puis la confirmation. Comparer au témoin à 18 h et à âge équivalent. [Relevé du 6 décembre](2026-12-06/suivi.md#L148)
+- **DE** · Après « Der 10-Minuten-Start » et le rappel de mémoire, tester une question visuelle en plein écran. « Welche Aufgabe würdest du zuerst streichen? » Trois tâches apparaissent sur une fiche. La main raye les deux plus vagues et entoure « Aufgabe 4a lösen ». Un seul exercice démarre. Mesurer la tenue de l’accroche face au dernier tutoriel du matin. Une nouvelle voix anglaise sera un essai séparé.
+- **Reprise** · Revenir à deux si deux publications consécutives ultérieures du même compte atteignent chacune 50 vues ou plus à 24–72 h sans limitation active. Vérifier les dernières données à chaque passage, conserver neuf heures minimum et journaliser les changements. Les seuils sont des choix de test.
+
+## Bibliothèque de références
+
+Les identifiants sont ceux des Reels Instagram. Lire la dernière révision de la branche de Claude avant le montage. Rechercher les nouveaux identifiants dans les crédits et les traitements. Pour chaque extrait visionné, noter les secondes de la première action, des changements de plan, du retournement et de l’action finale. Indiquer si l’observation vient du Reel ou d’une adaptation.
+
+| Référence | Source vérifiée au 12 décembre | Leçon à tester |
+|---|---|---|
+| [Dg04QQFOpy9](https://www.instagram.com/reel/Dg04QQFOpy9/) | [Qui frappe ?, v3](https://github.com/GameNotCreator/video-design-ai-environnement/blob/21274f0f67097b349b9d18c23f438d07dcecb6ec/video/video-98/TREATMENT.md) | Faire entendre un signal, montrer ce qui part, réutiliser le signal au moment du choix. |
+| [DgsqsdkzCQX](https://www.instagram.com/reel/DgsqsdkzCQX/) | [Le peintre au milieu, v1](https://github.com/GameNotCreator/video-design-ai-environnement/blob/aa8a2fd82b1eff4562f1290b14f69680042f1ea9/video/video-99/TREATMENT.md) | Énigme visible, coupes à 2,80 et 4,57 s, question retournée au spectateur à 5,87 s. Geste physique à 19,62 s et marque à 22,2 s. |
+
+À revoir dès que les médias deviennent accessibles, dans cet ordre · [DgNhoVnRQVQ](https://www.instagram.com/reel/DgNhoVnRQVQ/) · [DgLfAAUBb3b](https://www.instagram.com/reel/DgLfAAUBb3b/) · [DgrQXhsAZT5](https://www.instagram.com/reel/DgrQXhsAZT5/) · [DgrWtUgtMPc](https://www.instagram.com/p/DgrWtUgtMPc/) · [Dgy7690N2OP](https://www.instagram.com/p/Dgy7690N2OP/). Accès Instagram direct bloqué le 12 décembre. Les crédits de 98 v3 et 99 signalent des droits à vérifier sur les enregistrements de tiers.
+
+## Fabrication et mesure
+
+- Pour un essai, préparer un plan par action, avec un cadrage, une durée et un repère sonore. Ancrer chaque plan sur les mêmes modèles du studio. Ajouter les textes localisés sur le montage terminé et vérifier en taille téléphone la première image, le geste décisif et le carton. [Guides Scenario Labs](https://github.com/scenario-labs/skills/tree/a0dcdb3e8fddec61804d28351c930729b98ea398/skills)
+- Préserver en priorité une bonne prise autorisée. Comparer la version isolée et la prise d’origine au même volume. Vérifier les respirations, les consonnes et la musique résiduelle, puis ajuster la musique sous la voix. Sur un mix neuf, mesurer le fichier AAC final, cible −14 LUFS et crête ≤ −1 dBTP.
+- Pour les références accessibles dans Cloud, la boîte à outils locale se trouve dans `/workspace/work/welockin-tools/`. Tester `isolate_voice.py` avec `venv/bin/python`, puis, en cas de fond résiduel, `clean_dialogue.py` sur la piste obtenue. Garder la source de qualité studio pour la comparaison. La seconde passe produit du mono à 16 kHz. Les guides Scenario installés dans ce dossier documentent les méthodes. Les fonctions de génération dépendent de la connexion au service.
+- Pour les vues, prendre une seule observation par identifiant et par fenêtre. À 24 et 72 h, conserver l’âge réel, le format, la durée, l’accroche, la langue de la voix, le créneau et les indicateurs disponibles. Comparer à réseau et âge proches. Une ligne absente ou vide reste inconnue. Mesurer le record par vidéo et le cumul séparément.
+- La veille Metricool de la marque 8360223 sert à formuler des hypothèses. Sur les publications du 1er au 12 décembre, le maximum observé est de [743 vues sur TikTok](https://www.tiktok.com/@welockin.study/video/7716129609770732833), [1 796 sur un Reel Instagram](https://www.instagram.com/reel/DgmRh-NtjpU/) et [8 216 sur un Reel Facebook](https://www.facebook.com/reel/1884836729366929/). Les dates, les publics et les définitions varient. Aucune ligne dans le rapport des concurrents Instagram. Identifier [Opal](https://apps.apple.com/app/id1497465230) et [Brainrot](https://apps.apple.com/app/id6744338972) par leur éditeur avant d’attribuer une campagne.
