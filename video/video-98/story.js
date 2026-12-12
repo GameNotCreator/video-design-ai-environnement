@@ -19,20 +19,26 @@ const CAPS_FR = [
   ['RAPPELLE-TOI ÇA DEMAIN', 'QUAND TON RÉVEIL SONNE.'], [null, "C'EST TON RÊVE QUI FRAPPE."], [null, 'SORS DU LIT.'], [null, 'OUVRE LA PORTE.'],
 ];
 const CAPS_EN = [
-  ['IF A PIRATE CAPTAIN', 'KNOCKED ON YOUR DOOR'], ['AND ASKED YOU', 'TO JOIN HIS CREW,'], [null, "YOU'D SAY YES, RIGHT?"],
-  [null, "HE'S COMING TOMORROW."], [null, 'SIX IN THE MORNING.'], [null, "IT'S FREEZING."], [null, 'YOU BARELY SLEPT.'],
+  ['IF LUFFY', 'KNOCKED ON YOUR DOOR'], ['AND ASKED YOU', 'TO JOIN HIS CREW,'], [null, "YOU'D SAY YES, RIGHT?"],
+  [null, "OKAY, HE'S COMING TOMORROW."], [null, 'SIX IN THE MORNING.'], [null, "IT'S FREEZING."], [null, 'YOU BARELY SLEPT.'],
   [null, 'YOU HEAR HIM KNOCK.'], ['YOU TELL HIM,', 'JUST TEN MORE MINUTES.'], ['BY THE TIME YOU', 'OPEN THAT DOOR,'],
   ['ALL YOU CAN SEE', 'IS HIS SAIL.'], [null, 'THAT FEELING RIGHT THERE?'], [null, 'REMEMBER IT TOMORROW'],
-  ['REMEMBER IT TOMORROW', 'WHEN YOUR ALARM GOES OFF.'], [null, "THAT'S YOUR DREAM KNOCKING."], [null, 'GET OUT OF BED.'], [null, 'OPEN THE DOOR.'],
+  ['REMEMBER IT TOMORROW', 'WHEN YOUR ALARM GOES OFF.'], [null, "THAT'S YOUR DREAM KNOCKING."], [null, 'GET OUT OF BED!'], [null, 'OPEN THE DOOR!'],
 ];
 const D = EN ? DEN : DFR, CAPS = EN ? CAPS_EN : CAPS_FR, P = EN ? 'en' : 'fr';
 
 // clip k (0-based) plays from A[k] to B[k]; its caption holds until the next clip starts
 export const A = [], B = [];
+// v3 (client, 12/12: « J'aime seulement la première voix du test voix et garde la langue aussi »): the English film
+// runs on the reel's own soundtrack, so each line is where the reel's voice says it (word times measured with Whisper)
+const RA = [0, 1.4, 3.12, 4.74, 6.64, 7.86, 9.16, 10.74, 11.96, 14.34, 16.24, 18.46, 19.92, 20.86, 22.58, 24.28, 25.62];
+const RB = [1.4, 2.78, 4.16, 6.2, 7.44, 8.5, 10.06, 11.42, 13.7, 15.74, 17.8, 19.48, 20.86, 22.16, 23.76, 25.18, 26.32];
+if (EN) RA.forEach((a, k) => { A.push(k ? a : .12); B.push(RB[k]); });
+else
 // each caption also stays up long enough to read (≤ 16 characters a second)
 { let t = .12; D.forEach((d, k) => { const a = Math.max(R[k] - (k === 16 ? .35 : 0), t); A.push(a); B.push(a + d); t = Math.max(a + d + .08, a + CAPS[k][1].length / 16); }); }
 export const CLIPS = D.map((d, k) => ({ id: P + String(k + 1).padStart(2, '0'), a: A[k], b: B[k], pill: CAPS[k][0], big: CAPS[k][1], accent: k === 16 }));
-const card = Math.max(26.4 - .35, B[16] + .35);   // the reel's music comes back at 26.4 s
+const card = Math.max(26.4 - .35, B[16] + (EN ? .6 : .35));   // the reel's music comes back at 26.4 s; « OPEN THE DOOR! » stays 1 s
 export const capEnd = k => k < 16 ? A[k + 1] : card - .3;
 export const T = { card, logo: card + .25, end: card + (EN ? 2.8 : 3.4) };   // the end card holds until its call to action can be read
 export const DUR = +T.end.toFixed(2);

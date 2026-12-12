@@ -32,3 +32,7 @@
     synthétisée est retirée (celle de la référence est dans la musique).
 - **Produit** : rien d'inventé : le téléphone qu'il regarde au lit, puis verrouillé quand il se lève ; la légende dit
   ce que fait WeLockIn (facts.md).
+- **v3** (12/12) : une seule version, en anglais, sur la bande-son d'origine du reel (voix + musique + alarme) ; chaque
+  ligne commence au mot près où la voix du reel la dit ; « OPEN THE DOOR! » tient 1 s avant l'écran de fin (29,5 s).
+  Rythme des sous-titres : celui de la voix du reel ; « REMEMBER IT TOMORROW » (21 car./s seul) reste ensuite dans la
+  pastille au-dessus de la ligne suivante (2,7 s à l'écran en tout) ; « THAT FEELING RIGHT THERE? » 17,1 car./s.

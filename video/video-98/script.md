@@ -32,3 +32,10 @@ EN (YouTube) : the reference's lines, « Luffy » replaced by « a pirate captai
   lignes commencent aux mêmes instants que dans la référence, pour que ses coupes de musique tombent au même endroit ;
   voix testée contre celle de la référence : le français (ff_siwis) est dans le même registre et reste, l'anglais passe
   de am_michael (grave) à af_heart ; l'alarme synthétisée est retirée (celle de la référence est dans la musique).
+- v3 (12/12) : demandes du client, verbatim : « Montre moi la video avant de la scedule » (les posts de la v2 passent en
+  brouillon) puis « J'aime seulement la première voix du test voix et garde la langue aussi ». La première voix du test
+  est celle du reel de référence : la version anglaise passe sur la bande-son d'origine du reel (sa voix, sa musique,
+  son alarme), chaque ligne calée sur les mots du reel (mesurés avec Whisper), sous-titres = ses mots (« IF LUFFY
+  KNOCKED ON YOUR DOOR », « OKAY, HE'S COMING TOMORROW. », « GET OUT OF BED! », « OPEN THE DOOR! ») ; après la fin du reel
+  (27,3 s) sa musique continue sous l'écran de fin. « Garde la langue » : une seule version, en anglais, pour tous les
+  réseaux. La version française (voix Kokoro) n'est plus livrée.

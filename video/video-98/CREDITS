@@ -15,7 +15,11 @@ Music (v2)
 - v1 used "Can You Hear The Music" — Ludwig Göransson (catalogue row 2), https://www.youtube.com/watch?v=4JZ-o3iAJv4.
 
 Voice
-- Kokoro TTS v1.0 (Apache 2.0), voices ff_siwis (FR) and af_heart (EN; am_michael in v1), run offline by the lemo-opuscar core tools.
+- v3 (English, every network): the reference reel's own soundtrack, voice and music, assets/reel-audio.m4a, taken from
+  the reel by « The Second Frame » (instagram.com/reel/Dg04QQFOpy9) at the client's request (12/12). Another creator's
+  recording: rights not verified.
+- v1–v2: Kokoro TTS v1.0 (Apache 2.0), voices ff_siwis (FR) and af_heart (EN; am_michael in v1), run offline by the
+  lemo-opuscar core tools.
 
 Code
 - main.js, story.js, mix.py, build.sh: written for this studio (2D canvas). Render tools: lemo-opuscar core (MIT).
