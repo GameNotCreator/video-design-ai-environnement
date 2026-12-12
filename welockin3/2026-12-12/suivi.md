@@ -105,3 +105,44 @@ Publicidade da WeLockIn. Bloqueie apps e sites que te distraem. welock.in
 « Travou na equação? Começa assim » est public et affiche **80 vues à environ 11 h 55**. Le rapport donne une publication réelle le 11 décembre à 19 h 03 min 27 s à São Paulo. Portée, complétion, durée moyenne et trafic « Pour toi » indisponibles. La lecture ne montre aucun avis d’inéligibilité pour ce post. C’est le seul contenu pt-BR mesuré. [Pilote](https://www.tiktok.com/@welockin.korea/video/7718170460600552705)
 
 Le premier contraste est le plein écran du tutoriel de mathématiques face à l’écran partagé d’une histoire familiale. Les durées sont proches (22,8 et 24,4 s). Les sujets et créneaux diffèrent. Pour comparer, relever les mêmes mesures à 24 h et 72 h et faire tourner les formats entre 10 h et 19 h à São Paulo. Les données de l’ancien public coréen concernent un autre marché.
+
+## TikTok Brésil · passage de 16 h à São Paulo, 20 h à Zurich
+
+Relecture du 12 décembre 2026 à 16 h 01 à São Paulo, 20 h 01 à Zurich. Réglages de Welockin3 vérifiés deux fois, marque 8650494, TikTok @welockin.korea et Europe/Zurich. Seul TikTok a été traité. Les deux créneaux sont espacés de neuf heures. Le calendrier a été relu juste avant et après l’unique création.
+
+| São Paulo | Zurich | Titre et format | État vérifié |
+|---|---|---|---|
+| 12 déc. 10 h | 12 déc. 14 h | O último jogo do pai · écran partagé | [465022127](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-7930260954891268392) · `PUBLISHED` · [7718402840858823944](https://www.tiktok.com/@welockin.korea/video/7718402840858823944) |
+| 12 déc. 19 h | 12 déc. 23 h | Quem bate à sua porta às 6 da manhã? · animation plein écran | [465498162](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-4874251939922164710) · `PENDING` · UUID `-4874251939922164710` · [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/08c75070d735a17e5d2385f7f82f868d8572ade6/welockin3/2026-12-12/tiktok-br-1900/video-98-v1-ptbr-studio.mp4) |
+
+Instant choisi `2026-12-12T19:00:00-03:00`, égal à `2026-12-12T23:00:00+01:00`. Destination unique TikTok. Fichier externe enregistré par Metricool, vidéo présente dans le calendrier, texte et titre pt-BR concordants, diffusion publique automatique prévue, aucun brouillon. Autopromotion et narration IA déclarées et vérifiées. Aucune confirmation de publication du soir à cette heure.
+
+### Qui frappe ? · Claude 98 v1
+
+[Référence Dg04QQFOpy9](https://www.instagram.com/reel/Dg04QQFOpy9/) de The Second Frame étudiée à travers le [master du studio](https://github.com/GameNotCreator/video-design-ai-environnement/blob/fa8e527f08835b0d78e6306142d2ca9d0f5c999d/video/video-98/output/video-98_v1_en.mp4), son [traitement](https://github.com/GameNotCreator/video-design-ai-environnement/blob/fa8e527f08835b0d78e6306142d2ca9d0f5c999d/video/video-98/TREATMENT.md) et sa transcription. Aucun précédent sur ce compte. Sources de Claude relues à la révision `d03e05eee0269388bb7663d044a46f176040080b`. Mise en scène et rythme de la v1 intégralement repris. Le capitaine frappe dès le premier plan. Le navire paraît à 2,06 s, le réveil passe à six heures, le téléphone retarde le départ à 11,52 s, la voile s’éloigne à 13,75 s. Les coups reviennent à 21,96 s, la porte s’ouvre à 25,35 s et le logo suit à 27,52 s.
+
+[Crédits de la v1](https://github.com/GameNotCreator/video-design-ai-environnement/blob/fa8e527f08835b0d78e6306142d2ca9d0f5c999d/video/video-98/CREDITS). Mix intégral du studio, narration anglaise Kokoro am_michael, mer, coups à la porte, alarme, téléphone et verrouillage. « Can You Hear the Music » de Ludwig Göransson, piste 2 fournie par le propriétaire, montée à 22,02 s. Licence externe non documentée dans les crédits. Cette version conserve la prise du studio, sans extraire ni filtrer de voix du Reel. Les prises tierces de la v3 et du Peintre restent sans autorisation commerciale documentée. Le Peintre reste en aperçu privé.
+
+Dix-sept sous-titres pt-BR synchronisés, maximum 16,3 caractères/s, largeur vérifiée en zone sûre. « Baixe agora » et [badge Apple brésilien](https://raw.githubusercontent.com/openfoodfacts/openfoodfacts-server/80dd1a4d621264820528e5d60a0ebd071167c5b3/html/images/misc/appstore/black/appstore_PT_BR.svg) aux proportions d’origine. H.264 1080 × 1920, 29,97 s, 30 i/s. Les 899 horodatages vidéo et les 1 403 paquets AAC stéréo à 48 kHz avec leurs durées correspondent exactement au master. Niveau −14,3 LUFS, crête vraie −1,3 dBTP. Livraison au commit `08c75070d735a17e5d2385f7f82f868d8572ade6` vérifiée par téléchargement HTTP 200, en-tête `application/octet-stream`, contenu `video/mp4`, décodage intégral et comparaison exacte des 3 685 094 octets. SHA-256 `f2a6089cd96b98b599eea7f94df363981e9147c720b1b4d0c9efa8a875f482f4`.
+
+Você abriria a porta ou pediria só mais dez minutos?
+
+Às seis da manhã, o capitão bate. Você pega o celular. Quando olha de novo, só dá pra ver a vela lá longe.
+
+Amanhã, quando o alarme tocar, lembra de quem tá batendo.
+
+Publicidade da WeLockIn. Bloqueie os apps e sites que te distraem. Baixe agora em welock.in
+
+Narração em inglês gerada por IA. Legendas em português.
+
+#Motivação #Foco #Procrastinação #WeLockIn
+
+### Mesures et essai
+
+Le 12 décembre à 16 h 01 à São Paulo, les deux publications brésiliennes publiques comprennent une ligne mesurée. [Travou na equação?](https://www.tiktok.com/@welockin.korea/video/7718170460600552705) donne 80 vues et 3 mentions J’aime à environ 20 h 58. Le cumul connu, la médiane et le record valent donc 80 vues. Le film du matin est absent des statistiques à environ six heures du créneau. Portée, complétion, visionnage moyen, rétention au retournement et trafic Pour toi restent inconnus. Aucun signal d’inéligibilité ni d’échec pour ces deux posts dans le relevé. Les quatre anciennes lignes coréennes sont exclues. Pas encore de série à 24 et 72 h ni de trois journées comparables. Maintenir deux créneaux maximum, inverser les formats le 13 décembre si les sources conviennent.
+
+Sur la marque source, [le film sur la tablette](https://www.tiktok.com/@welockin.study/video/7716129609770732833) atteint 743 vues. Les situations familières sont une piste. Ici, l’essai repose sur une question à la deuxième personne et un signal sonore qui revient au moment du choix. Relever la rétention autour de 22 s si disponible et comparer à un autre récit plein écran de durée proche à 19 h à âge égal. Le tutoriel refusé est exclu des futures créations. L’écart avec le film de 10 h ne permet pas d’isoler l’effet de l’accroche.
+
+### Aperçus privés
+
+Aucun nouveau fichier pour DgNhoVnRQVQ, DgLfAAUBb3b ou DgrQXhsAZT5 dans les pièces jointes ou les deux branches de Claude. Le script de la v99 ne fait que citer le troisième lien. Le dossier 100 ne contient que sa réservation. Le proxy Cloud renvoie HTTP 403 à yt-dlp sur chacun des trois Reels. Aucun de ces trois montages n’est livré ni envoyé à Metricool. L’épisode 98 appartient à une autre référence.
