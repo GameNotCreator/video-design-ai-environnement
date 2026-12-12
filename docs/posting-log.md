@@ -273,7 +273,7 @@ libre du samedi 12/12 21:00 (le seul post du jour était 08:00) ; EN au premier 
 
 | Date | Vidéo | Réseaux | Id Metricool | Lien |
 |---|---|---|---|---|
-| 2026-12-12 21:00 | video-98 **v2** « Qui frappe ? » (FR) | TikTok, Facebook Reel, Instagram Reel (premier commentaire « Demain 6 h, tu ouvres la porte ? Oui ou non. ») | 464952143 → 464969059 (vidéo remplacée par la v2) → 464969900 **brouillon** (en attente du OK du client) | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-1655070774773267960 |
+| 2026-12-12 21:00 | video-98 **v3** « Qui frappe ? » (EN, la voix du reel) | TikTok, Facebook Reel, Instagram Reel (premier commentaire « Tomorrow, 6 AM. Do you open the door? Yes or no. ») | 464952143 → 464969059 (v2) → 464969900 (brouillon) → **465040488 programmé** (v3, OK du client) | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-1655070774773267960 |
 | 2026-12-26 02:00 | video-98 **v2** « Qui frappe ? » (EN) | YouTube Short | 464952207 → 464969148 (vidéo remplacée par la v2) → 464969923 **brouillon** (en attente du OK du client) | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8529974206664717521 |
 
 **12/12 09:45 : video-98 v2** (demande du client : « teste la voix… utilise le même son que lui… va l'installer de
@@ -284,6 +284,9 @@ gardent leur créneau, leur texte et leur premier commentaire ; seule la vidéo 
 un seul post par créneau.
 **12/12 09:50** : le client demande « Montre moi la video avant de la scedule ». Les deux posts passent en brouillon
 (draft) ; ils ne partiront qu'après son OK.
+**12/12 11:30** : v3 (la voix et le son d'origine du reel, en anglais) envoyée ; le client : « J'aime bien ». Le post
+de 21:00 (TikTok, Instagram, Facebook) passe à la v3 en anglais et sort du brouillon. La mise à jour du post YouTube
+vers la v3 a été refusée par le client : il reste en brouillon (v2), rien n'y est fait sans nouvelle demande.
 
 **09/12 08:30 : rythme baissé à 3 vidéos FR par jour** (demande du client : « baisse un peu le rythme du nombre de
 vidéos par jour, genre fais 2-3 max », TikTok et YouTube à 0 vue ; `docs/strategie.md` §0b). Créneaux FR **08:00, 14:00,
