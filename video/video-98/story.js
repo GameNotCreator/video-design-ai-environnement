@@ -5,9 +5,10 @@ export const EN = new URLSearchParams(globalThis.location?.search || '').get('la
 
 // measured lengths of voice/frNN.wav and voice/enNN.wav (seconds)
 const DFR = [2.294, 2.212, 1.036, 0.892, 1.064, 1.027, 1.04, 1.044, 1.453, 1.383, 1.597, 1.017, 1.213, 1.206, 1.297, 0.721, 0.971];
-const DEN = [1.951, 1.602, 1.146, 1.21, 1.092, 0.908, 1.064, 1.033, 1.83, 1.721, 1.501, 1.254, 1.172, 1.464, 1.364, 0.877, 0.958];
-// the pause after each line (the reference breathes after the question, after « ten more minutes » and after the sail)
-const GAP = [.05, .05, .35, .15, .3, .1, .15, .3, .4, .05, .45, .3, .05, .25, .65, .5, .9];   // the last three lines hold long enough to read
+const DEN = [1.785, 1.421, 1.126, 1.147, 1.009, 0.79, 0.959, 0.943, 1.795, 1.479, 1.347, 1.135, 1.052, 1.22, 1.196, 0.789, 0.84];   // v2: af_heart
+// v2: each line starts when the reference reel says it (its music, used as is, stops on the door, rings on « alarm »
+// and comes back after « Open the door »), or just after the previous line when ours is longer; the last two lead by .35 s
+const R = [0, 1.4, 3.12, 5.3, 6.64, 7.86, 9.16, 10.74, 11.96, 14.34, 16.24, 18.46, 19.92, 20.86, 22.58, 24.28, 25.62];
 
 // on-screen captions: a small pill (the start of the sentence) above the big line, as in the reference
 const CAPS_FR = [
@@ -28,11 +29,11 @@ const D = EN ? DEN : DFR, CAPS = EN ? CAPS_EN : CAPS_FR, P = EN ? 'en' : 'fr';
 
 // clip k (0-based) plays from A[k] to B[k]; its caption holds until the next clip starts
 export const A = [], B = [];
-{ let t = .12; D.forEach((d, k) => { A.push(t); B.push(t + d); t += d + GAP[k]; }); }
+// each caption also stays up long enough to read (≤ 16 characters a second)
+{ let t = .12; D.forEach((d, k) => { const a = Math.max(R[k] - (k === 16 ? .35 : 0), t); A.push(a); B.push(a + d); t = Math.max(a + d + .08, a + CAPS[k][1].length / 16); }); }
 export const CLIPS = D.map((d, k) => ({ id: P + String(k + 1).padStart(2, '0'), a: A[k], b: B[k], pill: CAPS[k][0], big: CAPS[k][1], accent: k === 16 }));
-export const capEnd = k => k < 16 ? A[k + 1] : B[16] + GAP[16] - .3;
-
-const card = B[16] + GAP[16];
+const card = Math.max(26.4 - .35, B[16] + .35);   // the reel's music comes back at 26.4 s
+export const capEnd = k => k < 16 ? A[k + 1] : card - .3;
 export const T = { card, logo: card + .25, end: card + (EN ? 2.7 : 3.4) };   // the end card holds until its call to action can be read
 export const DUR = +T.end.toFixed(2);
 

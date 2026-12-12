@@ -1,121 +1,121 @@
 [
-{
-"id": "en01",
-"text": "If a pirate captain knocked on your door",
-"voice": "am_michael",
-"speed": 1.1,
-"lang": "en-us"
-},
-{
-"id": "en02",
-"text": "and asked you to join his crew,",
-"voice": "am_michael",
-"speed": 1.1,
-"lang": "en-us"
-},
-{
-"id": "en03",
-"text": "you'd say yes, right?",
-"voice": "am_michael",
-"speed": 1.1,
-"lang": "en-us"
-},
-{
-"id": "en04",
-"text": "He's coming tomorrow.",
-"voice": "am_michael",
-"speed": 1.1,
-"lang": "en-us"
-},
-{
-"id": "en05",
-"text": "Six in the morning.",
-"voice": "am_michael",
-"speed": 1.1,
-"lang": "en-us"
-},
-{
-"id": "en06",
-"text": "It's freezing.",
-"voice": "am_michael",
-"speed": 1.1,
-"lang": "en-us"
-},
-{
-"id": "en07",
-"text": "You barely slept.",
-"voice": "am_michael",
-"speed": 1.1,
-"lang": "en-us"
-},
-{
-"id": "en08",
-"text": "You hear him knock.",
-"voice": "am_michael",
-"speed": 1.1,
-"lang": "en-us"
-},
-{
-"id": "en09",
-"text": "You tell him, just ten more minutes.",
-"voice": "am_michael",
-"speed": 1.1,
-"lang": "en-us"
-},
-{
-"id": "en10",
-"text": "By the time you open that door,",
-"voice": "am_michael",
-"speed": 1.1,
-"lang": "en-us"
-},
-{
-"id": "en11",
-"text": "all you can see is his sail.",
-"voice": "am_michael",
-"speed": 1.1,
-"lang": "en-us"
-},
-{
-"id": "en12",
-"text": "That feeling right there?",
-"voice": "am_michael",
-"speed": 1.1,
-"lang": "en-us"
-},
-{
-"id": "en13",
-"text": "Remember it tomorrow",
-"voice": "am_michael",
-"speed": 1.1,
-"lang": "en-us"
-},
-{
-"id": "en14",
-"text": "when your alarm goes off.",
-"voice": "am_michael",
-"speed": 1.1,
-"lang": "en-us"
-},
-{
-"id": "en15",
-"text": "That's your dream knocking.",
-"voice": "am_michael",
-"speed": 1.1,
-"lang": "en-us"
-},
-{
-"id": "en16",
-"text": "Get out of bed.",
-"voice": "am_michael",
-"speed": 1.1,
-"lang": "en-us"
-},
-{
-"id": "en17",
-"text": "Open the door.",
-"voice": "am_michael",
-"speed": 1.1,
-"lang": "en-us"
-}
+ {
+  "id": "en01",
+  "text": "If a pirate captain knocked on your door",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "lang": "en-us"
+ },
+ {
+  "id": "en02",
+  "text": "and asked you to join his crew,",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "lang": "en-us"
+ },
+ {
+  "id": "en03",
+  "text": "you'd say yes, right?",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "lang": "en-us"
+ },
+ {
+  "id": "en04",
+  "text": "He's coming tomorrow.",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "lang": "en-us"
+ },
+ {
+  "id": "en05",
+  "text": "Six in the morning.",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "lang": "en-us"
+ },
+ {
+  "id": "en06",
+  "text": "It's freezing.",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "lang": "en-us"
+ },
+ {
+  "id": "en07",
+  "text": "You barely slept.",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "lang": "en-us"
+ },
+ {
+  "id": "en08",
+  "text": "You hear him knock.",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "lang": "en-us"
+ },
+ {
+  "id": "en09",
+  "text": "You tell him, just ten more minutes.",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "lang": "en-us"
+ },
+ {
+  "id": "en10",
+  "text": "By the time you open that door,",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "lang": "en-us"
+ },
+ {
+  "id": "en11",
+  "text": "all you can see is his sail.",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "lang": "en-us"
+ },
+ {
+  "id": "en12",
+  "text": "That feeling right there?",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "lang": "en-us"
+ },
+ {
+  "id": "en13",
+  "text": "Remember it tomorrow",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "lang": "en-us"
+ },
+ {
+  "id": "en14",
+  "text": "when your alarm goes off.",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "lang": "en-us"
+ },
+ {
+  "id": "en15",
+  "text": "That's your dream knocking.",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "lang": "en-us"
+ },
+ {
+  "id": "en16",
+  "text": "Get out of bed.",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "lang": "en-us"
+ },
+ {
+  "id": "en17",
+  "text": "Open the door.",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "lang": "en-us"
+ }
 ]

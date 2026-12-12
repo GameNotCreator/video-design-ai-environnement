@@ -25,3 +25,10 @@ EN (YouTube) : the reference's lines, « Luffy » replaced by « a pirate captai
   de second ni de musique de l'anime (pas à nous) ; un capitaine pirate au chapeau rouge (l'accent du film) ; les « dix
   minutes » passées sur le téléphone au lit (lumière du téléphone, horloge 6:00 → 6:02 → 6:10) ; quand il se lève, son
   téléphone se verrouille (cadenas rouge) ; vertical 9:16 ; écran de fin call to action (Télécharge maintenant + App Store).
+- v2 (12/12) : demande du client, verbatim : « teste la voix que tu as utilisée. Et utilise le même son que lui.
+  Détermine ce que c'est le son et va l'installer de YouTube MP3 ou un truc comme ça. »
+  Ce qui a changé : la musique est celle de la référence, « meaningful love (instrumental) » de Silo & Steven Cranberry
+  (identifiée avec Shazam ; YouTube refuse le téléchargement au cloud, donc tirée du reel lui-même, voix retirée) ; les
+  lignes commencent aux mêmes instants que dans la référence, pour que ses coupes de musique tombent au même endroit ;
+  voix testée contre celle de la référence : le français (ff_siwis) est dans le même registre et reste, l'anglais passe
+  de am_michael (grave) à af_heart ; l'alarme synthétisée est retirée (celle de la référence est dans la musique).

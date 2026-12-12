@@ -1,7 +1,8 @@
 """video-98 mix (« Qui frappe ? »), one per language (the voice-over times the film): python mix.py fr|en
-The voice (Kokoro: ff_siwis / am_michael) over catalogue #2 (4JZ-o3iAJv4, Can You Hear The Music), its swell at track
-25.0 s landing on « C'est ton rêve qui frappe » (event 'hit'), ducked under every line; the sea outside, three knocks
-on wood (three times), the clock's flips, the alarm until he gets up, the phone, the door, the padlock click.
+v2: the voice (Kokoro: ff_siwis / af_heart) over the reference reel's own music (« meaningful love (instrumental) »,
+Silo & Steven Cranberry), lifted out of the reel with its voice removed; the film's lines start where the reel's do, so
+the music is laid 1:1 and stops on the door, rings its alarm on « alarm » and comes back after « Open the door » as in
+the reel. The sea outside, three knocks on wood (three times), the clock's flips, the phone, the door, the padlock click.
 Run: . tools/env.sh && "$LIB/.venv/bin/python" mix.py fr"""
 import os, sys, json; HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, '../../tools'))
 from mixkit import *
@@ -19,11 +20,14 @@ for x in EV:
     s = int(x['t'] * SR); n = min(len(w), N - s); vo[s:s + n] += w[:n]; speak[s:s + n] = 1
 vo = vo / (np.abs(vo).max() + 1e-9)
 duck = np.convolve(speak, np.ones(int(.12 * SR)) / int(.12 * SR), 'same')
-# the music: its swell on the line « your dream knocking », quiet under the voice, fuller after the last line
-HIT, CARD = e('hit'), e('card'); mus = track('4JZ-o3iAJv4')
-off = 25.0 - HIT   # the track starts before the film (or, in English, a little after its start)
-place(mix, mus, max(off, 0), max(-off, 0), DUR - max(-off, 0), 1.0, .8, 1.4)
-mix *= (np.interp(tt, [0, HIT - .4, HIT, CARD, DUR], [.32, .32, .5, .55, .6]) * (1 - .45 * duck))[:, None]
+# the music, 1:1 with the reel; past 27.3 s it carries on from the bar that matches (reel 26.45 s = 5.37 s, measured),
+# then fades out under the end card. Level as in the reel: about 4 dB under the voice, barely ducked.
+CARD = e('card'); mus = track('reel-Dg04QQFOpy9'); CUT = 27.3
+place(mix, mus, 0, 0, min(CUT, DUR), 1.0, 0, .08)
+if DUR > CUT - .08: place(mix, mus, CUT - 21.08 - .08, CUT - .08, DUR - CUT + .08, 1.0, .08, 1.2)
+rv = np.sqrt(np.mean(vo[speak > 0] ** 2)) * .92; rm = np.sqrt(np.mean(mix[:int(min(CUT, DUR) * SR)] ** 2))
+g = 10 ** (-4 / 20) * rv / rm
+mix *= (g * np.interp(tt, [0, CARD, DUR], [1, 1, 1.1]) * (1 - .2 * duck))[:, None]
 add(mix, vo, 0, .92)
 # the sea outside, very low
 sea = lp(noise(DUR), 400)[:N] * (.6 + .4 * np.sin(2 * np.pi * tt / 3.1)); add(mix, norm(sea), 0, .012)
@@ -35,11 +39,7 @@ for x in EV:
     if ty == 'knock':
         for k in range(3): knock(at + k * .2 + rng.uniform(0, .015))
     if ty == 'flip': d = .03; add(mix, norm(bp(noise(d), 2000, 6000) * np.exp(-t_(d) / .005)), at, .03)
-    if ty == 'alarm':
-        stop = e('rise') + .3; k = 0
-        while at + k * .25 < stop:
-            if k % 4 != 3: add(mix, tone(2350, .11, .2) * np.minimum(1, (0.11 - t_(.11)) / .01 + .01), at + k * .25, .035)
-            k += 1
+    # (the alarm is the reel's own, in its music)
     if ty == 'phone': d = .02; add(mix, norm(bp(noise(d), 2500, 7000) * np.exp(-t_(d) / .004)), at, .02); add(mix, tone(1320, .12, .05), at + .1, .015)
     if ty == 'door':   # a slow creak, then the latch
         d = .7; f = 300 + 500 * t_(d) / d; cr = np.sin(2 * np.pi * np.cumsum(f) / SR) * (1 + .5 * np.sign(np.sin(2 * np.pi * 23 * t_(d)))) * np.sin(np.pi * t_(d) / d)
