@@ -9,6 +9,17 @@ Décision du 12 décembre 2026, fondée sur les relevés Metricool disponibles �
 
 Sur YouTube, les trois derniers résultats disponibles donnent 6, 1 et 2 vues. Les Shorts publics qui suivent n’ont pas encore de mesure exploitable. Sur TikTok, les onze derniers résultats disponibles sont à zéro, dont quatre vidéos et deux carrousels depuis le 9 décembre. Le compte allemand est confirmé par six identifiants identiques entre le calendrier et le rapport. Seul « Eine letzte Runde mit Nico » a une exclusion du fil Pour toi documentée. Le TikTok du 12 décembre à 10 h est déjà public et consomme le plafond du jour.
 
+## Couverture du relevé initial
+
+Du 1er décembre au 12 décembre 2026 à 11 h 49, heure de Zurich, le calendrier Metricool confirme 89 publications. Le rapprochement utilise le réseau et l’identifiant public exact. Les 58 publications chiffrées totalisent 28 850 vues, dont 13 sur des publications photo. Le record vidéo mesuré est de 1 289 vues.
+
+| Compte | Publications confirmées | Avec vues renseignées | Dont zéro vue | Sans ligne statistique | Ligne sans chiffre |
+|---|---:|---:|---:|---:|---:|
+| YouTube EN | 63 | 35 | 0 | 28 | 0 |
+| TikTok DE | 26 | 23 | 11 | 3 | 0 |
+
+Les deux rapports YouTube, « vidéos publiées sur la période » et « toutes les vidéos », concordent sur les 35 valeurs renseignées. Le second contient aussi deux vidéos publiées en novembre, hors périmètre. Avant d’interpréter l’effet du ralentissement, rechercher les chiffres des 31 publications encore absentes, en priorité ceux des Shorts des 10 et 11 décembre et du TikTok du 12 décembre à 10 h.
+
 ## Prochains essais
 
 - **EN** · Garder un épisode en écran partagé comme témoin. À plus de 72 h, les sept épisodes de cette série avaient une médiane de 1 068 vues contre 213 pour quatre autres formats, avec des sujets et créneaux différents. Pour le prochain essai inédit, ouvrir sur un curseur qui clignote sur une seule ligne de candidature vide, juste avant l’heure limite. « What would you type if the deadline were in 20 seconds? » Faire entendre le compte à rebours, fermer les distractions, montrer le premier mot écrit puis la confirmation. Comparer au témoin à 18 h et à âge équivalent. [Relevé du 6 décembre](2026-12-06/suivi.md#L148)
