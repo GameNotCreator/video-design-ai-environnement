@@ -37,3 +37,39 @@ Le test porte sur la première phrase de légende. La v94 présente tout de suit
 ## TikTok Brésil · statut observé
 
 « Travou na equação? Começa assim », prévu le 11 décembre à 19 h à São Paulo / 23 h à Zurich, est passé de `PUBLISHING` à `PUBLISHED`. Identifiant TikTok définitif `7718170460600552705`. Les statistiques du pilote pt-BR ne figurent pas encore dans le rapport. [Vidéo publique](https://www.tiktok.com/@welockin.korea/video/7718170460600552705) · [Metricool](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=2518426662452150442)
+
+
+## YouTube Corée · passage de l’après-midi
+
+| Créneau à Séoul | Créneau à Zurich | Titre et format | Statut vérifié | Liens |
+|---|---|---|---|---|
+| 12 décembre à 09 h | 12 décembre à 01 h | 같은 내기, 다른 결말. 넌 어느 쪽? · Short coréen v94 | `PUBLISHED` · ID 464576099 | [Short public](https://www.youtube.com/shorts/90OfvUbglBM) · [Metricool](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=3447828889824086931) |
+| 12 décembre à 18 h | 12 décembre à 10 h | 같은 다락방, 다른 작별. 넌 어느 쪽? · Short coréen v93 | `PENDING` · publication automatique · ID 464912360 · UUID `-5323186213366117285` | [Metricool](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-5323186213366117285) · [MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/dbe604b99db1d3d789729877da19f7365b2883e9/welockin3/2026-12-12/video-93-v1-ko-studio-mix.mp4) |
+
+L’occurrence de 04 h à São Paulo correspond à 16 h à Séoul et à 08 h à Zurich. Elle porte sur YouTube Corée. La marque `8650494` confirme la chaîne `UCTfh9F_XTrBTDltXp8s69-g` et le fuseau Europe/Zurich. Le calendrier confirme deux Shorts pour la journée de Séoul, espacés de neuf heures. Aucun nouvel échec YouTube n’apparaît.
+
+### La maison de famille · Claude v93
+
+Master `video/video-93/output/video-93_v1_en.mp4` au commit `eaa34f1945c8ab6b1746a8a21af30ec3c76b5ab7`, inédit sur cette chaîne. Les textes, dialogues écrits, compteurs, repère « 일요일 밤 », verdict et appel à l’action sont localisés en coréen. Les scènes, le cadre, le montage et le logo du studio sont conservés. Le carton inclut « 지금 다운로드 » et le badge App Store coréen. [Master studio](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/eaa34f1945c8ab6b1746a8a21af30ec3c76b5ab7/video/video-93/output/video-93_v1_en.mp4) · [Badge Apple](https://raw.githubusercontent.com/letswiftconf/letswift.kr/11b48b83fd05a29e0c955352bbf04201d96e6a3b/2020/images/app/Download_on_the_App_Store_Badge_KR_RGB_blk_100317.svg) · [Référence française](https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-595585964154273786) · [Référence anglaise](https://www.youtube.com/shorts/s3VqbHbp_w8)
+
+Le décodage complet, la lisibilité et les 732 horodatages vidéo ont été vérifiés. Export H.264 1080 × 1920, 30 i/s, 24,4 s. L’URL épinglée au commit `dbe604b99db1d3d789729877da19f7365b2883e9` répond HTTP 200 et livre les 3 767 111 octets contrôlés. SHA-256 `d2bbf7303e44d2ef148edfb995cf29310c2d61de4ea001c271e03dadba62360a`. [Livraison MP4](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/dbe604b99db1d3d789729877da19f7365b2883e9/welockin3/2026-12-12/video-93-v1-ko-studio-mix.mp4)
+
+Les 1 145 paquets AAC correspondent exactement au master. Le mix conserve « Stranger Things Main Theme » de L’Orchestra Cinématique, piste 1 du catalogue du propriétaire, et les bruitages studio. La montée musicale accompagne le verdict à 12,95 s. Les droits du morceau restent à vérifier selon les crédits. [Crédits](https://github.com/GameNotCreator/video-design-ai-environnement/blob/eaa34f1945c8ab6b1746a8a21af30ec3c76b5ab7/video/video-93/CREDITS)
+
+#### Légende YouTube
+
+“다락방 정리 좀 도와줄래?” 할머니, 할아버지 댁이 팔렸어요. 집을 비울 때까지 이틀 남았어요.
+
+위에선 아들이 폰만 보는 사이, 엄마가 혼자 상자를 정리해요. 아래에선 아들이 폰을 잠그고 엄마와 함께 짐을 정리해요. 어릴 때 그린 그림을 찾고, 그중 집을 그린 그림은 간직하기로 해요.
+
+WeLockIn으로 집중을 방해하는 앱을 차단해 보세요. 학생이 학생을 위해 만들었어요. iOS, Windows, macOS에서 사용할 수 있어요. welock.in
+
+#추억 #가족 #집중 #픽셀아트 #WeLockIn
+
+#### Suivi organique
+
+YouTube Corée affiche **6 735 vues sur sept Shorts mesurés** et deux abonnés. La v94 du matin et la v95 de la veille à 18 h ne remontent pas encore dans le rapport, après environ 7 h et 22 h. La v97 du match affiche 1 114 vues et 7 s de visionnage moyen à environ 46 h, et la v91 de la cabane affiche 1 095 vues et 9 s à environ 55 h. Les âges et les créneaux diffèrent. La courbe de rétention n’est pas disponible. [Match](https://www.youtube.com/shorts/bWj5g74mm3w) · [Cabane](https://www.youtube.com/shorts/C9SLDpoUSQE)
+
+Le test porte sur la première phrase de légende. La v93 commence par une réplique de la mère, à comparer à l’ouverture narrative de la v95, elle aussi longue de 24,4 s et diffusée à 18 h à Séoul. Les sujets diffèrent. Comparer les vues, le visionnage moyen et la rétention à âge proche lorsqu’ils remontent. [Short de référence](https://www.youtube.com/shorts/O326G7GifTo)
+
+Le pilote TikTok pt-BR « Travou na equação? Começa assim » est public et totalise **80 vues après environ neuf heures**. Portée, trafic « Pour toi », complétion et durée moyenne indisponibles. Une seule ligne pt-BR est mesurée. [TikTok public](https://www.tiktok.com/@welockin.korea/video/7718170460600552705)
