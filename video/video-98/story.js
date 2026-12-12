@@ -34,7 +34,7 @@ export const A = [], B = [];
 export const CLIPS = D.map((d, k) => ({ id: P + String(k + 1).padStart(2, '0'), a: A[k], b: B[k], pill: CAPS[k][0], big: CAPS[k][1], accent: k === 16 }));
 const card = Math.max(26.4 - .35, B[16] + .35);   // the reel's music comes back at 26.4 s
 export const capEnd = k => k < 16 ? A[k + 1] : card - .3;
-export const T = { card, logo: card + .25, end: card + (EN ? 2.7 : 3.4) };   // the end card holds until its call to action can be read
+export const T = { card, logo: card + .25, end: card + (EN ? 2.8 : 3.4) };   // the end card holds until its call to action can be read
 export const DUR = +T.end.toFixed(2);
 
 // the shots, each starting on a line (s = first clip, e = clip after the last)
