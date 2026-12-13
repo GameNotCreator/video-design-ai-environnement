@@ -1,5 +1,23 @@
 # WeLockIn · YouTube Corée et TikTok Brésil
 
+## Décisions du 13 décembre 2026 · Séoul et São Paulo
+
+[Relevé des 19 posts publics](2026-12-13/mesures.csv) · [Comparaisons à 24 et 72 h](2026-12-13/ages.csv) · [Bilan, sources et contrôles](2026-12-13/bilan.md)
+
+| Compte | Cumul depuis le 1er décembre | Record vidéo | Couverture | Médiane | Plafond dès le 13 |
+|---|---:|---|---:|---:|---|
+| YouTube KO | 6 735 | [Examen, 1 231](https://www.youtube.com/shorts/8RgaKM68Pbk) | 7/16 | 1 114 | 2 à 09 h et 18 h Séoul |
+| TikTok BR | 722 depuis le 11 au soir | [O último jogo do pai, 328](https://www.tiktok.com/@welockin.korea/video/7718402840858823944) | 3/3 | 301 | 2 à 10 h et 19 h São Paulo |
+
+**Maintenir deux créneaux maximum sur chaque compte.** Réduire si les deux derniers posts publics mesurés d’au moins 24 h ont chacun au plus 1 vue ou les trois derniers chacun au plus 10, avec au moins une mesure de 72 h ou plus dans le groupe. En l’absence de meilleur créneau documenté, conserver 18 h à Séoul ou 19 h à São Paulo. Après réduction, attendre deux nouvelles publications successives d’au moins 50 vues chacune mesurées entre 24 et 72 h, sans limitation active. Aucun rattrapage.
+
+- **KO** · Le [Short 98](https://www.youtube.com/shorts/jeZmMPSzFL4) du 13 à 09 h est **public**, vues inconnues. Une publication comptée à 14 h 02, aucune en attente. Les trois résultats mesurés les plus récents sont de 1 114, 1 095 et 989 vues à 68, 77 et 116 h. Pour le prochain écran partagé, retenir la première neige v88 et comparer la première phrase de description à celle du marché de Noël v95. Vérifier l’espace de neuf heures avant 18 h.
+- **BR** · Le [plein écran 98](https://www.tiktok.com/@welockin.korea/video/7718541349791812885) du 12 à 19 h est **public**. Les 93 vues à 7 h et les 328 vues du partagé à 16 h d’âge ne départagent pas les formats. Le seul résultat au-delà de 24 h est de 301 vues. Le 13 à 02 h 02, aucun post du jour compté ni programmé. Viser le plein écran à 10 h uniquement avec une nouvelle référence autorisée, puis le partagé à 19 h. Si seule la seconde option est disponible, retenir v95 et une ouverture sur l’échéance. Ne pas réutiliser v98, quelle que soit la version.
+- **Espacement** · Le 12 au Brésil, les mises en ligne à 10 h 05 min 01 s et 19 h 02 min 34 s ne sont séparées que de 8 h 57 min 33 s malgré les neuf heures prévues. Si l’heure réelle connue empêche les neuf heures, laisser le deuxième créneau libre. Ne déplacer aucun post existant.
+- **Aperçus** · Les trois Reels privés restent en attente, 0/3 livré. Conserver les quatre exclusions ci-dessous et les aperçus de « O pintor » en privé.
+
+## Historique des décisions du 12 décembre
+
 Décision du 12 décembre 2026, fondée sur les relevés Metricool disponibles à 11 h 49 à Zurich. Viser un million de vues organiques sur une vidéo. Le [relevé initial](2026-12-12/mesures.csv) couvre les publications du 1er au 12 décembre qui figurent dans les rapports.
 
 | Compte | Vues renseignées | Médiane | Meilleure publication | Plafond local en vigueur |
@@ -37,7 +55,7 @@ Le [film du matin](https://www.tiktok.com/@welockin.korea/video/7718402840858823
 
 ## Actualisation YouTube Corée · 13 décembre à 07 h 04 à Séoul
 
-Le [Short 98 v1](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-1167670877333600619) est programmé le 13 à 09 h à Séoul, 01 h à Zurich. Il reste en attente de publication. Réserver l’épisode 98 toutes versions confondues sur cette chaîne. Confirmer d’abord le statut de l’ID 465648086. Prochain format prévu en écran partagé avec un épisode inédit. [Journal et contrôle de livraison](2026-12-13/suivi.md) · [Mesures](2026-12-13/mesures.csv).
+Le [Short 98 v1](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-1167670877333600619) est programmé le 13 à 09 h à Séoul, 01 h à Zurich. Il reste en attente de publication. Réserver l’épisode 98 toutes versions confondues sur cette chaîne. Confirmer d’abord le statut de l’ID 465648086. Prochain format prévu en écran partagé avec un épisode inédit. [Journal et contrôle de livraison](2026-12-13/suivi.md) · [Mesures](2026-12-13/mesures-ko-0702.csv).
 
 Le plafond reste à deux Shorts par jour avec neuf heures d’écart minimum. Les trois derniers résultats mesurés sont de 1 114, 1 095 et 989 vues, à 61, 70 et 109 h. Le cumul renseigné est de 6 735 vues sur 7 des 15 Shorts publics, médiane 1 114 et maximum 1 231. Relever les résultats de la v98 vers 24 et 72 h, avec une attention au rappel sonore à 22 s. La v91 donne un repère à 09 h, de durée et de format différents.
 

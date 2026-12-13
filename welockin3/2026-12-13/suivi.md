@@ -35,7 +35,7 @@ Mots-clés · 동기부여, 아침 루틴, 집중력, 기상 습관, 미루는 �
 
 ## Mesures et décision
 
-[Relevé du 12 à 22 h 01 UTC](mesures.csv) · Entre le 1er et le 12 décembre, 15 Shorts publics, 7 avec vues, 2 lignes vides et 6 absentes. Les sept valeurs concordent entre les deux rapports YouTube. Cumul mesuré **6 735**, médiane **1 114**, meilleur Short [examen](https://www.youtube.com/shorts/8RgaKM68Pbk) **1 231** vers 121 h. Les heures indiquent l’âge au relevé, la date de mise à jour des compteurs est inconnue.
+[Relevé du 12 à 22 h 01 UTC](mesures-ko-0702.csv) · Entre le 1er et le 12 décembre, 15 Shorts publics, 7 avec vues, 2 lignes vides et 6 absentes. Les sept valeurs concordent entre les deux rapports YouTube. Cumul mesuré **6 735**, médiane **1 114**, meilleur Short [examen](https://www.youtube.com/shorts/8RgaKM68Pbk) **1 231** vers 121 h. Les heures indiquent l’âge au relevé, la date de mise à jour des compteurs est inconnue.
 
 | Créneau de Séoul | Short mesuré | Âge | Vues | Durée moyenne |
 |---|---|---:|---:|---:|
