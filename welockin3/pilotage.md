@@ -1,5 +1,15 @@
 # WeLockIn · YouTube Corée et TikTok Brésil
 
+## YouTube Corée · 14 décembre 2026 à 07 h 08 à Séoul
+
+[Suivi du passage et des aperçus](2026-12-14/suivi.md) · [Mesures Corée](2026-12-14/mesures-ko-0708.csv)
+
+**09 h Séoul / 01 h Zurich laissé libre.** [Première neige · 88](https://www.youtube.com/shorts/TV7J1wGGet0) et [Qui frappe ? · 98](https://www.youtube.com/shorts/jeZmMPSzFL4) sont confirmés publics le 13. Leurs vues et leurs heures réelles restent inconnues. Le créneau du matin est destiné à un plein écran inédit. Le 98 a déjà été publié et les 99 à 101 restent privés. Aucun rattrapage. Pour un prochain écran partagé, revérifier la disponibilité du 85, sans réservation.
+
+Le plafond reste à deux Shorts par jour, 09 h et 18 h, avec neuf heures minimum. Aucun envoi compté le 14 au contrôle. Les trois derniers résultats mesurés sont de 1 114, 1 095 et 989 vues à 85,10 h, 94,08 h et 133,09 h. Cumul de 6 735 vues sur 7 des 17 Shorts publics, médiane de 1 114 et record de [1 231](https://www.youtube.com/shorts/8RgaKM68Pbk). Deux lignes sans vues renseignées et huit absentes. Les seuils du 13 restent en vigueur.
+
+**Aperçus privés du lot de trois · 2/3 livrés au propriétaire.** DgrQXhsAZT5 (100) et DgLfAAUBb3b (101) livrés en MP4 pt-BR dans le fil. DgNhoVnRQVQ reste en attente du master 102. Aucun envoi automatique. Conserver « O pintor » en privé et les quatre exclusions du 12.
+
 ## Décisions du 13 décembre 2026 · Séoul et São Paulo
 
 [Relevé des 19 posts publics](2026-12-13/mesures.csv) · [Comparaisons à 24 et 72 h](2026-12-13/ages.csv) · [Bilan, sources et contrôles](2026-12-13/bilan.md)
@@ -14,7 +24,7 @@
 - **KO** · Le [Short 98](https://www.youtube.com/shorts/jeZmMPSzFL4) du 13 à 09 h est **public**, vues et heure réelle inconnues. [Première neige v88](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=4582585202308694385) à 18 h est **PENDING**, vérifié à 16 h 03 à Séoul. Les deux créneaux sont comptés, espacés de neuf heures au calendrier. [Mesures](2026-12-13/mesures-ko-1603.csv) et [suivi](2026-12-13/suivi.md). Maintenir le plafond de deux. Relever les heures publiques dès disponibilité. Comparer la première phrase de description en dialogue à celle du marché de Noël v95 à 24 et 72 h. Pour le prochain plein écran, vérifier une nouvelle référence autorisée, distincte de v98 et des aperçus privés.
 - **BR** · Le 13, 10 h laissé libre. [Uma tarde com a sua mãe, v95](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=8640418500635281203) programmé à 19 h à São Paulo, 23 h à Zurich. **PENDING** lors du contrôle à 16 h 06 au Brésil. Aucun public sur la journée à cette heure, un en attente. Vérifier le statut 466587321 avant tout nouvel essai. [Suivi](2026-12-13/suivi.md) · [Mesures à 16 h 05](2026-12-13/mesures-br-1605.csv). Garder deux créneaux maximum et neuf heures d'écart. À environ 21 h d'âge, le partagé v97 a 328 vues et le plein écran v98 en a 93, à des heures et durées différentes. Comparer l'échéance de la v95 à la question de la v97 à 24 et 72 h. Privilégier ensuite un plein écran inédit uniquement avec une référence vérifiée et autorisée. Réserver v95 et v98 toutes versions confondues. Garder « O pintor » en privé.
 - **Espacement** · Le 12 au Brésil, les mises en ligne à 10 h 05 min 01 s et 19 h 02 min 34 s ne sont séparées que de 8 h 57 min 33 s malgré les neuf heures prévues. Si l’heure réelle connue empêche les neuf heures, laisser le deuxième créneau libre. Ne déplacer aucun post existant.
-- **Aperçus** · Les trois Reels privés restent en attente, 0/3 livré. Conserver les quatre exclusions ci-dessous et les aperçus de « O pintor » en privé.
+- **Aperçus** · Au contrôle de 16 h 06 à São Paulo, les trois Reels privés restaient en attente. Voir le relevé du 14 à Séoul pour les livraisons ultérieures. Conserver les quatre exclusions ci-dessous et les aperçus de « O pintor » en privé.
 
 ## Historique des décisions du 12 décembre
 
@@ -62,7 +72,7 @@ Le plafond reste à deux Shorts par jour avec neuf heures d’écart minimum. Le
 ## Prochains essais
 
 - **KO** · Les deux Shorts du 10 décembre ont atteint 1 095 et 1 114 vues, avec 9 et 7 secondes de visionnage moyen. Garder les histoires en écran partagé comme témoin. Comparer la durée moyenne et les vues à 24 et 72 h à celles d’un épisode de durée et de créneau proches.
-- **BR** · Conserver le format historique comme témoin. Comparer les essais sur références à âge, créneau et durée proches. Faire varier une seule accroche à la fois. Pour le lot du 12 décembre, préparer séparément les aperçus privés de [DgNhoVnRQVQ](https://www.instagram.com/reel/DgNhoVnRQVQ/), [DgLfAAUBb3b](https://www.instagram.com/reel/DgLfAAUBb3b/) et [DgrQXhsAZT5](https://www.instagram.com/reel/DgrQXhsAZT5/). Les trois vidéos sources avec son manquent encore au contrôle du 13 décembre. Conserver le mix de chaque référence, ajouter les sous-titres pt-BR et le carton WeLockIn. Garder chaque demande en attente jusqu’à la livraison du MP4 correspondant. Aucun de ces aperçus ne doit être programmé.
+- **BR** · Conserver le format historique comme témoin. Comparer les essais sur références à âge, créneau et durée proches. Faire varier une seule accroche à la fois. Suivre séparément les aperçus privés de [DgNhoVnRQVQ](https://www.instagram.com/reel/DgNhoVnRQVQ/), [DgLfAAUBb3b](https://www.instagram.com/reel/DgLfAAUBb3b/) et [DgrQXhsAZT5](https://www.instagram.com/reel/DgrQXhsAZT5/). Seul DgNhoVnRQVQ manque au contrôle du 14 à Séoul. Les deux autres MP4 ont été livrés en privé. Conserver le mix de chaque référence, ajouter les sous-titres pt-BR et le carton WeLockIn. Garder chaque demande en attente jusqu’à la livraison du MP4 correspondant. Aucun de ces aperçus ne doit être programmé.
 - **Rythme** · Neuf heures minimum entre publications d’un même compte. Réduire si les vues successives déclenchent les seuils de la tâche. Sous cadence réduite, retenir le créneau documenté et laisser les autres libres. Respecter toute limitation active.
 
 ## Essai interne du 12 décembre · O pintor
@@ -77,12 +87,14 @@ Les deux versions restent des aperçus privés. Les [crédits](https://github.co
 
 Les identifiants sont ceux des Reels Instagram. Lire la dernière révision de la branche de Claude avant le montage. Rechercher les nouveaux identifiants dans les crédits et les traitements. Pour chaque extrait visionné, noter les secondes de la première action, des changements de plan, du retournement et de l’action finale. Indiquer si l’observation vient du Reel ou d’une adaptation.
 
-| Référence | Source vérifiée au 12 décembre | Leçon à tester |
+| Référence | Source vérifiée au 14 décembre | Leçon à tester |
 |---|---|---|
 | [Dg04QQFOpy9](https://www.instagram.com/reel/Dg04QQFOpy9/) | [Qui frappe ?, v3](https://github.com/GameNotCreator/video-design-ai-environnement/blob/21274f0f67097b349b9d18c23f438d07dcecb6ec/video/video-98/TREATMENT.md) | Faire entendre un signal, montrer ce qui part, réutiliser le signal au moment du choix. |
 | [DgsqsdkzCQX](https://www.instagram.com/reel/DgsqsdkzCQX/) | [Le peintre au milieu, v1](https://github.com/GameNotCreator/video-design-ai-environnement/blob/aa8a2fd82b1eff4562f1290b14f69680042f1ea9/video/video-99/TREATMENT.md) | Énigme visible, coupes à 2,80 et 4,57 s, question retournée au spectateur à 5,87 s. Geste physique à 19,62 s et marque à 22,2 s. |
+| [DgrQXhsAZT5](https://www.instagram.com/reel/DgrQXhsAZT5/) | [Une photo de ta vie · 100 v1](https://github.com/GameNotCreator/video-design-ai-environnement/blob/e316ccaa737a05bc3e5723184fd8731e544eae89/video/video-100/CREDITS) · livré en privé | Flash à 1,13 s, sortie du cadre après le verrou à 20,62 s. |
+| [DgLfAAUBb3b](https://www.instagram.com/reel/DgLfAAUBb3b/) | [Assez fort · 101 v1](https://github.com/GameNotCreator/video-design-ai-environnement/blob/e316ccaa737a05bc3e5723184fd8731e544eae89/video/video-101/CREDITS) · livré en privé | Appel imaginé à 8,13 s, verrou à 25,94 s et rappel de l’appel à 29 s. |
 
-À revoir dès que les médias deviennent accessibles, dans cet ordre · [DgNhoVnRQVQ](https://www.instagram.com/reel/DgNhoVnRQVQ/) · [DgLfAAUBb3b](https://www.instagram.com/reel/DgLfAAUBb3b/) · [DgrQXhsAZT5](https://www.instagram.com/reel/DgrQXhsAZT5/) · [DgrWtUgtMPc](https://www.instagram.com/p/DgrWtUgtMPc/) · [Dgy7690N2OP](https://www.instagram.com/p/Dgy7690N2OP/). Accès Instagram direct bloqué les 12 et 13 décembre. Les crédits de 98 v3 et 99 signalent des droits à vérifier sur les enregistrements de tiers.
+À revoir dès que les médias deviennent accessibles, dans cet ordre · [DgNhoVnRQVQ](https://www.instagram.com/reel/DgNhoVnRQVQ/) · [DgrWtUgtMPc](https://www.instagram.com/p/DgrWtUgtMPc/) · [Dgy7690N2OP](https://www.instagram.com/p/Dgy7690N2OP/). Accès Instagram direct bloqué les 12 et 13 décembre. Les crédits de 98 v3, 99, 100 et 101 signalent des droits à vérifier sur les enregistrements de tiers.
 
 ## Fabrication et mesure
 
