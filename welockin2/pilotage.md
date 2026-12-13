@@ -1,5 +1,11 @@
 # WeLockIn · YouTube anglais et TikTok Allemagne
 
+## Passage du 13 décembre à 07 h 05 · Europe/Zurich
+
+Le pilote plein écran allemand [Wer klopft um sechs an deiner Tür?](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-4985821361553389093) est **programmé** pour 10 h, ID 465921863, statut PENDING. Le plafond TikTok du 13 est atteint. Réserver l’épisode 98 toutes versions confondues sur ce compte. Vérifier sa publication effective, puis ses résultats vers 24 et 72 h. La question à la deuxième personne sert de témoin pour le prochain récit inédit de durée et de créneau proches.
+
+Aucun Short ajouté le matin. Pour YouTube, seul 18 h reste disponible sous réserve des contrôles de l’après-midi. Les compteurs relevés à 07 h sont inchangés. Aucune paire de reprise. Les quatre exclusions et la confidentialité des trois aperçus BR restent en vigueur. [Journal et crédits](2026-12-13/suivi.md) · [Relevé](2026-12-13/mesures-0700.csv)
+
 ## Décisions du 13 décembre 2026 · Zurich
 
 [Relevé des 90 posts publics](2026-12-13/mesures.csv) · [Comparaisons à 24 et 72 h](2026-12-13/ages.csv) · [Bilan, sources et contrôles](2026-12-13/bilan.md)
