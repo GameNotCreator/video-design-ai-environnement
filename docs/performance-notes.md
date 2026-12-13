@@ -1,6 +1,6 @@
 # Ce qui marche — stats réelles et règles qui en découlent
 
-Mise à jour : **2026-12-08** (analyse quotidienne ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
+Mise à jour : **2026-12-13** (bilan de la semaine ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
 - **stats privées Windsor.ai** (TikTok Studio + YouTube Studio : rétention seconde par seconde, pays, sources de
   trafic) → `docs/stats/2026-11-25/windsor_*.csv`, procédure `docs/stats/windsor.md` ;
 - stats publiques (`python3 tools/stats.py`) → `docs/stats/2026-11-25/youtube.csv`, `tiktok.csv`.
@@ -11,6 +11,20 @@ Instagram `mystudy.skills`, Facebook `Welockin` (Instagram et Facebook : reliés
 Limites : petits volumes (quelques centaines de vues), une vidéo par concept. Ce sont des tendances à confirmer, pas
 des lois. Une vidéo de moins de 48 h n'est pas encore jugée (video-17, video-22 au 25/11). Les chiffres YouTube de
 Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
+
+## Bilan de la semaine du 07 au 13/12 (rapport : `docs/reports/2026-12-13-semaine.md`)
+
+- **Cadence** : 6 vidéos FR par jour jusqu'au 08/12, puis 3 (08:00, 14:00, 21:00). Depuis la baisse, plus aucun TikTok
+  à 0 vue (les 4 du 08/12 14:00 → 09/12 00:00 y restent) ; les vues par vidéo ne changent pas.
+- **TikTok** : 18 vidéos visibles, 11 522 vues, médiane 655 (678 la semaine d'avant) ; 99 % des vues viennent du « Pour
+  toi », 3 s regardées en moyenne. Le plus bas : Le pari 313 (épisode produit). video-98 (format B, en anglais) 591 à 23 h.
+- **Instagram** : 16 914 vues sur 21 Reels (16 084 sur 34 la semaine d'avant), médiane 762 (164), 10 Reels au-dessus de
+  1 000, zappeurs médians 36 % (41 %), 12,2 s regardées (8,4 s). Créneaux : 08:00 4 percées sur 6, 21:00 3 sur 4 (FR),
+  00:00 2 sur 3, 14:00 0 sur 3, 18:00 0 sur 2. video-98 (anglais) 176 vues, 47 % de zappeurs à 23 h (pas encore jugée).
+- **Facebook** : plat, 170–250 vues par Reel (4 478 en tout) ; la poussée du 01–03/12 (6 Reels à 5 000–8 200) ne revient pas.
+- **YouTube** : 13 Shorts, 5 865 vues, médiane 224 (323) ; creux le 09–10/12 (20 à 74 vues), reprise depuis le 11/12
+  (Same roommate 731, Same star 1 048, Same teacher 978, Same mom 775).
+- **Règle changée** : le hook « Tag … » passe de test à règle (voir « Règles »).
 
 ## Analyse du 08/12 (12:50) : sur Instagram, le créneau ne décide plus rien ; c'est la vidéo
 
@@ -488,9 +502,9 @@ Historique (20/11) : le pixel 2.5D écrase le motion design plat (48 vues contre
   compte, c'est le taux de zappeurs (percées : ≤ 36 % ; échecs : ≥ 40 %), donc la frame 0 et le hook écrit.
   Ancienne règle (06/12, retirée le 08/12) : « pas de concept fort à 11:00 ni à 14:00 », d'après 0 percée sur 10 à ces
   créneaux la semaine du 30/11 et 4 Reels à 00:00 sous 300 vues ; le compte a changé depuis le 05/12 au soir.
-- **Hook « Tag … » (test du 07 au 13/12)** : 4 des 5 percées Instagram de la semaine du 30/11. Une seule a plus de 48 h
-  (La fête surprise) : c'est un test, pas encore une règle. Au 07/12 : 6 Reels « Tag … » de suite au-dessus de 1 250 sur Instagram
-  depuis le 05/12 18:00 ; mais 3 « Tag … » du 04/12 sous 200 ; sur TikTok, aucune différence de vues.
+- **Hook « Tag … » (règle depuis le 13/12, test du 07 au 13/12)** : sur Instagram, 18 Reels « Tag … » sur 33 dépassent
+  1 000 vues, contre 1 sur 21 pour « Sois honnête … » (tous de plus de 48 h ; le 04–05/12, même période : 4 sur 7 contre
+  1 sur 5). Toute nouvelle ligne de la série commence par « Tag le/la … qui … ». Sur TikTok, aucune différence (600–720 vues).
 - **Hook = une question sur la vie du spectateur, sujet à son heure (hypothèse du 28/11, à tester)** : Le sommeil
   (« t'as dormi à quelle heure hier ? », publié à 23 h) fait 1 287 vues Instagram contre 149–214 pour les autres. À tester
   sur deux vidéos (Le petit frère dimanche 20:00 « T'as promis quoi à ton petit frère ce week-end ? », Le job étudiant
