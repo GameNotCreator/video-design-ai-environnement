@@ -1,5 +1,22 @@
 # WeLockIn · YouTube anglais et TikTok Allemagne
 
+## Décisions du 13 décembre 2026 · Zurich
+
+[Relevé des 90 posts publics](2026-12-13/mesures.csv) · [Comparaisons à 24 et 72 h](2026-12-13/ages.csv) · [Bilan, sources et contrôles](2026-12-13/bilan.md)
+
+| Compte | Cumul depuis le 1er décembre | Record vidéo | Couverture | Médiane | Plafond dès le 13 |
+|---|---:|---|---:|---:|---|
+| YouTube EN | 28 822 | [One Library Seat, 1 289](https://www.youtube.com/shorts/dX5wZA8VqN8) | 35/64 | 965 | 1 à 18 h |
+| TikTok DE | 28 dont 13 photo | [Der Zug um 7:12 Uhr, 8](https://www.tiktok.com/@welockin.germany/video/7715187173913333025) | 24/26 | 0,5 | 1 à 10 h |
+
+**Maintenir les deux plafonds réduits.** Le calendrier ne compte aucune publication du 13, publique ou en attente, à 06 h 02. Les deux créneaux sont des maxima. Aucun rattrapage. Avant une remontée à deux, exiger deux publications ultérieures consécutives du même compte avec chacune au moins 50 vues relevées entre 24 et 72 h, sans limitation active. Conserver neuf heures d’écart minimum.
+
+- **EN** · Les trois derniers résultats exploitables sont de 2, 1 et 6 vues à 99, 108 et 132 h. Le [dernier match du père](https://www.youtube.com/shorts/mzolfyV-xlI) du 12 à 18 h est public, toujours sans ligne. Maintenir le test de titre interrogatif à 18 h. Témoin historique « Top or bottom? » et prochain épisode partagé proposé, le marché de Noël v95. N’introduire qu’une variation de titre, garder l’alternance avec des essais plein écran sur référence vérifiée.
+- **DE** · Douze zéros explicites consécutifs parmi les lignes reçues. Toujours aucune paire de reprise. L’avis TikTok vise uniquement [Nico](https://www.tiktok.com/@welockin.germany/video/7717969845580549415). Garder le plein écran et arrêter les tutoriels refusés. Prochain pilote proposé, v98 v1 avec question à la deuxième personne, sous-titres et carton allemands, uniquement avec le mix autorisé. Laisser libre si aucune source conforme ne convient.
+- **Aperçus BR** · Les trois Reels privés restent en attente, 0/3 livré. Conserver les quatre exclusions ci-dessous. Aucun de ces contenus ne peut servir à remplir un créneau.
+
+## Historique des décisions du 12 décembre
+
 Décision du 12 décembre 2026, fondée sur les relevés Metricool disponibles à 11 h 49 à Zurich. Viser un million de vues organiques sur une vidéo. Le [relevé initial](2026-12-12/mesures.csv) couvre les publications du 1er au 12 décembre qui figurent dans les rapports.
 
 | Compte | Vues renseignées | Médiane | Meilleure publication | Plafond local en vigueur |
