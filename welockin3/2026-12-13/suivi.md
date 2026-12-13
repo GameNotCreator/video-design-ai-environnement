@@ -1,4 +1,4 @@
-# WeLockIn Corée · 13 décembre 2026
+# WeLockIn Corée et Brésil · 13 décembre 2026
 
 ## YouTube · 09 h à Séoul · 01 h à Zurich
 
@@ -68,3 +68,27 @@ Une seule création au `2026-12-13T18:00:00+09:00` (Asia/Seoul), soit `2026-12-1
 Vers 70 h, pour les écrans partagés du soir, [le match](https://www.youtube.com/shorts/bWj5g74mm3w) compte 1 114 vues et 7 s de visionnage moyen, [le mémoire](https://www.youtube.com/shorts/jo175XBYtBY) comptait 549 vues et 12 s [à cet âge](ages.csv). Le match cumule deux fois plus de vues, avec 5 s de visionnage moyen en moins. Les sujets diffèrent. Sur la marque source, [Same star, two shows](https://www.youtube.com/watch?v=7SI0yEecA6M) atteint 981 vues et 6 s à environ 27 h. Le contraste autour d'un rendez-vous est une piste narrative, sans comparaison chiffrée entre publics.
 
 **Essai.** Ouvrir la description par la réplique « 눈 온다! 내려올래? » et comparer avec l'échéance du [marché de Noël v95](https://www.youtube.com/shorts/O326G7GifTo) du 11 à 18 h. Les deux épisodes durent 24,3 et 24,4 s, avec verrou à 0,8 s, même montée musicale, texte à 17,3 s et carton à 21,1 s. Mesurer les vues, le visionnage moyen et la rétention aux transitions à 24 et 72 h si disponibles. Aucune mesure du témoin à ce stade. Le changement d'histoire empêche d'isoler complètement l'effet du dialogue. Prochain essai en plein écran uniquement avec une référence vérifiée, inédite et autorisée. Les exclusions et les trois aperçus brésiliens privés restent inchangés.
+
+## TikTok Brésil · 10 h à São Paulo · 14 h à Zurich
+
+**Créneau laissé libre.** Passage du 13 à 07 h à São Paulo pour le plein écran de 10 h (America/Sao_Paulo), soit 14 h Europe/Zurich, `2026-12-13T14:00:00+01:00`. getBrandSettings et les liens des trois vidéos publiques confirment Welockin3 8650494, @welockin.korea, marché pt-BR. Les identifiants correspondent au calendrier. Aucun post du jour en attente ou public au contrôle initial ni à 14 h 39 au Brésil. Le dernier était public le 12 à 19 h 02 min 34 s, soit 14 h 57 min 26 s avant le créneau. Aucun nouveau MP4, transfert, ID ou envoi Metricool. Pas de rattrapage.
+
+### Disponibilité des références
+
+- [Qui frappe ?](https://github.com/GameNotCreator/video-design-ai-environnement/tree/d03e05eee0269388bb7663d044a46f176040080b/video/video-98), épisode 98, est déjà public sur ce compte. Toutes les versions sont réservées. Les deux versions de « O pintor » restent privées. Les [crédits du 99](https://github.com/GameNotCreator/video-design-ai-environnement/blob/d03e05eee0269388bb7663d044a46f176040080b/video/video-99/CREDITS) laissent les droits de l'enregistrement de Khian et de « Love Me » de JMSN à vérifier. Le [100](https://github.com/GameNotCreator/video-design-ai-environnement/blob/d03e05eee0269388bb7663d044a46f176040080b/video/video-100/CLAIM) ne contient que la réservation de Claude.
+- Les sept liens Instagram du [pilotage](../pilotage.md) ont renvoyé HTTP 403 au niveau du proxy Cloud avec yt-dlp. Aucun accès supplémentaire constaté au second contrôle. DgrWtUgtMPc et Dgy7690N2OP n'ont pas pu être visionnés. La recherche par identifiant dans le dépôt, les fichiers disponibles, Drive et Descript n'a pas fourni de nouvelle vidéo exploitable.
+- Aperçus pt-BR en attente, **0/3 livré**. [DgNhoVnRQVQ](https://www.instagram.com/reel/DgNhoVnRQVQ/) et [DgLfAAUBb3b](https://www.instagram.com/reel/DgLfAAUBb3b/) restent sans média. [DgrQXhsAZT5](https://www.instagram.com/reel/DgrQXhsAZT5/) est cité dans le [script 99](https://github.com/GameNotCreator/video-design-ai-environnement/blob/d03e05eee0269388bb7663d044a46f176040080b/video/video-99/script.md#L8) sans son MP4. Conserver ces demandes séparées et privées. Maintenir les quatre exclusions du 12 décembre, dérivés compris.
+
+### Résultats brésiliens
+
+[Relevé de 07 h 01](mesures-br-0701.csv) et [contrôle de 14 h 39](mesures-br-1439.csv) à São Paulo. Les trois statuts sont **PUBLISHED**, audience publique. Chiffres identiques aux deux relevés, sans addition des observations successives.
+
+| Vidéo publique et lien Metricool | Créneau BR | Vues | Âge à 07 h 01 | Âge à 14 h 39 |
+|---|---|---:|---:|---:|
+| [Travou na equação?](https://www.tiktok.com/@welockin.korea/video/7718170460600552705) · [464530311](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=2518426662452150442) · exclu | 11 à 19 h | 301 | 35,97 h | 43,61 h |
+| [O último jogo do pai](https://www.tiktok.com/@welockin.korea/video/7718402840858823944) · [465022127](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-7930260954891268392) · partagé | 12 à 10 h | 328 | 20,94 h | 28,58 h |
+| [Quem bate à sua porta às 6 da manhã?](https://www.tiktok.com/@welockin.korea/video/7718541349791812885) · [465498162](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-4874251939922164710) · plein écran | 12 à 19 h | 93 | 11,98 h | 19,62 h |
+
+**722 vues sur 3 vidéos mesurées sur 3**, médiane 301, record 328. Cohorte pt-BR uniquement. Les deux films du 12 totalisent 421 vues observées. À environ 20 h d'âge, 328 vues pour le partagé et 93 pour le plein écran, chacun avec quatre mentions J'aime. Chaque combinaison de format et d'heure n'a qu'une observation. Le récit, la durée (24,4 et 29,97 s) et l'heure diffèrent. Aucun gagnant établi. Revoir à 24 et 72 h. Aucune donnée à 72 h, pas encore trois journées comparables. Portée, complétion, visionnage moyen, part « Pour toi », sauvegardes, courbe de rétention et éligibilité restent inconnus. Aucun signal explicite de restriction, de quota ou d'erreur sur ces trois publications.
+
+**Décision.** Plafond inchangé de deux par jour, espacement minimum de neuf heures. Les deux vidéos de plus de 24 h ont 328 et 301 vues. Sur la marque source, [le récit de la mère et du train](https://www.tiktok.com/@welockin.study/video/7718309305786666273) comptait 622 vues et 4 s de visionnage moyen à environ 27 h. Cette situation familiale motive le choix de la [v95](https://github.com/GameNotCreator/video-design-ai-environnement/tree/d03e05eee0269388bb7663d044a46f176040080b/video/video-95) pour le passage indépendant du soir. Si disponible à 19 h, tester une échéance en première phrase de légende, « Você só tem uma tarde com a sua mãe. », face à la question de la v97. Attendre un témoin partagé de durée proche à 19 h avant d'attribuer un effet à la formulation.
