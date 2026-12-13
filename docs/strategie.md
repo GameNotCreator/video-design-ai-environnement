@@ -71,6 +71,19 @@ celle-là par exemple (exactement) https://www.instagram.com/reel/Dg04QQFOpy9/ ,
   deux cartons de texte qui retournent la phrase ; il verrouille son téléphone et s'assoit au bureau au lever du jour ;
   phrase finale en carton, puis l'écran de fin call to action. Lignes du backlog : 80 à 84.
 
+## 0e. Demande du 13/12 (soir) : Instagram en anglais (test)
+
+Le client, le 13/12 : « Passe en anglais sur la langue du insta pour voir si ça marche bien ».
+
+- **Instagram** reçoit la version **anglaise** de chaque vidéo, avec une légende et un premier commentaire en anglais :
+  pour la série, la version EN faite pour YouTube (même vidéo, même jour, même créneau que le FR) ; le format B est déjà
+  en anglais. **TikTok et Facebook restent en français**, YouTube en anglais (inchangé).
+- Concrètement : un post Metricool FR pour TikTok + Facebook, et un post Instagram seul avec la vidéo EN, à la même heure.
+- **Premier post** : Les échecs de papi (EN), 13/12 22:00 (id 466703105).
+- **Bilan** au bilan du dimanche 20/12 (vidéos de plus de 48 h) contre la semaine FR du 07 au 13/12 : médiane 762 vues,
+  10 Reels sur 21 au-dessus de 1 000, 36 % de zappeurs, 12,2 s regardées. Repère : video-98 (anglais) 176 vues et 47 %
+  de zappeurs à 23 h. On ne revient au français que si le client le demande.
+
 ## 1. Demandes du client du 01/12
 
 | Demande | Ce que ça change |
