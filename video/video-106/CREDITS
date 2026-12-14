@@ -1,0 +1,24 @@
+video-106 « Tout ce que tu crois » — third-party material and licences
+
+Reference (not included in this folder, except its soundtrack)
+- Structure, shot, poses, captions and words: a reel (instagram.com/reel/DfA7T5kIQWc) sent by the client as a model
+  (14/12), by « i.am_azyy ». None of its images are used: every image is drawn in code, and the character is a generic
+  stylised one, not the creator.
+
+Soundtrack
+- assets/reel-audio.m4a: the reference reel's own audio (its voice over its music), as it is, 0–14.93 s, swear words
+  included. Same choice as video-98 v3 (client, 12/12: keep the reel's own voice and its language). Another creator's
+  recording: rights not verified. Its music was not identified.
+- mouth.json: computed from that audio (loudness of the voice band) to move the character's mouth.
+- Added on top (synthesised in mix.py): the padlock click, the end chime.
+
+Code
+- main.js, story.js, mix.py, build.sh: written for this studio (2D canvas). Render tools: lemo-opuscar core (MIT).
+
+Fonts (SIL Open Font License 1.1, licence texts in fonts/)
+- Figtree — Erik Kennedy. Crimson Pro — Jacques Le Bailly. Gloock — Duarte Pinheiro.
+  Source: https://github.com/google/fonts/tree/main/ofl
+
+Images
+- assets/logo-mascot.png: the WeLockIn logo, from welock.in (the client's own brand).
+- assets/app-store-badge.svg: Apple's official "Download on the App Store" badge, used unaltered.
