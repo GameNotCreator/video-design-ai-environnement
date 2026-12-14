@@ -1,0 +1,21 @@
+video-111 « Le filon » — third-party material and licences
+
+Reference (not included in this folder, except its soundtrack)
+- Structure and scenes: a reel (instagram.com/reel/DgGnpEtxTrc) sent by the client as a model
+  (14/12), by « olidark01 ». None of its images are used: every image is drawn in code.
+
+Soundtrack
+- assets/reel-audio.m4a: the reference reel's own audio (a song, no voice), as it is, 0–15.03 s.
+  Another creator's recording: rights not verified. The song was not identified (no track listed on the reel).
+- Added on top (synthesised in mix.py): the padlock click, the pickaxe hit, the end chime.
+
+Code
+- main.js, story.js, mix.py, build.sh: written for this studio (2D canvas). Render tools: lemo-opuscar core (MIT).
+
+Fonts (SIL Open Font License 1.1, licence texts in fonts/)
+- Figtree — Erik Kennedy. Crimson Pro — Jacques Le Bailly. Gloock — Duarte Pinheiro.
+  Source: https://github.com/google/fonts/tree/main/ofl
+
+Images
+- assets/logo-mascot.png: the WeLockIn logo, from welock.in (the client's own brand).
+- assets/app-store-badge.svg: Apple's official "Download on the App Store" badge, used unaltered.
