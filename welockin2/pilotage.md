@@ -1,5 +1,22 @@
 # WeLockIn · YouTube anglais et TikTok Allemagne
 
+## Décisions du 14 décembre 2026 · Europe/Zurich
+
+[Relevé des 91 publications](2026-12-14/mesures.csv) · [Mesures à âge proche](2026-12-14/ages.csv) · [Bilan et sources](2026-12-14/bilan.md)
+
+**Plafonds maintenus dès le 14.** À 06 h 06, aucun post public ou en attente pour la journée sur ces deux comptes. Au moins neuf heures réelles entre deux publications, y compris à minuit. Aucun rattrapage.
+
+| Réseau | Cumul mesuré depuis le 1er | Mesurés / publics | Médiane | Record vidéo | Seul créneau |
+|---|---:|---:|---:|---|---|
+| EN · YouTube | 28 826 | 36/64 | 947 | [1 289](https://www.youtube.com/shorts/dX5wZA8VqN8) | 18 h |
+| DE · TikTok | 28 dont 13 en photo | 25/27 | 0 | [8](https://www.tiktok.com/@welockin.germany/video/7715187173913333025) | 10 h |
+
+- **EN** · À partir de 24 h, les trois plus récents mesurés font 2, 2 et 1 vue, tous au-delà de 72 h. Garder le test du titre interrogatif à 18 h sur écran partagé, avec « Top or bottom? » comme témoin. Le 97 est public, ses vues manquent. Vérifier le 95 avant toute utilisation. Garder aussi des essais de motivation plein écran sur référence autorisée.
+- **DE** · [Wer klopft um sechs an deiner Tür?](https://www.tiktok.com/@welockin.germany/video/7718711601271950625) est public le 13 à 10 h 03, zéro à 20,052 h. Revoir à 24 et 72 h. Les trois précédents mesurés à partir de 24 h sont à zéro, encore sous 72 h. Conserver le plein écran uniquement. Utiliser la question du 98 comme témoin, tester la formulation affirmative sur une référence inédite en prévisualisation. Ni nouvelle version du 98 ni reprise de Nico.
+- **Reprise** · Aucune paire qualifiée. Pour chaque compte, documenter deux nouvelles publications consécutives à au moins 50 vues chacune entre 24 et 72 h sans limitation active avant de rétablir les deux créneaux.
+
+**Références** · Les crédits des épisodes 103 et 104 identifient les deux nouveaux Reels. Voir la bibliothèque. Les deux aperçus pt-BR restent à produire en privé. Lot antérieur inchangé à 2/3, DgNhoVnRQVQ en attente. Maintenir les quatre exclusions et la confidentialité des aperçus.
+
 ## Passage du 13 décembre à 07 h 05 · Europe/Zurich
 
 Le pilote plein écran allemand [Wer klopft um sechs an deiner Tür?](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-4985821361553389093) est **programmé** pour 10 h, ID 465921863, statut PENDING. Le plafond TikTok du 13 est atteint. Réserver l’épisode 98 toutes versions confondues sur ce compte. Vérifier sa publication effective, puis ses résultats vers 24 et 72 h. La question à la deuxième personne sert de témoin pour le prochain récit inédit de durée et de créneau proches.
@@ -58,7 +75,7 @@ Exclure ces quatre vidéos de toute nouvelle programmation sur les quatre compte
 
 [Suivi du soir](2026-12-12/suivi.md#passage-de-laprès-midi--16-h-03-à-zurich) · [mesures](2026-12-12/mesures-1603.csv). Les vues et les plafonds restent inchangés. Les deux comptes ont chacun trois résultats consécutifs à dix vues ou moins après 24 h, dont un au moins après 72 h. Conserver un seul créneau par compte. Le TikTok de 10 h est public. Le [Short 97 à 18 h](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=5626385970416534682) est programmé et reste à confirmer. Le test porte sur la question du titre, avec « Same dad, two sons » comme point de comparaison à 18 h. Les trois aperçus privés du Brésil restent hors programmation.
 
-## Prochains essais
+## Essais définis avant le bilan du 14 décembre
 
 - **EN** · Garder un épisode en écran partagé comme témoin. À plus de 72 h, les sept épisodes de cette série avaient une médiane de 1 068 vues contre 213 pour quatre autres formats, avec des sujets et créneaux différents. Comparer le prochain essai sur référence au témoin à 18 h et à âge équivalent. [Relevé du 6 décembre](2026-12-06/suivi.md#L148)
 - **DE** · Utiliser une référence visionnée distincte des aperçus privés du Brésil. Garder les sous-titres allemands et comparer la rétention avec les publications au même créneau et à âge équivalent. Laisser le créneau libre si aucun montage conforme n’est disponible.
@@ -66,14 +83,16 @@ Exclure ces quatre vidéos de toute nouvelle programmation sur les quatre compte
 
 ## Bibliothèque de références
 
-**Point sur les aperçus privés du Brésil · 14 décembre UTC.** [Suivi par identifiant](https://github.com/GameNotCreator/video-design-ai-environnement/blob/04c338cd61cbc55c6d56b0f92542a4227d2976ea/welockin3/2026-12-14/references-br.md). Les épisodes 100 et 101 correspondent à [DgrQXhsAZT5](https://www.instagram.com/reel/DgrQXhsAZT5/) et [DgLfAAUBb3b](https://www.instagram.com/reel/DgLfAAUBb3b/), livrés en privé. Les crédits du 102 confirment [Dg3V7VHTgos](https://www.instagram.com/reel/Dg3V7VHTgos/), aperçu de « L’abeille » livré séparément. [DckTBPMhzwy](https://www.instagram.com/reel/DckTBPMhzwy/) et [DeZyi7nK4IZ](https://www.instagram.com/reel/DeZyi7nK4IZ/) restent à identifier dans les prochaines sources. Ces aperçus ne sont pas destinés à la programmation automatique.
+**Point sur les aperçus privés du Brésil · 14 décembre UTC.** [Suivi par identifiant](https://github.com/GameNotCreator/video-design-ai-environnement/blob/04c338cd61cbc55c6d56b0f92542a4227d2976ea/welockin3/2026-12-14/references-br.md). Les épisodes 100 et 101 correspondent à [DgrQXhsAZT5](https://www.instagram.com/reel/DgrQXhsAZT5/) et [DgLfAAUBb3b](https://www.instagram.com/reel/DgLfAAUBb3b/), livrés en privé. Les crédits du 102 confirment [Dg3V7VHTgos](https://www.instagram.com/reel/Dg3V7VHTgos/), aperçu de « L’abeille » livré séparément. [DckTBPMhzwy](https://www.instagram.com/reel/DckTBPMhzwy/) et [DeZyi7nK4IZ](https://www.instagram.com/reel/DeZyi7nK4IZ/) sont identifiés dans les crédits des 103 et 104. Les aperçus pt-BR restent à faire séparément. Ces aperçus ne sont pas destinés à la programmation automatique.
 
 Les identifiants sont ceux des Reels Instagram. Lire la dernière révision de la branche de Claude avant le montage. Rechercher les nouveaux identifiants dans les crédits et les traitements. Pour chaque extrait visionné, noter les secondes de la première action, des changements de plan, du retournement et de l’action finale. Indiquer si l’observation vient du Reel ou d’une adaptation.
 
-| Référence | Source vérifiée au 12 décembre | Leçon à tester |
+| Référence | Source vérifiée au 14 décembre | Leçon à tester |
 |---|---|---|
 | [Dg04QQFOpy9](https://www.instagram.com/reel/Dg04QQFOpy9/) | [Qui frappe ?, v3](https://github.com/GameNotCreator/video-design-ai-environnement/blob/21274f0f67097b349b9d18c23f438d07dcecb6ec/video/video-98/TREATMENT.md) | Faire entendre un signal, montrer ce qui part, réutiliser le signal au moment du choix. |
 | [DgsqsdkzCQX](https://www.instagram.com/reel/DgsqsdkzCQX/) | [Le peintre au milieu, v1](https://github.com/GameNotCreator/video-design-ai-environnement/blob/aa8a2fd82b1eff4562f1290b14f69680042f1ea9/video/video-99/TREATMENT.md) | Énigme visible, coupes à 2,80 et 4,57 s, question retournée au spectateur à 5,87 s. Geste physique à 19,62 s et marque à 22,2 s. |
+| [DckTBPMhzwy](https://www.instagram.com/reel/DckTBPMhzwy/) | [Break the pattern · crédits 103](https://github.com/GameNotCreator/video-design-ai-environnement/blob/a2fb7724a52d5e2c5675827828d68cf08b2384b2/video/video-103/CREDITS) · source retrouvée le 14, aperçu pt-BR à faire en privé | Œil dès 0 s, rupture à 7 s, verrou à 8,55 s, ouverture du cadre à 9,08 s. |
+| [DeZyi7nK4IZ](https://www.instagram.com/reel/DeZyi7nK4IZ/) | [Locked in · crédits 104](https://github.com/GameNotCreator/video-design-ai-environnement/blob/a2fb7724a52d5e2c5675827828d68cf08b2384b2/video/video-104/CREDITS) · source retrouvée le 14, aperçu pt-BR à faire en privé | Déni à 0 s, pivot à 6,30 s, verrou à 8,98 s, réponse à 12,95 s. |
 
 À revoir dès que les médias deviennent accessibles, dans cet ordre · [DgNhoVnRQVQ](https://www.instagram.com/reel/DgNhoVnRQVQ/) · [DgrWtUgtMPc](https://www.instagram.com/p/DgrWtUgtMPc/) · [Dgy7690N2OP](https://www.instagram.com/p/Dgy7690N2OP/). Accès Instagram direct bloqué le 12 décembre. Les crédits de 98 v3 et 99 signalent des droits à vérifier sur les enregistrements de tiers.
 
