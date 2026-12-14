@@ -90,3 +90,31 @@ Le 98 est passé de 93 à 549 vues. Éviter de trancher sur les premières heure
 Essai du 110 à 10 h, durée proche du 97 (24,4 s), premier plein écran du matin. Comparaison descriptive avec le 97, car le sujet et le format diffèrent. Dans la légende, la question initiale est le seul paramètre retenu pour le prochain test. La formulation témoin « Era só mais um vídeo. » reste une proposition interne, sans seconde publication du film. À 24 et 72 h, vérifier notamment la tenue de l’audience entre le verrou et la sortie. Le 98 sert de repère de format à une heure différente.
 
 Conserver le plafond de deux TikToks. Les trois derniers résultats de plus de 24 h sont 549, 611 et 302. Au passage du soir, abandonner le créneau de 19 h si l’heure réelle du 110 ne permet pas neuf heures d’intervalle. Privilégier alors le prochain créneau normal. Aucun déplacement ni rattrapage. Les règles de la pause YouTube sont inchangées.
+
+## TikTok Brésil · passage de 16 h à São Paulo le 14 décembre
+
+[Calendrier Welockin3](https://app.metricool.com/planner/calendar?blogId=8650494) · [Relevé à 16 h 00 min 06 s](mesures-br-1600.csv) · [Aperçu du 111](references-br.md#dggnpetxtrc)
+
+### Créneau de 19 h laissé libre
+
+La marque 8650494, TikTok @welockin.korea et Europe/Zurich ont été vérifiés au début et à la fin. Calendrier du 10 au 16, puis nouvelle lecture du 13 au 16 à 16 h 01 à São Paulo. Un TikTok public le 14, aucun en attente sur ce compte. Aucun envoi supplémentaire, déplacement ou rattrapage. Aucune erreur de publication, nouvelle demande d’approbation, reconnexion, restriction de compte ou limite de quota signalée pour TikTok.
+
+- **[Quantos dias cabem em “só mais um vídeo”?](https://www.tiktok.com/@welockin.korea/video/7719145418633809173)** · [Metricool 467400034](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=2403077880133404547), statut PUBLISHED. Épisode 110 en plein écran, version instrumentale. Livraison, source et crédits consignés au passage de 07 h. Créneau initial du 14 à 10 h à São Paulo, 14 h à Zurich.
+- Les statistiques du 110 restent absentes, y compris à la relecture du 14 seul. Le calendrier fournit l’heure prévue. L’horodatage déduit des 32 bits de poids fort de l’identifiant public `7719145418633809173` indique une création du média à 13 h 06 min 36 s UTC, soit 10 h 06 min 36 s à São Paulo et 14 h 06 min 36 s à Zurich. Sur les quatre précédents, la création précède la publication rapportée de 0 à 15 secondes. L’heure effective est à confirmer et reste vide dans le CSV.
+- Le 14 à 19 h à São Paulo (22 h UTC, 23 h à Zurich), l’écart depuis cette création serait de 8 h 53 min 24 s. La marge de neuf heures manque. Aucun média de diffusion du soir préparé ni programmé. Aucune intervention YouTube.
+
+### Suivi de la cohorte pt-BR
+
+Depuis [le 11 à 19 h 03](https://www.tiktok.com/@welockin.korea/video/7718170460600552705), les cinq publications sont confirmées au calendrier. Quatre liens des statistiques concordent par identifiant, une ligne manque, aucun zéro de vues n’est rapporté. Aucune ancienne publication coréenne intégrée. Cumul de 1 552 vues et médiane de 425,5 sur quatre observations d’âges différents. Aucun changement depuis le relevé du matin sur ces quatre vidéos. La portée, la complétion, « Pour toi », la rétention, la durée moyenne, les sauvegardes et l’éligibilité restent inconnues. Zéro partage rapporté sur les quatre.
+
+| Format et créneau | Vues de la dernière mesure | Âge en heures | Plus proche de 24 h à ±6 h |
+|---|---:|---:|---|
+| Partagé 10 h · [97](https://www.tiktok.com/@welockin.korea/video/7718402840858823944) | 611 | 53,918 | [328 à 20,943 h](../2026-12-13/mesures-br-0701.csv) |
+| Partagé 19 h · [95](https://www.tiktok.com/@welockin.korea/video/7718912393111178503) | 90 | 20,959 | 90 à 20,959 h |
+| Plein écran 19 h · [98](https://www.tiktok.com/@welockin.korea/video/7718541349791812885) | 549 | 44,959 | [93 à 21,049 h](../2026-12-13/mesures-br-1605.csv) |
+| Plein écran 10 h · [110](https://www.tiktok.com/@welockin.korea/video/7719145418633809173) | — | — | Ligne absente |
+| Tutoriel exclu 19 h · historique seul | 302 | 68,944 | 80 à 20,959 h |
+
+Vers 21 h d’âge à 19 h, 90 vues pour le 95 et 93 pour le 98, chacun seul dans sa catégorie. Durées de 24,4 s et 29,97 s, histoires et traitements différents. Pas de format gagnant identifiable. Le 97 à 10 h est le record local. Sur la marque d’origine, [97](https://www.tiktok.com/@welockin.study/video/7718680353094880551) atteint 652 vues et [98](https://www.tiktok.com/@welockin.study/video/7718510825622818081) 600 avec 3 s de visionnage moyen chacun. Observer la rétention du 110 entre le verrou à 3,60 s et la sortie à 4,27 s dès que disponible. Les publics sont distincts.
+
+Les trois derniers résultats mesurés à partir de 24 h sont 549, 611 et 302. Aucune baisse du plafond. Le seul point dans la fenêtre de 72 h est celui du tutoriel exclu. Les journées des 12 et 13 donnent 877 et 90 vues à âge proche de 24 h sur deux puis une publication. Trois jours comparables manquent. Conserver un partagé inédit au prochain 10 h si admissible. Pour le prochain plein écran comparable, varier seulement la question ou l’affirmation en première phrase de légende. Ne pas réutiliser le 110.

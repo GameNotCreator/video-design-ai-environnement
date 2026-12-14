@@ -1,5 +1,15 @@
 # WeLockIn · YouTube Corée et TikTok Brésil
 
+## TikTok Brésil · 14 décembre 2026 à 16 h à São Paulo
+
+**[Lá fora](https://www.tiktok.com/@welockin.korea/video/7719145418633809173) publié** · [Metricool 467400034](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=2403077880133404547) · [Mesures](2026-12-14/mesures-br-1600.csv) · [Journal](2026-12-14/suivi.md)
+
+Un TikTok public le 14 et aucun en attente. Le créneau de 19 h à São Paulo, 23 h à Zurich, reste libre. L’identifiant TikTok indique une création vers 10 h 06 min 36 s. Le rapport ne donne pas encore la seconde de publication ni les vues. Les neuf heures ne sont donc pas garanties. Aucun rattrapage. Réserver toutes les versions du 110.
+
+**Maintenir deux créneaux maximum.** 1 552 vues renseignées sur quatre des cinq publications BR, médiane 425,5. [O último jogo do pai](https://www.tiktok.com/@welockin.korea/video/7718402840858823944) reste en tête avec 611 vues à 53,918 h. Le 15 à 10 h, viser un partagé inédit après contrôle du calendrier et des statistiques. Vérifier le 110 vers 24 et 72 h. Conserver le test de la première phrase de légende pour le prochain plein écran de durée et de créneau comparables.
+
+**[DgGnpEtxTrc · 111](2026-12-14/references-br.md#dggnpetxtrc)** · MP4 pt-BR « Faltava só uma picaretada » vérifié et proposé en privé dans le fil via le fichier Cloud. Aucun téléversement Drive ni envoi Metricool. Ne pas le reproduire ni le publier automatiquement. Les trois références initiales restent à 2/3. DgNhoVnRQVQ attend sa propre source. Les exclusions du 12 et la pause YouTube du 14 restent en vigueur.
+
 ## TikTok Brésil · 14 décembre 2026 à 07 h 10 à São Paulo
 
 [Quantos dias cabem em “só mais um vídeo”?](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=2403077880133404547) · [MP4 pt-BR](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/2227da4c7191e032d2b9798d4f882b1f6d7617e9/welockin3/2026-12-14/tiktok-br-1000/video-110-v1-pt-BR-la-fora.mp4) · [Relevé](2026-12-14/mesures-br-0703.csv) · [Journal](2026-12-14/suivi.md)
@@ -120,7 +130,7 @@ Les deux versions restent des aperçus privés. Les [crédits](https://github.co
 
 ## Bibliothèque de références
 
-**Nouvelle référence du 14 décembre · [DgGnpEtxTrc](https://www.instagram.com/reel/DgGnpEtxTrc/)** · [Source à retrouver pour un aperçu privé pt-BR](2026-12-14/references-br.md#dggnpetxtrc). À chaque passage TikTok Brésil, rechercher cet identifiant exact dans les nouveaux crédits de Claude. Dès qu’une source correspondante est vérifiable, la visionner et préparer son propre montage privé avec le mix autorisé, les textes locaux et la fin WeLockIn. Vérifier le MP4 et donner le lien privé au propriétaire une seule fois. Aucun remplacement ni envoi automatique à Metricool.
+**[DgGnpEtxTrc · 111](2026-12-14/references-br.md#dggnpetxtrc)** · Montage pt-BR disponible en privé dans le fil, aucun envoi automatique. Le premier lot reste à deux sur trois. Rechercher DgNhoVnRQVQ par identifiant exact.
 
 **Nouvelle série · 14 décembre UTC.** [Aperçus privés](2026-12-14/references-br.md) des épisodes 102, 103, 104, 105 et 110 livrés en pt-BR. Un MP4 par identifiant. Les liens restent privés. Aucun envoi automatique de ces fichiers. Seule la version instrumentale distincte du 110 est programmée. Dans la première série, DgNhoVnRQVQ reste en attente, sans substitution.
 
@@ -137,6 +147,7 @@ Les identifiants sont ceux des Reels Instagram. Lire la dernière révision de l
 | [DeZyi7nK4IZ](https://www.instagram.com/reel/DeZyi7nK4IZ/) | [Locked in · crédits 104](https://github.com/GameNotCreator/video-design-ai-environnement/blob/a2fb7724a52d5e2c5675827828d68cf08b2384b2/video/video-104/CREDITS) · aperçu pt-BR livré en privé le 14 | Déni à 0 s, pivot à 6,30 s, verrou à 8,98 s, réponse à 12,95 s. |
 | [Dg2YEvqIX-q](https://www.instagram.com/reel/Dg2YEvqIX-q/) | [No mesmo lugar · 105 v1](https://github.com/GameNotCreator/video-design-ai-environnement/blob/0d050dbeda31882fb68c7a49308134f893863ad1/video/video-105/CREDITS) · livré en privé | Pivot typographique à 5,05 s, montage à 7,18 s, verrou à 8,08 s. |
 | [DdgICxyhyU4](https://www.instagram.com/reel/DdgICxyhyU4/) | [Lá fora · 110](https://github.com/GameNotCreator/video-design-ai-environnement/blob/e8d2736f2135d08ab617b45ff58458f08c1089ca/video/video-110/CREDITS) · mix du Reel livré en privé, version instrumentale distincte programmée | Changement de tenue dès le début, verrou à 3,60 s, passage au jour à 4,27 s et vue des arbres à 8,30 s. |
+| [DgGnpEtxTrc](https://www.instagram.com/reel/DgGnpEtxTrc/) | [Le filon · 111 v1](https://github.com/GameNotCreator/video-design-ai-environnement/blob/406a8ca2db2ef78883d3a40da8a19adc2bcfe503/video/video-111/CREDITS) · aperçu privé pt-BR fourni dans le fil | Recul de 6 à 7,70 s, verrou à 13,60 s puis coup de pioche à 14,62 s. |
 
 Références antérieures à revoir dès que les médias deviennent accessibles · [DgNhoVnRQVQ](https://www.instagram.com/reel/DgNhoVnRQVQ/) · [DgrWtUgtMPc](https://www.instagram.com/p/DgrWtUgtMPc/) · [Dgy7690N2OP](https://www.instagram.com/p/Dgy7690N2OP/). Accès Instagram direct bloqué les 12 et 13 décembre. Les crédits de 98 v3, 99, 100, 101 et 102 signalent des droits à vérifier sur les enregistrements de tiers.
 
