@@ -1,5 +1,15 @@
 # WeLockIn · YouTube Corée et TikTok Brésil
 
+## TikTok Brésil · 14 décembre 2026 à 07 h 10 à São Paulo
+
+[Quantos dias cabem em “só mais um vídeo”?](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=2403077880133404547) · [MP4 pt-BR](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/2227da4c7191e032d2b9798d4f882b1f6d7617e9/welockin3/2026-12-14/tiktok-br-1000/video-110-v1-pt-BR-la-fora.mp4) · [Relevé](2026-12-14/mesures-br-0703.csv) · [Journal](2026-12-14/suivi.md)
+
+**Épisode 110 · PENDING** à 10 h à São Paulo, 14 h à Zurich, ID 467400034. Un seul TikTok en attente et aucun publié le 14 au contrôle. Réserver toutes les versions du 110 sur ce compte. Le film du 13 au soir est public. Les quatre vidéos brésiliennes totalisent 1 552 vues, médiane 425,5. [O último jogo do pai](https://www.tiktok.com/@welockin.korea/video/7718402840858823944) reste en tête avec 611 vues.
+
+Maintenir deux créneaux maximum. Premier plein écran à 10 h. Comparer la question en ouverture à une affirmation sur un prochain plein écran inédit de durée et d’heure proches. À 19 h, privilégier un partagé inédit si les neuf heures réelles sont respectées. Contrôler l’heure publique du 110. S’il est parti après 10 h, le créneau de 19 h est trop proche. Aucun rattrapage.
+
+**[Aperçus privés](2026-12-14/references-br.md)** · 103 et 104 livrés. Le mix de référence du 110 reste privé. La seule version programmée a sa propre musique instrumentale. DgNhoVnRQVQ reste dans la liste des projets sans master. Le premier lot reste à 2/3. Maintenir « O pintor » en privé et les quatre exclusions.
+
 ## Consigne prioritaire du 14 décembre 2026 · pause YouTube
 
 **Un Short maximum par jour à 18 h à Séoul à partir du 15 décembre.** Pause immédiate jusqu’au 15 à 03 h 15 UTC minimum. Le propriétaire a signalé des suppressions après plusieurs résultats à zéro. Ne jamais republier les épisodes supprimés ni revenir à deux envois sans nouvelle instruction. Le suivi statistique distingue les vidéos publiées historiquement de celles encore accessibles. Le plafond TikTok Brésil reste inchangé.
@@ -110,7 +120,7 @@ Les deux versions restent des aperçus privés. Les [crédits](https://github.co
 
 ## Bibliothèque de références
 
-**Nouvelle série · 14 décembre UTC.** [Un aperçu pt-BR livré en privé et deux en attente](2026-12-14/references-br.md). « A abelha » correspond à Dg3V7VHTgos. Les deux sources [DckTBPMhzwy](https://www.instagram.com/reel/DckTBPMhzwy/) et [DeZyi7nK4IZ](https://www.instagram.com/reel/DeZyi7nK4IZ/) ont été retrouvées après ce premier relevé dans les crédits des épisodes 103 et 104. Les aperçus pt-BR restent à faire. Un MP4 privé par identifiant, sans substitution ni envoi automatique. Ce lot est distinct des trois demandes précédentes.
+**Nouvelle série · 14 décembre UTC.** [Aperçus privés](2026-12-14/references-br.md) des épisodes 102, 103, 104, 105 et 110 livrés en pt-BR. Un MP4 par identifiant. Les liens restent privés. Aucun envoi automatique de ces fichiers. Seule la version instrumentale distincte du 110 est programmée. Dans la première série, DgNhoVnRQVQ reste en attente, sans substitution.
 
 Les identifiants sont ceux des Reels Instagram. Lire la dernière révision de la branche de Claude avant le montage. Rechercher les nouveaux identifiants dans les crédits et les traitements. Pour chaque extrait visionné, noter les secondes de la première action, des changements de plan, du retournement et de l’action finale. Indiquer si l’observation vient du Reel ou d’une adaptation.
 
@@ -121,9 +131,10 @@ Les identifiants sont ceux des Reels Instagram. Lire la dernière révision de l
 | [DgrQXhsAZT5](https://www.instagram.com/reel/DgrQXhsAZT5/) | [Une photo de ta vie · 100 v1](https://github.com/GameNotCreator/video-design-ai-environnement/blob/e316ccaa737a05bc3e5723184fd8731e544eae89/video/video-100/CREDITS) · livré en privé | Flash à 1,13 s, sortie du cadre après le verrou à 20,62 s. |
 | [DgLfAAUBb3b](https://www.instagram.com/reel/DgLfAAUBb3b/) | [Assez fort · 101 v1](https://github.com/GameNotCreator/video-design-ai-environnement/blob/e316ccaa737a05bc3e5723184fd8731e544eae89/video/video-101/CREDITS) · livré en privé | Appel imaginé à 8,13 s, verrou à 25,94 s et rappel de l’appel à 29 s. |
 | [Dg3V7VHTgos](https://www.instagram.com/reel/Dg3V7VHTgos/) | [L’abeille · 102 v1](https://github.com/GameNotCreator/video-design-ai-environnement/blob/408034ba85ff8b2af477232e3ca3a885c52b03ae/video/video-102/CREDITS) · livré en privé | Gros plan à 1,77 s, changement de sujet à 5,13 s, retournement à 31,46 s et verrou à 35,74 s. |
-| [DckTBPMhzwy](https://www.instagram.com/reel/DckTBPMhzwy/) | [Break the pattern · crédits 103](https://github.com/GameNotCreator/video-design-ai-environnement/blob/a2fb7724a52d5e2c5675827828d68cf08b2384b2/video/video-103/CREDITS) · source retrouvée le 14, aperçu pt-BR à faire en privé | Œil dès 0 s, rupture à 7 s, verrou à 8,55 s, ouverture du cadre à 9,08 s. |
-| [DeZyi7nK4IZ](https://www.instagram.com/reel/DeZyi7nK4IZ/) | [Locked in · crédits 104](https://github.com/GameNotCreator/video-design-ai-environnement/blob/a2fb7724a52d5e2c5675827828d68cf08b2384b2/video/video-104/CREDITS) · source retrouvée le 14, aperçu pt-BR à faire en privé | Déni à 0 s, pivot à 6,30 s, verrou à 8,98 s, réponse à 12,95 s. |
+| [DckTBPMhzwy](https://www.instagram.com/reel/DckTBPMhzwy/) | [Break the pattern · crédits 103](https://github.com/GameNotCreator/video-design-ai-environnement/blob/a2fb7724a52d5e2c5675827828d68cf08b2384b2/video/video-103/CREDITS) · aperçu pt-BR livré en privé le 14 | Œil dès 0 s, rupture à 7 s, verrou à 8,55 s, ouverture du cadre à 9,08 s. |
+| [DeZyi7nK4IZ](https://www.instagram.com/reel/DeZyi7nK4IZ/) | [Locked in · crédits 104](https://github.com/GameNotCreator/video-design-ai-environnement/blob/a2fb7724a52d5e2c5675827828d68cf08b2384b2/video/video-104/CREDITS) · aperçu pt-BR livré en privé le 14 | Déni à 0 s, pivot à 6,30 s, verrou à 8,98 s, réponse à 12,95 s. |
 | [Dg2YEvqIX-q](https://www.instagram.com/reel/Dg2YEvqIX-q/) | [No mesmo lugar · 105 v1](https://github.com/GameNotCreator/video-design-ai-environnement/blob/0d050dbeda31882fb68c7a49308134f893863ad1/video/video-105/CREDITS) · livré en privé | Pivot typographique à 5,05 s, montage à 7,18 s, verrou à 8,08 s. |
+| [DdgICxyhyU4](https://www.instagram.com/reel/DdgICxyhyU4/) | [Lá fora · 110](https://github.com/GameNotCreator/video-design-ai-environnement/blob/e8d2736f2135d08ab617b45ff58458f08c1089ca/video/video-110/CREDITS) · mix du Reel livré en privé, version instrumentale distincte programmée | Changement de tenue dès le début, verrou à 3,60 s, passage au jour à 4,27 s et vue des arbres à 8,30 s. |
 
 Références antérieures à revoir dès que les médias deviennent accessibles · [DgNhoVnRQVQ](https://www.instagram.com/reel/DgNhoVnRQVQ/) · [DgrWtUgtMPc](https://www.instagram.com/p/DgrWtUgtMPc/) · [Dgy7690N2OP](https://www.instagram.com/p/Dgy7690N2OP/). Accès Instagram direct bloqué les 12 et 13 décembre. Les crédits de 98 v3, 99, 100, 101 et 102 signalent des droits à vérifier sur les enregistrements de tiers.
 
