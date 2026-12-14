@@ -6,6 +6,8 @@ planificateur Metricool avant son heure (lien `plannerUrl` donné à chaque fois
 
 ## Comptes (marque Metricool « Welockin », blogId 8360223, fuseau Europe/Zurich)
 
+**Depuis le 14/12 : ne plus jamais programmer sur Instagram ni Facebook** (demande du client, `docs/strategie.md` §0f).
+
 | Réseau | Compte | On publie ? |
 |---|---|---|
 | TikTok | **welockin.study** (relié à Metricool par le client le 01/12 : « celui que je viens de mettre est meilleur ») ; avant : study_lock.in (26/11–01/12), on n'y publie plus | oui, en français |

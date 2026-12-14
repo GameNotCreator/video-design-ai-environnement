@@ -678,11 +678,29 @@ la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication
 |---|---|---|---|---|
 | 2026-12-06 00:00 | video-72 « La permanence » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 452071621 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=7317810507879369875 |
 | 2026-12-11 05:00 | video-72 « La permanence » v1 (EN) | YouTube Short | 452071664 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=6138434890651552402 |
-| 2026-12-14 21:00 | video-99 v1 (EN, format B) | TikTok, Instagram Reel, Facebook Reel | 467651646 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-635673132987494919 |
-| 2026-12-15 08:00 | video-100 v1 (EN, format B) | TikTok, Instagram Reel, Facebook Reel | 467674436 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=4246227740341389511 |
-| 2026-12-15 14:00 | video-101 v1 (EN, format B) | TikTok, Instagram Reel, Facebook Reel | 467680283 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=6953343244195938578 |
-| 2026-12-15 21:00 | video-102 v1 (EN, format B) | TikTok, Instagram Reel, Facebook Reel | 467680340 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=7619718068674969680 |
-| 2026-12-16 08:00 | video-103 v1 (EN, format B) | TikTok, Instagram Reel, Facebook Reel | 467680384 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-3080277773779385709 |
-| 2026-12-16 14:00 | video-104 v1 (EN, format B) | TikTok, Instagram Reel, Facebook Reel | 467680605 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=6051440472513005368 |
-| 2026-12-16 21:00 | video-105 v1 (EN, format B) | TikTok, Instagram Reel, Facebook Reel | 467680701 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-4984718512729471041 |
-| 2026-12-17 08:00 | video-106 v1 (EN, format B) | TikTok, Instagram Reel, Facebook Reel | 467680805 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8068666688217987226 |
+| 2026-12-14 21:00 | video-99 v1 (EN, format B) | TikTok, Instagram Reel, Facebook Reel : **publié à 21:00 sur les trois** (le retrait d'Instagram et Facebook n'a pas pu passer à temps) | 467651646 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-635673132987494919 |
+| 2026-12-15 08:00 | video-100 v1 (EN, format B) | TikTok (Instagram et Facebook retirés le 14/12) | 468440155 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=4246227740341389511 |
+| 2026-12-15 14:00 | video-101 v1 (EN, format B) | TikTok (Instagram et Facebook retirés le 14/12) | 468440482 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=6953343244195938578 |
+| 2026-12-15 21:00 | video-102 v1 (EN, format B) | TikTok (Instagram et Facebook retirés le 14/12) | 468440897 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=7619718068674969680 |
+| 2026-12-16 08:00 | video-103 v1 (EN, format B) | TikTok (Instagram et Facebook retirés le 14/12) | 468441051 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-3080277773779385709 |
+| 2026-12-16 14:00 | video-104 v1 (EN, format B) | TikTok (Instagram et Facebook retirés le 14/12) | 468441196 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=6051440472513005368 |
+| 2026-12-16 21:00 | video-105 v1 (EN, format B) | TikTok (Instagram et Facebook retirés le 14/12) | 468441329 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-4984718512729471041 |
+| 2026-12-17 08:00 | video-106 v1 (EN, format B) | TikTok (Instagram et Facebook retirés le 14/12) | 468441480 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8068666688217987226 |
+| 2026-12-17 14:00 | video-107 v1 (EN, format B) | TikTok | 468441592 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=7437555287719824154 |
+| 2026-12-17 21:00 | video-108 v1 (EN, format B) | TikTok | 468441720 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2754027365231997285 |
+| 2026-12-18 08:00 | video-109 v1 (EN, format B) | TikTok | 468441878 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=4163245491230951805 |
+| 2026-12-18 14:00 | video-110 v1 (EN, format B) | TikTok | 468442723 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=5180552492866816442 |
+| 2026-12-26 05:00 | video-99 v1 (EN, format B) | YouTube Short | 468491260 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2845921008358963126 |
+| 2026-12-27 02:00 | video-100 v1 (EN, format B) | YouTube Short | 468492192 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=4753180598268481442 |
+| 2026-12-27 05:00 | video-101 v1 (EN, format B) | YouTube Short | 468500046 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8861866854111490772 |
+| 2026-12-28 02:00 | video-102 v1 (EN, format B) | YouTube Short | 468500252 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=7286730610929257602 |
+| 2026-12-28 05:00 | video-103 v1 (EN, format B) | YouTube Short | 468500490 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=3866920209844487865 |
+| 2026-12-29 02:00 | video-104 v1 (EN, format B) | YouTube Short | 468500630 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=6628970222849247681 |
+| 2026-12-29 05:00 | video-105 v1 (EN, format B) | YouTube Short | 468500826 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=4332100004920773657 |
+| 2026-12-30 02:00 | video-106 v1 (EN, format B) | YouTube Short | 468501030 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=5916330603937284103 |
+| 2026-12-30 05:00 | video-107 v1 (EN, format B) | YouTube Short | 468501504 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2801603511392844166 |
+| 2026-12-31 02:00 | video-108 v1 (EN, format B) | YouTube Short | 468501672 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=383188438448031672 |
+| 2026-12-31 05:00 | video-109 v1 (EN, format B) | YouTube Short | 468501818 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-7786560997561513887 |
+| 2027-01-01 02:00 | video-110 v1 (EN, format B) | YouTube Short | 468501965 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-728179265968059374 |
+
+**14/12 22:00 : plus rien sur Instagram ni Facebook** (demande du client du 14/12 : « arrête de poster sur le compte Insta officiel WeLockIn et le compte Facebook officiel WeLockIn »). Les 10 posts du jour 100–109 passés en TikTok seul (premier commentaire retiré, il ne servait qu'à Instagram et Facebook) ; 110 programmé en TikTok seul ; 12 Shorts YouTube 99–110 programmés du 26/12 05:00 au 01/01 02:00 (2 par nuit). video-99 était déjà parti à 21:00 sur les trois réseaux.

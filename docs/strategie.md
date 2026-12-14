@@ -84,6 +84,16 @@ Le client, le 13/12 : « Passe en anglais sur la langue du insta pour voir si ç
   10 Reels sur 21 au-dessus de 1 000, 36 % de zappeurs, 12,2 s regardées. Repère : video-98 (anglais) 176 vues et 47 %
   de zappeurs à 23 h. On ne revient au français que si le client le demande.
 
+## 0f. Demande du 14/12 (soir, prioritaire) : plus rien sur Instagram ni Facebook
+
+> « Je veux que tu arrêtes de poster sur le compte Insta officiel WeLockIn et le compte Facebook officiel WeLockIn. Sur
+> tout le reste, tu peux reprendre tes publications comme d'hab. »
+
+- Aucun post, aucun commentaire, aucune action sur l'Instagram et le Facebook de la marque Metricool 8360223, quel que
+  soit l'outil (Metricool, Windsor). Le test Instagram en anglais (§0e) s'arrête là.
+- TikTok, YouTube et la page LinkedIn continuent comme avant. Les posts du jour sont en TikTok seul (pas de premier
+  commentaire : il ne servait qu'à Instagram et Facebook).
+
 ## 1. Demandes du client du 01/12
 
 | Demande | Ce que ça change |

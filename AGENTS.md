@@ -313,7 +313,8 @@ Characters: <nombre> / 2200
 - **Au moins 3 h entre deux publications sur un même compte** (TikTok, Instagram, Facebook, YouTube), quel que soit l'agent (Claude, Codex) et le format (vidéo, carrousel, republication) : demande du client du 02/12. Lire le planning Metricool avant de programmer.
 - Publication : **automatique, 3 vidéos FR par jour au maximum (09/12), nouvelles vidéos seulement** (27/11), à 08:00, 14:00 et 21:00 (6 par jour à 08:00, 11:00, 14:00, 18:00, 21:00, 00:00 jusqu'au 09/12 : demande du client, TikTok et YouTube tombés à 0 vue), par Metricool (plan Starter depuis le 01/12 ; demandes du client le 26/11 ; **instructions en vigueur : `docs/strategie.md`**) : comptes, réglages et
   procédure dans `docs/posting.md`, journal dans `docs/posting-log.md`, file d'attente dans `docs/backlog.md`. Réseaux :
-  TikTok, Facebook (FR, de jour), Instagram (EN depuis le 13/12, test demandé par le client : `docs/strategie.md` §0e), YouTube (EN, **2 par nuit à 02:00 et 05:00** pour les États-Unis, 28/11, 02/12 et 07/12)
+  **plus jamais Instagram ni Facebook** (comptes officiels WeLockIn : demande du client du 14/12, `docs/strategie.md` §0f) ;
+  TikTok, YouTube (EN, **2 par nuit à 02:00 et 05:00** pour les États-Unis, 28/11, 02/12 et 07/12)
   et la **page LinkedIn WeLockIn** (FR, une vidéo par jour ouvré à 11:00, autorisée par le client le 07/12 ; procédure :
   `docs/posting.md`). Jamais les comptes perso sans demande explicite du client.
 
