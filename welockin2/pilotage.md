@@ -1,5 +1,13 @@
 # WeLockIn · YouTube anglais et TikTok Allemagne
 
+## Passage du 14 décembre à 07 h 09 · Europe/Zurich
+
+[TikTok DE · Dein Spiegelbild hat genug.](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/b6a65e623cfe1c8bc1d94ca3ac5bc5efa26b45b0/welockin2/2026-12-14/tiktok-1000/video-26-de-spiegelbild.mp4) · [Journal](2026-12-14/suivi.md) · [Mesures](2026-12-14/mesures-0708.csv)
+
+**MP4 prêt, aucun post créé.** Le contrôle automatique a bloqué createScheduledPost pour 10 h en appliquant la consigne de lecture seule du bilan. Deux relectures du calendrier confirment l’absence d’entrée et d’ID. Aucune relance et aucun rattrapage. Conserver le fichier de l’épisode 26 en allemand, ne pas le compter comme diffusé sur TikTok. Le 26 anglais est déjà public sur YouTube. Aucun changement du plafond, 10 h uniquement pour DE, 18 h uniquement pour EN. Le passage du matin n’a rien ajouté sur YouTube.
+
+Le [98 du 13 à 10 h](https://www.tiktok.com/@welockin.germany/video/7718711601271950625) est public avec zéro vue à 21,084 h. Revoir à 24 et 72 h. Le 26 testerait une affirmation en ouverture. Le test visuel interne du 103 montre que le texte se lit mieux au-dessus de la page blanche. Aucun changement du statut des aperçus BR ou des exclusions. Aucun résultat public pour le test affirmatif.
+
 ## Décisions du 14 décembre 2026 · Europe/Zurich
 
 [Relevé des 91 publications](2026-12-14/mesures.csv) · [Mesures à âge proche](2026-12-14/ages.csv) · [Bilan et sources](2026-12-14/bilan.md)
