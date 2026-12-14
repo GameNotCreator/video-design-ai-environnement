@@ -16,7 +16,7 @@ Maintenir deux créneaux maximum. Premier plein écran à 10 h. Comparer la ques
 
 - Le 14, aucun Short programmé ou publié. Le 15, un créneau déjà compté à 18 h à Séoul, 10 h à Zurich. [Finale d’éloquence · 85](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-490768101853409837), ID 467194434, **PENDING** au contrôle du 14 à 16 h 18 à Séoul. L’ancien ID 467192119 a été remplacé. Ne pas créer de doublon. [Suivi](2026-12-14/suivi.md) · [Mesures de 16 h 04](2026-12-14/mesures-ko-1604.csv).
 - 6 735 vues sur 7 des 17 Shorts historiquement publiés, médiane de 1 114 et record de [1 231](https://www.youtube.com/shorts/8RgaKM68Pbk). Conserver le test de la réplique en début de description, témoin 95 à 18 h. Les six derniers Shorts n’ont aucune mesure dans le rapport consulté.
-- [Dg2YEvqIX-q](https://www.instagram.com/reel/Dg2YEvqIX-q/) · [No mesmo lugar, épisode 105](2026-12-14/references-br.md). Aperçu pt-BR livré en privé. Aucun envoi automatique. Les 103 et 104 restent à faire. DgNhoVnRQVQ attend son propre master. Les quatre exclusions et les réservations des épisodes précédents restent en vigueur.
+- [Dg2YEvqIX-q](https://www.instagram.com/reel/Dg2YEvqIX-q/) · [No mesmo lugar, épisode 105](2026-12-14/references-br.md). Aperçu pt-BR livré en privé. Aucun envoi automatique. Les 103 et 104 ont depuis été livrés en privé. DgNhoVnRQVQ attend son propre master. Les quatre exclusions et les réservations des épisodes précédents restent en vigueur.
 
 ## Historique du 14 décembre 2026 avant la pause · Séoul et São Paulo
 
@@ -119,6 +119,8 @@ Le propriétaire a préféré « Love Me » de JMSN et trouvé le timbre de la v
 Les deux versions restent des aperçus privés. Les [crédits](https://github.com/GameNotCreator/video-design-ai-environnement/blob/d03e05eee0269388bb7663d044a46f176040080b/video/video-99/CREDITS) signalent que les droits commerciaux de l’enregistrement et du morceau restent à vérifier.
 
 ## Bibliothèque de références
+
+**Nouvelle référence du 14 décembre · [DgGnpEtxTrc](https://www.instagram.com/reel/DgGnpEtxTrc/)** · [Source à retrouver pour un aperçu privé pt-BR](2026-12-14/references-br.md#dggnpetxtrc). À chaque passage TikTok Brésil, rechercher cet identifiant exact dans les nouveaux crédits de Claude. Dès qu’une source correspondante est vérifiable, la visionner et préparer son propre montage privé avec le mix autorisé, les textes locaux et la fin WeLockIn. Vérifier le MP4 et donner le lien privé au propriétaire une seule fois. Aucun remplacement ni envoi automatique à Metricool.
 
 **Nouvelle série · 14 décembre UTC.** [Aperçus privés](2026-12-14/references-br.md) des épisodes 102, 103, 104, 105 et 110 livrés en pt-BR. Un MP4 par identifiant. Les liens restent privés. Aucun envoi automatique de ces fichiers. Seule la version instrumentale distincte du 110 est programmée. Dans la première série, DgNhoVnRQVQ reste en attente, sans substitution.
 

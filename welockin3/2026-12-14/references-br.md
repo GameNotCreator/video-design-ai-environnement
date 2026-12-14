@@ -42,3 +42,9 @@ Chaque fichier a été visionné et contrôlé après encodage. MP4 H.264 1080 �
 | [DdgICxyhyU4](https://www.instagram.com/reel/DdgICxyhyU4/) · [Lá fora, 110](https://github.com/GameNotCreator/video-design-ai-environnement/blob/e8d2736f2135d08ab617b45ff58458f08c1089ca/video/video-110/CREDITS) | Vêtements à 0 s, verrou à 3,60 s, sortie à 4,27 s, arbres à 8,30 s | stacie.films, chanson non identifiée avec le refrain « Love me », clic et carillon. 23,95 s, 1 437 images et 1 124 paquets AAC. La version publique prévue utilise une composition séparée. |
 
 Le lot précédent reste à deux sur trois. [DgNhoVnRQVQ](https://www.instagram.com/reel/DgNhoVnRQVQ/) figure au [backlog](https://github.com/GameNotCreator/video-design-ai-environnement/blob/e8d2736f2135d08ab617b45ff58458f08c1089ca/docs/backlog.md) sous « Programme ton scroll ». Aucun master correspondant dans les crédits des branches consultées, les fichiers locaux, Drive ou Descript. yt-dlp reçoit HTTP 403 pour le Reel. Garder en attente et recontrôler par identifiant, le numéro d’épisode provisoire pouvant changer.
+
+## DgGnpEtxTrc
+
+[Reel reçu le 14 décembre](https://www.instagram.com/reel/DgGnpEtxTrc/) · **Source en attente.** Le 14 décembre 2026 à 13 h 03 UTC, la configuration réseau Cloud bloque la lecture d’Instagram (HTTP 403). Aucun fichier identifié par le code du Reel ou son identifiant numérique dérivé `4037088462359575260` dans les deux branches de Claude, dont [la branche par défaut](https://github.com/GameNotCreator/video-design-ai-environnement/tree/8ab4171b71ba61d4ce76808710757d8567abfe2d), les fichiers locaux, Drive ou Descript.
+
+Rechercher à nouveau le code exact dans les prochains crédits. Le contenu, le son et les temps forts restent à vérifier avant toute adaptation. Aucun MP4 livré ni programmé pour cette référence.
