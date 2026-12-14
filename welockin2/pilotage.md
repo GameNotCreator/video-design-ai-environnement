@@ -1,5 +1,15 @@
 # WeLockIn · YouTube anglais et TikTok Allemagne
 
+## Consigne prioritaire du 14 décembre · passage de 16 h à Zurich
+
+[Aucun ajout au calendrier](https://app.metricool.com/planner/calendar?blogId=8497660) · [Mesures à 15 h 59](2026-12-14/mesures-1559.csv) · [Journal de l’après-midi](2026-12-14/suivi.md#passage-de-16-h--europezurich)
+
+**YouTube EN · pause le 14.** Aucun envoi avant le 15 décembre 2026 à 03 h 15 UTC, soit 04 h 15 à Zurich. Dès le 15, un seul Short maximum par jour à **18 h à Zurich**, jamais le matin. Compter les envois publics ou réservés. Cette consigne du propriétaire prévaut sur toutes les anciennes règles de remontée à deux, quel que soit le résultat. Toute hausse exige une nouvelle consigne. Préserver l’historique des épisodes, y compris les suppressions signalées. Exclure leurs nouvelles mises en ligne. Aucun rattrapage.
+
+**TikTok DE · 10 h uniquement.** Le 14 à 19 h reste libre. Le [98](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-4985821361553389093) a été publié le 13 à 10 h 03 et affiche zéro vue à 29,941 h. Les deux précédents mesurés ont aussi zéro vue. Toujours aucune paire à 50 vues entre 24 et 72 h. Garder au plus une publication par jour jusqu’à deux nouvelles publications consécutives à 50 vues ou plus chacune entre 24 et 72 h et sans limitation active. À la prochaine ouverture normale, vérifier de nouveau le calendrier et le 26 allemand, prêt et jamais diffusé sur ce compte. Seul test retenu pour le 26, l’accroche affirmative. Aucune programmation du 26 à ce stade.
+
+Les vues couvertes sont inchangées depuis le matin. EN · 28 826 sur 36/64 Shorts historiques, médiane 947. DE · 28 sur 25/27 publications, médiane 0. Les suppressions YouTube rapportées empêchent d’assimiler les 64 entrées à des vidéos encore en ligne.
+
 ## Passage du 14 décembre à 07 h 09 · Europe/Zurich
 
 [TikTok DE · Dein Spiegelbild hat genug.](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/b6a65e623cfe1c8bc1d94ca3ac5bc5efa26b45b0/welockin2/2026-12-14/tiktok-1000/video-26-de-spiegelbild.mp4) · [Journal](2026-12-14/suivi.md) · [Mesures](2026-12-14/mesures-0708.csv)
@@ -21,9 +31,9 @@ Le [98 du 13 à 10 h](https://www.tiktok.com/@welockin.germany/video/77187116012
 
 - **EN** · À partir de 24 h, les trois plus récents mesurés font 2, 2 et 1 vue, tous au-delà de 72 h. Garder le test du titre interrogatif à 18 h sur écran partagé, avec « Top or bottom? » comme témoin. Le 97 est public, ses vues manquent. Vérifier le 95 avant toute utilisation. Garder aussi des essais de motivation plein écran sur référence autorisée.
 - **DE** · [Wer klopft um sechs an deiner Tür?](https://www.tiktok.com/@welockin.germany/video/7718711601271950625) est public le 13 à 10 h 03, zéro à 20,052 h. Revoir à 24 et 72 h. Les trois précédents mesurés à partir de 24 h sont à zéro, encore sous 72 h. Conserver le plein écran uniquement. Utiliser la question du 98 comme témoin, tester la formulation affirmative sur une référence inédite en prévisualisation. Ni nouvelle version du 98 ni reprise de Nico.
-- **Reprise** · Aucune paire qualifiée. Pour chaque compte, documenter deux nouvelles publications consécutives à au moins 50 vues chacune entre 24 et 72 h sans limitation active avant de rétablir les deux créneaux.
+- **Reprise TikTok uniquement** · Aucune paire qualifiée. Pour le compte allemand, documenter deux nouvelles publications consécutives à au moins 50 vues chacune entre 24 et 72 h sans limitation active avant de rétablir les deux créneaux.
 
-**Références** · Les crédits des épisodes 103 et 104 identifient les deux nouveaux Reels. Voir la bibliothèque. Les deux aperçus pt-BR restent à produire en privé. Lot antérieur inchangé à 2/3, DgNhoVnRQVQ en attente. Maintenir les quatre exclusions et la confidentialité des aperçus.
+**Références** · Les crédits des épisodes 103 et 104 identifient les deux nouveaux Reels. Voir la bibliothèque. Les deux aperçus pt-BR ont depuis été livrés en privé. Lot antérieur inchangé à 2/3, DgNhoVnRQVQ en attente. Maintenir les quatre exclusions et la confidentialité des aperçus.
 
 ## Passage du 13 décembre à 07 h 05 · Europe/Zurich
 
@@ -87,11 +97,11 @@ Exclure ces quatre vidéos de toute nouvelle programmation sur les quatre compte
 
 - **EN** · Garder un épisode en écran partagé comme témoin. À plus de 72 h, les sept épisodes de cette série avaient une médiane de 1 068 vues contre 213 pour quatre autres formats, avec des sujets et créneaux différents. Comparer le prochain essai sur référence au témoin à 18 h et à âge équivalent. [Relevé du 6 décembre](2026-12-06/suivi.md#L148)
 - **DE** · Utiliser une référence visionnée distincte des aperçus privés du Brésil. Garder les sous-titres allemands et comparer la rétention avec les publications au même créneau et à âge équivalent. Laisser le créneau libre si aucun montage conforme n’est disponible.
-- **Reprise** · Revenir à deux si deux publications consécutives ultérieures du même compte atteignent chacune 50 vues ou plus à 24–72 h sans limitation active. Vérifier les dernières données à chaque passage, conserver neuf heures minimum et journaliser les changements. Les seuils sont des choix de test.
+- **Reprise TikTok uniquement** · Revenir à deux si deux publications consécutives ultérieures du même compte atteignent chacune 50 vues ou plus à 24–72 h sans limitation active. Vérifier les dernières données à chaque passage, conserver neuf heures minimum et journaliser les changements. Les seuils sont des choix de test.
 
 ## Bibliothèque de références
 
-**Point sur les aperçus privés du Brésil · 14 décembre UTC.** [Suivi par identifiant](https://github.com/GameNotCreator/video-design-ai-environnement/blob/04c338cd61cbc55c6d56b0f92542a4227d2976ea/welockin3/2026-12-14/references-br.md). Les épisodes 100 et 101 correspondent à [DgrQXhsAZT5](https://www.instagram.com/reel/DgrQXhsAZT5/) et [DgLfAAUBb3b](https://www.instagram.com/reel/DgLfAAUBb3b/), livrés en privé. Les crédits du 102 confirment [Dg3V7VHTgos](https://www.instagram.com/reel/Dg3V7VHTgos/), aperçu de « L’abeille » livré séparément. [DckTBPMhzwy](https://www.instagram.com/reel/DckTBPMhzwy/) et [DeZyi7nK4IZ](https://www.instagram.com/reel/DeZyi7nK4IZ/) sont identifiés dans les crédits des 103 et 104. Les aperçus pt-BR restent à faire séparément. Ces aperçus ne sont pas destinés à la programmation automatique.
+**Aperçus privés du Brésil · mise à jour du 14 décembre à 16 h.** [Suivi par identifiant](https://github.com/GameNotCreator/video-design-ai-environnement/blob/b201d817935bbde3f9a24104c0fa479a84c4b81a/welockin3/2026-12-14/references-br.md). Dans le premier lot, [DgrQXhsAZT5](https://www.instagram.com/reel/DgrQXhsAZT5/) et [DgLfAAUBb3b](https://www.instagram.com/reel/DgLfAAUBb3b/) ont chacun leur MP4 pt-BR livré en privé (100 et 101). DgNhoVnRQVQ reste sans master, soit 2/3. [Dg3V7VHTgos](https://www.instagram.com/reel/Dg3V7VHTgos/) et les 103, 104, 105 et 110 sont livrés séparément en privé. Le 111 vient d’être identifié pour DgGnpEtxTrc. Sa version studio anglaise est disponible, l’aperçu pt-BR reste à faire. Aucun envoi automatique des aperçus. Garder les quatre exclusions du 12 décembre.
 
 Les identifiants sont ceux des Reels Instagram. Lire la dernière révision de la branche de Claude avant le montage. Rechercher les nouveaux identifiants dans les crédits et les traitements. Pour chaque extrait visionné, noter les secondes de la première action, des changements de plan, du retournement et de l’action finale. Indiquer si l’observation vient du Reel ou d’une adaptation.
 
@@ -99,8 +109,10 @@ Les identifiants sont ceux des Reels Instagram. Lire la dernière révision de l
 |---|---|---|
 | [Dg04QQFOpy9](https://www.instagram.com/reel/Dg04QQFOpy9/) | [Qui frappe ?, v3](https://github.com/GameNotCreator/video-design-ai-environnement/blob/21274f0f67097b349b9d18c23f438d07dcecb6ec/video/video-98/TREATMENT.md) | Faire entendre un signal, montrer ce qui part, réutiliser le signal au moment du choix. |
 | [DgsqsdkzCQX](https://www.instagram.com/reel/DgsqsdkzCQX/) | [Le peintre au milieu, v1](https://github.com/GameNotCreator/video-design-ai-environnement/blob/aa8a2fd82b1eff4562f1290b14f69680042f1ea9/video/video-99/TREATMENT.md) | Énigme visible, coupes à 2,80 et 4,57 s, question retournée au spectateur à 5,87 s. Geste physique à 19,62 s et marque à 22,2 s. |
-| [DckTBPMhzwy](https://www.instagram.com/reel/DckTBPMhzwy/) | [Break the pattern · crédits 103](https://github.com/GameNotCreator/video-design-ai-environnement/blob/a2fb7724a52d5e2c5675827828d68cf08b2384b2/video/video-103/CREDITS) · source retrouvée le 14, aperçu pt-BR à faire en privé | Œil dès 0 s, rupture à 7 s, verrou à 8,55 s, ouverture du cadre à 9,08 s. |
-| [DeZyi7nK4IZ](https://www.instagram.com/reel/DeZyi7nK4IZ/) | [Locked in · crédits 104](https://github.com/GameNotCreator/video-design-ai-environnement/blob/a2fb7724a52d5e2c5675827828d68cf08b2384b2/video/video-104/CREDITS) · source retrouvée le 14, aperçu pt-BR à faire en privé | Déni à 0 s, pivot à 6,30 s, verrou à 8,98 s, réponse à 12,95 s. |
+| [DckTBPMhzwy](https://www.instagram.com/reel/DckTBPMhzwy/) | [Break the pattern · crédits 103](https://github.com/GameNotCreator/video-design-ai-environnement/blob/a2fb7724a52d5e2c5675827828d68cf08b2384b2/video/video-103/CREDITS) · aperçu pt-BR livré en privé le 14 | Œil dès 0 s, rupture à 7 s, verrou à 8,55 s, ouverture du cadre à 9,08 s. |
+| [DeZyi7nK4IZ](https://www.instagram.com/reel/DeZyi7nK4IZ/) | [Locked in · crédits 104](https://github.com/GameNotCreator/video-design-ai-environnement/blob/a2fb7724a52d5e2c5675827828d68cf08b2384b2/video/video-104/CREDITS) · aperçu pt-BR livré en privé le 14 | Déni à 0 s, pivot à 6,30 s, verrou à 8,98 s, réponse à 12,95 s. |
+| [Dg2YEvqIX-q](https://www.instagram.com/reel/Dg2YEvqIX-q/) | [No mesmo lugar · crédits 105](https://github.com/GameNotCreator/video-design-ai-environnement/blob/406a8ca2db2ef78883d3a40da8a19adc2bcfe503/video/video-105/CREDITS) · aperçu pt-BR livré en privé | Le journal BR situe le pivot à 5,05 s et le verrou à 8,08 s. |
+| [DgGnpEtxTrc](https://www.instagram.com/reel/DgGnpEtxTrc/) | [Le filon · crédits 111](https://github.com/GameNotCreator/video-design-ai-environnement/blob/406a8ca2db2ef78883d3a40da8a19adc2bcfe503/video/video-111/CREDITS) · master anglais, à valider | La caméra recule de 6 à 7,70 s et révèle le filon. Verrou à 13,60 s et coup de pioche à 14,62 s. Musique non identifiée, droits non vérifiés. |
 
 À revoir dès que les médias deviennent accessibles, dans cet ordre · [DgNhoVnRQVQ](https://www.instagram.com/reel/DgNhoVnRQVQ/) · [DgrWtUgtMPc](https://www.instagram.com/p/DgrWtUgtMPc/) · [Dgy7690N2OP](https://www.instagram.com/p/Dgy7690N2OP/). Accès Instagram direct bloqué le 12 décembre. Les crédits de 98 v3 et 99 signalent des droits à vérifier sur les enregistrements de tiers.
 
