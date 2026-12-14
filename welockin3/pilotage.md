@@ -8,7 +8,7 @@
 
 Le plafond reste à deux Shorts par jour, 09 h et 18 h, avec neuf heures minimum. Aucun envoi compté le 14 au contrôle. Les trois derniers résultats mesurés sont de 1 114, 1 095 et 989 vues à 85,10 h, 94,08 h et 133,09 h. Cumul de 6 735 vues sur 7 des 17 Shorts publics, médiane de 1 114 et record de [1 231](https://www.youtube.com/shorts/8RgaKM68Pbk). Deux lignes sans vues renseignées et huit absentes. Les seuils du 13 restent en vigueur.
 
-**Aperçus privés du lot de trois · 2/3 livrés au propriétaire.** DgrQXhsAZT5 (100) et DgLfAAUBb3b (101) livrés en MP4 pt-BR dans le fil. DgNhoVnRQVQ reste en attente du master 102. Aucun envoi automatique. Conserver « O pintor » en privé et les quatre exclusions du 12.
+**Aperçus privés du lot de trois · 2/3 livrés au propriétaire.** DgrQXhsAZT5 (100) et DgLfAAUBb3b (101) livrés en MP4 pt-BR dans le fil. DgNhoVnRQVQ reste en attente de son propre master. Les crédits du 102 identifient une autre référence, Dg3V7VHTgos. Aucun envoi automatique. Conserver « O pintor » en privé et les quatre exclusions du 12.
 
 ## Décisions du 13 décembre 2026 · Séoul et São Paulo
 
@@ -85,6 +85,8 @@ Les deux versions restent des aperçus privés. Les [crédits](https://github.co
 
 ## Bibliothèque de références
 
+**Nouvelle série · 14 décembre UTC.** [Un aperçu pt-BR livré en privé et deux en attente](2026-12-14/references-br.md). « A abelha » correspond à Dg3V7VHTgos. Rechercher séparément [DckTBPMhzwy](https://www.instagram.com/reel/DckTBPMhzwy/) et [DeZyi7nK4IZ](https://www.instagram.com/reel/DeZyi7nK4IZ/) lors des prochains contrôles des sources. Un MP4 privé par identifiant, sans substitution ni envoi automatique. Ce lot est distinct des trois demandes précédentes.
+
 Les identifiants sont ceux des Reels Instagram. Lire la dernière révision de la branche de Claude avant le montage. Rechercher les nouveaux identifiants dans les crédits et les traitements. Pour chaque extrait visionné, noter les secondes de la première action, des changements de plan, du retournement et de l’action finale. Indiquer si l’observation vient du Reel ou d’une adaptation.
 
 | Référence | Source vérifiée au 14 décembre | Leçon à tester |
@@ -93,8 +95,9 @@ Les identifiants sont ceux des Reels Instagram. Lire la dernière révision de l
 | [DgsqsdkzCQX](https://www.instagram.com/reel/DgsqsdkzCQX/) | [Le peintre au milieu, v1](https://github.com/GameNotCreator/video-design-ai-environnement/blob/aa8a2fd82b1eff4562f1290b14f69680042f1ea9/video/video-99/TREATMENT.md) | Énigme visible, coupes à 2,80 et 4,57 s, question retournée au spectateur à 5,87 s. Geste physique à 19,62 s et marque à 22,2 s. |
 | [DgrQXhsAZT5](https://www.instagram.com/reel/DgrQXhsAZT5/) | [Une photo de ta vie · 100 v1](https://github.com/GameNotCreator/video-design-ai-environnement/blob/e316ccaa737a05bc3e5723184fd8731e544eae89/video/video-100/CREDITS) · livré en privé | Flash à 1,13 s, sortie du cadre après le verrou à 20,62 s. |
 | [DgLfAAUBb3b](https://www.instagram.com/reel/DgLfAAUBb3b/) | [Assez fort · 101 v1](https://github.com/GameNotCreator/video-design-ai-environnement/blob/e316ccaa737a05bc3e5723184fd8731e544eae89/video/video-101/CREDITS) · livré en privé | Appel imaginé à 8,13 s, verrou à 25,94 s et rappel de l’appel à 29 s. |
+| [Dg3V7VHTgos](https://www.instagram.com/reel/Dg3V7VHTgos/) | [L’abeille · 102 v1](https://github.com/GameNotCreator/video-design-ai-environnement/blob/408034ba85ff8b2af477232e3ca3a885c52b03ae/video/video-102/CREDITS) · livré en privé | Gros plan à 1,77 s, changement de sujet à 5,13 s, retournement à 31,46 s et verrou à 35,74 s. |
 
-À revoir dès que les médias deviennent accessibles, dans cet ordre · [DgNhoVnRQVQ](https://www.instagram.com/reel/DgNhoVnRQVQ/) · [DgrWtUgtMPc](https://www.instagram.com/p/DgrWtUgtMPc/) · [Dgy7690N2OP](https://www.instagram.com/p/Dgy7690N2OP/). Accès Instagram direct bloqué les 12 et 13 décembre. Les crédits de 98 v3, 99, 100 et 101 signalent des droits à vérifier sur les enregistrements de tiers.
+Références antérieures à revoir dès que les médias deviennent accessibles · [DgNhoVnRQVQ](https://www.instagram.com/reel/DgNhoVnRQVQ/) · [DgrWtUgtMPc](https://www.instagram.com/p/DgrWtUgtMPc/) · [Dgy7690N2OP](https://www.instagram.com/p/Dgy7690N2OP/). Accès Instagram direct bloqué les 12 et 13 décembre. Les crédits de 98 v3, 99, 100, 101 et 102 signalent des droits à vérifier sur les enregistrements de tiers.
 
 ## Fabrication et mesure
 
