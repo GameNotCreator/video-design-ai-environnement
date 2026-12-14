@@ -19,7 +19,7 @@ Aucun Short ajouté le matin. Pour YouTube, seul 18 h reste disponible sous rés
 
 - **EN** · Les trois derniers résultats exploitables sont de 2, 1 et 6 vues à 99, 108 et 132 h. Le [dernier match du père](https://www.youtube.com/shorts/mzolfyV-xlI) du 12 à 18 h est public, toujours sans ligne. Maintenir le test de titre interrogatif à 18 h. Témoin historique « Top or bottom? » et prochain épisode partagé proposé, le marché de Noël v95. N’introduire qu’une variation de titre, garder l’alternance avec des essais plein écran sur référence vérifiée.
 - **DE** · Douze zéros explicites consécutifs parmi les lignes reçues. Toujours aucune paire de reprise. L’avis TikTok vise uniquement [Nico](https://www.tiktok.com/@welockin.germany/video/7717969845580549415). Garder le plein écran et arrêter les tutoriels refusés. Prochain pilote proposé, v98 v1 avec question à la deuxième personne, sous-titres et carton allemands, uniquement avec le mix autorisé. Laisser libre si aucune source conforme ne convient.
-- **Aperçus BR** · Les trois Reels privés restent en attente, 0/3 livré. Conserver les quatre exclusions ci-dessous. Aucun de ces contenus ne peut servir à remplir un créneau.
+- **Aperçus BR** · Les trois Reels privés étaient en attente à ce relevé. Voir la bibliothèque mise à jour le 14 décembre. Conserver les quatre exclusions ci-dessous. Aucun de ces contenus ne peut servir à remplir un créneau.
 
 ## Historique des décisions du 12 décembre
 
@@ -66,6 +66,8 @@ Exclure ces quatre vidéos de toute nouvelle programmation sur les quatre compte
 
 ## Bibliothèque de références
 
+**Point sur les aperçus privés du Brésil · 14 décembre UTC.** [Suivi par identifiant](https://github.com/GameNotCreator/video-design-ai-environnement/blob/04c338cd61cbc55c6d56b0f92542a4227d2976ea/welockin3/2026-12-14/references-br.md). Les épisodes 100 et 101 correspondent à [DgrQXhsAZT5](https://www.instagram.com/reel/DgrQXhsAZT5/) et [DgLfAAUBb3b](https://www.instagram.com/reel/DgLfAAUBb3b/), livrés en privé. Les crédits du 102 confirment [Dg3V7VHTgos](https://www.instagram.com/reel/Dg3V7VHTgos/), aperçu de « L’abeille » livré séparément. [DckTBPMhzwy](https://www.instagram.com/reel/DckTBPMhzwy/) et [DeZyi7nK4IZ](https://www.instagram.com/reel/DeZyi7nK4IZ/) restent à identifier dans les prochaines sources. Ces aperçus ne sont pas destinés à la programmation automatique.
+
 Les identifiants sont ceux des Reels Instagram. Lire la dernière révision de la branche de Claude avant le montage. Rechercher les nouveaux identifiants dans les crédits et les traitements. Pour chaque extrait visionné, noter les secondes de la première action, des changements de plan, du retournement et de l’action finale. Indiquer si l’observation vient du Reel ou d’une adaptation.
 
 | Référence | Source vérifiée au 12 décembre | Leçon à tester |
@@ -73,7 +75,7 @@ Les identifiants sont ceux des Reels Instagram. Lire la dernière révision de l
 | [Dg04QQFOpy9](https://www.instagram.com/reel/Dg04QQFOpy9/) | [Qui frappe ?, v3](https://github.com/GameNotCreator/video-design-ai-environnement/blob/21274f0f67097b349b9d18c23f438d07dcecb6ec/video/video-98/TREATMENT.md) | Faire entendre un signal, montrer ce qui part, réutiliser le signal au moment du choix. |
 | [DgsqsdkzCQX](https://www.instagram.com/reel/DgsqsdkzCQX/) | [Le peintre au milieu, v1](https://github.com/GameNotCreator/video-design-ai-environnement/blob/aa8a2fd82b1eff4562f1290b14f69680042f1ea9/video/video-99/TREATMENT.md) | Énigme visible, coupes à 2,80 et 4,57 s, question retournée au spectateur à 5,87 s. Geste physique à 19,62 s et marque à 22,2 s. |
 
-À revoir dès que les médias deviennent accessibles, dans cet ordre · [DgNhoVnRQVQ](https://www.instagram.com/reel/DgNhoVnRQVQ/) · [DgLfAAUBb3b](https://www.instagram.com/reel/DgLfAAUBb3b/) · [DgrQXhsAZT5](https://www.instagram.com/reel/DgrQXhsAZT5/) · [DgrWtUgtMPc](https://www.instagram.com/p/DgrWtUgtMPc/) · [Dgy7690N2OP](https://www.instagram.com/p/Dgy7690N2OP/). Accès Instagram direct bloqué le 12 décembre. Les crédits de 98 v3 et 99 signalent des droits à vérifier sur les enregistrements de tiers.
+À revoir dès que les médias deviennent accessibles, dans cet ordre · [DgNhoVnRQVQ](https://www.instagram.com/reel/DgNhoVnRQVQ/) · [DgrWtUgtMPc](https://www.instagram.com/p/DgrWtUgtMPc/) · [Dgy7690N2OP](https://www.instagram.com/p/Dgy7690N2OP/). Accès Instagram direct bloqué le 12 décembre. Les crédits de 98 v3 et 99 signalent des droits à vérifier sur les enregistrements de tiers.
 
 ## Fabrication et mesure
 
