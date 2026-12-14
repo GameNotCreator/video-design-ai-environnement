@@ -1,6 +1,14 @@
 # WeLockIn · YouTube Corée et TikTok Brésil
 
-## Décisions du 14 décembre 2026 · Séoul et São Paulo
+## Consigne prioritaire du 14 décembre 2026 · pause YouTube
+
+**Un Short maximum par jour à 18 h à Séoul à partir du 15 décembre.** Pause immédiate jusqu’au 15 à 03 h 15 UTC minimum. Le propriétaire a signalé des suppressions après plusieurs résultats à zéro. Ne jamais republier les épisodes supprimés ni revenir à deux envois sans nouvelle instruction. Le suivi statistique distingue les vidéos publiées historiquement de celles encore accessibles. Le plafond TikTok Brésil reste inchangé.
+
+- Le 14, aucun Short programmé ou publié. Le 15, un créneau déjà compté à 18 h à Séoul, 10 h à Zurich. [Finale d’éloquence · 85](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-490768101853409837), ID 467194434, **PENDING** au contrôle du 14 à 16 h 18 à Séoul. L’ancien ID 467192119 a été remplacé. Ne pas créer de doublon. [Suivi](2026-12-14/suivi.md) · [Mesures de 16 h 04](2026-12-14/mesures-ko-1604.csv).
+- 6 735 vues sur 7 des 17 Shorts historiquement publiés, médiane de 1 114 et record de [1 231](https://www.youtube.com/shorts/8RgaKM68Pbk). Conserver le test de la réplique en début de description, témoin 95 à 18 h. Les six derniers Shorts n’ont aucune mesure dans le rapport consulté.
+- [Dg2YEvqIX-q](https://www.instagram.com/reel/Dg2YEvqIX-q/) · [No mesmo lugar, épisode 105](2026-12-14/references-br.md). Aperçu pt-BR livré en privé. Aucun envoi automatique. Les 103 et 104 restent à faire. DgNhoVnRQVQ attend son propre master. Les quatre exclusions et les réservations des épisodes précédents restent en vigueur.
+
+## Historique du 14 décembre 2026 avant la pause · Séoul et São Paulo
 
 [Relevé des 21 publications](2026-12-14/mesures.csv) · [Mesures à âge proche](2026-12-14/ages.csv) · [Bilan et sources](2026-12-14/bilan.md)
 
@@ -115,6 +123,7 @@ Les identifiants sont ceux des Reels Instagram. Lire la dernière révision de l
 | [Dg3V7VHTgos](https://www.instagram.com/reel/Dg3V7VHTgos/) | [L’abeille · 102 v1](https://github.com/GameNotCreator/video-design-ai-environnement/blob/408034ba85ff8b2af477232e3ca3a885c52b03ae/video/video-102/CREDITS) · livré en privé | Gros plan à 1,77 s, changement de sujet à 5,13 s, retournement à 31,46 s et verrou à 35,74 s. |
 | [DckTBPMhzwy](https://www.instagram.com/reel/DckTBPMhzwy/) | [Break the pattern · crédits 103](https://github.com/GameNotCreator/video-design-ai-environnement/blob/a2fb7724a52d5e2c5675827828d68cf08b2384b2/video/video-103/CREDITS) · source retrouvée le 14, aperçu pt-BR à faire en privé | Œil dès 0 s, rupture à 7 s, verrou à 8,55 s, ouverture du cadre à 9,08 s. |
 | [DeZyi7nK4IZ](https://www.instagram.com/reel/DeZyi7nK4IZ/) | [Locked in · crédits 104](https://github.com/GameNotCreator/video-design-ai-environnement/blob/a2fb7724a52d5e2c5675827828d68cf08b2384b2/video/video-104/CREDITS) · source retrouvée le 14, aperçu pt-BR à faire en privé | Déni à 0 s, pivot à 6,30 s, verrou à 8,98 s, réponse à 12,95 s. |
+| [Dg2YEvqIX-q](https://www.instagram.com/reel/Dg2YEvqIX-q/) | [No mesmo lugar · 105 v1](https://github.com/GameNotCreator/video-design-ai-environnement/blob/0d050dbeda31882fb68c7a49308134f893863ad1/video/video-105/CREDITS) · livré en privé | Pivot typographique à 5,05 s, montage à 7,18 s, verrou à 8,08 s. |
 
 Références antérieures à revoir dès que les médias deviennent accessibles · [DgNhoVnRQVQ](https://www.instagram.com/reel/DgNhoVnRQVQ/) · [DgrWtUgtMPc](https://www.instagram.com/p/DgrWtUgtMPc/) · [Dgy7690N2OP](https://www.instagram.com/p/Dgy7690N2OP/). Accès Instagram direct bloqué les 12 et 13 décembre. Les crédits de 98 v3, 99, 100, 101 et 102 signalent des droits à vérifier sur les enregistrements de tiers.
 
