@@ -1,5 +1,22 @@
 # WeLockIn · YouTube Corée et TikTok Brésil
 
+## Décisions du 14 décembre 2026 · Séoul et São Paulo
+
+[Relevé des 21 publications](2026-12-14/mesures.csv) · [Mesures à âge proche](2026-12-14/ages.csv) · [Bilan et sources](2026-12-14/bilan.md)
+
+| Réseau | Cumul couvert | Mesurés / publics | Médiane | Record vidéo | Plafond local dès le 14 |
+|---|---:|---:|---:|---|---|
+| KO · YouTube | 6 735 | 7/17 | 1 114 | [1 231](https://www.youtube.com/shorts/8RgaKM68Pbk) | 2 · 09 h et 18 h |
+| BR · TikTok depuis le 11 | 1 552 | 4/4 | 425,5 | [611](https://www.tiktok.com/@welockin.korea/video/7718402840858823944) | 2 · 10 h et 19 h |
+
+**Maintenir les plafonds.** Aucun post public ou en attente le 14 au pointage de 14 h 06 en Corée et 02 h 06 au Brésil. Neuf heures réelles minimum, y compris d’un jour à l’autre. Si le premier post est sorti en retard, laisser libre le second créneau incompatible. Aucun rattrapage.
+
+- **KO** · 09 h laissé libre, seul 18 h reste envisageable aujourd’hui. Les trois derniers mesurés de 24 h ou plus font 1 114, 1 095 et 989 vues. Le 98 et le 88 sont publics, sans mesures. Maintenir le test de la première phrase de description en dialogue sur le partagé, témoin 95 à 18 h. Vérifier l’inédit du 85. Alterner avec le plein écran quand une référence autorisée est disponible.
+- **BR** · [Uma tarde com a sua mãe](https://www.tiktok.com/@welockin.korea/video/7718912393111178503), ID 466587321, est public depuis le 13 à 19 h 02 min 35 s, 90 vues à 7,061 h. Les trois précédents mesurés font 549, 611 et 302 vues. Le 98 progresse de 93 à 549 vues entre 21 et 31 h. Garder les deux formats. Privilégier un plein écran inédit et autorisé à 10 h, sous-représenté à cette heure. Garder le 95 à 19 h comme témoin partagé et ne varier que la première phrase de légende. Réserver les 95, 97 et 98 déjà diffusés, toutes versions comprises.
+- **Seuil de réduction** · Examiner les derniers posts mesurés à partir de 24 h. Deux à une vue maximum chacun ou trois à dix vues maximum chacun, dont au moins un à 72 h dans le groupe, déclenchent le passage à un par jour. À défaut de meilleur créneau prouvé, retenir 18 h à Séoul ou 19 h à São Paulo.
+
+**Nouvelles sources vérifiées après le point du matin.** Voir la bibliothèque pour DckTBPMhzwy (103) et DeZyi7nK4IZ (104). Confier à la production deux aperçus privés pt-BR distincts, à contrôler avant livraison. Aucun des deux n’est livré à ce relevé. Aucune programmation automatique. Le premier lot reste à 2/3, DgNhoVnRQVQ sans master. Maintenir « O pintor » en privé et les quatre exclusions.
+
 ## YouTube Corée · 14 décembre 2026 à 07 h 08 à Séoul
 
 [Suivi du passage et des aperçus](2026-12-14/suivi.md) · [Mesures Corée](2026-12-14/mesures-ko-0708.csv)
@@ -69,7 +86,7 @@ Le [Short 98 v1](https://app.metricool.com/planner/calendar?blogId=8650494&openW
 
 Le plafond reste à deux Shorts par jour avec neuf heures d’écart minimum. Les trois derniers résultats mesurés sont de 1 114, 1 095 et 989 vues, à 61, 70 et 109 h. Le cumul renseigné est de 6 735 vues sur 7 des 15 Shorts publics, médiane 1 114 et maximum 1 231. Relever les résultats de la v98 vers 24 et 72 h, avec une attention au rappel sonore à 22 s. La v91 donne un repère à 09 h, de durée et de format différents.
 
-## Prochains essais
+## Essais définis avant le bilan du 14 décembre
 
 - **KO** · Les deux Shorts du 10 décembre ont atteint 1 095 et 1 114 vues, avec 9 et 7 secondes de visionnage moyen. Garder les histoires en écran partagé comme témoin. Comparer la durée moyenne et les vues à 24 et 72 h à celles d’un épisode de durée et de créneau proches.
 - **BR** · Conserver le format historique comme témoin. Comparer les essais sur références à âge, créneau et durée proches. Faire varier une seule accroche à la fois. Suivre séparément les aperçus privés de [DgNhoVnRQVQ](https://www.instagram.com/reel/DgNhoVnRQVQ/), [DgLfAAUBb3b](https://www.instagram.com/reel/DgLfAAUBb3b/) et [DgrQXhsAZT5](https://www.instagram.com/reel/DgrQXhsAZT5/). Seul DgNhoVnRQVQ manque au contrôle du 14 à Séoul. Les deux autres MP4 ont été livrés en privé. Conserver le mix de chaque référence, ajouter les sous-titres pt-BR et le carton WeLockIn. Garder chaque demande en attente jusqu’à la livraison du MP4 correspondant. Aucun de ces aperçus ne doit être programmé.
@@ -85,7 +102,7 @@ Les deux versions restent des aperçus privés. Les [crédits](https://github.co
 
 ## Bibliothèque de références
 
-**Nouvelle série · 14 décembre UTC.** [Un aperçu pt-BR livré en privé et deux en attente](2026-12-14/references-br.md). « A abelha » correspond à Dg3V7VHTgos. Rechercher séparément [DckTBPMhzwy](https://www.instagram.com/reel/DckTBPMhzwy/) et [DeZyi7nK4IZ](https://www.instagram.com/reel/DeZyi7nK4IZ/) lors des prochains contrôles des sources. Un MP4 privé par identifiant, sans substitution ni envoi automatique. Ce lot est distinct des trois demandes précédentes.
+**Nouvelle série · 14 décembre UTC.** [Un aperçu pt-BR livré en privé et deux en attente](2026-12-14/references-br.md). « A abelha » correspond à Dg3V7VHTgos. Les deux sources [DckTBPMhzwy](https://www.instagram.com/reel/DckTBPMhzwy/) et [DeZyi7nK4IZ](https://www.instagram.com/reel/DeZyi7nK4IZ/) ont été retrouvées après ce premier relevé dans les crédits des épisodes 103 et 104. Les aperçus pt-BR restent à faire. Un MP4 privé par identifiant, sans substitution ni envoi automatique. Ce lot est distinct des trois demandes précédentes.
 
 Les identifiants sont ceux des Reels Instagram. Lire la dernière révision de la branche de Claude avant le montage. Rechercher les nouveaux identifiants dans les crédits et les traitements. Pour chaque extrait visionné, noter les secondes de la première action, des changements de plan, du retournement et de l’action finale. Indiquer si l’observation vient du Reel ou d’une adaptation.
 
@@ -96,6 +113,8 @@ Les identifiants sont ceux des Reels Instagram. Lire la dernière révision de l
 | [DgrQXhsAZT5](https://www.instagram.com/reel/DgrQXhsAZT5/) | [Une photo de ta vie · 100 v1](https://github.com/GameNotCreator/video-design-ai-environnement/blob/e316ccaa737a05bc3e5723184fd8731e544eae89/video/video-100/CREDITS) · livré en privé | Flash à 1,13 s, sortie du cadre après le verrou à 20,62 s. |
 | [DgLfAAUBb3b](https://www.instagram.com/reel/DgLfAAUBb3b/) | [Assez fort · 101 v1](https://github.com/GameNotCreator/video-design-ai-environnement/blob/e316ccaa737a05bc3e5723184fd8731e544eae89/video/video-101/CREDITS) · livré en privé | Appel imaginé à 8,13 s, verrou à 25,94 s et rappel de l’appel à 29 s. |
 | [Dg3V7VHTgos](https://www.instagram.com/reel/Dg3V7VHTgos/) | [L’abeille · 102 v1](https://github.com/GameNotCreator/video-design-ai-environnement/blob/408034ba85ff8b2af477232e3ca3a885c52b03ae/video/video-102/CREDITS) · livré en privé | Gros plan à 1,77 s, changement de sujet à 5,13 s, retournement à 31,46 s et verrou à 35,74 s. |
+| [DckTBPMhzwy](https://www.instagram.com/reel/DckTBPMhzwy/) | [Break the pattern · crédits 103](https://github.com/GameNotCreator/video-design-ai-environnement/blob/a2fb7724a52d5e2c5675827828d68cf08b2384b2/video/video-103/CREDITS) · source retrouvée le 14, aperçu pt-BR à faire en privé | Œil dès 0 s, rupture à 7 s, verrou à 8,55 s, ouverture du cadre à 9,08 s. |
+| [DeZyi7nK4IZ](https://www.instagram.com/reel/DeZyi7nK4IZ/) | [Locked in · crédits 104](https://github.com/GameNotCreator/video-design-ai-environnement/blob/a2fb7724a52d5e2c5675827828d68cf08b2384b2/video/video-104/CREDITS) · source retrouvée le 14, aperçu pt-BR à faire en privé | Déni à 0 s, pivot à 6,30 s, verrou à 8,98 s, réponse à 12,95 s. |
 
 Références antérieures à revoir dès que les médias deviennent accessibles · [DgNhoVnRQVQ](https://www.instagram.com/reel/DgNhoVnRQVQ/) · [DgrWtUgtMPc](https://www.instagram.com/p/DgrWtUgtMPc/) · [Dgy7690N2OP](https://www.instagram.com/p/Dgy7690N2OP/). Accès Instagram direct bloqué les 12 et 13 décembre. Les crédits de 98 v3, 99, 100, 101 et 102 signalent des droits à vérifier sur les enregistrements de tiers.
 
