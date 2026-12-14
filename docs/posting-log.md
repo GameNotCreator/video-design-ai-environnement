@@ -678,3 +678,11 @@ la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication
 |---|---|---|---|---|
 | 2026-12-06 00:00 | video-72 « La permanence » v1 (FR) | TikTok @welockin.study, Facebook Reel, Instagram Reel (premier commentaire « Haut ou bas ? Un seul mot. ») | 452071621 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=7317810507879369875 |
 | 2026-12-11 05:00 | video-72 « La permanence » v1 (EN) | YouTube Short | 452071664 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=6138434890651552402 |
+| 2026-12-14 21:00 | video-99 v1 (EN, format B) | TikTok, Instagram Reel, Facebook Reel | 467651646 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-635673132987494919 |
+| 2026-12-15 08:00 | video-100 v1 (EN, format B) | TikTok, Instagram Reel, Facebook Reel | 467674436 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=4246227740341389511 |
+| 2026-12-15 14:00 | video-101 v1 (EN, format B) | TikTok, Instagram Reel, Facebook Reel | 467680283 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=6953343244195938578 |
+| 2026-12-15 21:00 | video-102 v1 (EN, format B) | TikTok, Instagram Reel, Facebook Reel | 467680340 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=7619718068674969680 |
+| 2026-12-16 08:00 | video-103 v1 (EN, format B) | TikTok, Instagram Reel, Facebook Reel | 467680384 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-3080277773779385709 |
+| 2026-12-16 14:00 | video-104 v1 (EN, format B) | TikTok, Instagram Reel, Facebook Reel | 467680605 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=6051440472513005368 |
+| 2026-12-16 21:00 | video-105 v1 (EN, format B) | TikTok, Instagram Reel, Facebook Reel | 467680701 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-4984718512729471041 |
+| 2026-12-17 08:00 | video-106 v1 (EN, format B) | TikTok, Instagram Reel, Facebook Reel | 467680805 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8068666688217987226 |
