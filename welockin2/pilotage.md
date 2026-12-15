@@ -1,5 +1,13 @@
 # WeLockIn · YouTube anglais et TikTok Allemagne
 
+## Passage du 15 décembre 2026 à 07 h 05 · Zurich
+
+**TikTok DE · 1/1 réservé.** [Dein Spiegelbild hat genug. · 468928007](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-7050667323854271273) est PENDING pour 10 h à Zurich. Un seul MP4 sur @welockin.germany, exclusivité TikTok pour cet envoi. Le calendrier confirme la programmation automatique, les mentions de marque propre et de voix IA. Publication publique et résultats à contrôler ensuite. Compter l’épisode 26 dès maintenant. Aucun nouvel envoi du 26 ni créneau à 19 h. Les trois derniers résultats mesurés sont à zéro à 45, 68,989 et 83,909 h. Maintenir la cadence réduite et le test de l’ouverture affirmative.
+
+**YouTube EN · aucun Short produit ou programmé ce matin.** Plafond fixe d’un Short à 18 h. Au prochain passage, revérifier les envois publics ou en attente et les épisodes exclus. Les plafonds et réservations privées ci-dessous restent valables.
+
+[Journal et contrôles](2026-12-15/suivi.md) · [Mesures à 07 h 03](2026-12-15/mesures-0703.csv) · [Bilan du jour](2026-12-15/bilan.md)
+
 ## Décisions prioritaires du 15 décembre 2026 · Zurich
 
 [Bilan](2026-12-15/bilan.md) · [Relevé à 06 h 05 min 49 s](2026-12-15/mesures.csv) · [Points à 24 et 72 h](2026-12-15/ages.csv) · [Calendrier](https://app.metricool.com/planner/calendar?blogId=8497660)
