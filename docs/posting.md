@@ -8,6 +8,8 @@ planificateur Metricool avant son heure (lien `plannerUrl` donné à chaque fois
 
 **Depuis le 14/12 : ne plus jamais programmer sur Instagram ni Facebook** (demande du client, `docs/strategie.md` §0f).
 
+**Depuis le 15/12** : aussi les marques Welockin2 (8497660 : Instagram thestudystack1, TikTok mystudyskills.ger, YouTube UCpZ6rMCtIjkvEBMBrAxe12A) et Welockin4 (8942506 : Instagram game_notcreator, TikTok MyStudySkills.italy, YouTube UC7Qol6CoI6gJ0HwY0-FkRxQ), tous réseaux ; Welockin3 (8650494) = Codex, ne pas toucher. Une vidéo toutes les 12 h par marque, différente dans chaque marque, et **seulement les vidéos « accepted »** de `docs/validation.md` (`docs/strategie.md` §0g).
+
 | Réseau | Compte | On publie ? |
 |---|---|---|
 | TikTok | **welockin.study** (relié à Metricool par le client le 01/12 : « celui que je viens de mettre est meilleur ») ; avant : study_lock.in (26/11–01/12), on n'y publie plus | oui, en français |

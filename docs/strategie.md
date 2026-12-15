@@ -84,6 +84,15 @@ Le client, le 13/12 : « Passe en anglais sur la langue du insta pour voir si ç
   10 Reels sur 21 au-dessus de 1 000, 36 % de zappeurs, 12,2 s regardées. Repère : video-98 (anglais) 176 vues et 47 %
   de zappeurs à 23 h. On ne revient au français que si le client le demande.
 
+## 0g. Demande du 15/12 (prioritaire) : 4 marques Metricool, une vidéo toutes les 12 h, validation avant de programmer
+
+- Marques : Welockin (8360223, TikTok + YouTube + LinkedIn, jamais Instagram ni Facebook), Welockin2 (8497660) et
+  Welockin4 (8942506) sur tous leurs réseaux (Instagram, TikTok, YouTube) : Claude. **Welockin3 (8650494) : Codex, on n'y
+  touche pas.**
+- Une vidéo toutes les 12 h par marque, une vidéo différente dans chaque marque, faite à partir des liens du client.
+- Chaque vidéo livrée est « pas accepté » jusqu'au oui du client ; on ne programme que les « accepted ».
+  Registre : `docs/validation.md`.
+
 ## 0f. Demande du 14/12 (soir, prioritaire) : plus rien sur Instagram ni Facebook
 
 > « Je veux que tu arrêtes de poster sur le compte Insta officiel WeLockIn et le compte Facebook officiel WeLockIn. Sur

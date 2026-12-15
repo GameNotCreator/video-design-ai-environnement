@@ -704,3 +704,15 @@ la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication
 | 2027-01-01 02:00 | video-110 v1 (EN, format B) | YouTube Short | 468501965 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-728179265968059374 |
 
 **14/12 22:00 : plus rien sur Instagram ni Facebook** (demande du client du 14/12 : « arrête de poster sur le compte Insta officiel WeLockIn et le compte Facebook officiel WeLockIn »). Les 10 posts du jour 100–109 passés en TikTok seul (premier commentaire retiré, il ne servait qu'à Instagram et Facebook) ; 110 programmé en TikTok seul ; 12 Shorts YouTube 99–110 programmés du 26/12 05:00 au 01/01 02:00 (2 par nuit). video-99 était déjà parti à 21:00 sur les trois réseaux.
+
+**15/12 : tout repasse en validation** (demande du client : « toutes les vidéos que t'as faites, je n'ai pas encore confirmé »). Les 13 posts 111–117 créés dans la marque 8360223 sont passés en **brouillon** (`draft: true`, rien ne part) en attendant le oui/non du client (`docs/validation.md`) :
+
+| Vidéo | TikTok (date, id) | YouTube Short (date, id) |
+|---|---|---|
+| 111 | 18/12 21:00, 470278554 | 26/12 02:00, 470279434 |
+| 112 | 19/12 08:00, 470278608 | 01/01 05:00, 470279454 |
+| 113 | 19/12 14:00, 470279196 | 02/01 02:00, 470279481 |
+| 114 | 19/12 21:00, 470279276 | 02/01 05:00, 470279504 |
+| 115 | 20/12 08:00, 470279316 | 03/01 02:00, 470279528 |
+| 116 | 20/12 14:00, 470279367 | 03/01 05:00, 470279552 |
+| 117 | 20/12 21:00, 470279397 | — |
