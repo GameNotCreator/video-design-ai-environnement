@@ -1,5 +1,11 @@
 # WeLockIn · YouTube Corée et TikTok Brésil
 
+## YouTube Corée · contrôle du 15 décembre à 16 h 04 à Séoul
+
+**[Épisode 85 · 467194434](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-490768101853409837) toujours PENDING pour 18 h à Séoul, 10 h à Zurich.** Un créneau sur un réservé. Aucune nouvelle programmation. Vérifier la publication effective avant de comptabiliser ses vues. Maintenir l’essai sur la première phrase de description en dialogue. Aucune hausse de cadence sans nouvelle consigne.
+
+[Journal et contrôle du MP4](2026-12-15/suivi.md) · [Relevé coréen](2026-12-15/mesures-ko-1603.csv) · 7 030 vues sur 7/17 Shorts historiques, médiane 1 170. Les six derniers restent sans ligne de statistiques. Conserver leur historique sans les republier.
+
 ## Décisions prioritaires du 15 décembre 2026 · Séoul et São Paulo
 
 [Bilan](2026-12-15/bilan.md) · [Relevé à 05 h 05 min 49 s UTC](2026-12-15/mesures.csv) · [Points à 24 et 72 h](2026-12-15/ages.csv) · [Calendrier](https://app.metricool.com/planner/calendar?blogId=8650494)
