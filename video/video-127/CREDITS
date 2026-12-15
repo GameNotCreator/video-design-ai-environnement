@@ -1,0 +1,22 @@
+video-127 « Due today » — third-party material and licences
+
+Reference
+- Timing, story and soundtrack: the reel instagram.com/reel/Dg8m0vPoo8G by « 1.fenizz », sent by the client as a model (15/12).
+  The animation is redrawn in code; its soundtrack (music, artist not named in the post) is used as it is (assets/reel-audio.m4a),
+  rights not verified.
+- assets/jane/: 270 frames of the reel's second half: shots of Patrick Jane from the TV series « The Mentalist » (rights with
+  their owners), kept at the client's request (15/12: « tout le monde les utilisent »).
+
+Sound
+- Padlock click, stamp and end chime: synthesised in mix.py.
+
+Code
+- main.js, story.js, mix.py, build.sh: written for this studio (2D canvas). Render tools: lemo-opuscar core (MIT).
+
+Fonts (SIL Open Font License 1.1, licence texts in fonts/)
+- Figtree — Erik Kennedy. Crimson Pro — Jacques Le Bailly.
+  Source: https://github.com/google/fonts/tree/main/ofl
+
+Images
+- assets/logo-mascot.png: the WeLockIn logo, from welock.in (the client's own brand).
+- assets/app-store-badge.svg: Apple's official "Download on the App Store" badge, used unaltered.
