@@ -10,6 +10,7 @@
 // --hook, --accent the hook line and ONE word of it set in serif italic
 // --footer         small line under the hook (default "welock.in")
 // --out            .jpg = still of the settled last frame; .mp4 = the 5 s typed hook card
+// --frame          (.jpg) the frame to take, default 149; move it by 15 if the blinking caret shows
 //
 // Run `. tools/env.sh` first so ffmpeg 7+ is on PATH. Renders with /opt/pw-browsers/chromium (remotion.config.ts).
 import { execFileSync } from "node:child_process";
@@ -53,6 +54,6 @@ const common = ["--props", props, "--log", "error"];
 if (out.endsWith(".mp4")) {
   execFileSync("npx", ["remotion", "render", "src/index.ts", "HookCard", out, "--codec", "h264", ...common], { cwd: here, stdio: "inherit" });
 } else {
-  execFileSync("npx", ["remotion", "still", "src/index.ts", "HookCard", out, "--frame", "149", "--jpeg-quality", "92", ...common], { cwd: here, stdio: "inherit" });
+  execFileSync("npx", ["remotion", "still", "src/index.ts", "HookCard", out, "--frame", String(args.frame ?? 149), "--jpeg-quality", "92", ...common], { cwd: here, stdio: "inherit" });
 }
 console.log(`cover: ${out}`);
