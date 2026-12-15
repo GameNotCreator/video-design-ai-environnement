@@ -1,0 +1,137 @@
+[
+ {
+  "id": "l01",
+  "text": "You have reached the end of scrolling.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "l02",
+  "text": "Forever.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "l03",
+  "text": "That's it. No more videos left under this one.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "l04",
+  "text": "Feels good, doesn't it?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "l05",
+  "text": "Now look, me and you both know that isn't actually true.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "l06",
+  "text": "One swipe, the next video appears,",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "l07",
+  "text": "and you forget I even existed.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "l08",
+  "text": "But what if it was true?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "l09",
+  "text": "What if one simple change could actually end scrolling forever,",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "l10",
+  "text": "and you could go back to living your life?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "l11",
+  "text": "And no, I'm not going to tell you to delete the app.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "l12",
+  "text": "I lock it.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "l13",
+  "text": "It's an app called We Lock In.",
+  "sub": "It's an app called WeLockIn.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lang": "en-us",
+  "asr": "It's an app called WeLockIn."
+ },
+ {
+  "id": "l13b",
+  "text": "It blocks the apps I pick, on iPhone, Mac and Windows.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "l14",
+  "text": "And once the timer starts, nothing turns it off. Not even me.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "l15",
+  "text": "So maybe we don't have to imagine.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "l16",
+  "text": "This can actually be the end of scrolling. Forever.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "l17",
+  "text": "I love you, and I'll see you in the real world.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lang": "en-us"
+ },
+ {
+  "id": "l18",
+  "text": "Peace out.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lang": "en-us"
+ }
+]
