@@ -1,0 +1,1 @@
+{"dur":41.5,"ev":[{"t":2,"type":"ping","n":1},{"t":3.3,"type":"high","k":1},{"t":12.8,"type":"ping","n":2},{"t":14.4,"type":"high","k":0.62},{"t":21.6,"type":"ping","n":3},{"t":22,"type":"high","k":0.3},{"t":24,"type":"thud"},{"t":24.02,"type":"clack"},{"t":30.9,"type":"ping","n":4},{"t":34.14,"type":"lock"},{"t":38.2,"type":"card"},{"t":38.45,"type":"end"}]}

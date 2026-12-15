@@ -1,0 +1,22 @@
+video-123 « One more scroll » — third-party material and licences
+
+Reference (not included in this folder)
+- Idea only: a reel (instagram.com/reel/De94h4NBLHX) sent by the client as a model (15/12). It reposts another author's
+  animated short film; nothing of that film is used here (no image, character, drawing or music). Story, character,
+  drawings and ending are original, drawn in code.
+
+Soundtrack
+- Library track #6 « you lost - Scheming (Instrumental Slowed) » (Gijuri Drop, YouTube BYGz4ttihm8), assets/music/ of the
+  studio, 0–40.4 s, muffled through the dark part. Rights as listed in assets/music/README.md.
+- Added on top (synthesised in mix.py): the pings, the shimmers, the fall, the phone landing, the padlock click, the end chime.
+
+Code
+- main.js, story.js, mix.py, build.sh: written for this studio (2D canvas). Render tools: lemo-opuscar core (MIT).
+
+Fonts (SIL Open Font License 1.1, licence texts in fonts/)
+- Figtree — Erik Kennedy. Crimson Pro — Jacques Le Bailly.
+  Source: https://github.com/google/fonts/tree/main/ofl
+
+Images
+- assets/logo-mascot.png: the WeLockIn logo, from welock.in (the client's own brand).
+- assets/app-store-badge.svg: Apple's official "Download on the App Store" badge, used unaltered.
