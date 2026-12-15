@@ -1,4 +1,41 @@
-# Welockin2 · 15 décembre 2026 · passage du matin
+# Welockin2 · 15 décembre 2026
+
+## Passage du soir · 16 h 09 à Zurich (15 h 09 UTC)
+
+**YouTube EN · [What Did 4 Notifications Cost Him?](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=1159285181896609169) · 469622357.** Marque 8497660, chaîne UCpZ6rMCtIjkvEBMBrAxe12A, UUID `1159285181896609169`. Un Short PENDING pour le 15 décembre à 18 h à Zurich, 17 h UTC. Aucune publication confirmée pour ce Short. Pause échue à 03 h 15 UTC. Le calendrier consulté juste avant création ne contenait aucun autre Short le 15 ni conflit à neuf heures, dernier envoi historique le 12 à 18 h. Aucun épisode supprimé réutilisé. Un seul créneau par jour à 18 h même en cas de reprise des vues.
+
+**Contrôle Metricool.** Le 15 à 16 h 09, relecture du 14 au 17. Un média MP4, une seule destination YouTube, type short, privacy public, madeForKids et isAiGeneratedContent à false pour le dessin stylisé sans voix. AutoPublish actif, aucun brouillon. Copie externe demandée, média importé par Metricool. Titre, légende et tags relus. Aucun envoi sur la marque d’origine. Le circuit de validation de Claude pour ses propres publications reste indépendant de la programmation directe confiée pour 8497660.
+
+> Count the pings. What disappears each time he picks up his phone?
+>
+> With WeLockIn’s Nuclear Lock, the apps you choose stay blocked until the timer ends. Built by students, for students.
+>
+> Download now at welock.in
+>
+> #ScreenTime #ShortAnimation #StudyMotivation #WeLockIn
+
+Tags anglais · screen time, phone distractions, study motivation, short animation, focus, digital wellbeing, WeLockIn.
+
+**Choix du film.** [Traitement du 123](https://github.com/GameNotCreator/video-design-ai-environnement/blob/edd9258332e9441167a5b29362d1dcc00dc788a3/video/video-123/TREATMENT.md) · [crédits](https://github.com/GameNotCreator/video-design-ai-environnement/blob/edd9258332e9441167a5b29362d1dcc00dc788a3/video/video-123/CREDITS) · [master anglais, révision du fichier](https://github.com/GameNotCreator/video-design-ai-environnement/blob/0acc44c02d2aa057aaec6b8e32db36167c26858c/video/video-123/output/video-123_v1.mp4). Branche par défaut à `edd9258332e9441167a5b29362d1dcc00dc788a3`. Claude reprend l’idée de [De94h4NBLHX](https://www.instagram.com/reel/De94h4NBLHX/) avec son propre personnage et son propre dessin, sans image ni bande-son du Reel. Aucun épisode ou montage identique dans les relevés et le calendrier EN. Le [124, Show it](https://github.com/GameNotCreator/video-design-ai-environnement/blob/edd9258332e9441167a5b29362d1dcc00dc788a3/video/video-124/CREDITS) conserve une voix et une musique tierces sans confirmation des droits. Le mix privé du 110 reste réservé. Aucun retour aux anciens formats.
+
+**Format B plein écran.** Le texte « Watch what 4 notifications cost him » précède le premier son à 2 s. Le personnage flotte à 3,3 s, remonte à 14,4 s, tombe après le troisième signal et rampe vers le quatrième. À 34,1 s le verrou rouge rétablit les couleurs. À 38,2 s, carton du studio avec le logo, « Download now » et le badge Apple officiel anglais intact au rapport 135/40. Visionnage des plans avant et après bascule, contrôle de la lisibilité sur écran vertical et écoute du dernier signal et de la reprise. Aucun ajout de voix.
+
+**Son et livraison.** Mix studio original conservé intégralement. [Piste 6 du catalogue du propriétaire](https://github.com/GameNotCreator/video-design-ai-environnement/blob/edd9258332e9441167a5b29362d1dcc00dc788a3/assets/music/README.md), [« you lost - Scheming (Instrumental Slowed) » · Gijuri Drop](https://www.youtube.com/watch?v=BYGz4ttihm8), 86 BPM. Fourni par le client, droits non vérifiés indépendamment. [Mix de Claude](https://github.com/GameNotCreator/video-design-ai-environnement/blob/edd9258332e9441167a5b29362d1dcc00dc788a3/video/video-123/mix.py) avec notifications, scintillements, chute, clic et carillon synthétisés. Figtree et Crimson Pro (SIL OFL), Lemo-Opuscar (MIT). [MP4 épinglé](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/3f67cab3a015e4ed5110c99731cfc2885c284525/welockin2/2026-12-15/youtube-1800/video-123-v1-en.mp4) identique au master. Téléchargement intégral HTTP 200, en-tête application/octet-stream, fichier identifié video/mp4, 9 492 250 octets, SHA-256 `3f101b78543ef058d9843cd7ef2c1f00c35d237f160faf148dede4ee47429184`. Décodage complet, H.264 1080 × 1920, 2 490 images à 60 i/s et AAC stéréo 48 kHz de 41,5 s chacun. −14,04 LUFS et −2,95 dBTP.
+
+**Essai EN.** Une variable prévue, la forme interrogative du titre face à « What 4 Notifications Cost Him » en maquette. Une seule version envoyée. Suivre les vues et la durée moyenne à 24 et 72 h, et la rétention à 2, 14,4 et 34,1 s si disponible. Pas de comparable EN de cette durée en format B. [Historique](ages.csv) à 18 h autour de 75 h, trois partagés de 24,2 s à 725, 932 et 1 055 vues, médiane de visionnage 7 s. Comparaison descriptive uniquement. Sur la marque de référence, [un ancien partagé](https://www.youtube.com/shorts/7SI0yEecA6M) totalise 1 058 vues et 6 s de visionnage moyen à 83 h. Pas d’attribution au titre.
+
+**TikTok DE · [Ich will lernen, aber mein Handy hat andere Pläne](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-7050667323854271273) · 469031606.** Calendrier PUBLISHED au créneau du 15 à 10 h à Zurich (09 h UTC), [ID public 7719455079304056103](https://www.tiktok.com/@mystudyskills.ger/video/7719455079304056103). Le réglage indique encore @mystudyskills.ger. Concordance des 25 identifiants des rapports avec le calendrier, dont [7718711601271950625 sous @welockin.germany](https://www.tiktok.com/@welockin.germany/video/7718711601271950625). Le 113 manque au rapport. Heure publique à la seconde, âge, vues, portée, « Pour toi », visionnage, complétion et éligibilité inconnus. À relever vers 24 et 72 h avec la rétention au verrou à 6,5 s si exposée. Le 98 affiche 0 vue à 21,084 puis 53,999 h, les deux précédents 0 à 77,987 et 92,907 h. Conserver une publication à 10 h, aucune à 19 h. Deux nouvelles publications consécutives à 50 vues chacune ou davantage entre 24 et 72 h sans limitation active sont nécessaires pour envisager une hausse. L’inéligibilité de Nico reste propre à cette vidéo. Aucun nouveau refus ou quota signalé. [Le Peintre sur le compte d’origine](https://www.tiktok.com/@welock.in/video/7719253446188207399) affiche 715 vues et 5 s de visionnage moyen à environ 19 h, autre récit et autre public. Du 9 au 11 à 10 et 19 h, zéro par post et par jour vers 24 h. Pas encore trois journées comparables du nouveau format.
+
+**[Relevé du 15 à 16 h 03](mesures-1603.csv).** Depuis le 1er décembre, par identifiant exact et réseau, en excluant le Short en attente. Dernière mesure par publication. Chiffres de vues inchangés depuis le matin. Rapports TikTok Posts et YouTube Videos published in range sur la plage complète après contrôle par tranches, recoupement YouTube all videos. Historique des publications conservé même en cas de suppression ultérieure signalée, disponibilité actuelle inconnue.
+
+- EN · 28 826 vues, 36/64 chiffrés, 28 absents, aucun zéro explicite, médiane 947. [Record 1 289](https://www.youtube.com/shorts/dX5wZA8VqN8) à 324,999 h.
+- DE · 28 vues, dont 15 vidéo et 13 photo. 25/28 chiffrés, 3 absents, 13 zéros explicites, médiane 0. [Record vidéo 8](https://www.tiktok.com/@welockin.germany/video/7715187173913333025) à 281,944 h.
+
+**Réservations BR.** DgrQXhsAZT5 et DgLfAAUBb3b livrés en privé. DgNhoVnRQVQ reste en attente, [backlog](https://github.com/GameNotCreator/video-design-ai-environnement/blob/edd9258332e9441167a5b29362d1dcc00dc788a3/docs/backlog.md) désormais 125 et aucun master correspondant. Accès public via yt-dlp refusé par le proxy HTTP 403. Aucun remplacement. Les quatre exclusions du 12 et les retraits du 15 restent en vigueur.
+
+---
+
+## Historique du passage du matin
 
 ## 15 décembre 2026 · remplacement du 26 par le 113 · Le petit danseur
 
