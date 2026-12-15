@@ -1,4 +1,28 @@
-# WeLockIn · YouTube Corée et TikTok Brésil
+# Welockin3 · YouTube et Instagram en anglais, TikTok en portugais brésilien
+
+## Consigne en vigueur depuis le 15 décembre 2026 au soir
+
+**Périmètre exclusif** · [Welockin3, marque Metricool 8650494](https://app.metricool.com/planner/calendar?blogId=8650494). Les autres business sont confiés à Claude. Aucune lecture ciblée ni intervention sur leurs comptes, publications, statistiques ou journaux. La création s’appuie sur les nouveaux films du studio commun en lecture seule. Toute écriture de production et de suivi reste sur `codex/welockin3-assets` dans `welockin3/`.
+
+| Destination vérifiée le 15 décembre | Langue du film et de la publication |
+|---|---|
+| YouTube Shorts · UCTfh9F_XTrBTDltXp8s69-g | Anglais, même si le nom de la chaîne indique encore « Welockin - Korea » |
+| Instagram Reels · @mystudy.skills | Anglais |
+| TikTok · @study_lock.in | Portugais brésilien |
+
+Recontrôler la marque et les destinations avec getBrandSettings avant chaque passage. Les réglages et le rapport brandInfo concordent. Le nouveau ciblage ne change aucun nom de profil. En cas de divergence ou de demande de connexion, laisser libre la destination concernée et signaler le blocage.
+
+**Deux films par jour** · Le premier à 07 h et le second à 19 h, heure de São Paulo, sur les trois réseaux. Les deux passages de production de 04 h et 16 h préparent chacun un film pour les trois comptes. Première journée prévue le 16 décembre 2026. Le calendrier est en Europe/Zurich, soit 11 h et 23 h le 16 décembre. Recalculer la conversion selon la date. Contrôler l’historique, les doublons et le calendrier avant tout envoi et après chaque écriture. Aucun rattrapage. Ces créneaux et ces langues remplacent les anciennes règles, y compris la limite d’un Short par jour.
+
+**Montage propre à Welockin3** · Utiliser uniquement les nouvelles vidéos originales de Claude en plein écran, format B. Au visionnage, relever l’idée et le geste décisif. Construire un récit distinct pour Welockin3 à partir de cette source, en modifiant par exemple le point de vue, la scène d’ouverture et l’ordre des plans. Garder le dessin et les sons autorisés. Vérifier le montage final contre le master, documenter les différences puis adapter les textes, le rythme et les légendes au public de chaque réseau. Une traduction ou un changement cosmétique seuls sont insuffisants. Ne pas diffuser le 123 en réserve en l’état. Il doit être remonté. Ne pas utiliser les anciens styles, même en test. Si aucune adaptation ne convient, laisser le créneau libre.
+
+**Suivi** · Démarrer les comparaisons de cette série à la première diffusion pour chaque compte. Conserver les anciennes données pour l’historique et la déduplication. Séparer l’anglais des anciens Shorts coréens. Ne pas transférer les chiffres de @welockin.korea vers @study_lock.in sur la seule base des liens réécrits dans le calendrier. Les réservations privées, retraits et exclusions restent en vigueur, y compris les quatre tutoriels exclus le 12 décembre et les épisodes 26, 85 et 95. DgrQXhsAZT5 et DgLfAAUBb3b déjà livrés en privé. DgNhoVnRQVQ à vérifier par son identifiant et ses crédits avant tout aperçu privé. Aucun envoi automatique de la file privée.
+
+---
+
+## Archives antérieures au changement de périmètre
+
+Les statuts et propositions ci-dessous décrivent les passages antérieurs. Leurs destinations, horaires, plafonds et décisions de diffusion sont remplacés par la consigne en tête de journal.
 
 ## TikTok Brésil · 15 décembre 2026 · passage de 16 h à São Paulo
 
