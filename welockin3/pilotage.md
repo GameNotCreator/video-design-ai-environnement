@@ -1,5 +1,21 @@
 # WeLockIn · YouTube Corée et TikTok Brésil
 
+## Consigne du 15 décembre 2026 · nouveaux films de Claude uniquement
+
+**YouTube Corée · UCTfh9F_XTrBTDltXp8s69-g · 18 h à Séoul, 10 h à Zurich, 09 h UTC · 1/1 réservé le 15 décembre.** [넌 몇 초 만에 눈치챘어? · 469031449](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-490768101853409837) · [MP4 114](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/6d037753506505fc1bb7a869c5fed132b2ae45aa/welockin3/2026-12-15/youtube-1800/video-114-ko.mp4). Le calendrier du 15 à 08 h 08 UTC confirme PENDING avec publication automatique. L’épisode 85 a été retiré avant diffusion. Le nouveau film occupe la même réservation. Aucun doublon. Aucun autre Short aujourd’hui. Maintenir un maximum par jour à 18 h à Séoul. [Contrôles, crédits et essai](2026-12-15/suivi.md).
+
+**TikTok BR** garde deux créneaux maximum à 10 h et 19 h à São Paulo, espacés de neuf heures réelles ou plus. Abandonner le partagé prévu le matin. Examiner les nouveaux rendus et, si inédit sur BR, le [113 · Le petit danseur](https://github.com/GameNotCreator/video-design-ai-environnement/blob/94f3c445411db32697c4f3abdc9e35b875dec7ef/video/video-113/TREATMENT.md) en pt-BR avec la musique originale du montage DE. À 10 h, le [110 public](https://www.tiktok.com/@welockin.korea/video/7719145418633809173) n’a toujours pas de ligne au relevé de 08 h 03 UTC. Attendre ses mesures. Ne pas traiter l’absence comme un zéro. Si l’envoi réel dépasse 10 h, vérifier l’écart avant de retenir 19 h. Aucun rattrapage.
+
+Le propriétaire met fin à l’alternance sur les quatre comptes. Choisir les **récits récents de Claude en plein écran** (format B). Retirer des candidats les dioramas 2.5D, le haut/bas « Deux trajectoires », les déclinaisons recadrées, les anciens carrousels et les tutoriels. Cela écarte aussi les épisodes 26, 85 et 95. Les décisions antérieures relatives à ces formats sont archivées ci-dessous. Les conserver pour les mesures historiques. Si aucun nouvel épisode inédit ne convient, laisser le créneau libre.
+
+À chaque passage, regarder les derniers rendus du studio et vérifier le montage et les crédits. Chercher une idée que l’on comprend sans explication, par exemple le personnage qui sort du cadre de sa photo dans [le 100](https://www.tiktok.com/@welock.in/video/7719422655430004001) ou le recul qui révèle les diamants dans [le 114](https://github.com/GameNotCreator/video-design-ai-environnement/blob/94f3c445411db32697c4f3abdc9e35b875dec7ef/video/video-114/output/video-114_v1_sheet.jpg). Garder le rythme et le son autorisé, y compris la voix quand elle existe. Laisser les récits sans parole se jouer en musique. Suivre les résultats à 24 et 72 h dans la nouvelle série.
+
+**Réservations inchangées.** Les quatre exclusions du 12 décembre et leurs dérivés restent en vigueur. Les aperçus privés BR de DgrQXhsAZT5 et DgLfAAUBb3b ont été livrés. DgNhoVnRQVQ reste en attente du MP4 correspondant. Le [dossier 115](https://github.com/GameNotCreator/video-design-ai-environnement/blob/97a63e0b138f31cf8d101aec6dc7116910de67d2/video/video-115/CLAIM) ouvert le 15 à 07 h 59 UTC concerne « La balle qui revient » (DgiExUjqPw8). Vérifier le Reel par son code, même si le backlog change de numéro. Les autres réservations privées restent intactes, dont 102 à 105, le mix privé du 110 et le 111. Ne jamais réutiliser une vidéo supprimée. La marque principale 8360223 reste en lecture seule.
+
+---
+
+**Historique des passages antérieurs.** Les propositions de retour aux anciens styles et les anciens états de la réservation du 15 sont caducs.
+
 ## YouTube Corée · contrôle du 15 décembre à 16 h 04 à Séoul
 
 **[Épisode 85 · 467194434](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-490768101853409837) toujours PENDING pour 18 h à Séoul, 10 h à Zurich.** Un créneau sur un réservé. Aucune nouvelle programmation. Vérifier la publication effective avant de comptabiliser ses vues. Maintenir l’essai sur la première phrase de description en dialogue. Aucune hausse de cadence sans nouvelle consigne.
