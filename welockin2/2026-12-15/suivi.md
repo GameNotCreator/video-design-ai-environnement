@@ -1,5 +1,35 @@
 # Welockin2 · 15 décembre 2026 · passage du matin
 
+## 15 décembre 2026 · remplacement du 26 par le 113 · Le petit danseur
+
+**TikTok Allemagne · @welockin.germany · 10 h à Zurich et Berlin, 09 h UTC · 1/1 réservé le 15 décembre.** [Ich will lernen, aber mein Handy hat andere Pläne · 469031606](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-7050667323854271273) · [MP4 113](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/90b5271067a78e3f9888a22e66e52f1a5b2480ae/welockin2/2026-12-15/tiktok-1000/video-113-de.mp4). Le calendrier du 15 à 08 h 08 UTC confirme PENDING avec publication automatique. L’épisode 26 a été retiré avant diffusion. Le nouveau film occupe la même réservation. Aucun doublon. Rester à 10 h uniquement. Le 19 h est fermé. [Pilotage](../pilotage.md).
+
+Le propriétaire demande les nouveaux montages de Claude. Le calendrier et les réglages de la marque 8497660 ont été relus avant chaque modification et après enregistrement. La concordance de quatre identifiants publics entre @mystudyskills.ger et @welockin.germany confirme le compte, dont [7718711601271950625](https://www.tiktok.com/@welockin.germany/video/7718711601271950625). La réservation du 15 décembre à 10 h (Europe/Zurich) conserve son UUID. Suite des identifiants Metricool, 468928007 (ancienne version), 469025986 (brouillon sans publication automatique), [469031606](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-7050667323854271273) (nouveau média, titre et légende). Le calendrier confirme un seul fichier MP4 différent, une seule destination et aucun conflit à neuf heures. Publication effective à confirmer après le créneau. Les comptes principaux restent en lecture seule.
+
+**Source et mise en scène.** [Claude, épisode 113 v1](https://github.com/GameNotCreator/video-design-ai-environnement/blob/94f3c445411db32697c4f3abdc9e35b875dec7ef/video/video-113/TREATMENT.md) · [crédits](https://github.com/GameNotCreator/video-design-ai-environnement/blob/94f3c445411db32697c4f3abdc9e35b875dec7ef/video/video-113/CREDITS) · [référence de @neil0_.0](https://www.instagram.com/reel/DeHPyfrTeWY/). Animation du studio dessinée en code. Plan fixe sur le cahier, texte « Ich will lernen, aber … » et tablette traduite. Danse au pas de 0,72 s à partir de 0,37 s. Le verrou à 6,50 s aspire le danseur. Le stylo reprend à 6,80 s comme dans le traitement, au lieu de 7,30 s dans le code source. Carton à 8,50 s. Logo, « Jetzt herunterladen » et [badge Apple allemand](https://raw.githubusercontent.com/streamyfin/streamyfin/d4057cb8d888c4e3397c53c5369ba3bccd36f22c/assets/Download_on_the_App_Store_Badge_DE_RGB_blk_092917.svg).
+
+**Son et livraison.** Le film reste sans narration. Aucune image ni chanson du Reel importée, les crédits ne confirment pas les droits de la captation musicale. « Tanz auf Papier », composition originale Codex. Bruitages du stylo ajoutés au verrou et au carillon du studio. Durée de 11,50 s, 690 images. Mesure après encodage de −13,99 LUFS et −1,62 dBTP. Bruitages du studio via mix.py, tools/mixkit.py et Lemo-Opuscar (MIT). Figtree et Crimson Pro (SIL OFL). Lecture et contrôle des plans du [MP4 livré](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/90b5271067a78e3f9888a22e66e52f1a5b2480ae/welockin2/2026-12-15/tiktok-1000/video-113-de.mp4). Téléchargement intégral HTTP 200, en-tête générique application/octet-stream, identification video/mp4, octets identiques et décodage complet. 7 455 714 octets, H.264 1080 × 1920 à 60 i/s, AAC stéréo 48 kHz. SHA-256 `9cced44b3909d79ba83601aa59fa543870abf9a83a9771431b52eb21f48437e4`.
+
+**Paramètres et description.** PUBLIC_TO_EVERYONE, propre marque déclarée, duos et collages désactivés. Le champ isAigc envoyé à false pour cette animation stylisée sans voix est absent de la relecture, comme sur les autres montages sans déclaration. Respecter tout libellé de la plateforme.
+
+> Mein Stift hat sich seit zehn Minuten nicht bewegt. Der kleine Typ auf meinem Heft schon. 🕺
+>
+> Zu welchem Song würde er bei dir tanzen?
+>
+> Werbung für WeLockIn. Mit WeLockIn kannst du die Apps blockieren, die dich beim Lernen ablenken. Jetzt herunterladen auf welock.in
+>
+> #Lernmotivation #UniAlltag #Bildschirmzeit #WeLockIn
+
+**Mesure du prochain essai.** Établir un premier point de comparaison pour un gag visuel à 10 h. Suivre le maintien au verrou à 6,50 s, la complétion, la portée, les vues, les partages et « Pour toi » à 24 et 72 h si disponibles. Au relevé de 08 h 03 UTC, le 98 a 0 vue à presque 47 h. Les deux précédents restent à 0 au-delà de 70 et 85 h. Pas de sanction de compte établie. Rester à un envoi jusqu’à deux nouveaux résultats consécutifs à 50 vues ou plus entre 24 et 72 h sans limitation, puis décision documentée. Le changement de série empêche d’isoler un effet causal par comparaison avec l’ancien format. Au prochain récit comparable, varier uniquement la formulation de l’accroche.
+
+**Repères de Claude.** Au relevé Metricool de 08 h 03 UTC, [Le Peintre](https://www.tiktok.com/@welock.in/video/7719253446188207399) affiche 715 vues à 11 h 57, 5 s en moyenne, 6 partages et 5 sauvegardes. [Une photo de ta vie](https://www.tiktok.com/@welock.in/video/7719422655430004001) est publié ce matin et reste sans ligne de vues. Ces chiffres du compte de référence restent séparés du cumul local.
+
+---
+
+## Historique avant remplacement · état initial du 15 décembre
+
+Les anciens identifiants, statuts et choix de format ci-dessous sont conservés pour le suivi. La réservation active est celle du début de ce journal.
+
 [Suivi des comptes](../pilotage.md) · [Relevé à 07 h 03 min 06 s](mesures-0703.csv) · [Bilan et comparaisons](bilan.md) · [Observations à 24 et 72 h](ages.csv)
 
 | Compte | Créneau à Zurich | Résultat vérifié |

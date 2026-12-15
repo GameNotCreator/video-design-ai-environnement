@@ -1,5 +1,21 @@
 # WeLockIn · YouTube anglais et TikTok Allemagne
 
+## Consigne du 15 décembre 2026 · nouveaux films de Claude uniquement
+
+**TikTok Allemagne · @welockin.germany · 10 h à Zurich et Berlin, 09 h UTC · 1/1 réservé le 15 décembre.** [Ich will lernen, aber mein Handy hat andere Pläne · 469031606](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-7050667323854271273) · [MP4 113](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/90b5271067a78e3f9888a22e66e52f1a5b2480ae/welockin2/2026-12-15/tiktok-1000/video-113-de.mp4). Le calendrier du 15 à 08 h 08 UTC confirme PENDING avec publication automatique. L’épisode 26 a été retiré avant diffusion. Le nouveau film occupe la même réservation. Aucun doublon. Rester à 10 h uniquement. Le 19 h est fermé. [Contrôles, crédits et essai](2026-12-15/suivi.md).
+
+**YouTube EN** garde un seul Short à 18 h à Zurich. Annuler la piste du 95. Examiner d’abord les nouveaux rendus disponibles au passage. Le [110 · Dehors](https://github.com/GameNotCreator/video-design-ai-environnement/blob/94f3c445411db32697c4f3abdc9e35b875dec7ef/video/video-110/TREATMENT.md), avec les changements de tenue avant la sortie, est une piste si le montage est inédit sur EN, avec une bande-son autorisée. Tester une question brève dans le titre et relever la durée moyenne à âge proche. Aucun envoi le matin.
+
+Le propriétaire met fin à l’alternance sur les quatre comptes. Choisir les **récits récents de Claude en plein écran** (format B). Retirer des candidats les dioramas 2.5D, le haut/bas « Deux trajectoires », les déclinaisons recadrées, les anciens carrousels et les tutoriels. Cela écarte aussi les épisodes 26, 85 et 95. Les décisions antérieures relatives à ces formats sont archivées ci-dessous. Les conserver pour les mesures historiques. Si aucun nouvel épisode inédit ne convient, laisser le créneau libre.
+
+À chaque passage, regarder les derniers rendus du studio et vérifier le montage et les crédits. Chercher une idée que l’on comprend sans explication, par exemple le personnage qui sort du cadre de sa photo dans [le 100](https://www.tiktok.com/@welock.in/video/7719422655430004001) ou le recul qui révèle les diamants dans [le 114](https://github.com/GameNotCreator/video-design-ai-environnement/blob/94f3c445411db32697c4f3abdc9e35b875dec7ef/video/video-114/output/video-114_v1_sheet.jpg). Garder le rythme et le son autorisé, y compris la voix quand elle existe. Laisser les récits sans parole se jouer en musique. Suivre les résultats à 24 et 72 h dans la nouvelle série.
+
+**Réservations inchangées.** Les quatre exclusions du 12 décembre et leurs dérivés restent en vigueur. Les aperçus privés BR de DgrQXhsAZT5 et DgLfAAUBb3b ont été livrés. DgNhoVnRQVQ reste en attente du MP4 correspondant. Le [dossier 115](https://github.com/GameNotCreator/video-design-ai-environnement/blob/97a63e0b138f31cf8d101aec6dc7116910de67d2/video/video-115/CLAIM) ouvert le 15 à 07 h 59 UTC concerne « La balle qui revient » (DgiExUjqPw8). Vérifier le Reel par son code, même si le backlog change de numéro. Les autres réservations privées restent intactes, dont 102 à 105, le mix privé du 110 et le 111. Ne jamais réutiliser une vidéo supprimée. La marque principale 8360223 reste en lecture seule.
+
+---
+
+**Historique des passages antérieurs.** Les propositions de retour aux anciens styles et les anciens états de la réservation du 15 sont caducs.
+
 ## Passage du 15 décembre 2026 à 07 h 05 · Zurich
 
 **TikTok DE · 1/1 réservé.** [Dein Spiegelbild hat genug. · 468928007](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-7050667323854271273) est PENDING pour 10 h à Zurich. Un seul MP4 sur @welockin.germany, exclusivité TikTok pour cet envoi. Le calendrier confirme la programmation automatique, les mentions de marque propre et de voix IA. Publication publique et résultats à contrôler ensuite. Compter l’épisode 26 dès maintenant. Aucun nouvel envoi du 26 ni créneau à 19 h. Les trois derniers résultats mesurés sont à zéro à 45, 68,989 et 83,909 h. Maintenir la cadence réduite et le test de l’ouverture affirmative.
