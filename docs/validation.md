@@ -40,6 +40,6 @@ Règles :
 | 127 | Due today (29 days scrolling, 1 night locked in) | video/video-127/output/video-127_v1.mp4 | accepted | Welockin2 : Instagram + TikTok + YouTube 17/12 21:00 |
 
 Réponse du client le 15/12 à 23:39 : oui pour 112, 114, 115, 116, 117, 119, 121, 122, 123, 125, 127 ; les autres refusées.
-Chaque vidéo acceptée va dans une seule marque (pas de doublon entre comptes).
+Puis « Oui fais tourner » : chaque vidéo acceptée passe aussi dans les autres marques (une toutes les 12 h par marque, jamais la même vidéo à la même heure dans deux marques). File : Welockin2 et Welockin4 jusqu'au 21/12 09:00, Welockin jusqu'au 24/12 09:00 (TikTok + YouTube) ; détail dans `docs/posting-log.md`.
 
 Brouillons Metricool du 15/12 (marque 8360223, `draft: true`, rien ne part) : ids et dates dans `docs/posting-log.md`.

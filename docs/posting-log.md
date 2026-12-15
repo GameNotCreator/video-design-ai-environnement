@@ -735,3 +735,30 @@ la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication
 | 2027-01-01 14:00 | video-112 v1 | Welockin | YouTube Short | 470288210 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=5199010240623822256 |
 | 2027-01-02 02:00 | video-116 v1 | Welockin | YouTube Short | 470288303 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8904382026630412769 |
 | 2027-01-02 14:00 | video-117 v1 | Welockin | YouTube Short | 470288448 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=6293328194025638124 |
+
+**15/12 23:45 : rotation des vidéos acceptées** (le client : « Oui fais tourner »). Chaque marque reçoit, une toutes les 12 h, les vidéos acceptées qu'elle n'a pas encore eues ; à une même heure, les marques ont toujours des vidéos différentes. Welockin : TikTok + YouTube dans le même post (09:00 et 21:00, au moins 4 h des Shorts de 02:00 et 05:00).
+
+| Date | Vidéo | Marque | Réseaux | Id | Lien |
+|---|---|---|---|---|---|
+| 2026-12-18 09:00 | video-121 v1 | Welockin2 (8497660) | Instagram Reel + TikTok + YouTube Short | 470290610 | https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=1310712514839332327 |
+| 2026-12-18 09:00 | video-127 v1 | Welockin4 (8942506) | Instagram Reel + TikTok + YouTube Short | 470290664 | https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=-2362596704561508991 |
+| 2026-12-18 21:00 | video-123 v1 | Welockin2 (8497660) | Instagram Reel + TikTok + YouTube Short | 470290721 | https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-1252712484139809617 |
+| 2026-12-18 21:00 | video-119 v1 | Welockin4 (8942506) | Instagram Reel + TikTok + YouTube Short | 470290777 | https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=-5887902529579892352 |
+| 2026-12-19 09:00 | video-125 v1 | Welockin2 (8497660) | Instagram Reel + TikTok + YouTube Short | 470290800 | https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-6050844264994748404 |
+| 2026-12-19 09:00 | video-122 v1 | Welockin4 (8942506) | Instagram Reel + TikTok + YouTube Short | 470290841 | https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=8811448971181117035 |
+| 2026-12-19 21:00 | video-115 v1 | Welockin2 (8497660) | Instagram Reel + TikTok + YouTube Short | 470291044 | https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-3486988511747487256 |
+| 2026-12-19 21:00 | video-114 v1 | Welockin4 (8942506) | Instagram Reel + TikTok + YouTube Short | 470291113 | https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=1700517256369554240 |
+| 2026-12-20 09:00 | video-112 v1 | Welockin2 (8497660) | Instagram Reel + TikTok + YouTube Short | 470291188 | https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-4904719744249937279 |
+| 2026-12-20 09:00 | video-116 v1 | Welockin4 (8942506) | Instagram Reel + TikTok + YouTube Short | 470291251 | https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=-5219674543339782106 |
+| 2026-12-20 21:00 | video-116 v1 | Welockin2 (8497660) | Instagram Reel + TikTok + YouTube Short | 470291345 | https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=4559905564772157709 |
+| 2026-12-20 21:00 | video-117 v1 | Welockin4 (8942506) | Instagram Reel + TikTok + YouTube Short | 470291454 | https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=80101442312031740 |
+| 2026-12-21 09:00 | video-117 v1 | Welockin2 (8497660) | Instagram Reel + TikTok + YouTube Short | 470291577 | https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=2557498987193123040 |
+| 2026-12-21 09:00 | video-112 v1 | Welockin4 (8942506) | Instagram Reel + TikTok + YouTube Short | 470291647 | https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=-482108862648398270 |
+| 2026-12-20 21:00 | video-114 v1 | Welockin (8360223) | TikTok + YouTube Short | 470291844 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2228200540131931673 |
+| 2026-12-21 09:00 | video-115 v1 | Welockin (8360223) | TikTok + YouTube Short | 470291985 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=2932173408290621150 |
+| 2026-12-21 21:00 | video-121 v1 | Welockin (8360223) | TikTok + YouTube Short | 470292387 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-871561708801998158 |
+| 2026-12-22 09:00 | video-119 v1 | Welockin (8360223) | TikTok + YouTube Short | 470292440 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-3894961726459392044 |
+| 2026-12-22 21:00 | video-123 v1 | Welockin (8360223) | TikTok + YouTube Short | 470292832 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-144436952947011623 |
+| 2026-12-23 09:00 | video-122 v1 | Welockin (8360223) | TikTok + YouTube Short | 470292917 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-892187746314403274 |
+| 2026-12-23 21:00 | video-125 v1 | Welockin (8360223) | TikTok + YouTube Short | 470293236 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8167771912845439438 |
+| 2026-12-24 09:00 | video-127 v1 | Welockin (8360223) | TikTok + YouTube Short | 470293337 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-7481283290056471111 |
