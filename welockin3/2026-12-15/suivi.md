@@ -1,5 +1,63 @@
 # Welockin3 · 15 décembre 2026
 
+## TikTok Brésil · le 15 décembre 2026 à 07 h à São Paulo
+
+**[Abri o caderno pra estudar. Só decorei a coreografia. 🕺](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-7155224614303676445) · 469174454 · PENDING** au contrôle de 10 h 08 UTC. Le calendrier confirme la programmation sur TikTok uniquement pour le 15 décembre à **10 h à São Paulo**, 14 h à Zurich et 13 h UTC. Aucune publication publique de cet épisode n’est encore confirmée. [Lire la vidéo](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/6520b36d1a2005241af9ee9cc4e9de061ef04c63/welockin3/2026-12-15/tiktok-1000/video-113-br.mp4) · [Mesures BR](mesures-br-0705.csv).
+
+- Identité à l’ouverture et avant écriture confirmée par getBrandSettings, marque 8650494 et @welockin.korea. Audience brésilienne, langue pt-BR. Aucune action sur YouTube ni sur la marque principale.
+- Historique BR et calendrier relus avant production puis juste avant création. Épisode et scénario inédits. Dernier TikTok publié la veille au créneau de 10 h. Le 15 était libre et aucun autre envoi en attente ne se trouvait à moins de neuf heures. Une seule création avec date 2026-12-15T14:00:00+01:00 et publicationDate Europe/Zurich. Aucune nouvelle tentative.
+- Après écriture, un seul fichier MP4 hébergé par Metricool, même UUID, texte et titre pt-BR confirmés. Enregistrement du média demandé, publication automatique active, brouillon désactivé, PUBLIC_TO_EVERYONE, promotion de la marque propre déclarée, duo et collage désactivés. Animation dessinée en code sans narration ni simulation réaliste. Le champ isAigc envoyé à false et la couverture demandée à 1 200 ms ne figurent pas dans la relecture. Les libellés finaux relèvent de TikTok.
+
+### Film et contrôle
+
+[Le petit danseur, 113 v1](https://github.com/GameNotCreator/video-design-ai-environnement/blob/0dbc878936f16c6c50453f1f97fd1c42835192fc/video/video-113/TREATMENT.md) · [Planches](https://github.com/GameNotCreator/video-design-ai-environnement/blob/0dbc878936f16c6c50453f1f97fd1c42835192fc/video/video-113/output/video-113_v1_sheet.jpg) · [Crédits](https://github.com/GameNotCreator/video-design-ai-environnement/blob/0dbc878936f16c6c50453f1f97fd1c42835192fc/video/video-113/CREDITS) · [Référence de @neil0_.0](https://www.instagram.com/reel/DeHPyfrTeWY/). Images de Claude, révision du projet 23e0cfe72f3da9fa7bb80a1e0d73d9169ecc4574, inchangées dans la branche par défaut à 0dbc878936f16c6c50453f1f97fd1c42835192fc. Les plans des 116 à 122 ont été visionnés. Leurs pistes portent une voix ou un commentaire dont les droits de réutilisation ne sont pas confirmés. Le 113 est un récit visuel autonome. Aucun extrait du Reel ni des quatre tutoriels écartés.
+
+Plan unique en plongée sur le cahier. Le personnage danse dès la première image. « Eu até tento estudar, mas… » est lisible au-dessus de la tablette localisée. Deux tentatives pour saisir le stylo, verrou à 6,50 s, début du tracé à 6,80 s selon le traitement (au lieu de 7,30 s dans le code initial), carton du studio à 8,50 s, logo réel, « Baixe agora » et [badge Apple pt-BR](https://raw.githubusercontent.com/openfoodfacts/openfoodfacts-server/80dd1a4d621264820528e5d60a0ebd071167c5b3/html/images/misc/appstore/black/appstore_PT_BR.svg) à ses proportions natives. Figtree et Crimson Pro, SIL OFL.
+
+**Audio.** Copie directe du mix instrumental original « Tanz auf Papier » créé pour le 113 DE par Codex. Les pas suivent le rythme depuis 0,37 s tous les 0,72 s. Clic et carillon du studio resynthétisés via mix.py, mixkit et Lemo-Opuscar (MIT), bruits du stylo. Pas de voix ajoutée. La chanson du Reel aux droits non vérifiés reste exclue. Après encodage, −13,99 LUFS et −1,62 dBTP.
+
+**Livraison.** [MP4 épinglé](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/6520b36d1a2005241af9ee9cc4e9de061ef04c63/welockin3/2026-12-15/tiktok-1000/video-113-br.mp4) · 11,50 s, 690 images à 60 i/s, 1080 × 1920, H.264 yuv420p BT.709, AAC stéréo 48 kHz, lecture progressive. Contrôle des plans, des textes, des gestes et du son. HTTP 200, en-tête générique application/octet-stream, signature video/mp4. Téléchargement complet de 7 371 211 octets, comparaison octet par octet et décodage complet sans erreur. SHA-256 `4ebc159bcf758b388c2fcd92cfac602ec468ae7b36e5b8c81558a2ef41af326d`.
+
+### Légende
+
+> Abri o caderno pra estudar. Só decorei a coreografia. 🕺
+>
+> Qual música grudou na sua cabeça bem na hora de estudar?
+>
+> Publicidade da WeLockIn. Bloqueie os apps que te distraem na hora de estudar. Baixe agora em welock.in
+>
+> #StudyTokBrasil #VidaDeEstudante #FocoNosEstudos #WeLockIn
+
+### Essai
+
+L’accroche à la première personne reste en suspens tandis que le personnage danse. Relever vers 24 et 72 h les vues, la durée moyenne, la complétion et la rétention au verrou de 6,50 s si TikTok les expose. Premier repère court plein écran du matin. Le 110 dure 23,95 s et son geste est différent. Attendre un récit de durée proche au même créneau avant de comparer l’effet d’une question au lieu de la phrase suspendue.
+
+### Relevé TikTok Brésil du 15 décembre 2026 à 07 h 05 min 11 s à São Paulo
+
+[Mesures du passage](mesures-br-0705.csv) · [Relevés antérieurs à âge proche](ages.csv) · [Bilan quotidien](bilan.md)
+
+Le calendrier confirme cinq publications en pt-BR depuis le [11 décembre](https://www.tiktok.com/@welockin.korea/video/7718170460600552705). Le rapport des posts par identifiant exact en chiffre quatre, avec **1 918 vues** et une médiane de **500,5**. Les anciens TikToks coréens sont hors périmètre. Le record reste [O último jogo do pai](https://www.tiktok.com/@welockin.korea/video/7718402840858823944) avec 613 vues à 69,003 h. Aucune addition des relevés successifs.
+
+| Format et heure locale | Posts chiffrés / publics | Médiane des vues au relevé | Vues vers 24 h | Vues vers 72 h |
+|---|---:|---:|---|---|
+| Ancien tutoriel exclu · 19 h | 1/1 | 304 à 84,029 h | 80 à 20,959 h | 302 à 68,944 h |
+| Ancien écran partagé · 10 h | 1/1 | 613 à 69,003 h | 328 à 20,943 h | 613 à 69,003 h |
+| Plein écran · 19 h | 1/1 | 551 à 60,044 h | 93 à 21,049 h | À revoir |
+| Ancien écran partagé · 19 h | 1/1 | 450 à 36,043 h | 90 à 20,959 h | À revoir |
+| Plein écran · 10 h | 0/1 | Inconnue | À revoir | À revoir |
+
+Le [110 · Dehors](https://www.tiktok.com/@welockin.korea/video/7719145418633809173) est PUBLISHED. Sa ligne manque aussi dans la requête limitée aux 14 et 15 décembre. L’heure publique précise et l’âge exact restent inconnus. Environ 21 h depuis le créneau prévu. Pas de zéro imputé. Les quatre vidéos mesurées ont chacune zéro partage explicite. Portée, trafic « Pour toi », complétion, durée moyenne, rétention à la bascule, sauvegardes et éligibilité individuelle ne sont pas renseignés. Aucune erreur d’envoi ni restriction signalée dans les données consultées.
+
+À 19 h, les deux récits des 12 et 13 ont 93 et 90 vues autour de 21 h. À 10 h, le seul résultat historique chiffré est l’ancien partagé. L’échantillon ne permet ni d’attribuer un avantage au format ni de comparer trois journées équivalentes. Le [Peintre de Claude](https://www.tiktok.com/@welock.in/video/7719253446188207399) atteint 715 vues à près de 14 h, avec 5 s de visionnage moyen, 6 partages et 5 sauvegardes sur la marque source. Son idée compréhensible dès l’ouverture motive le choix d’une action visible sur la première image. Les chiffres des deux audiences restent séparés.
+
+Maintenir deux créneaux maximum. Les trois derniers résultats brésiliens mesurés de plus de 24 h sont 450, 551 et 613 vues. Les seuils de réduction ne sont pas atteints. Pour le passage de 16 h, vérifier l’heure publique réelle avant de retenir 19 h. Si l’écart est inférieur à neuf heures ou impossible à établir, laisser ce créneau libre. Aucun décalage ni rattrapage.
+
+### File privée du Brésil
+
+DgrQXhsAZT5 (100) et DgLfAAUBb3b (101) restent livrés en privé, sans nouvel envoi. DgNhoVnRQVQ « Programme ton scroll » reste en attente. Le dépôt indique une [réservation au 124](https://github.com/GameNotCreator/video-design-ai-environnement/blob/b9a99c57b7f9677c791d26167d32ed16b9f40c46/docs/backlog.md#L125) après la [réservation du 123](https://github.com/GameNotCreator/video-design-ai-environnement/blob/b9a99c57b7f9677c791d26167d32ed16b9f40c46/video/video-123/CLAIM) pour une autre référence, De94h4NBLHX. Aucun MP4 ni crédit de production associés à DgNhoVnRQVQ dans la révision contrôlée. L’essai anonyme avec yt-dlp échoue au niveau du proxy (HTTP 403). Aucun aperçu substitué ou transmis à Metricool. Conserver aussi les réservations privées des 102 à 105, du mix privé du 110 et du 111.
+
+---
+
 ## 15 décembre 2026 · remplacement du 85 par le 114 · Le mur de diamants
 
 **YouTube Corée · UCTfh9F_XTrBTDltXp8s69-g · 18 h à Séoul, 10 h à Zurich, 09 h UTC · 1/1 réservé le 15 décembre.** [넌 몇 초 만에 눈치챘어? · 469031449](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-490768101853409837) · [MP4 114](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/6d037753506505fc1bb7a869c5fed132b2ae45aa/welockin3/2026-12-15/youtube-1800/video-114-ko.mp4). Le calendrier du 15 à 08 h 08 UTC confirme PENDING avec publication automatique. L’épisode 85 a été retiré avant diffusion. Le nouveau film occupe la même réservation. Aucun doublon. Aucun autre Short aujourd’hui. Maintenir un maximum par jour à 18 h à Séoul. [Pilotage](../pilotage.md).
