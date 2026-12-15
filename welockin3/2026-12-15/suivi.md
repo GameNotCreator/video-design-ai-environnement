@@ -1,5 +1,55 @@
 # Welockin3 · 15 décembre 2026
 
+## TikTok Brésil · passage de 16 h le 15 décembre 2026
+
+**Créneau de 19 h libre.** Welockin3 8650494, @welockin.korea, Europe/Zurich confirmés par getBrandSettings. [Calendrier](https://app.metricool.com/planner/calendar?blogId=8650494) du 8 au 19, puis relecture du 14 au 17 à 16 h 05 à São Paulo. Une publication le 15 et aucun TikTok en attente. Aucun envoi, déplacement, rattrapage, brouillon ou changement sur une autre destination.
+
+- [Abri o caderno pra estudar. Só decorei a coreografia. 🕺](https://www.tiktok.com/@welockin.korea/video/7719515329667353857) · [Metricool 469174454](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-7155224614303676445) · PUBLISHED. Créneau du 15 à 10 h à São Paulo, 14 h à Zurich. Les crédits et contrôles du 113 figurent au passage du matin. Mesurer le maintien du public au verrou à 6,50 s si disponible.
+- L’heure réelle de publication reste absente du rapport. Les 32 bits de poids fort de l’ID TikTok donnent une création du média le 15 à 13 h 02 min 02 s UTC, soit 10 h 02 min 02 s à São Paulo, 14 h 02 min 02 s à Zurich. Les quatre publications chiffrées de la cohorte suivent la création de 0 à 15 s. La création sert uniquement de borne. À 19 h à São Paulo, soit 23 h à Zurich et 22 h UTC, l’écart maximal serait de 8 h 57 min 58 s. Ne pas décaler l’envoi.
+- Aucune nouvelle erreur, demande de connexion ou d’approbation, limite de quota ou restriction de compte signalée. Aucune conclusion sur l’éligibilité au fil « Pour toi ».
+
+### Cohorte brésilienne à 16 h 00 min 45 s
+
+[Mesures](mesures-br-1600.csv) · [Points historiques](ages.csv). Depuis le 11 à 19 h 03 à São Paulo, 6 TikToks confirmés publiés, 4 mesurés, 2 lignes absentes, aucun zéro de vues renseigné. Même compte et identifiants vérifiés dans les rapports et le calendrier. Les mesures des quatre premiers sont inchangées depuis ce matin. Le 110 et le 113 restent absents, y compris dans les requêtes du 14 au 15 et du 15 seul. Les anciens posts en coréen restent exclus. Cumul de 1 918 vues, médiane 500,5. Record vidéo de 613 vues à 77,929 h pour [O último jogo do pai](https://www.tiktok.com/@welockin.korea/video/7718402840858823944).
+
+| Format et créneau | Vues au relevé et âge | Vers 24 h | Vers 72 h |
+|---|---|---|---|
+| Historique exclu, 19 h | 304 à 92,955 h | 80 à 20,959 h | 302 à 68,944 h |
+| Partagé 97, 10 h | 613 à 77,929 h | 328 à 20,943 h | 613 à 69,003 h |
+| [Plein écran 98](https://www.tiktok.com/@welockin.korea/video/7718541349791812885), 19 h | 551 à 68,970 h | 93 à 21,049 h | 551 à 68,970 h |
+| Partagé 95, 19 h | 450 à 44,969 h | 90 à 20,959 h | En attente |
+| Plein écran 110 et 113, 10 h | Inconnu | Inconnu | En attente |
+
+À 19 h, autour de 21 h d’âge, une observation par format donne 93 vues pour le 98 et 90 pour le 95. À presque 69 h le 98 atteint 551 vues, soit 458 de plus. La comparaison à 72 h avec le 95 reste ouverte. Ne pas attribuer l’écart au montage. Visionnage moyen, portée, complétion, rétention par plan et « Pour toi » absents du rapport. Les 12 et 13 totalisent 421 et 90 vues vers 24 h sur deux puis une vidéo. Trois journées comparables manquent. Conserver le plafond de deux aux créneaux 10 h et 19 h avec neuf heures minimum. Les trois dernières vidéos mesurées de plus de 24 h sont à 450, 551 et 613 vues. Aucun seuil de baisse atteint. Les anciens styles ne servent qu’à l’analyse historique.
+
+### Film en réserve · Quanto custam 4 notificações?
+
+[MP4 brésilien](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/75308a1d0c891dfcfecb474f523ad85249ec54cd/welockin3/2026-12-15/reserve-br-123/video-123-br.mp4) prêt et contrôlé. Aucun ID Metricool, aucune date de publication. Ne compter le film qu’après programmation. Vérifier à nouveau les comptes, l’inédit, le dernier pilotage, le calendrier et les crédits avant tout envoi. Il ne remplace aucun aperçu privé.
+
+- [Claude 123 v1, traitement](https://github.com/GameNotCreator/video-design-ai-environnement/blob/54236466fbf94546d71c16a07084d886fa03fec7/video/video-123/TREATMENT.md) · [crédits](https://github.com/GameNotCreator/video-design-ai-environnement/blob/54236466fbf94546d71c16a07084d886fa03fec7/video/video-123/CREDITS) · [source au rendu](https://github.com/GameNotCreator/video-design-ai-environnement/commit/0acc44c02d2aa057aaec6b8e32db36167c26858c). Projet lu à `54236466fbf94546d71c16a07084d886fa03fec7`. Format B original sur l’idée de [De94h4NBLHX](https://www.instagram.com/reel/De94h4NBLHX/). Le personnage et les dessins sont ceux du studio, sans extrait sonore ni image du Reel. Le film est inédit sur ce TikTok au contrôle du jour.
+- À chaque notification, l’étudiant flotte moins haut et les couleurs s’estompent. Signaux à 2, 12,8, 21,6 et 30,9 s. Seconde montée musicale à 14,4 s, chute à 24 s, rouge du verrou à 34,14 s. Retour des couleurs puis carton à 38,2 s. Textes locaux « Quanto custam 4 notificações? », « Bloqueado até o timer zerar. » et « Baixe agora ». Rendu local depuis la scène du studio pour les passages avec texte, séquence centrale du master, durée et cadrage conservés. Logo du studio et [badge Apple pt-BR](https://raw.githubusercontent.com/openfoodfacts/openfoodfacts-server/80dd1a4d621264820528e5d60a0ebd071167c5b3/html/images/misc/appstore/black/appstore_PT_BR.svg) au rapport 119,66407/40. Figtree et Crimson Pro (SIL OFL), Lemo-Opuscar (MIT).
+- Sans parole. Mix de Claude copié à l’identique, empreinte AAC comparée. Notifications, chutes, clic et carillon du studio. [Piste 6 du catalogue](https://github.com/GameNotCreator/video-design-ai-environnement/blob/54236466fbf94546d71c16a07084d886fa03fec7/assets/music/README.md), [you lost - Scheming (Instrumental Slowed)](https://www.youtube.com/watch?v=BYGz4ttihm8), Gijuri Drop, 86 BPM, fournie par le client. Droits non vérifiés indépendamment. Mesure de −14,04 LUFS et −2,95 dBTP.
+- Contrôle des textes et raccords, écoute du final, décodage intégral. H.264 1080 × 1920, 60 i/s, 2 490 images et AAC stéréo 48 kHz de 41,5 s. Téléchargement complet HTTP 200, en-tête application/octet-stream, contenu identifié video/mp4, 13 587 994 octets identiques. SHA-256 `ce2a34b92a5e21cd342f26307359d00ad02af7d9c4e812fe9b263e2ea7fc1b26`.
+- Essai envisagé sur la formulation de l’accroche. Question chiffrée au lieu de l’impératif du master. Suivre le passage de la première notification à la seconde puis le verrou à 24 et 72 h. La durée du 113 est trop différente pour isoler l’effet de la question. [Le Peintre du compte source](https://www.tiktok.com/@welock.in/video/7719253446188207399) a 715 vues et 5 s de visionnage moyen à 22,9 h. Garder son principe de raconter par le geste. Audience et narration différentes.
+
+**Légende prévue pour la réserve**
+
+> Quanto custam 4 notificações?
+>
+> Na primeira, ele sai do chão. Na quarta, mal consegue levantar a mão.
+>
+> Com o Nuclear Lock do WeLockIn, os apps que você escolhe ficam bloqueados até o tempo acabar. Baixe agora em welock.in
+>
+> #TempoDeTela #FocoNosEstudos #VidaDeEstudante #WeLockIn
+
+### Veille et réservations
+
+Plans et crédits des 123 à 127 contrôlés. Les [124](https://github.com/GameNotCreator/video-design-ai-environnement/blob/54236466fbf94546d71c16a07084d886fa03fec7/video/video-124/CREDITS) et [125](https://github.com/GameNotCreator/video-design-ai-environnement/blob/54236466fbf94546d71c16a07084d886fa03fec7/video/video-125/CREDITS) reprennent des enregistrements tiers non vérifiés. Le [126](https://github.com/GameNotCreator/video-design-ai-environnement/blob/54236466fbf94546d71c16a07084d886fa03fec7/video/video-126/CREDITS), DcZUP8RA67E, est une piste pour un récit narré. Voix Kokoro anglaise, verrou puis lever du jour. Le [127](https://github.com/GameNotCreator/video-design-ai-environnement/blob/54236466fbf94546d71c16a07084d886fa03fec7/video/video-127/CREDITS) comporte des extraits de série et la musique non vérifiée du Reel. Aucun envoi de ces films.
+
+[Programme ton scroll · DgNhoVnRQVQ](https://github.com/GameNotCreator/video-design-ai-environnement/blob/54236466fbf94546d71c16a07084d886fa03fec7/docs/backlog.md#L125) demeure à faire, désormais sans numéro. Aucun MP4 correspondant trouvé, accès public Instagram via yt-dlp refusé par le proxy HTTP 403. DgrQXhsAZT5 et DgLfAAUBb3b livrés en privé. Aucun nouvel aperçu ni substitution. Les réservations privées et exclusions restent en vigueur.
+
+---
+
 ## TikTok Brésil · le 15 décembre 2026 à 07 h à São Paulo
 
 **[Abri o caderno pra estudar. Só decorei a coreografia. 🕺](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-7155224614303676445) · 469174454 · PENDING** au contrôle de 10 h 08 UTC. Le calendrier confirme la programmation sur TikTok uniquement pour le 15 décembre à **10 h à São Paulo**, 14 h à Zurich et 13 h UTC. Aucune publication publique de cet épisode n’est encore confirmée. [Lire la vidéo](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/6520b36d1a2005241af9ee9cc4e9de061ef04c63/welockin3/2026-12-15/tiktok-1000/video-113-br.mp4) · [Mesures BR](mesures-br-0705.csv).

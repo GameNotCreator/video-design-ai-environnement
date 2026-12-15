@@ -1,5 +1,15 @@
 # WeLockIn · YouTube Corée et TikTok Brésil
 
+## TikTok Brésil · 15 décembre 2026 · passage de 16 h à São Paulo
+
+**[Abri o caderno pra estudar. Só decorei a coreografia. 🕺](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-7155224614303676445) · 469174454 · PUBLISHED.** [TikTok 113](https://www.tiktok.com/@welockin.korea/video/7719515329667353857), créneau de 10 h à São Paulo, 14 h à Zurich. L’identifiant TikTok indique une création à 10 h 02 min 02 s, l’heure exacte de publication reste inconnue. Le créneau de 19 h à São Paulo (23 h à Zurich) laisse au maximum 8 h 57 min 58 s d’écart. **Créneau libre, sans rattrapage.** Un TikTok publié le 15, aucun en attente.
+
+**Cadence.** Deux créneaux possibles par jour à 10 h et 19 h si neuf heures réelles les séparent. Les trois dernières vidéos mesurées au-delà de 24 h totalisent respectivement 450, 551 et 613 vues de la plus récente à la plus ancienne. Aucun critère de réduction. [Relevé du 15 à 16 h 00 min 45 s](2026-12-15/mesures-br-1600.csv) · 1 918 vues sur 4/6 vidéos brésiliennes, médiane 500,5, [record 613](https://www.tiktok.com/@welockin.korea/video/7718402840858823944). Les 110 et 113 sont publiés, sans ligne statistique. Vérifier les deux aux prochains relevés.
+
+**En réserve, hors calendrier.** [Quanto custam 4 notificações?](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/75308a1d0c891dfcfecb474f523ad85249ec54cd/welockin3/2026-12-15/reserve-br-123/video-123-br.mp4) · 123 v1 en pt-BR. Montage autonome, le monde perd ses couleurs à mesure que l’étudiant cède aux notifications. Aucun envoi, aucun créneau réservé. Recontrôler la disponibilité de la source, les crédits, l’historique et l’écart avant toute programmation. [Détails du test et contrôles](2026-12-15/suivi.md).
+
+**File privée.** DgrQXhsAZT5 et DgLfAAUBb3b livrés. [DgNhoVnRQVQ](https://github.com/GameNotCreator/video-design-ai-environnement/blob/54236466fbf94546d71c16a07084d886fa03fec7/docs/backlog.md#L125) reste à produire, sans numéro attribué. Les 124 à 127 correspondent à d’autres liens. Aucun remplacement. Conserver toutes les réservations et exclusions. Les mentions de statut des passages précédents sont historiques.
+
 ## TikTok Brésil · 15 décembre 2026 · passage de 07 h à São Paulo
 
 **[Abri o caderno pra estudar. Só decorei a coreografia. 🕺](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-7155224614303676445) · 469174454 · PENDING.** L’épisode 113 est réservé le 15 décembre à **10 h à São Paulo**, soit 14 h à Zurich. [Voir le MP4 pt-BR](https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/6520b36d1a2005241af9ee9cc4e9de061ef04c63/welockin3/2026-12-15/tiktok-1000/video-113-br.mp4) · [Journal](2026-12-15/suivi.md) · [Mesures](2026-12-15/mesures-br-0705.csv). Compter cette réservation dès maintenant. L’envoi automatique est confirmé, la publication publique reste à vérifier. Ne pas réutiliser le danseur, le cahier ni son montage sur ce compte.
