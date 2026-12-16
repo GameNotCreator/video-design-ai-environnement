@@ -12,6 +12,19 @@ Limites : petits volumes (quelques centaines de vues), une vidéo par concept. C
 des lois. Une vidéo de moins de 48 h n'est pas encore jugée (video-17, video-22 au 25/11). Les chiffres YouTube de
 Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
 
+## Analyse du 16/12 (12:50) : le post « OUT and FREE » du client fait 50 fois nos vidéos ; YouTube démarre fort à 09:00
+
+- **TikTok @welockin.study** : le post manuel du client du 14/12 (« Welockin is OUT and FREE », annonce de l'app,
+  14 s) a fait 37 609 vues, 70 % via For You, 47 partages, alors que nos vidéos des 09–15/12 font 159 à 726 vues.
+  Son temps moyen est bas (2 s) : c'est l'annonce (« out », « free ») qui fait partager, pas la rétention. Une seule
+  vidéo : pas de règle, mais une piste à tester (une vidéo qui annonce l'app). « Gratuit » n'est pas dans
+  `brand/welockin/facts.md` : il faut l'accord du client avant de l'écrire.
+- **YouTube** : video-104 (format B, reprise de reel) a 778 vues en 4 h au créneau de 09:00, le meilleur départ récent ;
+  les Shorts de 02:00 et 05:00 du 15/12 restent à 17 et 95. Depuis le 15/12, les posts Welockin partent à 09:00 et 21:00
+  (TikTok et YouTube ensemble) : à juger à 48 h sur deux vidéos au moins avant de changer la règle des créneaux YouTube.
+- **Marques 2 et 4** : premiers posts le 16/12 09:00, trop tôt.
+- Règles inchangées (aucun écart confirmé par deux vidéos de plus de 48 h).
+
 ## Bilan de la semaine du 07 au 13/12 (rapport : `docs/reports/2026-12-13-semaine.md`)
 
 - **Cadence** : 6 vidéos FR par jour jusqu'au 08/12, puis 3 (08:00, 14:00, 21:00). Depuis la baisse, plus aucun TikTok
