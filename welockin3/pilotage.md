@@ -18,6 +18,20 @@ Recontrôler la marque et les destinations avec getBrandSettings avant chaque pa
 
 **Suivi** · Démarrer les comparaisons de cette série à la première diffusion pour chaque compte. Conserver les anciennes données pour l’historique et la déduplication. Séparer l’anglais des anciens Shorts coréens. Ne pas transférer les chiffres de @welockin.korea vers @study_lock.in sur la seule base des liens réécrits dans le calendrier. Les réservations privées, retraits et exclusions restent en vigueur, y compris les quatre tutoriels exclus le 12 décembre et les épisodes 26, 85 et 95. DgrQXhsAZT5 et DgLfAAUBb3b déjà livrés en privé. DgNhoVnRQVQ à vérifier par son identifiant et ses crédits avant tout aperçu privé. Aucun envoi automatique de la file privée.
 
+## Point du 16 décembre 2026 · 02 h 02 à São Paulo
+
+[Relevé et choix de montage](2026-12-16/bilan.md) · [Mesures](2026-12-16/mesures.csv) · [24 et 72 h](2026-12-16/ages.csv) · [Reels](2026-12-16/reels.csv) · [Identifiants TikTok](2026-12-16/correspondances.csv)
+
+**Trois identités confirmées.** Aucun envoi de la nouvelle série confirmé ou en attente. Les créneaux du 16 à 07 h et 19 h à São Paulo sont libres pour les trois comptes. Deux films différents, chaque fois trois adaptations. Vérifier la veille et le lendemain, 12 h entre créneaux et au moins 9 h entre diffusions réelles. Ne pas rétablir les anciens plafonds.
+
+**Propositions à la production, sans réservation.** À 07 h, modifier le [123, De94h4NBLHX](https://github.com/GameNotCreator/video-design-ai-environnement/blob/f1537239a622e76d3983a4bcae6862b0f5f5a0c7/video/video-123/CREDITS). Le fichier pt-BR de la veille conserve tout le déroulement du master et reste exclu en l’état. L’essai de montage en mémoire place la main tendue avant le retour aux trois premières notifications, avec verrou à 13,24 s. À 19 h, étudier le [125, DganyKyNZl5](https://github.com/GameNotCreator/video-design-ai-environnement/blob/f1537239a622e76d3983a4bcae6862b0f5f5a0c7/video/video-125/CREDITS) vu depuis l’horloge de la salle d’examen. Vérifier ou remplacer les pistes non autorisées, comparer chaque adaptation terminée au master et consigner ses différences. Si aucun film n’est prêt, laisser le créneau libre.
+
+**Premières références à constituer.** YouTube EN, tester la forme interrogative et suivre la durée moyenne. Instagram EN, tester l’instant d’apparition du texte et mesurer la part au-delà de trois secondes. TikTok pt-BR, tester l’instant du premier signal et suivre la complétion si disponible. Une variable par réseau, à âge et créneau proches. Aucun témoin historique à republier.
+
+**Historique isolé.** Sur les publications depuis le 1er novembre, 7 030 vues sur 7/18 Shorts coréens, 7 305 sur 27/27 Reels et 34 043 sur 18/18 TikToks de @study_lock.in dont 1 664 sur deux photos. Les onze Shorts sans chiffre, dont le 114, restent à recontrôler. Aucune correspondance directe entre les rapports de @study_lock.in et les neuf anciens identifiants TikTok affichés sous ce nom au calendrier. Ne pas transférer leurs vues. Ne pas relancer la fiche historique en attente 458190799.
+
+**File privée inchangée, 2/3.** DgrQXhsAZT5 et DgLfAAUBb3b déjà livrés. [DgNhoVnRQVQ](https://github.com/GameNotCreator/video-design-ai-environnement/blob/f1537239a622e76d3983a4bcae6862b0f5f5a0c7/docs/backlog.md#L125) reste à produire sans numéro attribué, le 124 crédite DebCuXGsUe-. Aucun envoi des aperçus. Conserver les [autres réservations](2026-12-14/references-br.md) et les [exclusions](2026-12-16/bilan.md#bibliothèque-réservations-et-veille-du-16-décembre). Les archives qui suivent servent aux rapprochements et à la déduplication uniquement.
+
 ---
 
 ## Archives antérieures au changement de périmètre
