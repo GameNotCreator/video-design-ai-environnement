@@ -12,6 +12,8 @@ use it as written (it is the founder's script) and add it here with "source: scr
 - Tagline (site): "Block distractions before they block your future."
 - Positioning (founder): made by students, for students. Site footer: "Built by students, for students".
 - Team (site FAQ): "Three engineers between EPFL and Polytechnique Paris, fed up with paying a subscription just to focus."
+- **Price: free.** The app is free (founder, 16/12/2026: « Oui c'est gratuit » ; his own TikTok post of 14/12 says
+  "Welockin is OUT and FREE"). On screen: "free" / « gratuit ». No other subscription terms or prices.
 - Mascot: a peeking character in a red fez (see `logo-mascot.png`, `images/peep.webp`, `images/og-card.png`).
 
 ## What it does
@@ -40,4 +42,4 @@ use it as written (it is the founder's script) and add it here with "source: scr
 - The live counter on the home page ("87 focus sessions active right now"): it changes every minute.
 - University names or logos ("Used by students at" MIT, EPFL, …): third-party trademarks.
 - Testimonials and the names or photos of the people who wrote them.
-- Prices or subscription terms: not stated on the home page.
+- Prices or subscription terms other than "free" (see Identity): not stated on the home page.

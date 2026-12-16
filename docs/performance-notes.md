@@ -17,8 +17,8 @@ Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
 - **TikTok @welockin.study** : le post manuel du client du 14/12 (« Welockin is OUT and FREE », annonce de l'app,
   14 s) a fait 37 609 vues, 70 % via For You, 47 partages, alors que nos vidéos des 09–15/12 font 159 à 726 vues.
   Son temps moyen est bas (2 s) : c'est l'annonce (« out », « free ») qui fait partager, pas la rétention. Une seule
-  vidéo : pas de règle, mais une piste à tester (une vidéo qui annonce l'app). « Gratuit » n'est pas dans
-  `brand/welockin/facts.md` : il faut l'accord du client avant de l'écrire.
+  vidéo : pas de règle, mais une piste à tester (une vidéo qui annonce l'app). Le client confirme le 16/12 que l'app est
+  gratuite : « gratuit » / « free » est maintenant dans `brand/welockin/facts.md`.
 - **YouTube** : video-104 (format B, reprise de reel) a 778 vues en 4 h au créneau de 09:00, le meilleur départ récent ;
   les Shorts de 02:00 et 05:00 du 15/12 restent à 17 et 95. Depuis le 15/12, les posts Welockin partent à 09:00 et 21:00
   (TikTok et YouTube ensemble) : à juger à 48 h sur deux vidéos au moins avant de changer la règle des créneaux YouTube.
