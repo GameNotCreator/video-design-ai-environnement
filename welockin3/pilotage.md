@@ -18,6 +18,12 @@ Recontrôler la marque et les destinations avec getBrandSettings avant chaque pa
 
 **Suivi** · Démarrer les comparaisons de cette série à la première diffusion pour chaque compte. Conserver les anciennes données pour l’historique et la déduplication. Séparer l’anglais des anciens Shorts coréens. Ne pas transférer les chiffres de @welockin.korea vers @study_lock.in sur la seule base des liens réécrits dans le calendrier. Les réservations privées, retraits et exclusions restent en vigueur, y compris les quatre tutoriels exclus le 12 décembre et les épisodes 26, 85 et 95. DgrQXhsAZT5 et DgLfAAUBb3b déjà livrés en privé. DgNhoVnRQVQ à vérifier par son identifiant et ses crédits avant tout aperçu privé. Aucun envoi automatique de la file privée.
 
+## Production du 16 décembre · 07 h à São Paulo
+
+**Les trois créneaux de 07 h sont pris.** Film 123, source De94h4NBLHX, version distincte de 23,70 s. [YouTube EN](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=6104390263735337487), [Instagram EN](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=1821831387471368023) et [TikTok pt-BR](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-8839535342204469028) en **PENDING** à 07 h 16 UTC pour 10 h UTC, soit 11 h à Zurich. Un post par compte programmé, aucune nouvelle diffusion publique encore confirmée. [Suivi](2026-12-16/suivi.md) · [Registre](2026-12-16/programmation-0700.csv) · [Montage et crédits](2026-12-16/0700-four-pings/README.md) · [Relevé](2026-12-16/mesures-0403.csv).
+
+Le retour en arrière du 123 commence à la quatrième notification. La main atteint le verrou à 16,34 s, avec musique originale et bruitages recalés. Ne jamais remettre en file le 123 ou sa réserve. Pour le passage de 16 h, contrôler les statuts et heures publics, garder au moins 9 h réelles et ne traiter qu’un autre film pour 19 h. Les hypothèses de test du bilan du matin attendent les premières mesures à 24 h et 72 h. Seuils et horaires anciens caducs. Les exclusions et réservations privées restent intégrales. DgNhoVnRQVQ reste en attente, DgLfAAUBb3b et DgrQXhsAZT5 déjà livrés.
+
 ## Point du 16 décembre 2026 · 02 h 02 à São Paulo
 
 [Relevé et choix de montage](2026-12-16/bilan.md) · [Mesures](2026-12-16/mesures.csv) · [24 et 72 h](2026-12-16/ages.csv) · [Reels](2026-12-16/reels.csv) · [Identifiants TikTok](2026-12-16/correspondances.csv)
