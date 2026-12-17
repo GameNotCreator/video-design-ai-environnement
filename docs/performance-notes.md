@@ -1,6 +1,6 @@
 # Ce qui marche — stats réelles et règles qui en découlent
 
-Mise à jour : **2026-12-13** (bilan de la semaine ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
+Mise à jour : **2026-12-17** (bilan de la semaine ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
 - **stats privées Windsor.ai** (TikTok Studio + YouTube Studio : rétention seconde par seconde, pays, sources de
   trafic) → `docs/stats/2026-11-25/windsor_*.csv`, procédure `docs/stats/windsor.md` ;
 - stats publiques (`python3 tools/stats.py`) → `docs/stats/2026-11-25/youtube.csv`, `tiktok.csv`.
@@ -11,6 +11,19 @@ Instagram `mystudy.skills`, Facebook `Welockin` (Instagram et Facebook : reliés
 Limites : petits volumes (quelques centaines de vues), une vidéo par concept. Ce sont des tendances à confirmer, pas
 des lois. Une vidéo de moins de 48 h n'est pas encore jugée (video-17, video-22 au 25/11). Les chiffres YouTube de
 Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
+
+## Analyse du 17/12 (12:50) : TikTok @welockin.study retombe à ~200 vues depuis le 15/12 ; YouTube tient aux créneaux de jour
+
+- **TikTok @welockin.study** : depuis le 15/12, tous les posts (anglais, format B et « Tag … ») restent à 163–231 vues,
+  dont deux de plus de 40 h (15/12 08:00 223 à 53 h, 15/12 14:00 163 à 47 h), contre 600–730 du 10 au 14/12, en français
+  comme en anglais (« the spot » 728, le capitaine 601). Ce n'est donc pas la langue seule. Ce qui a changé le 14/12 :
+  le post du client « OUT and FREE » (37 612 vues, 2 s de temps moyen). Piste : TikTok sert nos vidéos à une audience
+  plus petite depuis ce post. À suivre deux jours de plus avant d'en tirer une règle ; le meilleur post de la période
+  (15/12 21:00, « rereading », 24 j'aime, 5 partages, 5 s) garde le hook « Tag … ».
+- **YouTube** : video-106 1 044 vues en 17 h (21:00), video-104 812 en 29 h (09:00) ; les Shorts de nuit du 15/12 font
+  43 et 136. Deux vidéos de jour devant, mais aucune n'a 48 h : la règle des créneaux YouTube (02:00 / 05:00) se juge le 19/12.
+- **study_lock.in** (Welockin3, Claude depuis ce jour) : 387–425 vues pour les posts du 16/12 ; **Welockin2 et 4** : trop tôt.
+- Planning des 4 marques 17–19/12 conforme (3 h, 3 par jour). Règles inchangées.
 
 ## Analyse du 16/12 (12:50) : le post « OUT and FREE » du client fait 50 fois nos vidéos ; YouTube démarre fort à 09:00
 

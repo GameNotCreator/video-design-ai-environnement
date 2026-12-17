@@ -1,7 +1,7 @@
 # Product Marketing Context
 
-**Document version:** v4
-**Last updated:** 2026-12-08
+**Document version:** v5
+**Last updated:** 2026-12-17
 
 Read by the `marketingskills` skills (`.claude/skills/<name>/`) before they ask anything. Sources: `brand/welockin/facts.md`
 (the only facts a post may state), `brand/welockin/BRAND.md`, `docs/strategie.md`, `docs/performance-notes.md`.
@@ -105,6 +105,7 @@ B2C, one persona: French-speaking university student (TikTok, Instagram, Faceboo
 *Decisions and tested lessons. Newest first. Keep it to about 20 active entries. Full log: `docs/performance-notes.md`.*
 | Date | Learning | Evidence | Applies to | Status |
 |------|----------|----------|------------|--------|
+| 2026-12-17 | TikTok @welockin.study: since 15/12 every post stops at 160–230 views (was 600–730 in FR and EN); language alone does not explain it. | 15/12 08:00 223 at 53 h, 15/12 14:00 163 at 47 h; EN posts of 12/12 and 14/12 did 601 and 728; the client's announcement post (14/12) did 37,612. | TikTok | watch |
 | 2026-12-11 | TikTok: at most 3 posts a day takes the account out of zero views, but every post since 07/12 stops at 600–720 views (no push beyond the first audience). | La lettre au Père Noël 609 and La cabane 716 at 48 h+ (09/12, after the cut to 3 a day) vs 0 for the four posts of 08/12 14:00 → 09/12 00:00; 10/12–11/12 posts at 634–636. | TikTok, cadence | active |
 | 2026-12-08 | Instagram: the slot does not decide a breakout; any of the six slots can break out. Judge a Reel by its skip rate (breakouts ≤ 36 %). | Since 05/12 18:00, 10 of 12 "Tag …" Reels above 1,200 at all six slots, incl. La tablette (11:00) 1,263 and Le spectacle (14:00) 1,273 at 48 h, La permanence (00:00) 1,362; all at 27.7–36.0 % skip. | Instagram | active |
 | 2026-12-06 | Instagram: no strong concept at 11:00 or 14:00; the strongest go at 18:00, 21:00, 00:00 or 08:00. | 0 of 10 Reels broke 1,000 at 11:00/14:00 (week of 30/11); 4 Reels at 00:00 older than 48 h stayed under 300; breakouts at 08:00 and 21:00. | Instagram | retired 2026-12-08 |
@@ -120,6 +121,7 @@ B2C, one persona: French-speaking university student (TikTok, Instagram, Faceboo
 
 ## Changelog
 *Newest first. One line per revision: what changed and why.*
+- v5 (2026-12-17) — Daily analysis: TikTok @welockin.study drop since 15/12 (watch).
 - v4 (2026-12-11) — Daily analysis: TikTok cadence learning (3 a day ends the zero-view block; posts plateau at 600–720).
 - v3 (2026-12-08) — Daily analysis: Instagram slot rule retired (breakouts at all six slots since 05/12 18:00); skip rate is the signal.
 - v2 (2026-12-06) — Weekly review: Instagram slot rule changed, "Tag" hook test, frame 0 object/text rule.
