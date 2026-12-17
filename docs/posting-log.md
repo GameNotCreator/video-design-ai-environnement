@@ -786,3 +786,24 @@ la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication
 | 2026-12-23 21:00 | video-104 v1 | Welockin4 (8942506) | Instagram Reel + TikTok + YouTube Short | 470312877 | https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=-7226719275447726417 |
 
 **16/12 12:50 (analyse) : liens des posts publiés le 16/12 09:00.** video-104 Welockin : TikTok https://www.tiktok.com/@welockin.study/video/7719809372825685281 , YouTube https://www.youtube.com/shorts/45g8jgvcZcM . video-114 Welockin2 : Instagram https://www.instagram.com/reel/DhAIPHhvkA6/ , TikTok https://www.tiktok.com/@mystudyskills.ger/video/7719809282241301793 , YouTube https://www.youtube.com/shorts/NhcR0MFpiqc . video-115 Welockin4 : Instagram https://www.instagram.com/reel/DhAIO2QhNbj/ , TikTok https://www.tiktok.com/@MyStudySkills.italy/video/7719809334745566486 , YouTube https://www.youtube.com/shorts/3cZu1o11XFk .
+
+### 17/12 : Welockin3 (8650494) repris de Codex, tout en anglais (demande du client)
+
+| Date (Zurich) | Vidéo | Marque | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|---|
+| 2026-12-17 23:00 | video-114 v1 | Welockin3 (8650494) | Instagram Reel + TikTok + YouTube Short | 472434425 | |
+| 2026-12-18 11:00 | video-104 v1 | Welockin3 (8650494) | Instagram Reel + TikTok + YouTube Short | 472434841 | |
+| 2026-12-18 23:00 | video-106 v1 | Welockin3 (8650494) | Instagram Reel + TikTok + YouTube Short | 472434915 | |
+| 2026-12-19 11:00 | video-107 v1 | Welockin3 (8650494) | Instagram Reel + TikTok + YouTube Short | 472435100 | |
+| 2026-12-19 23:00 | video-108 v1 | Welockin3 (8650494) | Instagram Reel + TikTok + YouTube Short | 472435217 | |
+| 2026-12-20 11:00 | video-109 v1 | Welockin3 (8650494) | Instagram Reel + TikTok + YouTube Short | 472435284 | |
+| 2026-12-20 23:00 | video-121 v1 | Welockin3 (8650494) | Instagram Reel + TikTok + YouTube Short | 472436537 | |
+| 2026-12-21 11:00 | video-119 v1 | Welockin3 (8650494) | Instagram Reel + TikTok + YouTube Short | 472436756 | |
+| 2026-12-21 23:00 | video-122 v1 | Welockin3 (8650494) | Instagram Reel + TikTok + YouTube Short | 472436902 | |
+| 2026-12-22 11:00 | video-115 v1 | Welockin3 (8650494) | Instagram Reel + TikTok + YouTube Short | 472436975 | |
+| 2026-12-22 23:00 | video-117 v1 | Welockin3 (8650494) | Instagram Reel + TikTok + YouTube Short | 472437246 | |
+| 2026-12-23 11:00 | video-112 v1 | Welockin3 (8650494) | Instagram Reel + TikTok + YouTube Short | 472437435 | |
+| 2026-12-23 23:00 | video-127 v1 | Welockin3 (8650494) | Instagram Reel + TikTok + YouTube Short | 472437527 | |
+| 2026-12-24 11:00 | video-123 v1 | Welockin3 (8650494) | Instagram Reel + TikTok + YouTube Short | 472437585 | |
+| 2026-12-24 23:00 | video-116 v1 | Welockin3 (8650494) | Instagram Reel + TikTok + YouTube Short | 472437686 | |
+| 2026-12-25 11:00 | video-125 v1 | Welockin3 (8650494) | Instagram Reel + TikTok + YouTube Short | 472437751 | |
