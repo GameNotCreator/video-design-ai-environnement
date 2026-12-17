@@ -6,7 +6,7 @@
 
 **Périmètre exclusif** · [Welockin3, marque Metricool 8650494](https://app.metricool.com/planner/calendar?blogId=8650494). Les autres business sont confiés à Claude. Aucune lecture ciblée ni intervention sur leurs comptes, publications, statistiques ou journaux. La création s’appuie sur les nouveaux films du studio commun en lecture seule. Toute écriture de production et de suivi reste sur `codex/welockin3-assets` dans `welockin3/`.
 
-| Destination vérifiée le 16 décembre | Langue du film et de la publication |
+| Destination vérifiée le 17 décembre | Langue du film et de la publication |
 |---|---|
 | YouTube Shorts · UCTfh9F_XTrBTDltXp8s69-g | Anglais, même si le nom de la chaîne indique encore « Welockin - Korea » |
 | Instagram Reels · @mystudy.skills | Anglais |
@@ -19,6 +19,14 @@ Recontrôler la marque et les destinations avec getBrandSettings avant chaque pa
 **Montage propre à Welockin3** · Utiliser uniquement les nouvelles vidéos originales de Claude en plein écran, format B. Au visionnage, relever l’idée et le geste décisif. Construire un récit distinct pour Welockin3 à partir de cette source, en modifiant par exemple le point de vue, la scène d’ouverture et l’ordre des plans. Garder le dessin et les sons autorisés. Vérifier le montage final contre le master, documenter les différences puis adapter les textes, le rythme et les légendes au public de chaque réseau. Une traduction ou un changement cosmétique seuls sont insuffisants. Le 123 a été publié sur les trois comptes. Ne republier aucune version, y compris la réserve. Ne pas utiliser les anciens styles, même en test. Si aucune adaptation ne convient, laisser le créneau libre.
 
 **Suivi** · Démarrer les comparaisons de cette série à la première diffusion pour chaque compte. Conserver les anciennes données pour l’historique et la déduplication. Séparer l’anglais des anciens Shorts coréens. Ne pas transférer les chiffres de @welockin.korea vers @study_lock.in sur la seule base des liens réécrits dans le calendrier. Les réservations privées, retraits et exclusions restent en vigueur, y compris les quatre tutoriels exclus le 12 décembre et les épisodes 26, 85 et 95. DgrQXhsAZT5 et DgLfAAUBb3b déjà livrés en privé. DgNhoVnRQVQ à vérifier par son identifiant et ses crédits avant tout aperçu privé. Aucun envoi automatique de la file privée.
+
+## Production du 17 décembre · 07 h à São Paulo
+
+**[Different Reflex](2026-12-17/suivi.md) · trois programmations en anglais, PENDING à 07 h 17 min 28 s UTC.** [YouTube 472371094](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-6304389681970920790) · [Instagram 472371528](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=8778150714980191402) · [TikTok 472371837](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-7178640341492740690). Premier créneau compté sur chaque compte, 07 h à São Paulo et 11 h à Zurich. Aucune confirmation publique de ce film au contrôle. [Registre](2026-12-17/programmation-0700.csv) · [montages et crédits](2026-12-17/0700-reflex/README.md).
+
+**116 · DgkUFAdKRPk utilisé pour les trois destinations.** Retirer cette source des choix futurs. Le doigt revient au téléphone après le retrait de la poêle, le verrou intervient à 12 s et les flammes deviennent la roue du vélo. Bande originale sans voix. À 07 h, mesurer la formulation sur YouTube et le délai de 0,50 s avant le texte sur Instagram. Former la première référence TikTok en anglais du matin après diffusion. La proposition du 121 pour 19 h reste à vérifier, sans réservation. Compter au moins neuf heures de diffusion réelle entre deux posts et garder les douze heures au calendrier.
+
+[Relevé avant création](2026-12-17/resultats-0402.md) · 326 vues couvertes sur 3/5 publications en anglais du 16, record de 129 sur Instagram. Les vues et heures réelles des deux Shorts manquent encore. Les trois aperçus privés gardent leur statut, dont DgNhoVnRQVQ en attente. Aucune levée d’exclusion.
 
 ## Bilan du 17 décembre · 02 h à São Paulo
 
