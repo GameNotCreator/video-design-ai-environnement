@@ -20,6 +20,18 @@ Recontrôler la marque et les destinations avec getBrandSettings avant chaque pa
 
 **Suivi** · Démarrer les comparaisons de cette série à la première diffusion pour chaque compte. Conserver les anciennes données pour l’historique et la déduplication. Séparer l’anglais des anciens Shorts coréens. Ne pas transférer les chiffres de @welockin.korea vers @study_lock.in sur la seule base des liens réécrits dans le calendrier. Les réservations privées, retraits et exclusions restent en vigueur, y compris les quatre tutoriels exclus le 12 décembre et les épisodes 26, 85 et 95. DgrQXhsAZT5 et DgLfAAUBb3b déjà livrés en privé. DgNhoVnRQVQ à vérifier par son identifiant et ses crédits avant tout aperçu privé. Aucun envoi automatique de la file privée.
 
+## Bilan du 17 décembre · 02 h à São Paulo
+
+**Six diffusions du 16 confirmées PUBLISHED** sur Welockin3. Les trois adaptations du 123 à 07 h et les trois du 125 à 19 h sont comptées. Aucune nouvelle utilisation du 123, de sa réserve ou du 125. La mention PENDING dans le relevé du 16 correspond au contrôle avant diffusion. Intervalle effectif de 11 h 57 min 06 s sur Instagram et 12 h 00 min 19 s sur TikTok. Horaires effectifs encore absents pour YouTube.
+
+**Série anglaise ouverte sur les trois comptes.** Au relevé de 05 h 00 min 02 s UTC, 326 vues sur 3/5 publications chiffrées. Instagram 251 sur 2/2 avec le [125 à 129 vues](https://www.instagram.com/reel/DhBodHdht-x/). [Premier témoin TikTok EN à 19 h](https://www.tiktok.com/@study_lock.in/video/7720025845548584212), 75 vues sur 1/1. YouTube 0/2 mesurées, vues inconnues. Le TikTok du 123 en portugais a 413 vues hors série. Aucun rapprochement entre les neuf identifiants de l’ancien TikTok et le rapport du profil actuel.
+
+**Cadence inchangée pour le 17.** Créneaux libres à 07 h et 19 h à São Paulo (11 h et 23 h à Zurich) au contrôle de 05 h 05 UTC. Vérifier les diffusions voisines et les neuf heures réelles avant envoi. Anglais uniquement. Aucun envoi, déplacement ni rattrapage par le suivi.
+
+**Propositions, sans réservation.** À 07 h, les deux réflexes du doigt (116, DgkUFAdKRPk). À 19 h, le livre oublié (121, Dg8ljpPhN-S). Nouveaux scénarios et bandes sonores indispensables. Tester une seule variable par réseau, la formulation de l’accroche sur YouTube, le moment d’apparition du texte sur Instagram et celui de l’objet narrateur sur TikTok. Aucun verdict à 24 ou 72 h. DgNhoVnRQVQ reste en attente, DgrQXhsAZT5 et DgLfAAUBb3b ont déjà été livrés en privé. Toutes les exclusions et autres réservations restent actives.
+
+[Bilan](2026-12-17/bilan.md) · [Diffusions et liens](2026-12-17/diffusions.csv) · [Mesures](2026-12-17/mesures.csv) · [24 et 72 h](2026-12-17/ages.csv) · [Montages, crédits et tests](2026-12-17/montages.md)
+
 ## Production du 16 décembre · 19 h à São Paulo
 
 **Les trois créneaux de 19 h sont pris.** Au contrôle du 16 à 19 h 15 min 13 s UTC, les trois adaptations anglaises du [film 125](2026-12-16/1900-clock/README.md), DganyKyNZl5, sont **PENDING** pour 23 h à Zurich. [YouTube](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=6560916699183333657) · [Instagram](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=5171353650132045355) · [TikTok](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-4528531978677630613). Le 123 du matin est **PUBLISHED** sur chaque compte. Deux publications comptées par réseau le 16. Ne remettre en file ni le 123 ni le 125, quelle que soit la langue. Vérifier les trois sorties du soir et les délais de diffusion avant le passage du 17 à 07 h.
@@ -241,7 +253,7 @@ Les deux versions restent des aperçus privés. Les [crédits](https://github.co
 
 Les identifiants sont ceux des Reels Instagram. Lire la dernière révision de la branche de Claude avant le montage. Rechercher les nouveaux identifiants dans les crédits et les traitements. Pour chaque extrait visionné, noter les secondes de la première action, des changements de plan, du retournement et de l’action finale. Indiquer si l’observation vient du Reel ou d’une adaptation.
 
-| Référence | Source vérifiée au 15 décembre | Leçon à tester |
+| Référence | Source vérifiée au 17 décembre | Leçon à tester |
 |---|---|---|
 | [Dg04QQFOpy9](https://www.instagram.com/reel/Dg04QQFOpy9/) | [Qui frappe ?, v3](https://github.com/GameNotCreator/video-design-ai-environnement/blob/21274f0f67097b349b9d18c23f438d07dcecb6ec/video/video-98/TREATMENT.md) | Faire entendre un signal, montrer ce qui part, réutiliser le signal au moment du choix. |
 | [DgsqsdkzCQX](https://www.instagram.com/reel/DgsqsdkzCQX/) | [Le peintre au milieu, v1](https://github.com/GameNotCreator/video-design-ai-environnement/blob/aa8a2fd82b1eff4562f1290b14f69680042f1ea9/video/video-99/TREATMENT.md) | Énigme visible, coupes à 2,80 et 4,57 s, question retournée au spectateur à 5,87 s. Geste physique à 19,62 s et marque à 22,2 s. |
@@ -256,6 +268,10 @@ Les identifiants sont ceux des Reels Instagram. Lire la dernière révision de l
 | [DgX7qX2N9T4](https://www.instagram.com/reel/DgX7qX2N9T4/) | [HUSS College · 112](https://github.com/GameNotCreator/video-design-ai-environnement/blob/94f3c445411db32697c4f3abdc9e35b875dec7ef/video/video-112/CREDITS) | Campus dès 0 s, amis à 2,33 s, notes à 31,20 s, verrou à 40,95 s. |
 | [DeHPyfrTeWY](https://www.instagram.com/reel/DeHPyfrTeWY/) | [Le petit danseur · 113](https://github.com/GameNotCreator/video-design-ai-environnement/blob/94f3c445411db32697c4f3abdc9e35b875dec7ef/video/video-113/CREDITS) | Cahier à 0 s, le danseur disparaît au verrou à 6,50 s, le stylo repart à 6,80 s. |
 | [Dfv6dZtIS7g](https://www.instagram.com/reel/Dfv6dZtIS7g/) | [Le mur de diamants · 114](https://github.com/GameNotCreator/video-design-ai-environnement/blob/94f3c445411db32697c4f3abdc9e35b875dec7ef/video/video-114/CREDITS) | Texte à 0,10 s, gros plan à 2,67 s, diamant à 4,13 s, coupure au verrou à 15,22 s. |
+| [DgkUFAdKRPk](https://www.instagram.com/reel/DgkUFAdKRPk/) | [La poêle chaude · 116](https://github.com/GameNotCreator/video-design-ai-environnement/blob/8e1b24bce1eaeeb7c5670786b91d6d1b31c064e5/video/video-116/CREDITS) | Contact à 2 s, passage au noir à 4,63 s, verrou à 9,36 s. Proposition du 17, sans réservation. |
+| [Dg8ljpPhN-S](https://www.instagram.com/reel/Dg8ljpPhN-S/) | [No time · 121](https://github.com/GameNotCreator/video-design-ai-environnement/blob/8e1b24bce1eaeeb7c5670786b91d6d1b31c064e5/video/video-121/CREDITS) | Sablier à 20,60 s, lecteur en pointillés à 41 s, verrou à 47,68 s. Proposition du 17, sans réservation. |
+| [De94h4NBLHX](https://www.instagram.com/reel/De94h4NBLHX/) | [Quatre notifications · 123](https://github.com/GameNotCreator/video-design-ai-environnement/blob/8e1b24bce1eaeeb7c5670786b91d6d1b31c064e5/video/video-123/CREDITS) | Déjà diffusé le 16 à 07 h sur les trois comptes. Verrou Welockin3 à 16,34 s. Aucune réutilisation. |
+| [DganyKyNZl5](https://www.instagram.com/reel/DganyKyNZl5/) | [Start at 11:15 · 125](https://github.com/GameNotCreator/video-design-ai-environnement/blob/8e1b24bce1eaeeb7c5670786b91d6d1b31c064e5/video/video-125/CREDITS) | Déjà diffusé le 16 à 19 h sur les trois comptes. Retour au cadran à 21 s, verrou Welockin3 à 25 s. Aucune réutilisation. |
 
 Références antérieures à revoir dès que les médias deviennent accessibles · [DgNhoVnRQVQ](https://www.instagram.com/reel/DgNhoVnRQVQ/) · [DgrWtUgtMPc](https://www.instagram.com/p/DgrWtUgtMPc/) · [Dgy7690N2OP](https://www.instagram.com/p/Dgy7690N2OP/). Accès Instagram direct bloqué les 12 et 13 décembre. Les crédits de 98 v3, 99, 100, 101 et 102 signalent des droits à vérifier sur les enregistrements de tiers.
 
