@@ -38,11 +38,23 @@ Règles :
 | 125 | In this town everyone studies | video/video-125/output/video-125_v1.mp4 | accepted | Welockin4 : Instagram + TikTok + YouTube 17/12 21:00 ; Welockin3 25/12 11:00 |
 | 126 | The end of scrolling | video/video-126/output/video-126_v1.mp4 | refusé | non |
 | 127 | Due today (29 days scrolling, 1 night locked in) | video/video-127/output/video-127_v1.mp4 | accepted | Welockin2 : Instagram + TikTok + YouTube 17/12 21:00 ; Welockin3 23/12 23:00 |
+| 128 | Skip (the stone that sinks) | video/video-128/output/video-128_v1.mp4 | pas accepté | non |
+| 129 | Lock in headlines (newspapers) | video/video-129/output/video-129_v1.mp4 | pas accepté | non |
+| 130 | One chord | video/video-130/output/video-130_v1.mp4 | pas accepté | non |
+| 131 | The stinger (retire them) | video/video-131/output/video-131_v1.mp4 | pas accepté | non |
+| 132 | Half of you | video/video-132/output/video-132_v1.mp4 | pas accepté | non |
+| 133 | Push-ups (Jenga) | video/video-133/output/video-133_v1.mp4 | pas accepté | non |
+| 134 | Snake (stop chasing) | video/video-134/output/video-134_v1.mp4 | pas accepté | non |
+| 135 | Wrong scoreboard | video/video-135/output/video-135_v1.mp4 | pas accepté | non |
+| 136 | You think you have time | video/video-136/output/video-136_v1.mp4 | pas accepté | non |
+| 137 | Bullet drop (aim higher) | video/video-137/output/video-137_v1.mp4 | pas accepté | non |
 
 Réponse du client le 15/12 à 23:39 : oui pour 112, 114, 115, 116, 117, 119, 121, 122, 123, 125, 127 ; les autres refusées.
 Puis « Oui fais tourner » : chaque vidéo acceptée passe aussi dans les autres marques (une toutes les 12 h par marque, jamais la même vidéo à la même heure dans deux marques). File : Welockin2 et Welockin4 jusqu'au 21/12 09:00, Welockin jusqu'au 24/12 09:00 (TikTok + YouTube) ; détail dans `docs/posting-log.md`.
 
 Le 17/12, le client : « Tu prends le contrôle de Metricool Welockin3 aussi… c'est toi qui posteras là-bas, tout en anglais ». Les 16 vidéos acceptées y sont programmées du 17/12 23:00 au 25/12 11:00 (Instagram + TikTok + YouTube, un post toutes les 12 h, jamais le même jour qu'une autre marque) ; 123, 116 et 125 en dernier parce que Codex avait déjà publié sur ces comptes sa propre version du même concept.
+
+Le 17/12, 10 reels du client refaits en format B, en anglais (128–137) : envoyés, **pas acceptés** tant que le client n'a pas répondu.
 
 Brouillons Metricool du 15/12 (marque 8360223, `draft: true`, rien ne part) : ids et dates dans `docs/posting-log.md`.
 
