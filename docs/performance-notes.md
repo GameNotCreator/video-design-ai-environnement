@@ -1,6 +1,6 @@
 # Ce qui marche — stats réelles et règles qui en découlent
 
-Mise à jour : **2026-12-17** (bilan de la semaine ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
+Mise à jour : **2026-12-18** (bilan de la semaine ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
 - **stats privées Windsor.ai** (TikTok Studio + YouTube Studio : rétention seconde par seconde, pays, sources de
   trafic) → `docs/stats/2026-11-25/windsor_*.csv`, procédure `docs/stats/windsor.md` ;
 - stats publiques (`python3 tools/stats.py`) → `docs/stats/2026-11-25/youtube.csv`, `tiktok.csv`.
@@ -11,6 +11,19 @@ Instagram `mystudy.skills`, Facebook `Welockin` (Instagram et Facebook : reliés
 Limites : petits volumes (quelques centaines de vues), une vidéo par concept. Ce sont des tendances à confirmer, pas
 des lois. Une vidéo de moins de 48 h n'est pas encore jugée (video-17, video-22 au 25/11). Les chiffres YouTube de
 Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
+
+## Analyse du 18/12 (12:50) : le plateau TikTok se confirme ; YouTube de jour et study_lock.in tiennent
+
+- **TikTok @welockin.study** : 6 posts sur 6 depuis le 15/12 entre 172 et 256 vues, dont 4 de plus de 48 h (224, 175,
+  232, 227), contre 600–730 du 10 au 14/12. Le créneau (09:00 ou 21:00), la langue et le format (reprise de reel ou
+  « Tag … ») n'y changent rien : ce n'est pas une règle de script. Seul contre-exemple du compte : l'annonce du client
+  « OUT and FREE » (37 615 vues). Proposition au client : tester une vidéo-annonce (« WeLockIn est gratuit », fait de
+  `brand/welockin/facts.md`) sur ce compte.
+- **YouTube** : video-109 790 vues en 5 h (09:00), video-106 1 064 (41 h, 21:00), video-104 813 à 53 h (09:00) contre
+  135 et 43 pour les Shorts de nuit du 15/12 à plus de 48 h. Une seule vidéo de jour a 48 h : la règle des créneaux
+  YouTube (02:00 / 05:00) se juge demain avec video-106.
+- **study_lock.in** (Welockin3) : video-114 459 vues et 44 j'aime en 14 h (9,6 %, record de taux du compte).
+- Planning des 4 marques 18–20/12 conforme (3 h, 3 par jour). Règles inchangées.
 
 ## Analyse du 17/12 (12:50) : TikTok @welockin.study retombe à ~200 vues depuis le 15/12 ; YouTube tient aux créneaux de jour
 

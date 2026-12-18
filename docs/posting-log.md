@@ -740,8 +740,8 @@ la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication
 
 | Date | Vidéo | Marque | Réseaux | Id | Lien |
 |---|---|---|---|---|---|
-| 2026-12-18 09:00 | video-121 v1 | Welockin2 (8497660) | Instagram Reel + TikTok + YouTube Short | 470290610 | https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=1310712514839332327 |
-| 2026-12-18 09:00 | video-127 v1 | Welockin4 (8942506) | Instagram Reel + TikTok + YouTube Short | 470290664 | https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=-2362596704561508991 |
+| 2026-12-18 09:00 | video-121 v1 | Welockin2 (8497660) | Instagram Reel + TikTok + YouTube Short | 470290610 | https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=1310712514839332327 ; publié : https://www.instagram.com/reel/DhFRvhaN4-X/ , https://www.tiktok.com/@welockin.korea/video/7720551160611966260 (le TikTok de Welockin2 sort maintenant sous @welockin.korea, plus @mystudyskills.ger) , https://www.youtube.com/shorts/EtH4ZTaqpi4 |
+| 2026-12-18 09:00 | video-127 v1 | Welockin4 (8942506) | Instagram Reel + TikTok + YouTube Short | 470290664 | https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=-2362596704561508991 ; publié : https://www.instagram.com/reel/DhFRvtnxFBO/ , https://www.tiktok.com/@mystudyskills.ita/video/7720551303956499735 , https://www.youtube.com/shorts/74C5F-JqM8A |
 | 2026-12-18 21:00 | video-123 v1 | Welockin2 (8497660) | Instagram Reel + TikTok + YouTube Short | 470290721 | https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-1252712484139809617 |
 | 2026-12-18 21:00 | video-119 v1 | Welockin4 (8942506) | Instagram Reel + TikTok + YouTube Short | 470290777 | https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=-5887902529579892352 |
 | 2026-12-19 09:00 | video-125 v1 | Welockin2 (8497660) | Instagram Reel + TikTok + YouTube Short | 470290800 | https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-6050844264994748404 |
@@ -773,7 +773,7 @@ la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication
 | 2026-12-16 21:00 | video-106 v1 | Welockin (8360223) | TikTok + YouTube Short | 470310438 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8068666688217987226 |
 | 2026-12-17 09:00 | video-107 v1 | Welockin (8360223) | TikTok + YouTube Short | 470310530 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=7437555287719824154 ; publié : https://www.tiktok.com/@welockin.study/video/7720180291440053537 , https://www.youtube.com/shorts/XcJnKJ0t3to |
 | 2026-12-17 21:00 | video-108 v1 | Welockin (8360223) | TikTok + YouTube Short | 470310609 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-2754027365231997285 |
-| 2026-12-18 09:00 | video-109 v1 | Welockin (8360223) | TikTok + YouTube Short | 470310684 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=4163245491230951805 |
+| 2026-12-18 09:00 | video-109 v1 | Welockin (8360223) | TikTok + YouTube Short | 470310684 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=4163245491230951805 ; publié : https://www.tiktok.com/@welockin.study/video/7720551269038853409 , https://www.youtube.com/shorts/iJIhy0560R4 |
 | 2026-12-21 21:00 | video-104 v1 | Welockin2 (8497660) | Instagram Reel + TikTok + YouTube Short | 470312126 | https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=1307953127076610441 |
 | 2026-12-21 21:00 | video-106 v1 | Welockin4 (8942506) | Instagram Reel + TikTok + YouTube Short | 470312348 | https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=5855139233811286030 |
 | 2026-12-22 09:00 | video-106 v1 | Welockin2 (8497660) | Instagram Reel + TikTok + YouTube Short | 470312388 | https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-8070019942490747169 |
@@ -792,7 +792,7 @@ la plus forte sur le verdict. `check_spacing.py` avant et après : 0 publication
 | Date (Zurich) | Vidéo | Marque | Réseaux | Id Metricool | Lien |
 |---|---|---|---|---|---|
 | 2026-12-17 23:00 | video-114 v1 | Welockin3 (8650494) | Instagram Reel + TikTok + YouTube Short | 472434425 | |
-| 2026-12-18 11:00 | video-104 v1 | Welockin3 (8650494) | Instagram Reel + TikTok + YouTube Short | 472434841 | |
+| 2026-12-18 11:00 | video-104 v1 | Welockin3 (8650494) | Instagram Reel + TikTok + YouTube Short | 472434841 | ; publié : https://www.instagram.com/reel/DhFfkImsjgO/ , https://www.tiktok.com/@study_lock.in/video/7720582342032575796 , https://www.youtube.com/shorts/nLEYr06MqX8 |
 | 2026-12-18 23:00 | video-106 v1 | Welockin3 (8650494) | Instagram Reel + TikTok + YouTube Short | 472434915 | |
 | 2026-12-19 11:00 | video-107 v1 | Welockin3 (8650494) | Instagram Reel + TikTok + YouTube Short | 472435100 | |
 | 2026-12-19 23:00 | video-108 v1 | Welockin3 (8650494) | Instagram Reel + TikTok + YouTube Short | 472435217 | |
