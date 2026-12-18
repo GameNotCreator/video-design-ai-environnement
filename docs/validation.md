@@ -7,7 +7,7 @@ Règles :
 - Toute vidéo livrée entre ici en **pas accepté**. On l'envoie au client avec son numéro (« N° 127 »), il répond oui/non.
 - **oui** → `accepted`, et seulement alors on la programme. **non** → `refusé` : on ne la programme jamais (ou on la
   refait si le client dit quoi changer).
-- Programmation (Metricool, une vidéo toutes les 12 h par marque, une vidéo différente par marque, ≥ 3 h entre deux posts
+- Programmation (Metricool, une vidéo toutes les 12 h par marque, chaque marque a sa propre liste de vidéos, jamais la même vidéo sur deux marques (anti-shadowban, demande du client du 18/12), ≥ 3 h entre deux posts
   d'un même compte) :
 
 | Marque Metricool | blogId | Qui | Réseaux autorisés |
@@ -51,7 +51,7 @@ Règles :
 | 138 | The trampoline (the harder you come back) | video/video-138/output/video-138_v1.mp4 | pas accepté | non |
 
 Réponse du client le 15/12 à 23:39 : oui pour 112, 114, 115, 116, 117, 119, 121, 122, 123, 125, 127 ; les autres refusées.
-Puis « Oui fais tourner » : chaque vidéo acceptée passe aussi dans les autres marques (une toutes les 12 h par marque, jamais la même vidéo à la même heure dans deux marques). File : Welockin2 et Welockin4 jusqu'au 21/12 09:00, Welockin jusqu'au 24/12 09:00 (TikTok + YouTube) ; détail dans `docs/posting-log.md`.
+Puis « Oui fais tourner » (annulé le 18/12, voir plus bas) : chaque vidéo acceptée passe aussi dans les autres marques (une toutes les 12 h par marque, jamais la même vidéo à la même heure dans deux marques). File : Welockin2 et Welockin4 jusqu'au 21/12 09:00, Welockin jusqu'au 24/12 09:00 (TikTok + YouTube) ; détail dans `docs/posting-log.md`.
 
 Le 17/12, le client : « Tu prends le contrôle de Metricool Welockin3 aussi… c'est toi qui posteras là-bas, tout en anglais ». Les 16 vidéos acceptées y sont programmées du 17/12 23:00 au 25/12 11:00 (Instagram + TikTok + YouTube, un post toutes les 12 h, jamais le même jour qu'une autre marque) ; 123, 116 et 125 en dernier parce que Codex avait déjà publié sur ces comptes sa propre version du même concept.
 
@@ -98,3 +98,16 @@ Aussi 67, 70, 73, 76, 79, 82 : leurs Shorts YouTube étaient dans la même file.
 | 108 | Your phone doesn't have to ring | video/video-108/output/video-108_v1.mp4 | accepted | Welockin TikTok + YouTube 17/12 21:00 ; Welockin4 22/12 21:00 ; Welockin2 23/12 09:00 ; Welockin3 19/12 23:00 |
 | 109 | In this town, everybody studies | video/video-109/output/video-109_v1.mp4 | accepted | Welockin TikTok + YouTube 18/12 09:00 ; Welockin4 23/12 09:00 ; Welockin2 23/12 21:00 ; Welockin3 20/12 11:00 |
 | 110 | Le téléphone qui défile tout seul | video/video-110/output/video-110_v1.mp4 | refusé | brouillon (TikTok et YouTube) |
+
+## 18/12 : plus jamais la même vidéo sur deux marques
+
+Demande du client : « Dans WeLockin 1, tu fais toute une liste de posts. Dans WeLockin 2, c'est toute une liste de posts
+différente… C'est pas les mêmes posts. Parce que là, si tu fais des dupliqués, ils vont se faire shadowban par TikTok. »
+
+- Chaque vidéo acceptée est attribuée à **une seule marque** (W1, W2, W3 ou W4) et n'est jamais reprogrammée ailleurs.
+- 19/12 00:20 : 43 posts en double passés en brouillon (détail : `docs/posting-log.md`, section du 18/12). Restent programmés :
+  Welockin video-112 (TikTok 19/12 09:00, YouTube 01/01 14:00), Welockin2 video-117 (21/12 09:00), Welockin4 video-116
+  (20/12 09:00), Welockin3 rien.
+- Déjà publiés en double (non supprimés, pas demandé) : 104 (W1, W3), 106 (W1, W3), 114 (W2, W3), 119 (W2, W4), 121 (W4, W2),
+  123 (W4, W2), 127 (W2, W4).
+- 128 à 138 : en attente du client ; chaque vidéo acceptée recevra une seule marque.
