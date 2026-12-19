@@ -38,6 +38,8 @@ Demande du client : garder la vidéo originale, la couper, l'adapter. Le dessin 
 | 5 | 33,47–37,87 | 19,67–24,07 | « enjoying the moment like a drug, but I can tell it's bad for me » ; DRUG, BAD FOR ME |
 | 6 | 43,83–45,37 | 24,07–25,6 | « Then I was just like » ; ENOUGH. (dès 24,76) |
 
+- Les 2 premières images du reel (sa couverture, qui nomme la personne et sa société) ne sont jamais montrées : l'image 2
+  est tenue à leur place (0,07 s), la voix reste synchrone.
 - Coupes : en frames du reel (30 i/s), les mêmes dans `main.js` (KEEP), `assemble.sh` et le son (`mix.py`, fondus de 40 ms).
   Deux coupes tombent dans un même plan (4,4 → 7,4 et 16,0 → 18,27) : images presque identiques de part et d'autre, coupe
   franche sans zoom (un zoom rognerait les grands titres du reel). Le passage 5 commence 0,43 s avant une coupe du reel.
