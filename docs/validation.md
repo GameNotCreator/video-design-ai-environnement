@@ -58,6 +58,7 @@ Règles :
 | 145 | Only risk takers win (orateur, DIFFERENT) | video/video-145/output/video-145_v1.mp4 | pas accepté | non |
 | 146 | I don't lose. I win. (Mindset for this year) | video/video-146/output/video-146_v1.mp4 | pas accepté | non |
 | 147 | Win or die trying (It's you vs you) | video/video-147/output/video-147_v1.mp4 | pas accepté | non |
+| 148 | Leaving the ground (fusée, 66 jours) | video/video-148/output/video-148_v1.mp4 | pas accepté | non |
 
 Réponse du client le 15/12 à 23:39 : oui pour 112, 114, 115, 116, 117, 119, 121, 122, 123, 125, 127 ; les autres refusées.
 Puis « Oui fais tourner » (annulé le 18/12, voir plus bas) : chaque vidéo acceptée passe aussi dans les autres marques (une toutes les 12 h par marque, jamais la même vidéo à la même heure dans deux marques). File : Welockin2 et Welockin4 jusqu'au 21/12 09:00, Welockin jusqu'au 24/12 09:00 (TikTok + YouTube) ; détail dans `docs/posting-log.md`.

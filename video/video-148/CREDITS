@@ -1,0 +1,26 @@
+video-148 « Leaving the ground » — third-party material and licences
+
+Reference
+- Timing, cuts and soundtrack: the reel instagram.com/reel/DhGG4MoRluh (create_edits01), sent by the client as a model (19/12).
+  Every picture is redrawn in code (no photo, no real person, no brand); its soundtrack is used as it is
+  (assets/reel-audio.m4a), rights not verified.
+
+Sound
+- Padlock click and end chime: synthesised in mix.py.
+
+Code
+- main.js, kit.js, mix.py, build.sh: written for this studio (2D canvas, tools/reeltpl).
+  Render tools: lemo-opuscar core (MIT).
+
+Fonts (SIL Open Font License 1.1, licence texts in fonts/)
+- Figtree — Erik Kennedy. Crimson Pro — Jacques Le Bailly.
+  Source: https://github.com/google/fonts/tree/main/ofl
+
+Images
+- assets/logo-mascot.png: the WeLockIn logo, from welock.in (the client's own brand).
+- assets/app-store-badge.svg: Apple's official "Download on the App Store" badge, used unaltered.
+
+Facts on screen (spoken in the reel's own voice, kept as said)
+- « 80% of its fuel in the first three minutes »: the reel's claim about rockets, not a WeLockIn fact.
+- « 66 days »: Lally, van Jaarsveld, Potts & Wardle, "How are habits formed: Modelling habit formation in the real world",
+  European Journal of Social Psychology, 2010 (University College London) — shown under the calendar.
