@@ -850,3 +850,19 @@ bf4fa9d (vérifié 200), légende, titre et cover tirés de `output/video-N_v1_t
 | 2026-12-22 09:00 | video-130 v1 | Welockin (8360223) | TikTok + YouTube Short | 475686154 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=2752672362027107532 |
 | 2026-12-22 09:00 | video-129 v1 | Welockin2 (8497660) | Instagram Reel + TikTok + YouTube Short | 475686623 | https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-1950643120925880505 |
 | 2026-12-22 09:00 | video-138 v1 | Welockin4 (8942506) | Instagram Reel + TikTok + YouTube Short | 475687295 | https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=-5241987922536677333 |
+
+### 19/12 (soir) : 149 et 150 acceptées
+
+Le client : « Oui » à « Je programme video-149 et video-150 (v2), chacune sur une seule marque ? ». Créé le 19/12 vers
+19:49 (Zurich), média = MP4 brut GitHub au commit 4357b14 (vérifié 200), légende, titre et cover tirés de
+`output/video-N_vK_tiktok.md`. 149 va sur Welockin3, la seule marque qui n'a ni 109, ni 117, ni 125 (reels de la même
+veine : finals, procrastination) ; 150 (images d'une personnalité publique, jamais nommée) va sur Welockin4 plutôt que sur
+le compte officiel, et pas sur Welockin2, qui a déjà 121, 122 et 136 sur le scroll du soir.
+
+| Date (Zurich) | Vidéo | Marque | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|---|
+| 2026-12-22 11:00 | video-149 v1 | Welockin3 (8650494) | Instagram Reel + TikTok + YouTube Short | 476193071 | https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-1670537022110020945 |
+| 2026-12-22 21:00 | video-150 v2 | Welockin4 (8942506) | Instagram Reel + TikTok + YouTube Short | 476193131 | https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=-6673527816776495498 |
+
+Contrôle : `tools/check_spacing.py` sur Welockin3 et Welockin4 → 0 écart de moins de 3 h, 0 jour à plus de 2 posts ;
+chaque post tombe 12 h après le précédent de sa marque. Aucune vidéo n'est sur deux marques.

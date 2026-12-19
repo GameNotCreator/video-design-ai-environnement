@@ -59,8 +59,8 @@ Règles :
 | 146 | I don't lose. I win. (Mindset for this year) | video/video-146/output/video-146_v1.mp4 | accepted | Welockin3 : Instagram + TikTok + YouTube 19/12 23:00 |
 | 147 | Win or die trying (It's you vs you) | video/video-147/output/video-147_v1.mp4 | accepted | Welockin2 : Instagram + TikTok + YouTube 19/12 21:00 |
 | 148 | Leaving the ground (fusée, 66 jours) | video/video-148/output/video-148_v1.mp4 | accepted | Welockin4 : Instagram + TikTok + YouTube 20/12 21:00 |
-| 149 | Finals week, except me | video/video-149/output/video-149_v1.mp4 | pas accepté | non |
-| 150 | I deleted the app | video/video-150/output/video-150_v2.mp4 (v2 : la vidéo du reel, raccourcie, demande du 19/12) | pas accepté | non |
+| 149 | Finals week, except me | video/video-149/output/video-149_v1.mp4 | accepted | Welockin3 : Instagram + TikTok + YouTube 22/12 11:00 |
+| 150 | I deleted the app | video/video-150/output/video-150_v2.mp4 (v2 : la vidéo du reel, raccourcie, demande du 19/12) | accepted | Welockin4 : Instagram + TikTok + YouTube 22/12 21:00 |
 
 Réponse du client le 15/12 à 23:39 : oui pour 112, 114, 115, 116, 117, 119, 121, 122, 123, 125, 127 ; les autres refusées.
 Puis « Oui fais tourner » (annulé le 18/12, voir plus bas) : chaque vidéo acceptée passe aussi dans les autres marques (une toutes les 12 h par marque, jamais la même vidéo à la même heure dans deux marques). File : Welockin2 et Welockin4 jusqu'au 21/12 09:00, Welockin jusqu'au 24/12 09:00 (TikTok + YouTube) ; détail dans `docs/posting-log.md`.
@@ -71,6 +71,8 @@ Le 17/12, les 11 reels du client refaits en format B, en anglais (128–138) : e
 Le 19/12, les 12 reels du client refaits en format B, en anglais (139–150) : envoyés au fur et à mesure, **pas acceptés** tant que le client n'a pas répondu.
 
 Réponse du client le 19/12 (vers 10:50) : « Je valide les videos, toute les nouvelles ». Acceptées : 128 à 148 (toutes celles qu'il avait vues) ; 149 et 150, pas encore envoyées à ce moment-là, restent **pas acceptées** jusqu'à sa réponse. Les 21 sont programmées une seule fois chacune, chaque marque avec sa propre liste (section « 19/12 » plus bas).
+
+Réponse du client le 19/12 au soir : « Oui » à « Je programme video-149 et video-150 (v2), chacune sur une seule marque ? ». Acceptées et programmées une fois chacune : 149 sur Welockin3 (22/12 11:00), 150 v2 sur Welockin4 (22/12 21:00).
 
 Brouillons Metricool du 15/12 (marque 8360223, `draft: true`, rien ne part) : ids et dates dans `docs/posting-log.md`.
 
