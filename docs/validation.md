@@ -49,6 +49,7 @@ Règles :
 | 136 | You think you have time | video/video-136/output/video-136_v1.mp4 | pas accepté | non |
 | 137 | Bullet drop (aim higher) | video/video-137/output/video-137_v1.mp4 | pas accepté | non |
 | 138 | The trampoline (the harder you come back) | video/video-138/output/video-138_v1.mp4 | pas accepté | non |
+| 139 | I will not lose (Motivation off, Discipline on) | video/video-139/output/video-139_v1.mp4 | pas accepté | non |
 
 Réponse du client le 15/12 à 23:39 : oui pour 112, 114, 115, 116, 117, 119, 121, 122, 123, 125, 127 ; les autres refusées.
 Puis « Oui fais tourner » (annulé le 18/12, voir plus bas) : chaque vidéo acceptée passe aussi dans les autres marques (une toutes les 12 h par marque, jamais la même vidéo à la même heure dans deux marques). File : Welockin2 et Welockin4 jusqu'au 21/12 09:00, Welockin jusqu'au 24/12 09:00 (TikTok + YouTube) ; détail dans `docs/posting-log.md`.
@@ -56,6 +57,7 @@ Puis « Oui fais tourner » (annulé le 18/12, voir plus bas) : chaque vidéo ac
 Le 17/12, le client : « Tu prends le contrôle de Metricool Welockin3 aussi… c'est toi qui posteras là-bas, tout en anglais ». Les 16 vidéos acceptées y sont programmées du 17/12 23:00 au 25/12 11:00 (Instagram + TikTok + YouTube, un post toutes les 12 h, jamais le même jour qu'une autre marque) ; 123, 116 et 125 en dernier parce que Codex avait déjà publié sur ces comptes sa propre version du même concept.
 
 Le 17/12, les 11 reels du client refaits en format B, en anglais (128–138) : envoyés, **pas acceptés** tant que le client n'a pas répondu.
+Le 19/12, les 12 reels du client refaits en format B, en anglais (139–150) : envoyés au fur et à mesure, **pas acceptés** tant que le client n'a pas répondu.
 
 Brouillons Metricool du 15/12 (marque 8360223, `draft: true`, rien ne part) : ids et dates dans `docs/posting-log.md`.
 
