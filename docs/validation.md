@@ -54,6 +54,7 @@ Règles :
 | 141 | I'm not like everybody else | video/video-141/output/video-141_v1.mp4 | pas accepté | non |
 | 142 | I will be champion one day, I promise | video/video-142/output/video-142_v1.mp4 | pas accepté | non |
 | 143 | Wake up, stop scrolling (Focus! Lock in!) | video/video-143/output/video-143_v1.mp4 | pas accepté | non |
+| 144 | What if you gave up one step too early? (dominoes) | video/video-144/output/video-144_v1.mp4 | pas accepté | non |
 
 Réponse du client le 15/12 à 23:39 : oui pour 112, 114, 115, 116, 117, 119, 121, 122, 123, 125, 127 ; les autres refusées.
 Puis « Oui fais tourner » (annulé le 18/12, voir plus bas) : chaque vidéo acceptée passe aussi dans les autres marques (une toutes les 12 h par marque, jamais la même vidéo à la même heure dans deux marques). File : Welockin2 et Welockin4 jusqu'au 21/12 09:00, Welockin jusqu'au 24/12 09:00 (TikTok + YouTube) ; détail dans `docs/posting-log.md`.
