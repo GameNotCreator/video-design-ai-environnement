@@ -194,3 +194,55 @@ export function sisSketch(w, h, t, opt = {}) {   // pencil Sisyphus on white: a 
   if (opt.title) txt(opt.title, w / 2, h * .12, font(400, opt.size || 64, 'Gloock'), '#111', 'center', .82);
 }
 export { padlock, RED };
+
+export function horse(x, y, s, ph = 0, c = '#121212') {   // a galloping horse in silhouette, feet at y, facing right
+  g.save(); g.translate(x, y); g.scale(s, s); g.fillStyle = c; g.strokeStyle = c; g.lineCap = 'round';
+  ell(0, -120, 95, 40, c);
+  g.beginPath(); g.moveTo(60, -140); g.quadraticCurveTo(95, -200, 120, -215); g.lineTo(150, -185); g.quadraticCurveTo(110, -165, 85, -110); g.fill();
+  g.beginPath(); g.ellipse(140, -200, 34, 15, .6, 0, 6.283); g.fill();
+  g.beginPath(); g.moveTo(-90, -130); g.quadraticCurveTo(-140, -110, -150, -60); g.lineWidth = 12; g.stroke();
+  [[-60, 0], [-40, 1.6], [55, 3.1], [75, 4.7]].forEach(([lx, o]) => { const a = Math.sin(ph + o) * .6;
+    g.beginPath(); g.moveTo(lx, -100); const kx = lx + Math.sin(a) * 50, ky = -100 + Math.cos(a) * 50; g.lineTo(kx, ky); g.lineTo(kx + Math.sin(a * 1.6 - .3) * 50, ky + Math.cos(a * 1.6 - .3) * 50); g.lineWidth = 14; g.stroke(); });
+  g.restore();
+}
+export function rider(x, y, s, ph = 0, c = '#121212', arm = 0) {   // a horse and its rider (arm: 1 = sword raised)
+  horse(x, y, s, ph, c);
+  const f = figure(x - 5 * s, y - 120 * s, .62 * s, { ...P.sit, uaR: arm ? 2.9 : .9, faR: arm ? 3.0 : 1.6 }, { ink: c, glowC: 'rgba(0,0,0,0)', backDim: 1 });
+  if (arm) ln([f.hand[0], f.hand[1], f.hand[0] + 20 * s, f.hand[1] - 110 * s], 5 * s, c);
+}
+export function car(x, y, s, col = '#e9e9e6', opt = {}) {   // a low sports car in profile, facing right, wheels on y (no brand)
+  g.save(); g.translate(x, y); g.scale(s * (opt.flip ? -1 : 1), s);
+  g.beginPath(); g.moveTo(-200, -18); g.lineTo(-206, -46); g.quadraticCurveTo(-190, -72, -120, -80); g.quadraticCurveTo(-60, -122, 20, -120);
+  g.quadraticCurveTo(80, -112, 130, -72); g.quadraticCurveTo(192, -62, 208, -34); g.lineTo(204, -18); g.closePath(); g.fillStyle = col; g.fill();
+  g.beginPath(); g.moveTo(-100, -84); g.quadraticCurveTo(-50, -114, 18, -112); g.quadraticCurveTo(70, -106, 110, -76); g.closePath(); g.fillStyle = 'rgba(10,12,16,.85)'; g.fill();
+  [-125, 128].forEach(wx => { ell(wx, -20, 36, 36, '#0c0c0c'); ell(wx, -20, 20, 20, '#8e9096'); ell(wx, -20, 7, 7, '#0c0c0c'); });
+  if (opt.lights) { ell(196, -44, 14, 5, '#fff7d6'); glow(220, -44, 90, '#fff2c0', .5); }
+  g.restore();
+}
+export function carFront(x, y, s, col = '#e9e9e6', lit = 1) {   // the same car head-on, headlights on
+  g.save(); g.translate(x, y); g.scale(s, s);
+  g.beginPath(); g.moveTo(-190, 0); g.lineTo(-200, -50); g.quadraticCurveTo(-150, -80, -90, -88); g.lineTo(-60, -130); g.lineTo(60, -130); g.lineTo(90, -88); g.quadraticCurveTo(150, -80, 200, -50); g.lineTo(190, 0); g.closePath(); g.fillStyle = col; g.fill();
+  g.beginPath(); g.moveTo(-80, -92); g.lineTo(-54, -124); g.lineTo(54, -124); g.lineTo(80, -92); g.closePath(); g.fillStyle = '#14161a'; g.fill();
+  rr(-150, -30, 300, 22, 8, '#1a1a1a'); rr(-170, -6, 50, 12, 4, '#111'); rr(120, -6, 50, 12, 4, '#111');
+  [-1, 1].forEach(sd => { g.save(); g.translate(sd * 135, -58); g.rotate(sd * -.18); rr(-34, -6, 68, 12, 6, '#fff8e0'); g.restore(); if (lit) glow(sd * 135, -58, 150, '#fff2c8', .45 * lit); });
+  g.restore();
+}
+export function carRear(x, y, s, col = '#e9e9e6') {   // the same car from behind, amber tail lights
+  g.save(); g.translate(x, y); g.scale(s, s);
+  g.beginPath(); g.moveTo(-200, 0); g.lineTo(-210, -60); g.quadraticCurveTo(-160, -90, -100, -96); g.lineTo(-70, -136); g.lineTo(70, -136); g.lineTo(100, -96); g.quadraticCurveTo(160, -90, 210, -60); g.lineTo(200, 0); g.closePath(); g.fillStyle = col; g.fill();
+  g.beginPath(); g.moveTo(-90, -100); g.lineTo(-64, -130); g.lineTo(64, -130); g.lineTo(90, -100); g.closePath(); g.fillStyle = '#14161a'; g.fill();
+  [-1, 1].forEach(sd => { rr(sd * 150 - 40, -70, 80, 14, 6, '#ff9a4a'); glow(sd * 150, -63, 110, '#ff8a3d', .35); });
+  for (let i = 0; i < 5; i++) rr(-90 + i * 40, -40, 22, 30, 3, '#1b1b1b');
+  ell(-30, -8, 14, 10, '#222'); ell(30, -8, 14, 10, '#222');
+  g.restore();
+}
+export function face(x, y, s, opt = {}) {   // a face in profile, facing right (forehead, nose, lips, chin), rim-lit
+  g.save(); g.translate(x, y); g.scale(s, s);
+  const path = () => { g.beginPath(); g.moveTo(-30, -330); g.bezierCurveTo(20, -300, 42, -210, 36, -130); g.lineTo(52, -100); g.lineTo(42, -78);
+    g.bezierCurveTo(70, -36, 96, -6, 102, 18); g.lineTo(70, 34); g.lineTo(78, 58); g.lineTo(64, 72); g.lineTo(74, 92); g.bezierCurveTo(60, 112, 54, 132, 60, 152);
+    g.bezierCurveTo(40, 192, 0, 202, -50, 212); g.lineTo(-60, 420); g.lineTo(-420, 420); g.lineTo(-420, -330); g.closePath(); };
+  path(); const gr = g.createLinearGradient(-200, 0, 100, 0); gr.addColorStop(0, '#07090c'); gr.addColorStop(1, opt.skin || '#1c2a33'); g.fillStyle = gr; g.fill();
+  g.save(); path(); g.clip(); g.shadowColor = opt.rim || '#5fd0ff'; g.shadowBlur = 24; path(); g.strokeStyle = rgba(opt.rim || '#5fd0ff', .9); g.lineWidth = 6; g.stroke(); g.restore();
+  g.beginPath(); g.moveTo(-6, -92); g.quadraticCurveTo(14, -102, 26, -90); g.quadraticCurveTo(12, -84, -6, -92); g.fillStyle = 'rgba(200,235,255,.75)'; g.fill();
+  g.restore();
+}

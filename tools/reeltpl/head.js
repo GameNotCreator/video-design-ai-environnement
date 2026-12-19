@@ -71,3 +71,14 @@ export function head(t, opt = {}) {
   for (let i = 0; i < 64; i++) strokeAlong(t, i, opt);
   noGlow(); g.restore();
 }
+// coloured strands across the head between y0 and y1 (the brain seen around a window), clipped to the outline
+export function brainBand(t, y0, y1, cols, a = 1, n = 60) {
+  g.save(); headPath(); g.clip(); g.lineCap = 'round'; g.shadowBlur = 12;
+  for (let i = 0; i < n; i++) {
+    const y = lerp(y0, y1, h2(i, 51)), l = headLeft(y) + 10, r = headRight(y) - 10, xa = lerp(l, r, h2(i, 52) * .6), xb = lerp(xa + 80, r, h2(i, 53));
+    const c = cols[Math.floor(h2(i, 54) * cols.length)]; g.shadowColor = rgba(c, .9);
+    g.beginPath(); g.moveTo(xa, y); g.bezierCurveTo(lerp(xa, xb, .33), y + lerp(-30, 30, h2(i, 55)) + 8 * Math.sin(t + i), lerp(xa, xb, .66), y + lerp(-30, 30, h2(i, 56)), xb, y + lerp(-20, 20, h2(i, 57)));
+    g.strokeStyle = rgba(c, lerp(.35, .9, h2(i, 58)) * a); g.lineWidth = lerp(1.2, 3, h2(i, 59)); g.stroke();
+  }
+  noGlow(); g.restore();
+}
