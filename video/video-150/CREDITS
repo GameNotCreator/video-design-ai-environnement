@@ -1,0 +1,24 @@
+video-150 « I deleted the app » — third-party material and licences
+
+Reference
+- Timing, cuts, headlines and soundtrack: the reel instagram.com/reel/DhCySZbzF82 (coachmefounders), sent by the client
+  as a model (19/12). Every picture is redrawn in code (no photo, no likeness: a generic drawn man, never named); its
+  soundtrack, an interview of a well-known tech executive, is used as it is (assets/reel-audio.m4a), rights not verified.
+
+Sound
+- Padlock click and end chime: synthesised in mix.py.
+
+Code
+- main.js, kit.js, cards.js, speaker.js, mix.py, build.sh: written for this studio (2D canvas, tools/reeltpl).
+  Render tools: lemo-opuscar core (MIT).
+
+Fonts (SIL Open Font License 1.1, licence texts in fonts/)
+- Gloock — Duarte Pinto. Figtree — Erik Kennedy. Crimson Pro — Jacques Le Bailly.
+  Source: https://github.com/google/fonts/tree/main/ofl
+
+Images
+- assets/logo-mascot.png: the WeLockIn logo, from welock.in (the client's own brand).
+- assets/app-store-badge.svg: Apple's official "Download on the App Store" badge, used unaltered.
+
+Facts on screen
+- « 10 minutes », « an hour », « 3 hours »: the speaker's own words in the reel, not WeLockIn facts.
