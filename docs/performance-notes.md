@@ -1,6 +1,6 @@
 # Ce qui marche — stats réelles et règles qui en découlent
 
-Mise à jour : **2026-12-18** (bilan de la semaine ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
+Mise à jour : **2026-12-19** (bilan de la semaine ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
 - **stats privées Windsor.ai** (TikTok Studio + YouTube Studio : rétention seconde par seconde, pays, sources de
   trafic) → `docs/stats/2026-11-25/windsor_*.csv`, procédure `docs/stats/windsor.md` ;
 - stats publiques (`python3 tools/stats.py`) → `docs/stats/2026-11-25/youtube.csv`, `tiktok.csv`.
@@ -11,6 +11,19 @@ Instagram `mystudy.skills`, Facebook `Welockin` (Instagram et Facebook : reliés
 Limites : petits volumes (quelques centaines de vues), une vidéo par concept. Ce sont des tendances à confirmer, pas
 des lois. Une vidéo de moins de 48 h n'est pas encore jugée (video-17, video-22 au 25/11). Les chiffres YouTube de
 Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
+
+## Analyse du 19/12 (12:50) : YouTube de jour l'emporte à 48 h ; sur TikTok, même la mieux regardée plafonne
+
+- **YouTube** : trois Shorts de jour ont maintenant plus de 48 h : video-106 1 067 vues (21:00, 64 h), video-104 813
+  (09:00, 76 h), video-107 474 (09:00, 52 h), contre 135 et 43 pour les Shorts de nuit du 15/12 (02:00 / 05:00) au même
+  âge et au-delà. Deux vidéos de plus de 48 h vont dans le même sens : **règle** ajoutée (YouTube suit les créneaux de jour
+  de la marque, plus de créneau de nuit). Le planning actuel le fait déjà. video-109 « In this town… » 1 102 en 28 h :
+  meilleure vidéo du jour, jugée demain.
+- **TikTok @welockin.study** : 8 posts sur 8 depuis le 15/12 entre 176 et 266 vues. video-109 y a le meilleur temps moyen
+  (8 s, contre 2–5 s) et 9,8 % de j'aime, et s'arrête quand même à 266 : le plafond vient du compte, pas de la vidéo.
+  La proposition du 18/12 (une vidéo-annonce « WeLockIn est gratuit » sur ce compte) tient toujours.
+- **study_lock.in** (Welockin3) : video-106 287 en 14 h, video-104 80 en 26 h. Trop tôt.
+- Planning des 4 marques 19–22/12 conforme (3 h, 2 par jour et par marque, aucune vidéo sur deux marques).
 
 ## Analyse du 18/12 (12:50) : le plateau TikTok se confirme ; YouTube de jour et study_lock.in tiennent
 
@@ -554,6 +567,9 @@ Historique (20/11) : le pixel 2.5D écrase le motion design plat (48 vues contre
   jour (08:00, 11:00, 14:00, 18:00, 21:00, 00:00) ; si les vues par vidéo baissent encore, proposer moins.
 - **Mesurer chaque vidéo à 48 h** (Windsor) : TikTok `ret_1s`, `ret_2s`, `avg_watch_ratio` ; YouTube `avg_view_pct` et
   la courbe. Une règle ne change que si deux vidéos au moins vont dans le même sens.
+- **YouTube : créneaux de jour** (19/12) : les Shorts publiés à 09:00 ou 21:00 avec le TikTok de la marque font
+  474–1 067 vues à plus de 48 h (video-104, video-106, video-107), ceux de 02:00 / 05:00 du 15/12 font 43 et 135. Ne plus
+  programmer de Short seul la nuit : YouTube part au créneau de 12 h de la marque.
 
 ## Ce qu'il faudrait au client pour aller plus loin
 
