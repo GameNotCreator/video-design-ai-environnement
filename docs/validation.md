@@ -38,27 +38,27 @@ Règles :
 | 125 | In this town everyone studies | video/video-125/output/video-125_v1.mp4 | accepted | Welockin4 : Instagram + TikTok + YouTube 17/12 21:00 ; Welockin3 25/12 11:00 |
 | 126 | The end of scrolling | video/video-126/output/video-126_v1.mp4 | refusé | non |
 | 127 | Due today (29 days scrolling, 1 night locked in) | video/video-127/output/video-127_v1.mp4 | accepted | Welockin2 : Instagram + TikTok + YouTube 17/12 21:00 ; Welockin3 23/12 23:00 |
-| 128 | Skip (the stone that sinks) | video/video-128/output/video-128_v1.mp4 | pas accepté | non |
-| 129 | Lock in headlines (newspapers) | video/video-129/output/video-129_v1.mp4 | pas accepté | non |
-| 130 | One chord | video/video-130/output/video-130_v1.mp4 | pas accepté | non |
-| 131 | The stinger (retire them) | video/video-131/output/video-131_v1.mp4 | pas accepté | non |
-| 132 | Half of you | video/video-132/output/video-132_v1.mp4 | pas accepté | non |
-| 133 | Push-ups (Jenga) | video/video-133/output/video-133_v1.mp4 | pas accepté | non |
-| 134 | Snake (stop chasing) | video/video-134/output/video-134_v1.mp4 | pas accepté | non |
-| 135 | Wrong scoreboard | video/video-135/output/video-135_v1.mp4 | pas accepté | non |
-| 136 | You think you have time | video/video-136/output/video-136_v1.mp4 | pas accepté | non |
-| 137 | Bullet drop (aim higher) | video/video-137/output/video-137_v1.mp4 | pas accepté | non |
-| 138 | The trampoline (the harder you come back) | video/video-138/output/video-138_v1.mp4 | pas accepté | non |
-| 139 | I will not lose (Motivation off, Discipline on) | video/video-139/output/video-139_v1.mp4 | pas accepté | non |
-| 140 | You only fail when you stop trying | video/video-140/output/video-140_v1.mp4 | pas accepté | non |
-| 141 | I'm not like everybody else | video/video-141/output/video-141_v1.mp4 | pas accepté | non |
-| 142 | I will be champion one day, I promise | video/video-142/output/video-142_v1.mp4 | pas accepté | non |
-| 143 | Wake up, stop scrolling (Focus! Lock in!) | video/video-143/output/video-143_v1.mp4 | pas accepté | non |
-| 144 | What if you gave up one step too early? (dominoes) | video/video-144/output/video-144_v1.mp4 | pas accepté | non |
-| 145 | Only risk takers win (orateur, DIFFERENT) | video/video-145/output/video-145_v1.mp4 | pas accepté | non |
-| 146 | I don't lose. I win. (Mindset for this year) | video/video-146/output/video-146_v1.mp4 | pas accepté | non |
-| 147 | Win or die trying (It's you vs you) | video/video-147/output/video-147_v1.mp4 | pas accepté | non |
-| 148 | Leaving the ground (fusée, 66 jours) | video/video-148/output/video-148_v1.mp4 | pas accepté | non |
+| 128 | Skip (the stone that sinks) | video/video-128/output/video-128_v1.mp4 | accepted | Welockin2 : Instagram + TikTok + YouTube 20/12 09:00 |
+| 129 | Lock in headlines (newspapers) | video/video-129/output/video-129_v1.mp4 | accepted | Welockin2 : Instagram + TikTok + YouTube 22/12 09:00 |
+| 130 | One chord | video/video-130/output/video-130_v1.mp4 | accepted | Welockin : TikTok + YouTube 22/12 09:00 |
+| 131 | The stinger (retire them) | video/video-131/output/video-131_v1.mp4 | accepted | Welockin3 : Instagram + TikTok + YouTube 20/12 11:00 |
+| 132 | Half of you | video/video-132/output/video-132_v1.mp4 | accepted | Welockin4 : Instagram + TikTok + YouTube 21/12 09:00 |
+| 133 | Push-ups (Jenga) | video/video-133/output/video-133_v1.mp4 | accepted | Welockin : TikTok + YouTube 20/12 09:00 |
+| 134 | Snake (stop chasing) | video/video-134/output/video-134_v1.mp4 | accepted | Welockin4 : Instagram + TikTok + YouTube 21/12 21:00 |
+| 135 | Wrong scoreboard | video/video-135/output/video-135_v1.mp4 | accepted | Welockin : TikTok + YouTube 21/12 09:00 |
+| 136 | You think you have time | video/video-136/output/video-136_v1.mp4 | accepted | Welockin2 : Instagram + TikTok + YouTube 21/12 21:00 |
+| 137 | Bullet drop (aim higher) | video/video-137/output/video-137_v1.mp4 | accepted | Welockin3 : Instagram + TikTok + YouTube 21/12 11:00 |
+| 138 | The trampoline (the harder you come back) | video/video-138/output/video-138_v1.mp4 | accepted | Welockin4 : Instagram + TikTok + YouTube 22/12 09:00 |
+| 139 | I will not lose (Motivation off, Discipline on) | video/video-139/output/video-139_v1.mp4 | accepted | Welockin : TikTok + YouTube 20/12 21:00 |
+| 140 | You only fail when you stop trying | video/video-140/output/video-140_v1.mp4 | accepted | Welockin3 : Instagram + TikTok + YouTube 21/12 23:00 |
+| 141 | I'm not like everybody else | video/video-141/output/video-141_v1.mp4 | accepted | Welockin3 : Instagram + TikTok + YouTube 20/12 23:00 |
+| 142 | I will be champion one day, I promise | video/video-142/output/video-142_v1.mp4 | accepted | Welockin2 : Instagram + TikTok + YouTube 20/12 21:00 |
+| 143 | Wake up, stop scrolling (Focus! Lock in!) | video/video-143/output/video-143_v1.mp4 | accepted | Welockin : TikTok + YouTube 19/12 21:00 |
+| 144 | What if you gave up one step too early? (dominoes) | video/video-144/output/video-144_v1.mp4 | accepted | Welockin : TikTok + YouTube 21/12 21:00 |
+| 145 | Only risk takers win (orateur, DIFFERENT) | video/video-145/output/video-145_v1.mp4 | accepted | Welockin4 : Instagram + TikTok + YouTube 19/12 21:00 |
+| 146 | I don't lose. I win. (Mindset for this year) | video/video-146/output/video-146_v1.mp4 | accepted | Welockin3 : Instagram + TikTok + YouTube 19/12 23:00 |
+| 147 | Win or die trying (It's you vs you) | video/video-147/output/video-147_v1.mp4 | accepted | Welockin2 : Instagram + TikTok + YouTube 19/12 21:00 |
+| 148 | Leaving the ground (fusée, 66 jours) | video/video-148/output/video-148_v1.mp4 | accepted | Welockin4 : Instagram + TikTok + YouTube 20/12 21:00 |
 | 150 | I deleted the app | video/video-150/output/video-150_v1.mp4 | pas accepté | non |
 
 Réponse du client le 15/12 à 23:39 : oui pour 112, 114, 115, 116, 117, 119, 121, 122, 123, 125, 127 ; les autres refusées.
@@ -68,6 +68,8 @@ Le 17/12, le client : « Tu prends le contrôle de Metricool Welockin3 aussi… 
 
 Le 17/12, les 11 reels du client refaits en format B, en anglais (128–138) : envoyés, **pas acceptés** tant que le client n'a pas répondu.
 Le 19/12, les 12 reels du client refaits en format B, en anglais (139–150) : envoyés au fur et à mesure, **pas acceptés** tant que le client n'a pas répondu.
+
+Réponse du client le 19/12 (vers 10:50) : « Je valide les videos, toute les nouvelles ». Acceptées : 128 à 148 (toutes celles qu'il avait vues) ; 149 et 150, pas encore envoyées à ce moment-là, restent **pas acceptées** jusqu'à sa réponse. Les 21 sont programmées une seule fois chacune, chaque marque avec sa propre liste (section « 19/12 » plus bas).
 
 Brouillons Metricool du 15/12 (marque 8360223, `draft: true`, rien ne part) : ids et dates dans `docs/posting-log.md`.
 
@@ -122,4 +124,31 @@ différente… C'est pas les mêmes posts. Parce que là, si tu fais des dupliqu
   (20/12 09:00), Welockin3 rien.
 - Déjà publiés en double (non supprimés, pas demandé) : 104 (W1, W3), 106 (W1, W3), 114 (W2, W3), 119 (W2, W4), 121 (W4, W2),
   123 (W4, W2), 127 (W2, W4).
-- 128 à 138 : en attente du client ; chaque vidéo acceptée recevra une seule marque.
+- 128 à 138 : en attente du client ; chaque vidéo acceptée recevra une seule marque. (Acceptées le 19/12 avec 139–148 : voir ci-dessous.)
+
+## 19/12 : 128 à 148 acceptées, une marque chacune
+
+Le client : « Je valide les videos, toute les nouvelles ». Programmées le 19/12 à 11:05 (Zurich), une vidéo par marque toutes
+les 12 h, jamais la même vidéo sur deux marques (ids et liens : `docs/posting-log.md`, section du 19/12).
+
+| Créneau | Welockin (TikTok + YouTube) | Welockin2 | Welockin3 | Welockin4 |
+|---|---|---|---|---|
+| 19/12 21:00 | 143 | 147 | | 145 |
+| 19/12 23:00 | | | 146 | |
+| 20/12 09:00 | 133 | 128 | | (116, déjà là) |
+| 20/12 11:00 | | | 131 | |
+| 20/12 21:00 | 139 | 142 | | 148 |
+| 20/12 23:00 | | | 141 | |
+| 21/12 09:00 | 135 | (117, déjà là) | | 132 |
+| 21/12 11:00 | | | 137 | |
+| 21/12 21:00 | 144 | 136 | | 134 |
+| 21/12 23:00 | | | 140 | |
+| 22/12 09:00 | 130 | 129 | | 138 |
+
+Écartées d'une marque pour ne pas y reposter un concept déjà publié : 148 (fusée) pas sur Welockin (107 « La fusée » y est
+sortie) ; 129 (« Locked in ») ni sur Welockin ni sur Welockin3 (104 « Locked in » y est sortie) ; 136 pas sur Welockin4
+(121 « No time? » y est sortie).
+
+Après le 22/12 09:00, plus rien n'est programmé : les prochaines vidéos acceptées prennent la suite (Welockin, Welockin2 et
+Welockin4 à partir du 22/12 21:00, Welockin3 à partir du 22/12 11:00).
+
