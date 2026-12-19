@@ -48,6 +48,8 @@ revops, sales-enablement, schema, seo-audit, signup, site-architecture, sms. Pou
 
 ## Réseau
 
+yt-dlp (build GitHub) et AutoClip, ajoutés le 19/12 : `docs/autoclip.md` (Instagram marche depuis le cloud, YouTube non).
+
 remocn.dev et www.remotion.dev sont autorisés dans l'environnement cloud depuis le 02/12 (docs des composants,
 registre remocn, docs Remotion). remotion.media et ui.shadcn.com ne le sont pas : `tools/remotion/remocn-add.mjs`
 remplace `npx shadcn add`.

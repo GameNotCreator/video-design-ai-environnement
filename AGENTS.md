@@ -42,7 +42,7 @@ musique : **la piste la plus adaptée de la bibliothèque `assets/music/`** (§5
 ## 2. Installation (une commande, idempotente)
 
 ```sh
-sh tools/setup.sh      # bibliothèque Lemo-Opuscar dans .lemo-opuscar/ + paquets core/voice/music + ffmpeg 7+
+sh tools/setup.sh      # bibliothèque Lemo-Opuscar dans .lemo-opuscar/ + paquets core/voice/music + ffmpeg 7+ + yt-dlp (GitHub)
 . tools/env.sh         # dans chaque shell qui lance un outil de rendu : LIB, PATH (ffmpeg 7+), LEMO_ANGLE
 ```
 
@@ -60,6 +60,8 @@ sh tools/setup.sh      # bibliothèque Lemo-Opuscar dans .lemo-opuscar/ + paquet
 | `lemo-opuscar` | `.claude/skills/lemo-opuscar/` (lanceur) → bibliothèque dans `.lemo-opuscar/` | réalisation et production du film |
 | `tiktok-marketing` (8 sous-skills `tt-*`) | `.claude/skills/tiktok-marketing/` | hook (`tt-hook-scripter`), audit du script parlé (`tt-humanizer --mode audit`), description (`tt-caption-writer`) |
 | `youtube-audio` | `.claude/skills/youtube-audio/` | lien YouTube → MP3 (yt-dlp + ffmpeg) dans `assets/music/`, mesure BPM/drops, choix de la musique de chaque TikTok |
+| `yt-dlp` (build GitHub, 19/12) | `.tools/bin/yt-dlp`, installé par `tools/setup.sh`, sur le PATH après `. tools/env.sh` | télécharger les reels du Format B (Instagram marche depuis le cloud) et la musique (YouTube est bloqué par le réseau du cloud) : `docs/autoclip.md` |
+| AutoClip (github.com/zhouxiaoka/autoclip, 19/12) | `sh tools/autoclip.sh` (s'installe au premier usage dans `.tools/autoclip`) ; skill `autoclip` | vidéo longue ou reel → clips 9:16, sans clé API : `ingest` (transcription locale) → plan écrit par l'agent → `render` (coupes, recadrage sur le visage) ; puis notre fin. Procédure et limites : `docs/autoclip.md` |
 | `social-media-skills` (plugin claude.ai, Claude Code) | plugin « Social Media Skills » | idées et scripts : `tiktok-script`, `reels-script`, `youtube-shorts`, `short-form-video-script`, `hook-writer`, `viral-reverse-engineering` ; croissance : `tiktok-growth`, `instagram-growth`, `facebook-strategy` ; mesure : `analytics-and-reporting`, `experimentation-and-ab-testing`, `thumbnail-design` |
 | `marketing` (plugin claude.ai, Claude Code) | plugin « Marketing » d'Anthropic | `campaign-plan`, `performance-report`, `competitive-brief`, `brand-review` |
 | Windsor.ai for Social Media (connecteur claude.ai) | outils `mcp__Windsor_ai_for_Social_Media__*` | **source principale** des stats privées : TikTok et YouTube reliés (rétention seconde par seconde, pays, sources de trafic) ; Instagram et Facebook à relier : `docs/stats/windsor.md` |

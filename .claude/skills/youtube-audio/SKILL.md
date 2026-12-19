@@ -16,7 +16,7 @@ sh .claude/skills/youtube-audio/scripts/yt2mp3.sh --info "<youtube-url>"        
 ```
 
 - Only the video in the link is taken, even when the URL has `&list=…` (playlist or radio mix).
-- yt-dlp is installed from PyPI into `.tools/py` on first use; ffmpeg comes from `tools/env.sh`.
+- yt-dlp is the GitHub build that `tools/setup.sh` puts in `.tools/bin` (PyPI copy in `.tools/py` only as a fallback); ffmpeg comes from `tools/env.sh`.
 - `--catalog` downloads every link of `assets/music/README.md` that has no MP3 yet.
 - **Where to run it**: YouTube refuses videos to cloud/datacenter IPs ("This video is not available", whatever the
   client), so in a cloud session the download fails even with the network open. Run it on a machine where YouTube works

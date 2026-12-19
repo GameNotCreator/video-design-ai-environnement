@@ -9,11 +9,15 @@ ROOT=$(cd "$(dirname "$0")/../../../.." && pwd -P)
 STUDIO=$ROOT; . "$ROOT/tools/env.sh"
 OUT=${YT_OUT:-$ROOT/assets/music}
 mkdir -p "$OUT"
-if ! PYTHONPATH="$ROOT/.tools/py" python3 -c 'import yt_dlp' 2>/dev/null; then
-  python3 -m pip install --quiet --disable-pip-version-check --target "$ROOT/.tools/py" yt-dlp
-fi
 # YT_EXTRA: extra yt-dlp options, e.g. YT_EXTRA="--cookies-from-browser chrome" when YouTube asks to sign in
-yt() { PYTHONPATH="$ROOT/.tools/py" python3 -m yt_dlp --no-playlist --no-warnings $YT_EXTRA "$@"; }
+if command -v yt-dlp >/dev/null 2>&1; then   # the GitHub build that tools/setup.sh puts in .tools/bin
+  yt() { yt-dlp --no-playlist --no-warnings $YT_EXTRA "$@"; }
+else
+  if ! PYTHONPATH="$ROOT/.tools/py" python3 -c 'import yt_dlp' 2>/dev/null; then
+    python3 -m pip install --quiet --disable-pip-version-check --target "$ROOT/.tools/py" yt-dlp
+  fi
+  yt() { PYTHONPATH="$ROOT/.tools/py" python3 -m yt_dlp --no-playlist --no-warnings $YT_EXTRA "$@"; }
+fi
 if [ "$1" = "--catalog" ]; then   # every YouTube link of assets/music/README.md not downloaded yet
   set -- $(grep -o 'https://www.youtube.com/watch?v=[A-Za-z0-9_-]*' "$OUT/README.md" | sort -u | while read -r u; do id=${u##*=}; ls "$OUT/$id"__*.mp3 >/dev/null 2>&1 || echo "$u"; done)
   [ $# -gt 0 ] || { echo "catalogue already downloaded"; exit 0; }

@@ -29,8 +29,27 @@ sh "$SKILL" | tail -3
 echo "== packages (core, voice, music)"
 sh "$SKILL" deps voice music 2>&1 | grep -vE '^\s*#|%' | tail -4
 
-# yt-dlp (skill youtube-audio: YouTube link → MP3), from PyPI
-PYTHONPATH="$ROOT/.tools/py" python3 -c 'import yt_dlp' 2>/dev/null || python3 -m pip install --quiet --disable-pip-version-check --target "$ROOT/.tools/py" yt-dlp || echo "! yt-dlp could not be installed"
+# yt-dlp (reels for format B, YouTube audio for assets/music/): the official build from GitHub releases (client, 19/12),
+# checked against the release's SHA2-256SUMS, refreshed when older than 7 days; .tools/bin is on PATH via tools/env.sh.
+# YouTube needs a JavaScript runtime: Node, set in the portable config next to the binary. PyPI copy only as a fallback.
+YTD="$ROOT/.tools/bin/yt-dlp"
+case "$(uname -s)-$(uname -m)" in
+  Linux-x86_64) YTA=yt-dlp_linux ;; Linux-aarch64|Linux-arm64) YTA=yt-dlp_linux_aarch64 ;; Darwin-*) YTA=yt-dlp_macos ;; *) YTA=yt-dlp ;;
+esac
+if [ ! -x "$YTD" ] || [ -n "$(find "$YTD" -mtime +7 2>/dev/null)" ]; then
+  REL=https://github.com/yt-dlp/yt-dlp/releases/latest/download
+  sha() { if command -v sha256sum >/dev/null; then sha256sum "$1"; else shasum -a 256 "$1"; fi | cut -d' ' -f1; }
+  if curl -fsSL --retry 3 -o "$YTD.part" "$REL/$YTA" && want=$(curl -fsSL --retry 3 "$REL/SHA2-256SUMS" | awk -v f="$YTA" '$2 == f {print $1}') \
+     && [ -n "$want" ] && [ "$(sha "$YTD.part")" = "$want" ]; then
+    chmod +x "$YTD.part"; mv "$YTD.part" "$YTD"; echo "== yt-dlp $("$YTD" --version) (GitHub release $YTA)"
+  else
+    rm -f "$YTD.part"; echo "! yt-dlp: GitHub download or checksum failed$([ -x "$YTD" ] && echo ", keeping the installed one")"
+  fi
+fi
+[ -f "$ROOT/.tools/bin/yt-dlp.conf" ] || printf '%s\n' '# portable config of the GitHub build (tools/setup.sh)' '--js-runtimes node' > "$ROOT/.tools/bin/yt-dlp.conf"
+[ -x "$YTD" ] || PYTHONPATH="$ROOT/.tools/py" python3 -c 'import yt_dlp' 2>/dev/null || python3 -m pip install --quiet --disable-pip-version-check --target "$ROOT/.tools/py" yt-dlp || echo "! yt-dlp could not be installed"
+
+# AutoClip (github.com/zhouxiaoka/autoclip, client 19/12) installs itself on first use: sh tools/autoclip.sh (docs/autoclip.md)
 
 # Instagram agent skills (ig-*) read ~/.claude/instagram/voice.md: point it at the brand's voice file
 mkdir -p "$HOME/.claude/instagram"
