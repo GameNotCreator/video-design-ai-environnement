@@ -1,0 +1,26 @@
+video-149 « Finals week, except me » — third-party material and licences
+
+Reference
+- Timing, cuts, on-screen numbers and soundtrack: the reel instagram.com/reel/DhF4Il-hthE (mcgillstories), sent by the
+  client as a model (19/12). Every picture is redrawn in code (no frame of the reel is used); its soundtrack, the narrator's
+  voice, is used as it is (assets/reel-audio.m4a), rights not verified.
+- The voice names real places and products (MacLennan library, Montreal, Cyberthèque, Couche-Tard, Bloom energy drinks,
+  Fortnite) and swears (18 times). The captions transcribe the voice with the swear words starred; no logo or brand is
+  drawn on screen.
+
+Sound
+- Padlock click and end chime: synthesised in mix.py.
+
+Code
+- main.js, kit.js, cards.js, mix.py, build.sh: written for this studio (2D canvas, tools/reeltpl).
+  Render tools: lemo-opuscar core (MIT).
+
+Fonts (SIL Open Font License 1.1, licence texts in fonts/)
+- Figtree — Erik Kennedy. Crimson Pro — Jacques Le Bailly. Source: https://github.com/google/fonts/tree/main/ofl
+
+Images
+- assets/logo-mascot.png: the WeLockIn logo, from welock.in (the client's own brand).
+- assets/app-store-badge.svg: Apple's official "Download on the App Store" badge, used unaltered.
+
+Facts on screen
+- 192%, 71%, 96%, 70%, 4,810, 1 / 137,500, 3%, 4%, 347%: the reel's own story numbers, not WeLockIn facts.

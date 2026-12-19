@@ -59,6 +59,7 @@ Règles :
 | 146 | I don't lose. I win. (Mindset for this year) | video/video-146/output/video-146_v1.mp4 | accepted | Welockin3 : Instagram + TikTok + YouTube 19/12 23:00 |
 | 147 | Win or die trying (It's you vs you) | video/video-147/output/video-147_v1.mp4 | accepted | Welockin2 : Instagram + TikTok + YouTube 19/12 21:00 |
 | 148 | Leaving the ground (fusée, 66 jours) | video/video-148/output/video-148_v1.mp4 | accepted | Welockin4 : Instagram + TikTok + YouTube 20/12 21:00 |
+| 149 | Finals week, except me | video/video-149/output/video-149_v1.mp4 | pas accepté | non |
 | 150 | I deleted the app | video/video-150/output/video-150_v1.mp4 | pas accepté | non |
 
 Réponse du client le 15/12 à 23:39 : oui pour 112, 114, 115, 116, 117, 119, 121, 122, 123, 125, 127 ; les autres refusées.
