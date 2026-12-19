@@ -1,15 +1,17 @@
 video-150 « I deleted the app » — third-party material and licences
 
 Reference
-- Timing, cuts, headlines and soundtrack: the reel instagram.com/reel/DhCySZbzF82 (coachmefounders), sent by the client
-  as a model (19/12). Every picture is redrawn in code (no photo, no likeness: a generic drawn man, never named); its
-  soundtrack, an interview of a well-known tech executive, is used as it is (assets/reel-audio.m4a), rights not verified.
+- v2 (19/12, the client's request): the reel instagram.com/reel/DhCySZbzF82 (coachmefounders) itself, picture and sound
+  (assets/reel.mp4, assets/reel-audio.m4a, assets/last.jpg = its last frame), trimmed to 25.6 s and used as it is,
+  headlines included. It is an interview of a well-known tech executive: shown because the footage is his, never named
+  by us. Rights not verified.
+- v1: timing, cuts, headlines and soundtrack of the same reel; every picture redrawn in code (a generic drawn man).
 
 Sound
 - Padlock click and end chime: synthesised in mix.py.
 
 Code
-- main.js, kit.js, cards.js, speaker.js, mix.py, build.sh: written for this studio (2D canvas, tools/reeltpl).
+- main.js, kit.js, cards.js, speaker.js (v1), mix.py, assemble.sh, build.sh: written for this studio (2D canvas, tools/reeltpl).
   Render tools: lemo-opuscar core (MIT).
 
 Fonts (SIL Open Font License 1.1, licence texts in fonts/)
