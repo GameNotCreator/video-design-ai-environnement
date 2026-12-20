@@ -1,6 +1,6 @@
 # Product Marketing Context
 
-**Document version:** v5
+**Document version:** v6
 **Last updated:** 2026-12-17
 
 Read by the `marketingskills` skills (`.claude/skills/<name>/`) before they ask anything. Sources: `brand/welockin/facts.md`
@@ -105,6 +105,7 @@ B2C, one persona: French-speaking university student (TikTok, Instagram, Faceboo
 *Decisions and tested lessons. Newest first. Keep it to about 20 active entries. Full log: `docs/performance-notes.md`.*
 | Date | Learning | Evidence | Applies to | Status |
 |------|----------|----------|------------|--------|
+| 2026-12-20 | Judge a script on YouTube @welockin-students and TikTok @study_lock.in, not on TikTok @welockin.study: since 15/12 that account gives every post ~250 views whatever the video. | video-109 266 views at 51 h with 8 s average watch and 9.8 % likes, video-108 260 (2 s), video-104 227 (2 s); the same three on YouTube: 1,102 / 278 / 813. | analysis, script tests | active |
 | 2026-12-19 | YouTube: Shorts posted at 09:00 or 21:00 (with the brand's TikTok) beat the 02:00/05:00 night slots. | video-106 1,067 at 64 h, video-104 813 at 76 h, video-107 474 at 52 h vs 135 and 43 for the 15/12 night Shorts at 100 h+. | YouTube scheduling | active |
 | 2026-12-17 | TikTok @welockin.study: since 15/12 every post stops at 160–230 views (was 600–730 in FR and EN); language alone does not explain it. | 15/12 08:00 223 at 53 h, 15/12 14:00 163 at 47 h; EN posts of 12/12 and 14/12 did 601 and 728; the client's announcement post (14/12) did 37,612. | TikTok | watch |
 | 2026-12-11 | TikTok: at most 3 posts a day takes the account out of zero views, but every post since 07/12 stops at 600–720 views (no push beyond the first audience). | La lettre au Père Noël 609 and La cabane 716 at 48 h+ (09/12, after the cut to 3 a day) vs 0 for the four posts of 08/12 14:00 → 09/12 00:00; 10/12–11/12 posts at 634–636. | TikTok, cadence | active |
@@ -122,6 +123,7 @@ B2C, one persona: French-speaking university student (TikTok, Instagram, Faceboo
 
 ## Changelog
 *Newest first. One line per revision: what changed and why.*
+- v6 (2026-12-20) — Daily analyses 19–20/12: YouTube day slots beat the 02:00/05:00 nights; judge scripts on YouTube and @study_lock.in, not on @welockin.study (capped ~250 views whatever the video).
 - v5 (2026-12-17) — Daily analysis: TikTok @welockin.study drop since 15/12 (watch).
 - v4 (2026-12-11) — Daily analysis: TikTok cadence learning (3 a day ends the zero-view block; posts plateau at 600–720).
 - v3 (2026-12-08) — Daily analysis: Instagram slot rule retired (breakouts at all six slots since 05/12 18:00); skip rate is the signal.

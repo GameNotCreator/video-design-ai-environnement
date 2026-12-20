@@ -1,6 +1,6 @@
 # Ce qui marche — stats réelles et règles qui en découlent
 
-Mise à jour : **2026-12-19** (bilan de la semaine ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
+Mise à jour : **2026-12-20** (bilan de la semaine ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
 - **stats privées Windsor.ai** (TikTok Studio + YouTube Studio : rétention seconde par seconde, pays, sources de
   trafic) → `docs/stats/2026-11-25/windsor_*.csv`, procédure `docs/stats/windsor.md` ;
 - stats publiques (`python3 tools/stats.py`) → `docs/stats/2026-11-25/youtube.csv`, `tiktok.csv`.
@@ -11,6 +11,18 @@ Instagram `mystudy.skills`, Facebook `Welockin` (Instagram et Facebook : reliés
 Limites : petits volumes (quelques centaines de vues), une vidéo par concept. Ce sont des tendances à confirmer, pas
 des lois. Une vidéo de moins de 48 h n'est pas encore jugée (video-17, video-22 au 25/11). Les chiffres YouTube de
 Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
+
+## Analyse du 20/12 (12:50) : sur @welockin.study, la vidéo ne change plus rien ; YouTube les départage
+
+- **TikTok @welockin.study** : video-109 a maintenant plus de 48 h : 266 vues avec 8 s de temps moyen et 9,8 % de j'aime,
+  autant que video-108 (260 vues, 2 s, 63 h) et video-104 (227 vues, 2 s, 99 h). Sur YouTube, les trois mêmes vidéos font
+  1 102, 278 et 813 vues. Deux vidéos de plus de 48 h vont dans le même sens : **règle** ajoutée (juger un script sur
+  YouTube @welockin-students et TikTok @study_lock.in, plus sur @welockin.study, plafonné à ~250 vues quelle que soit la vidéo).
+- **YouTube** : video-133 673 vues en 4 h (09:00), au niveau des meilleurs départs (video-104 778 à 4 h, video-109 790 à
+  5 h). video-143 reste à 2 vues après 16 h (21:00), alors que son TikTok en fait 246 : premier Short de jour non distribué
+  depuis le 16/12. À vérifier dans YouTube Studio (restriction ou réclamation de droits ?) ; une seule vidéo, pas de règle.
+- **study_lock.in** (Welockin3) : video-146 478 vues en 14 h, comme video-114 (459 à 14 h) ; video-104 102 à 50 h reste l'exception.
+- Planning des 4 marques conforme jusqu'au 22/12 (3 h, 2 par jour et par marque) ; **la file se termine le 22/12**.
 
 ## Analyse du 19/12 (12:50) : YouTube de jour l'emporte à 48 h ; sur TikTok, même la mieux regardée plafonne
 
@@ -570,6 +582,9 @@ Historique (20/11) : le pixel 2.5D écrase le motion design plat (48 vues contre
 - **YouTube : créneaux de jour** (19/12) : les Shorts publiés à 09:00 ou 21:00 avec le TikTok de la marque font
   474–1 067 vues à plus de 48 h (video-104, video-106, video-107), ceux de 02:00 / 05:00 du 15/12 font 43 et 135. Ne plus
   programmer de Short seul la nuit : YouTube part au créneau de 12 h de la marque.
+- **Où juger un script** (20/12) : sur YouTube @welockin-students et TikTok @study_lock.in. Depuis le 15/12, TikTok
+  @welockin.study donne ~250 vues à chaque post, quelle que soit la vidéo (video-109 : 8 s de temps moyen, 266 vues ;
+  video-108 : 2 s, 260 vues), alors que YouTube les sépare (1 102 contre 278).
 
 ## Ce qu'il faudrait au client pour aller plus loin
 
