@@ -1,0 +1,1 @@
+Le fichier portrait.png reprend le dernier portrait de référence créé localement pour le projet précédent, une étudiante fictive en sweat gris. Ce portrait est distinct de la référence privée hébergée dans Descript.

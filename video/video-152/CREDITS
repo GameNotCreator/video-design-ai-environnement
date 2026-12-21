@@ -1,0 +1,13 @@
+WeLockIn · Insta, TikTok et la date · n° 152
+
+Texte original créé pour le brief WeLockIn. Fiction publicitaire, sans prise de vue ou témoignage d’une personne réelle.
+
+MP4 livré
+Portrait original de l’étudiante au sweat gris créé avec OpenAI ImageGen dans le travail préparatoire de la vidéo 151. Voir assets/portrait.png.
+Rig et rendu 3D du studio. Textures d’expressions calculées localement par LivePortrait, KwaiVGI, licence MIT. Modèles ONNX de la distribution facefusion-assets, models-3.0.0. Aucune identification de personne.
+Maillage du visage par MediaPipe Face Landmark de Google, Apache 2.0.
+Voix française ff_siwis du modèle Kokoro-82M v1.0, Apache 2.0. Inférence locale via kokoro-onnx.
+Mixage original sans musique. Projection et animation à 60 i/s. Sous-titres français activables.
+
+Montage initial dans Descript
+Le portrait « French Student Selfie Portrait » et la voix Rose étaient ceux de la vidéo précédente. L’animation a échoué côté serveur. Ces médias ne figurent pas dans le MP4 local.
