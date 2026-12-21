@@ -92,6 +92,22 @@ Le client, le 13/12 : « Passe en anglais sur la langue du insta pour voir si ç
 - Chaque vidéo livrée est « pas accepté » jusqu'au oui du client ; on ne programme que les « accepted ».
   Registre : `docs/validation.md`.
 
+## 0h. Demande du 20/12 (prioritaire) : deux fois plus de posts le week-end
+
+> « Programme 2 fois plus de posts aujourd'hui et les weekends en general » (dimanche 20/12, vers 14:00).
+
+- Samedi et dimanche : **4 vidéos par marque et par jour** au lieu de 2. Toujours au moins 3 h entre deux posts d'un même
+  compte, toujours des vidéos différentes (jamais la même vidéo sur deux marques, §0g), seulement des vidéos « accepted ».
+- Créneaux (Europe/Zurich) : Welockin, Welockin2 et Welockin4 à 09:00, 13:00, 17:00 et 21:00 ; Welockin3 à 11:00, 15:00,
+  19:00 et 23:00. En semaine rien ne change (09:00 / 21:00 ; Welockin3 11:00 / 23:00).
+- Un week-end complet demande 32 vidéos acceptées (4 marques × 4 × 2 jours), en plus des 40 de la semaine (4 × 2 × 5).
+- Contrôle, une marque par fichier : `python3 tools/check_spacing.py --per-day 2 --per-day-weekend 4 <fichier>`.
+- Le 20/12, rien n'a pu être avancé : les déplacements de posts (vers 15:00 et 18:00, puis 20:50 et 23:50) attendaient
+  l'accord du client dans l'appli Claude, et la demande a expiré deux fois (vers 14:15 et 20:20). Le dimanche est resté à
+  2 posts par marque. Premier week-end concerné : 26–27/12, s'il y a assez de vidéos acceptées.
+- Risque à surveiller : le 08/12, à 6 posts par jour sur un seul compte, TikTok et YouTube étaient tombés à 0 vue (§0b).
+  L'analyse quotidienne du lundi compare les vues par post du week-end à celles de la semaine.
+
 ## 0f. Demande du 14/12 (soir, prioritaire) : plus rien sur Instagram ni Facebook
 
 > « Je veux que tu arrêtes de poster sur le compte Insta officiel WeLockIn et le compte Facebook officiel WeLockIn. Sur

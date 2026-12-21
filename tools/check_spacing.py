@@ -5,7 +5,10 @@
 Input: one or more JSON files saved from Metricool `getScheduledPosts` (blogId 8360223, Europe/Zurich),
 either the raw `{"data": [...]}` or a tool-result wrapper that contains it. Drafts are ignored.
 
-    python3 tools/check_spacing.py sched1.json sched2.json [--hours 3] [--per-day 3] [--from 2026-12-02T13:00]
+    python3 tools/check_spacing.py sched1.json sched2.json [--hours 3] [--per-day 3] [--per-day-weekend 4] [--from 2026-12-02T13:00]
+
+Since 20/12 the client wants twice as many posts on Saturdays and Sundays (docs/strategie.md §0h): check one brand per
+run with --per-day 2 --per-day-weekend 4.
 
 Prints every non-draft post per network and each pair closer than the limit. Exit 1 if a pair is too
 close and its later post is still to come (after --from, default now in Europe/Zurich): that one must
@@ -42,8 +45,10 @@ def main():
     ap.add_argument("files", nargs="+")
     ap.add_argument("--hours", type=float, default=3.0)
     ap.add_argument("--per-day", type=int, default=3, help="max posts a day on tiktok, facebook, instagram (09/12)")
+    ap.add_argument("--per-day-weekend", type=int, help="max posts on Saturday and Sunday (20/12); default: --per-day")
     ap.add_argument("--from", dest="start", help="ISO local time (Europe/Zurich); default: now")
     a = ap.parse_args()
+    weekend_cap = a.per_day if a.per_day_weekend is None else a.per_day_weekend
     tz = ZoneInfo("Europe/Zurich")
     now = datetime.fromisoformat(a.start).replace(tzinfo=tz) if a.start else datetime.now(tz)
     limit = timedelta(hours=a.hours)
@@ -78,10 +83,11 @@ def main():
         for when, pid, status, label in per_net.get(net, []):
             days.setdefault(when.date(), []).append(when)
         for day, whens in sorted(days.items()):
-            if len(whens) > a.per_day and max(whens) > now:
+            cap = weekend_cap if day.weekday() >= 5 else a.per_day
+            if len(whens) > cap and max(whens) > now:
                 bad_days += 1
-                print(f"  {net} {day:%d/%m}: {len(whens)} posts ({', '.join(f'{w:%H:%M}' for w in sorted(whens))})  <-- MORE THAN {a.per_day} A DAY (to fix)")
-    print(f"{bad_days} upcoming day(s) over {a.per_day} posts on TikTok, Facebook or Instagram.")
+                print(f"  {net} {day:%d/%m}: {len(whens)} posts ({', '.join(f'{w:%H:%M}' for w in sorted(whens))})  <-- MORE THAN {cap} A DAY (to fix)")
+    print(f"{bad_days} upcoming day(s) over {a.per_day} posts ({weekend_cap} on Saturday and Sunday) on TikTok, Facebook or Instagram.")
     return 1 if bad_future or bad_days else 0
 
 

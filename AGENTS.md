@@ -320,7 +320,7 @@ Characters: <nombre> / 2200
   et la **page LinkedIn WeLockIn** (FR, une vidéo par jour ouvré à 11:00, autorisée par le client le 07/12 ; procédure :
   `docs/posting.md`). Jamais les comptes perso sans demande explicite du client.
   **Depuis le 15/12** : marques Metricool Welockin2 (8497660) et Welockin4 (8942506) aussi, une vidéo toutes les 12 h par
-  marque ; Welockin3 (8650494) = Claude depuis le 17/12, tout en anglais (avant : Codex) ; **jamais la même vidéo sur deux marques** (chaque marque a sa propre liste, risque de shadowban : demande du client du 18/12) ; rien n'est programmé avant le oui du client (`docs/validation.md`, `docs/strategie.md` §0g).
+  marque (le week-end, 4 par jour et par marque depuis le 20/12 : `docs/strategie.md` §0h) ; Welockin3 (8650494) = Claude depuis le 17/12, tout en anglais (avant : Codex) ; **jamais la même vidéo sur deux marques** (chaque marque a sa propre liste, risque de shadowban : demande du client du 18/12) ; rien n'est programmé avant le oui du client (`docs/validation.md`, `docs/strategie.md` §0g).
 
 ---
 

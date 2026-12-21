@@ -1,6 +1,6 @@
 # Ce qui marche — stats réelles et règles qui en découlent
 
-Mise à jour : **2026-12-20** (bilan de la semaine ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
+Mise à jour : **2026-12-21** (analyse du jour et bilan de la semaine du 14 au 20/12 ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
 - **stats privées Windsor.ai** (TikTok Studio + YouTube Studio : rétention seconde par seconde, pays, sources de
   trafic) → `docs/stats/2026-11-25/windsor_*.csv`, procédure `docs/stats/windsor.md` ;
 - stats publiques (`python3 tools/stats.py`) → `docs/stats/2026-11-25/youtube.csv`, `tiktok.csv`.
@@ -11,6 +11,38 @@ Instagram `mystudy.skills`, Facebook `Welockin` (Instagram et Facebook : reliés
 Limites : petits volumes (quelques centaines de vues), une vidéo par concept. Ce sont des tendances à confirmer, pas
 des lois. Une vidéo de moins de 48 h n'est pas encore jugée (video-17, video-22 au 25/11). Les chiffres YouTube de
 Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
+
+## Analyse du 21/12 (12:50) : @welockin.study sort du plateau le 20/12 ; le TikTok de Welockin4 n'est pas distribué
+
+- **TikTok @welockin.study** : video-133 727 vues (28 h, 6 s de temps moyen) et video-139 « I will not lose » 643 (16 h,
+  34 j'aime) sont les deux premiers posts au-dessus de 300 depuis le 14/12 (10 posts du 15 au 19/12 entre 176 et 267).
+  Moins de 48 h : pas jugées. Si les posts du 21/12 dépassent aussi 500, la règle « Où juger un script » (20/12) se revoit.
+- **YouTube** : video-133 1 137 vues en 28 h, meilleur Short de la semaine ; video-139 513 en 16 h à 21:00. video-143
+  reste à 3 vues après 40 h (TikTok 249) : à regarder dans YouTube Studio.
+- **study_lock.in** (Welockin3) : video-141 443 en 14 h, video-131 449 (26 h), video-146 483 (38 h) : 440–480 par vidéo.
+- **Welockin2 et Welockin4, premier relevé Metricool** : TikTok @welockin.korea 106 à 374 vues par vidéo ;
+  **TikTok @mystudyskills.ita : 9 posts sur 9 entre 0 et 2 vues depuis le 16/12**, y compris des vidéos publiées nulle
+  part ailleurs : le compte n'est pas distribué (statut à vérifier par le client). L'Instagram de Welockin4 marche
+  (3 Reels entre 1 158 et 1 283).
+- **Instagram (Welockin2 à 4)** : la règle des zappeurs tient en anglais. Les 5 percées (~1 200 vues) ont 27–34 % de
+  zappeurs ; aucun des 21 Reels à plus de 35 % ne dépasse 160 vues. Deux Reels à 27–29 % restent à ~130 : un faible taux
+  ne suffit pas toujours, mais un taux élevé condamne le Reel.
+- Planning conforme jusqu'au 22/12 ; la file s'arrête là. Le doublement du dimanche 20/12 n'a pas eu lieu
+  (`docs/strategie.md` §0h).
+
+## Bilan de la semaine du 14 au 20/12 (rapport : `docs/reports/2026-12-20-semaine.md`)
+
+- **Ce qui a changé** : 4 marques Metricool en anglais depuis le 15/12, une vidéo toutes les 12 h par marque, Welockin3
+  repris par Claude le 17/12, une seule marque par vidéo depuis le 18/12 ; plus rien sur l'Instagram et le Facebook
+  officiels depuis le 14/12.
+- **TikTok @welockin.study** : 13 posts, 4 449 vues, médiane 249 (semaine d'avant, en français et 3 par jour : 22 posts,
+  11 000 vues, médiane ~650). L'annonce du client « OUT and FREE » (14/12) fait 37 621 vues à elle seule.
+- **YouTube** : 13 Shorts, 7 079 vues, médiane 477 (13 Shorts, 5 865 vues, médiane 224 la semaine d'avant) ; 4 Shorts
+  au-dessus de 1 000, tous publiés de jour ou à 21:00.
+- **Autres comptes** : @study_lock.in 2 273 vues sur les 6 posts de Claude (médiane 446) ; @welockin.korea 1 252 sur 5 ;
+  @mystudyskills.ita 7 sur 9. Instagram : Welockin4 4 380 sur 9 Reels, Welockin3 3 502 sur 10, Welockin2 846 sur 9.
+- **Règles** : inchangées ; la règle Instagram des zappeurs est confirmée en anglais. Nouvelle demande du client :
+  4 posts par marque et par jour le week-end (`docs/strategie.md` §0h).
 
 ## Analyse du 20/12 (12:50) : sur @welockin.study, la vidéo ne change plus rien ; YouTube les départage
 
@@ -564,6 +596,8 @@ Historique (20/11) : le pixel 2.5D écrase le motion design plat (48 vues contre
   dépassent 1 200 vues, aux six créneaux (La tablette de mamie 11:00 1 263 et Le spectacle de Noël 14:00 1 273 à 48 h ;
   La permanence 00:00 1 362). On ne réserve plus de créneau aux concepts forts : on suit le plan du backlog. Ce qui
   compte, c'est le taux de zappeurs (percées : ≤ 36 % ; échecs : ≥ 40 %), donc la frame 0 et le hook écrit.
+  Confirmé en anglais sur les Instagram de Welockin2 à 4 (14–20/12) : les 5 percées (~1 200 vues) ont 27–34 % de
+  zappeurs, et aucun des 21 Reels à plus de 35 % ne dépasse 160 vues.
   Ancienne règle (06/12, retirée le 08/12) : « pas de concept fort à 11:00 ni à 14:00 », d'après 0 percée sur 10 à ces
   créneaux la semaine du 30/11 et 4 Reels à 00:00 sous 300 vues ; le compte a changé depuis le 05/12 au soir.
 - **Hook « Tag … » (règle depuis le 13/12, test du 07 au 13/12)** : sur Instagram, 18 Reels « Tag … » sur 33 dépassent
