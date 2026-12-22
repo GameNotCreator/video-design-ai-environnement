@@ -12,3 +12,7 @@ Puis, avec six instrumentales : « peut etre utilise les si tu pense que ca va b
 
 ## Versions
 - v1 (22/12) : premier montage. Recadré pour sortir le filigrane « descript » et les bandes noires du clip.
+
+- v2 (22/12) : demande du client « change la voix des personnages, change les cut, le filtre sur les videos, les zoom, je veux que tu changes tout
+  […] change la lumiere, musique... les memes ». Tout est refait : voix, ordre des phrases, vitesse, image, décor, lumière, musique, effets, mèmes, sous-titres,
+  carte de fin, description. Ordre des phrases en v2 : TikTok me bouffe trop de temps ! / J'suis pas la seule, hein ? / Mes partiels, c'est en janvier et c'est la merde ! / Du coup, avec mes potes, on a installé WeLockIn. / Tu choisis combien de temps tu veux bosser. / Et là, même si tu craques, ben non, tu peux pas rouvrir TikTok avant la fin. / En plus, tes potes reçoivent une notif ! / Franchement, ça m'a trop aidée. / Allez checker WeLockIn dans l'App Store.

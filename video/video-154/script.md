@@ -12,3 +12,7 @@ Puis, avec six instrumentales : « peut etre utilise les si tu pense que ca va b
 
 ## Versions
 - v1 (22/12) : premier montage.
+
+- v2 (22/12) : demande du client « change la voix des personnages, change les cut, le filtre sur les videos, les zoom, je veux que tu changes tout
+  […] change la lumiere, musique... les memes ». Tout est refait : voix, ordre des phrases, vitesse, image, décor, lumière, musique, effets, mèmes, sous-titres,
+  carte de fin, description. Ordre des phrases en v2 : dites-moi combien d'heures vous perdez sur votre tel par jour. / Je me plains tout le temps de ne pas avoir assez de temps pour réviser. / Et l'autre jour, j'ai regardé mon temps d'écran. / En fait, j'ai largement le temps. / Du coup, j'ai testé une app qui s'appelle WeLockIn. / En gros, tu sélectionnes les applis qui te font perdre du temps, / tu mets combien de temps tu veux travailler / après, impossible de les débloquer avant la fin. / Franchement, je vous recommande de tester.

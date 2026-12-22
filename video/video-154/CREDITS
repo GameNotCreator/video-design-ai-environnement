@@ -19,3 +19,11 @@ Pictures
 Sound effects: synthesised in tools/ugc_mix.py.
 Fonts (SIL OFL 1.1, licences in tools/remotion/public/fonts/): Figtree (Erik Kennedy), Anton (Vernon Adams), EB Garamond (Georg Duffner, Octavio Pardo).
 Code: tools/remotion/src/ugc/ on Remotion (free licence up to 3 people).
+
+v2 additions
+- Music: I'll Do It (instrumental), assets/music/kn5HyDC8q7c__*.mp3 (supplied by the client). RIGHTS NOT VERIFIED.
+- Voice: timbre converted with Chatterbox VC (Resemble AI, MIT; inaudible Perth watermark kept). Reference voices are synthetic
+  (Kokoro-82M, Apache 2.0): no real person's voice is copied.
+- Cut-out: MODNet portrait matting (ZHKKKe, Apache 2.0). Light, sets and drawings: tools/ugc2, tools/remotion/src/ugc2.
+- Fonts (licences in tools/remotion/public/fonts/): Permanent Marker (Apache 2.0), Archivo Black, Space Mono, Bebas Neue, Instrument Serif,
+  Bricolage Grotesque (SIL OFL 1.1).

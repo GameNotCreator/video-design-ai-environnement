@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:01,245
+dites-moi combien d'heures vous perdez sur
+
+2
+00:00:01,245 --> 00:00:01,887
+votre tel par jour.
+
+3
+00:00:01,967 --> 00:00:02,853
+Je me plains tout le temps
+
+4
+00:00:02,853 --> 00:00:03,627
+de ne pas avoir assez de
+
+5
+00:00:03,627 --> 00:00:04,363
+temps pour réviser.
+
+6
+00:00:04,523 --> 00:00:04,976
+Et l'autre jour,
+
+7
+00:00:05,221 --> 00:00:06,316
+j'ai regardé mon temps d'écran.
+
+8
+00:00:06,457 --> 00:00:06,683
+En fait,
+
+9
+00:00:06,834 --> 00:00:07,796
+j'ai largement le temps.
+
+10
+00:00:07,990 --> 00:00:08,216
+Du coup,
+
+11
+00:00:08,273 --> 00:00:09,462
+j'ai testé une app qui s'appelle
+
+12
+00:00:09,462 --> 00:00:10,122
+WeLockIn.
+
+13
+00:00:10,290 --> 00:00:10,554
+En gros,
+
+14
+00:00:10,648 --> 00:00:11,837
+tu sélectionnes les applis qui te
+
+15
+00:00:11,837 --> 00:00:12,611
+font perdre du temps,
+
+16
+00:00:12,790 --> 00:00:13,545
+tu mets combien de temps tu
+
+17
+00:00:13,545 --> 00:00:14,245
+veux travailler après,
+
+18
+00:00:14,528 --> 00:00:15,811
+impossible de les débloquer avant la
+
+19
+00:00:15,811 --> 00:00:15,981
+fin.
+
+20
+00:00:16,095 --> 00:00:16,378
+Franchement,
+
+21
+00:00:16,435 --> 00:00:17,340
+je vous recommande de tester.

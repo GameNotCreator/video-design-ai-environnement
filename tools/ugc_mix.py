@@ -1,12 +1,12 @@
 """Sound of a UGC edit (video-153 …): cleaned voice, one library track whose drop lands on the reveal, synced effects.
-usage: ugc_mix.py <video dir>   reads <dir>/sound.json and <dir>/assets/voice.m4a, writes <dir>/out/mix.wav (48 kHz)
+usage: ugc_mix.py <video dir> [sound.json]   reads <dir>/sound.json and <dir>/assets/voice.m4a, writes <dir>/out/mix.wav (48 kHz)
 sound.json: dur, end (end card), reveal, music {id, drop, gain}, sfx [[t, name, gain], …]"""
 import json, os, subprocess, sys
 import numpy as np
 from scipy.signal import butter, sosfilt, sosfiltfilt
 HERE = os.path.abspath(sys.argv[1]); STUDIO = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 import glob
-SR = 48000; J = json.load(open(os.path.join(HERE, 'sound.json'))); N = int(J['dur'] * SR); R = np.random.default_rng(7)
+SR = 48000; J = json.load(open(os.path.join(HERE, sys.argv[2] if len(sys.argv) > 2 else 'sound.json'))); N = int(J['dur'] * SR); R = np.random.default_rng(7)
 def load(f, ss=0, d=None, af='anull', ch=2):
     c = ['ffmpeg', '-v', 'error', '-ss', str(max(0, ss))] + (['-t', str(d)] if d else []) + ['-i', f, '-af', af, '-ac', str(ch), '-ar', str(SR), '-f', 'f32le', '-']
     return np.frombuffer(subprocess.run(c, capture_output=True, check=True).stdout, np.float32).reshape(-1, ch).astype(np.float64)
@@ -49,8 +49,26 @@ def s_siren(): t = T(.8); return n1(np.tanh(2 * np.sin(2 * np.pi * np.cumsum(np.
 def s_chime(): x = np.zeros(int(2.2 * SR)); [x.__setitem__(slice(int(q * SR), int(q * SR) + int(1.6 * SR)), x[int(q * SR):int(q * SR) + int(1.6 * SR)] + bell(f, 1.6, .5)) for q, f in ((0, 784), (.1, 988), (.2, 1175), (.32, 1568))]; return n1(x)
 def s_type(): x = np.zeros(int(.6 * SR)); k = s_tick(); [x.__setitem__(slice(int(q * SR), int(q * SR) + len(k)), k) for q in (0, .13, .25, .38)]; return x
 
+# second set (v2 edits): paper, desk, call and stadium sounds
+def s_rip(): t = T(.38); g = np.repeat(R.random(int(.38 * 90) + 1), SR // 90)[:len(t)]; return n1(flt(nz(.38), [1400, 9000], 'band') * (.25 + g) * np.clip(t / .02, 0, 1) * np.clip((.38 - t) / .08, 0, 1))
+def s_thud(): t = T(.3); return n1(np.sin(2 * np.pi * np.cumsum(95 + 70 * np.exp(-t / .015)) / SR) * np.exp(-t / .05) + .8 * flt(nz(.3), [500, 3200], 'band') * np.exp(-t / .012))
+def s_click(): x = np.zeros(int(.12 * SR)); t = T(.03); c = flt(nz(.03), [1800, 7000], 'band') * np.exp(-t / .003); x[:len(c)] += c; k = int(.07 * SR); x[k:k + len(c)] += .6 * c; return n1(x)
+def s_dlg(): t = T(.7); return n1(sum(g * np.sin(2 * np.pi * f * t) for f, g in ((392, 1), (311, .8), (784, .3))) * np.exp(-t / .16) * np.clip(t / .004, 0, 1))
+def _two(a, b): x = np.zeros(int(.6 * SR)); [x.__setitem__(slice(int(q * SR), int(q * SR) + int(.4 * SR)), x[int(q * SR):int(q * SR) + int(.4 * SR)] + np.sin(2 * np.pi * f * T(.4)) * np.exp(-T(.4) / .1) * np.clip(T(.4) / .01, 0, 1)) for q, f in ((0, a), (.13, b))]; return n1(x)
+def s_join(): return _two(523, 784)
+def s_leave(): return _two(622, 415)
+def s_buzz(): t = T(.55); return n1(flt(np.sign(np.sin(2 * np.pi * 148 * t)), [100, 1600], 'band') * ((t % .3) < .22) * np.clip((.52 - t) * 40, 0, 1)) * .8
+def s_horn(): t = T(1.1); return n1(np.tanh(1.6 * flt(sum(2 * ((f * t) % 1) - 1 for f in (233, 294, 349, 235)), 2600, 'low')) * np.clip(t / .03, 0, 1) * np.clip((1.1 - t) / .3, 0, 1))
+def s_chomp(): x = np.zeros(int(.9 * SR)); [x.__setitem__(slice(int(q * SR), int(q * SR) + int(.12 * SR)), flt(nz(.12), [300, 2600], 'band') * np.exp(-T(.12) / .03) * (.5 + .5 * (np.sin(2 * np.pi * 60 * T(.12)) > 0))) for q in (0, .35, .7)]; return n1(x)
+def s_heart(): x = np.zeros(int(1.1 * SR)); [x.__setitem__(slice(int(q * SR), int(q * SR) + int(.22 * SR)), g * np.sin(2 * np.pi * 52 * T(.22)) * np.exp(-T(.22) / .06)) for q, g in ((0, 1), (.24, .7), (.8, .9))]; return n1(np.tanh(2 * x))
+def s_print(): x = np.zeros(int(.8 * SR)); k = s_click()[:int(.02 * SR)]; [x.__setitem__(slice(int(q * SR), int(q * SR) + len(k)), k) for q in np.arange(0, .7, .043)]; return x
+def s_flap(): x = np.zeros(int(.5 * SR)); k = s_thud()[:int(.09 * SR)]; [x.__setitem__(slice(int(q * SR), int(q * SR) + len(k)), k * g) for q, g in ((0, .7), (.13, .85), (.26, 1))]; return n1(x)
+def s_switch(): t = T(.16); return n1(np.sin(2 * np.pi * 900 * t) * np.exp(-t / .006) + flt(nz(.16), [900, 5000], 'band') * np.exp(-t / .01) + .8 * np.sin(2 * np.pi * 180 * t) * np.exp(-t / .02))
+def s_crowd(): t = T(1.6); return n1(flt(nz(1.6), [350, 2400], 'band') * np.sin(np.pi * np.clip(t / 1.6, 0, 1)) ** .8)
+def s_pluck(): x = np.zeros(int(2.0 * SR)); [x.__setitem__(slice(int(q * SR), int(q * SR) + int(1.4 * SR)), x[int(q * SR):int(q * SR) + int(1.4 * SR)] + np.sin(2 * np.pi * f * T(1.4)) * np.exp(-T(1.4) / .35) + .3 * np.sin(4 * np.pi * f * T(1.4)) * np.exp(-T(1.4) / .12)) for q, f in ((0, 440), (.09, 554), (.18, 659), (.27, 880))]; return n1(x)
+
 # voice: rumble out, a little presence, gentle compression, −17 LUFS before the final master
-v = load(os.path.join(HERE, 'assets/voice.m4a'), ch=1, af='highpass=f=85,equalizer=f=280:t=q:w=1:g=-2,equalizer=f=3600:t=q:w=1.1:g=2.5,acompressor=threshold=-20dB:ratio=3:attack=6:release=90:makeup=2,loudnorm=I=-17:TP=-2:LRA=7')[:, 0]
+v = load(os.path.join(HERE, J.get('voice', 'assets/voice.m4a')), ch=1, af='highpass=f=85,equalizer=f=280:t=q:w=1:g=-2,equalizer=f=3600:t=q:w=1.1:g=2.5,acompressor=threshold=-20dB:ratio=3:attack=6:release=90:makeup=2,loudnorm=I=-17:TP=-2:LRA=7')[:, 0]
 v = np.pad(v, (0, max(0, N - len(v))))[:N]
 env = np.sqrt(sosfiltfilt(butter(1, 5, fs=SR, output='sos'), v ** 2).clip(0)); duck = 1 - .5 * np.clip(env / .05, 0, 1)
 # music: its drop on the reveal; before it, muffled; 0.16 s of air just before the hit
@@ -69,6 +87,6 @@ wet = np.stack([sosfilt(butter(2, 5000, fs=SR, output='sos'), np.convolve(fx[:, 
 out = v[:, None] + mus + wet[:N]; out = np.tanh(out * 1.02)
 os.makedirs(os.path.join(HERE, 'out'), exist_ok=True)
 import soundfile as sf
-sf.write(os.path.join(HERE, 'out/mix.wav'), out.astype(np.float32), SR, subtype='FLOAT')
+sf.write(os.path.join(HERE, J.get('out', 'out/mix.wav')), out.astype(np.float32), SR, subtype='FLOAT')
 db = lambda y: 20 * np.log10(np.sqrt((y ** 2).mean()) + 1e-9)
 print(os.path.basename(HERE), f"voice {db(v[:int(e*SR)]):.1f} music pre {db(mus[:k]):.1f} post {db(mus[k:int(e*SR)]):.1f} end {db(mus[int(e*SR):]):.1f} fx {db(wet[:N]):.1f} dBFS, music from {ss:.2f}s")

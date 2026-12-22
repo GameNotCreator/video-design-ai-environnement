@@ -19,3 +19,10 @@ Son : voix du clip ; Teenage Fever (instrumental, reprod. Wocki Beats), Drake, �
 effets synthétisés (sound.json, tools/ugc_mix.py) ; −14 LUFS, true peak ≤ −1 dBTP.
 Vrais écrans : vidéo de démonstration et captures de welock.in. La conversation et l'alerte « Leo is trying to quit » sont des illustrations, pas des captures de l'appli.
 Règles de zone sûre respectées : texte dans x 60 à 940, y 210 à 1480.
+
+## v2 (22/12) : tout changer
+- Ordre et rythme : phrases réordonnées (nouvelle accroche), voix et image à ×1.05, image en miroir, nouveaux cadres.
+- Décor : appel de groupe, quatre vignettes. Lumière : anneau lumineux avec reflets cyan et rose.
+- Sous-titres : légende d'appel vidéo. Mèmes : avis de recherche « WANTED: LEO ».
+- Voix : timbre converti vers une voix synthétique (Chatterbox VC, référence Kokoro) ; le rythme ne change pas, donc les lèvres restent calées.
+- Musique : Stranger Things Main Theme, drop à 9.53 s ; nouveaux effets (sound_v2.json).

@@ -19,3 +19,10 @@ Son : voix du clip ; Do Not Disturb (instrumental), Drake, étouffée avant 8.06
 effets synthétisés (sound.json, tools/ugc_mix.py) ; −14 LUFS, true peak ≤ −1 dBTP.
 Vrais écrans : vidéo de démonstration et captures de welock.in. Les barres du temps d'écran, le camembert et les heures de « Toutes les 5 minutes » sont des illustrations.
 Règles de zone sûre respectées : texte dans x 60 à 940, y 210 à 1480.
+
+## v2 (22/12) : tout changer
+- Ordre et rythme : phrases réordonnées (nouvelle accroche), voix et image à ×1.06, image en miroir, nouveaux cadres.
+- Décor : devant un mur de vidéos géant, puis de grands écrans de l'appli. Lumière : lumière du jour froide venant d'un écran à droite.
+- Sous-titres : pastille noire, mots qui s'allument. Mèmes : le plus petit violon du monde.
+- Voix : timbre converti vers une voix synthétique (Chatterbox VC, référence Kokoro) ; le rythme ne change pas, donc les lèvres restent calées.
+- Musique : I'll Do It (instrumental), drop à 9.4 s ; nouveaux effets (sound_v2.json).

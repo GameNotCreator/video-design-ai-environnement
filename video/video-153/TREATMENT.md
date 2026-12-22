@@ -19,3 +19,10 @@ Son : voix du clip ; HYFR (instrumental), Drake ft. Lil Wayne, étouffée avant 
 effets synthétisés (sound.json, tools/ugc_mix.py) ; −14 LUFS, true peak ≤ −1 dBTP.
 Vrais écrans : vidéo de démonstration et captures de welock.in. Les notifications des potes (Rose, Léa, Sam) sont des illustrations écrites pour le montage, pas des captures de l'appli.
 Règles de zone sûre respectées : texte dans x 60 à 940, y 210 à 1480.
+
+## v2 (22/12) : tout changer
+- Ordre et rythme : phrases réordonnées (nouvelle accroche), voix et image à ×1.05, image en miroir, nouveaux cadres.
+- Décor : collage sur cahier d'écolier, personnage découpé au contour blanc. Lumière : flash clair et froid.
+- Sous-titres : collé sur une bande de papier, au feutre. Mèmes : téléphone-monstre qui mange les fiches, raton laveur « toi, à 2h du mat », choix entre réviser et « juste un TikTok ».
+- Voix : timbre converti vers une voix synthétique (Chatterbox VC, référence Kokoro) ; le rythme ne change pas, donc les lèvres restent calées.
+- Musique : Nightcrawler (instrumental), drop à 6.75 s ; nouveaux effets (sound_v2.json).

@@ -19,3 +19,10 @@ Son : voix du clip ; Trust Issues (instrumental), Drake, étouffée avant 7.9 s 
 effets synthétisés (sound.json, tools/ugc_mix.py) ; −14 LUFS, true peak ≤ −1 dBTP.
 Vrais écrans : vidéo de démonstration et captures de welock.in. Le compteur, la cage et l'anneau du minuteur sont des illustrations ; les icônes viennent de l'écran de sélection du site.
 Règles de zone sûre respectées : texte dans x 60 à 940, y 210 à 1480.
+
+## v2 (22/12) : tout changer
+- Ordre et rythme : phrases réordonnées (nouvelle accroche), voix et image à ×1.04, image en miroir, nouveaux cadres.
+- Décor : couloir de nuit, grands mots derrière lui, puis identification des suspects. Lumière : nuit bleue éclairée par le téléphone, puis lampe chaude dès que WeLockIn arrive.
+- Sous-titres : un seul mot géant à la fois. Mèmes : fenêtre d'erreur « discipline.exe », raton laveur « last one, I swear », applis en photo d'identité judiciaire.
+- Voix : timbre converti vers une voix synthétique (Chatterbox VC, référence Kokoro) ; le rythme ne change pas, donc les lèvres restent calées.
+- Musique : Acid Rain (slowed), drop à 7.12 s ; nouveaux effets (sound_v2.json).

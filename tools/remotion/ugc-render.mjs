@@ -13,7 +13,7 @@ if (mode === "bundle") process.exit(0);
 const browserExecutable = process.env.REMOTION_CHROME ?? "/opt/pw-browsers/chromium";
 const chromiumOptions = { gl: "swiftshader" };
 const inputProps = { id, ...(process.env.UGC_BADGE ? { badge: process.env.UGC_BADGE } : {}) };
-const composition = await selectComposition({ serveUrl, id: `ugc-${id}`, inputProps, browserExecutable, chromiumOptions });
+const composition = await selectComposition({ serveUrl, id: `${process.env.UGC_COMP ?? "ugc"}-${id}`, inputProps, browserExecutable, chromiumOptions });
 if (mode === "stills") {
   fs.mkdirSync(out, { recursive: true });
   const puppeteerInstance = await openBrowser("chrome", { browserExecutable, chromiumOptions });

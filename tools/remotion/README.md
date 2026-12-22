@@ -50,6 +50,13 @@ so a render never depends on a font download.
 
 Slides that cover the picture need the backdrop colour (`Backdrop`): without it black shows for 3–5 frames on each cut.
 
+## Second edit of the same clip ("tout changer", 22/12)
+
+`src/ugc2/` (kit2.tsx, edits2.tsx, timeline.json) + `tools/ugc2/`. The speaker is cut out (`matte.py`, MODNet), relit and mirrored
+frame by frame (`bake.py`: one light per video), then placed in a drawn set. The lines are re-ordered (`timeline.py`), the voice gets
+another timbre with the same timing (`refs.py`, `vc.py`: synthetic reference voices only), `track.py` keeps a walking head centred.
+`sh video/video-N/build_v2.sh master` rebuilds everything from `video/video-N/assets/`.
+
 ## Files
 
 | Path | What |

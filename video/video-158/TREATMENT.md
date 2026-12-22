@@ -20,3 +20,10 @@ Son : voix du clip ; IMPXSTR - GALAXY!, INSOMNIA, étouffée avant 4.96 s puis p
 effets synthétisés (sound.json, tools/ugc_mix.py) ; −14 LUFS, true peak ≤ −1 dBTP.
 Vrais écrans : vidéo de démonstration et captures de welock.in. Le classement affiché est une illustration : seules les deux écoles que la voix cite y figurent, sans chiffre ni logo ; à vérifier : EPFL est-elle vraiment première ?
 Règles de zone sûre respectées : texte dans x 60 à 940, y 210 à 1480.
+
+## v2 (22/12) : tout changer
+- Ordre et rythme : phrases réordonnées (nouvelle accroche), voix et image à ×1.05, image en miroir, nouveaux cadres.
+- Décor : plateau d'un soir de match, projecteurs et bandeau défilant. Lumière : projecteurs blancs à gauche, rouges à droite.
+- Sous-titres : bandeau télé incliné. Mèmes : « PLAYER 2 HAS JOINED » (raton laveur), course avec flamme.
+- Voix : timbre converti vers une voix synthétique (Chatterbox VC, référence Kokoro) ; le rythme ne change pas, donc les lèvres restent calées.
+- Musique : HYFR (instrumental), second drop, drop à 9.2 s ; nouveaux effets (sound_v2.json).

@@ -12,3 +12,7 @@ Puis, avec six instrumentales : « peut etre utilise les si tu pense que ca va b
 
 ## Versions
 - v1 (22/12) : premier montage.
+
+- v2 (22/12) : demande du client « change la voix des personnages, change les cut, le filtre sur les videos, les zoom, je veux que tu changes tout
+  […] change la lumiere, musique... les memes ». Tout est refait : voix, ordre des phrases, vitesse, image, décor, lumière, musique, effets, mèmes, sous-titres,
+  carte de fin, description. Ordre des phrases en v2 : I literally cannot cheat it. / I kept telling myself, tonight, no betting app. / 10 minutes later, I was back on it, losing money and sleep. / I was done feeling weak, / so I blocked it with WeLockIn until my exam date, protected by a code only my best friend has. / If you need that too, get WeLockIn on the App Store.

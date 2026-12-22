@@ -61,13 +61,13 @@ Règles :
 | 148 | Leaving the ground (fusée, 66 jours) | video/video-148/output/video-148_v1.mp4 | accepted | Welockin4 : Instagram + TikTok + YouTube 20/12 21:00 |
 | 149 | Finals week, except me | video/video-149/output/video-149_v1.mp4 | accepted | Welockin3 : Instagram + TikTok + YouTube 22/12 11:00 |
 | 150 | I deleted the app | video/video-150/output/video-150_v2.mp4 (v2 : la vidéo du reel, raccourcie, demande du 19/12) | accepted | Welockin4 : Instagram + TikTok + YouTube 22/12 21:00 |
-| 153 | Partiels de janvier (FR, UGC) | video/video-153/output/video-153_v1.mp4 | pas accepté (envoyée le 22/12, en attente du client) | non |
-| 154 | Mon temps d'écran (FR, UGC) | video/video-154/output/video-154_v1.mp4 | pas accepté (envoyée le 22/12, en attente du client) | non |
-| 155 | An access problem (EN, UGC) | video/video-155/output/video-155_v1.mp4 | pas accepté (envoyée le 22/12, en attente du client) | non |
-| 156 | My study plan (EN, UGC) | video/video-156/output/video-156_v1.mp4 | pas accepté (envoyée le 22/12, en attente du client) | non |
-| 157 | Only my best friend has the code (EN, UGC, paris : sujet sensible) | video/video-157/output/video-157_v1.mp4 | pas accepté (envoyée le 22/12, en attente du client) | non |
-| 158 | Help your university win (EN, UGC ; classement EPFL à confirmer) | video/video-158/output/video-158_v1.mp4 | pas accepté (envoyée le 22/12, en attente du client) | non |
-| 159 | Lock in together (EN, UGC) | video/video-159/output/video-159_v1.mp4 | pas accepté (envoyée le 22/12, en attente du client) | non |
+| 153 | Partiels de janvier (FR, UGC) | video/video-153/output/video-153_v1.mp4 | pas accepté (v1 envoyée le 22/12 ; v2 tout refait : `video-153_v2.mp4`, envoyée le 22/12 ; en attente du client) | non |
+| 154 | Mon temps d'écran (FR, UGC) | video/video-154/output/video-154_v1.mp4 | pas accepté (v1 envoyée le 22/12 ; v2 tout refait : `video-154_v2.mp4`, envoyée le 22/12 ; en attente du client) | non |
+| 155 | An access problem (EN, UGC) | video/video-155/output/video-155_v1.mp4 | pas accepté (v1 envoyée le 22/12 ; v2 tout refait : `video-155_v2.mp4`, envoyée le 22/12 ; en attente du client) | non |
+| 156 | My study plan (EN, UGC) | video/video-156/output/video-156_v1.mp4 | pas accepté (v1 envoyée le 22/12 ; v2 tout refait : `video-156_v2.mp4`, envoyée le 22/12 ; en attente du client) | non |
+| 157 | Only my best friend has the code (EN, UGC, paris : sujet sensible) | video/video-157/output/video-157_v1.mp4 | pas accepté (v1 envoyée le 22/12 ; v2 tout refait : `video-157_v2.mp4`, envoyée le 22/12 ; en attente du client) | non |
+| 158 | Help your university win (EN, UGC ; classement EPFL à confirmer) | video/video-158/output/video-158_v1.mp4 | pas accepté (v1 envoyée le 22/12 ; v2 tout refait : `video-158_v2.mp4`, envoyée le 22/12 ; en attente du client) | non |
+| 159 | Lock in together (EN, UGC) | video/video-159/output/video-159_v1.mp4 | pas accepté (v1 envoyée le 22/12 ; v2 tout refait : `video-159_v2.mp4`, envoyée le 22/12 ; en attente du client) | non |
 
 Réponse du client le 15/12 à 23:39 : oui pour 112, 114, 115, 116, 117, 119, 121, 122, 123, 125, 127 ; les autres refusées.
 Puis « Oui fais tourner » (annulé le 18/12, voir plus bas) : chaque vidéo acceptée passe aussi dans les autres marques (une toutes les 12 h par marque, jamais la même vidéo à la même heure dans deux marques). File : Welockin2 et Welockin4 jusqu'au 21/12 09:00, Welockin jusqu'au 24/12 09:00 (TikTok + YouTube) ; détail dans `docs/posting-log.md`.

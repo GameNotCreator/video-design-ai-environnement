@@ -12,3 +12,7 @@ Puis, avec six instrumentales : « peut etre utilise les si tu pense que ca va b
 
 ## Versions
 - v1 (22/12) : premier montage.
+
+- v2 (22/12) : demande du client « change la voix des personnages, change les cut, le filtre sur les videos, les zoom, je veux que tu changes tout
+  […] change la lumiere, musique... les memes ». Tout est refait : voix, ordre des phrases, vitesse, image, décor, lumière, musique, effets, mèmes, sous-titres,
+  carte de fin, description. Ordre des phrases en v2 : Every morning, 5 minutes of TikTok, then I'll start. / Lies. / My finals are in two weeks and my study plan? I never followed it. / So I scheduled my study blocks in WeLockIn. / When the time comes, my distractions block themselves. / No negotiating. / Go check out WeLockIn on the App Store.

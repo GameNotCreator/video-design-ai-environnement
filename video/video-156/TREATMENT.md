@@ -20,3 +20,10 @@ Son : voix du clip ; Cameras / Good Ones Go (instrumental), Drake, étouffée av
 effets synthétisés (sound.json, tools/ugc_mix.py) ; −14 LUFS, true peak ≤ −1 dBTP.
 Vrais écrans : vidéo de démonstration et captures de welock.in. Le planning et la notification sont des illustrations ; la semaine vient de la page Focus week de welock.in.
 Règles de zone sûre respectées : texte dans x 60 à 940, y 210 à 1480.
+
+## v2 (22/12) : tout changer
+- Ordre et rythme : phrases réordonnées (nouvelle accroche), voix et image à ×1.05, image en miroir, nouveaux cadres.
+- Décor : mur ensoleillé et calendrier géant. Lumière : soleil de fin de journée à travers un store.
+- Sous-titres : grande italique soulignée en rouge. Mèmes : alarmes de 8:00 à 11:40, raton laveur « LIES », « the plan » contre « me, day 2 ».
+- Voix : timbre converti vers une voix synthétique (Chatterbox VC, référence Kokoro) ; le rythme ne change pas, donc les lèvres restent calées.
+- Musique : Can You Hear The Music, drop à 8.72 s ; nouveaux effets (sound_v2.json).
