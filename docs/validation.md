@@ -7,7 +7,7 @@ Règles :
 - Toute vidéo livrée entre ici en **pas accepté**. On l'envoie au client avec son numéro (« N° 127 »), il répond oui/non.
 - **oui** → `accepted`, et seulement alors on la programme. **non** → `refusé` : on ne la programme jamais (ou on la
   refait si le client dit quoi changer).
-- Programmation (Metricool, une vidéo toutes les 12 h par marque, chaque marque a sa propre liste de vidéos, jamais la même vidéo sur deux marques (anti-shadowban, demande du client du 18/12), ≥ 3 h entre deux posts
+- Programmation (Metricool, une vidéo toutes les 8 h par marque depuis le 23/12 (12 h avant), chaque marque a sa propre liste de vidéos, jamais la même vidéo sur deux marques (anti-shadowban, demande du client du 18/12), ≥ 3 h entre deux posts
   d'un même compte) :
 
 | Marque Metricool | blogId | Qui | Réseaux autorisés |
@@ -155,3 +155,47 @@ sortie) ; 129 (« Locked in ») ni sur Welockin ni sur Welockin3 (104 « Locked 
 Après le 22/12 09:00, plus rien n'est programmé : les prochaines vidéos acceptées prennent la suite (Welockin, Welockin2 et
 Welockin4 à partir du 22/12 21:00, Welockin3 à partir du 22/12 11:00).
 
+## 23/12 : choix du client pour les vidéos des 21 et 22/12
+
+Le client a répondu avec un compte par vidéo (30 acceptées, 4 refusées). Fichiers sur les branches des sessions qui les ont faites ;
+ids Metricool : `docs/posting-log.md`, section du 23/12. Rythme : 3 par jour, une toutes les 8 h (`docs/strategie.md` §0i).
+
+| Vidéo | Statut | Programmée |
+|---|---|---|
+| 153 v3 | accepted | Welockin : TikTok 24/12 17:00 |
+| 154 v3 | accepted | Welockin4 : Instagram Reel + TikTok 25/12 09:00 |
+| 155 v3 | accepted | Welockin3 : Instagram Reel + TikTok + YouTube Short 26/12 11:00 |
+| 155 v4 fr | accepted | Welockin4 : Instagram Reel + TikTok 24/12 09:00 |
+| 156 v3 | accepted | Welockin2 : Instagram Reel + TikTok + YouTube Short 26/12 13:00 |
+| 157 v3 | accepted | Welockin3 : Instagram Reel + TikTok + YouTube Short 25/12 19:00 |
+| 158 v3 | accepted | Welockin4 : Instagram Reel + TikTok + YouTube Short 24/12 17:00 |
+| 159 v3 | accepted | Welockin : TikTok + YouTube Short 25/12 01:00 |
+| 160 v1 | accepted | Welockin : TikTok + YouTube Short 24/12 09:00 |
+| 161 v1 | accepted | Welockin2 : Instagram Reel + TikTok + YouTube Short 23/12 13:00 |
+| 163 v1 | accepted | Welockin3 : Instagram Reel + TikTok + YouTube Short 23/12 19:00 |
+| 165 v1 | accepted | Welockin : TikTok + YouTube Short 24/12 01:00 |
+| 166 v1 | accepted | Welockin2 : Instagram Reel + TikTok + YouTube Short 25/12 05:00 |
+| 167 v2 | accepted | Welockin : TikTok + YouTube Short 23/12 17:00 |
+| 169 v1 | accepted | Welockin2 : Instagram Reel + TikTok + YouTube Short 25/12 21:00 |
+| 170 v1 | accepted | Welockin3 : Instagram Reel + TikTok + YouTube Short 25/12 03:00 |
+| 171 v1 | accepted | Welockin4 : Instagram Reel + TikTok 23/12 17:00 |
+| 172 v1 | accepted | Welockin2 : Instagram Reel + TikTok + YouTube Short 24/12 05:00 |
+| 173 v1 | accepted | Welockin3 : Instagram Reel + TikTok + YouTube Short 24/12 03:00 |
+| 174 v1 | accepted | Welockin4 : Instagram Reel + TikTok + YouTube Short 24/12 01:00 |
+| 176 v1 | accepted | Welockin3 : Instagram Reel + TikTok + YouTube Short 24/12 19:00 |
+| 177 v1 | accepted | Welockin2 : Instagram Reel + TikTok + YouTube Short 24/12 21:00 |
+| 178 v1 | accepted | Welockin : TikTok + YouTube Short 25/12 09:00 |
+| 179 v1 | accepted | Welockin2 : Instagram Reel + TikTok + YouTube Short 25/12 13:00 |
+| 180 v1 | accepted | Welockin3 : Instagram Reel + TikTok + YouTube Short 25/12 11:00 |
+| 181 v1 | accepted | Welockin4 : Instagram Reel + TikTok + YouTube Short 25/12 01:00 |
+| 182 v1 | accepted | Welockin3 : Instagram Reel + TikTok + YouTube Short 26/12 03:00 |
+| 183 v1 | accepted | Welockin2 : Instagram Reel + TikTok + YouTube Short 26/12 05:00 |
+| 184 v1 | accepted | Welockin3 : Instagram Reel + TikTok + YouTube Short 24/12 11:00 |
+| 185 v1 | accepted | Welockin2 : Instagram Reel + TikTok + YouTube Short 24/12 13:00 |
+| 152 v1 | refusé | non |
+| 162 v1 | refusé | non |
+| 164 v1 | refusé | non |
+| 168 v1 | refusé | non |
+
+Déjà acceptées le 22/12 : les v2 de 153 à 159 (153, 155, 156 publiées le 22/12 ; 154, 157, 159, 158 programmées le 23/12). Les v1 de 153 à 159 et
+de 167 sont remplacées, ne pas les programmer. Le client a choisi de mettre 153 v3, 155 v3 et 156 v3 sur la même marque que leur v2.
