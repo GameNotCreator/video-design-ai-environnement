@@ -84,7 +84,8 @@ Règles :
 | 154 v4 es | Mon temps d'écran (espagnol, voix et lèvres doublées, nouveau personnage) | video/video-154/output/video-154_v4_es.mp4 | pas accepté (envoyée le 22/12, en attente du client) | non |
 | 155 v4 es | An access problem (espagnol, voix et lèvres doublées, nouveau personnage) | video/video-155/output/video-155_v4_es.mp4 | pas accepté (envoyée le 22/12, en attente du client) | non |
 | 159 v4 es | Lock in together (espagnol, voix et lèvres doublées, nouveau personnage) | video/video-159/output/video-159_v4_es.mp4 | pas accepté (envoyée le 22/12, en attente du client) | non |
-| 167 v1 | Popcorn brain, podcast x vraie vie (EN) | video/video-167/output/video-167_v1.mp4 | pas accepté (envoyée le 22/12, en attente du client) | non |
+| 167 v1 | Popcorn brain, podcast x vraie vie (EN) | video/video-167/output/video-167_v1.mp4 | remplacée par la v2 (trop rapide, personnage modifié) | non |
+| 167 v2 | Popcorn brain, mix normal, vitesse naturelle (EN) | video/video-167/output/video-167_v2.mp4 | pas accepté (envoyée le 22/12, en attente du client) | non |
 
 Réponse du client le 22/12 (vers 12:45) : « Accepter les 7 v2 ». Les v2 de 153 à 159 sont acceptées et programmées une fois chacune (section « 22/12 » de `docs/posting-log.md`) ; les v1 restent **pas acceptées**.
 

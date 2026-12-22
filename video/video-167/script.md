@@ -14,3 +14,5 @@
 ## Versions
 - v1 (22/12) : premier montage. Du clip envoyé, on garde des phrases entre 0:00 et 0:24 ; la fin (à partir de « That's exactly why we designed this app ») n'est pas utilisée.
 - À signaler : « Doctors have a new name » est inexact. Le terme date de 2011 (David Levy, University of Washington) et n'est pas un diagnostic (Mayo Clinic). Phrase laissée telle quelle.
+- v2 (22/12), demande du client : « J'aime bien le mix des deux, mais fais attention à la vitesse, tes vidéos sont trop speed, aussi je veux pas que tu la mixes avec une vidéo qui a une modification de peau et de voix et des lunettes, je veux un mix normal. »
+  Changé : étudiante d'origine (clip `welockin-plan-your-week-en`, sans aucune retouche, sa vraie voix) ; voix à vitesse réelle (v1 : +6 %) ; pauses d'origine gardées ; swipes de 0,42 s au lieu de 0,2 s ; zooms et défilements ralentis ; badge « again. » et plan noir et blanc retirés ; aucun étalonnage. Ordre : lui enchaîne « focus » et « book » sans coupe. Durée 42,1 s (v1 : 35,1 s).

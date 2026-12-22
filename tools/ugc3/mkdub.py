@@ -10,11 +10,11 @@ for key in sys.argv[1:]:
     t=0;K=[];mp=[];A=[];info=[]
     for i,(seg,a,b) in enumerate(T[n]['segs']):
         w,_=sf.read(S+'v3/tts/'+P[f'{key}_{seg}'][0]);d=len(w)/sr
-        # gentle speed-up of slow takes; spoken Spanish and French sit around 15-17 characters a second
-        cps=len(TR[(n,l)][seg])/d;sp=float(np.clip(15.5/cps,1.0,1.18)) if d>1 else 1.
-        if sp>1.02:
+        # natural pace (client, 22/12: "trop speed"): a voice is never sped up, a hurried take is slowed a little
+        cps=len(TR[(n,l)][seg])/d;sp=float(np.clip(14.5/cps,.9,1.0)) if d>.8 else 1.
+        if sp<.98:
             sf.write('/tmp/claude-0/t_.wav',w,sr);subprocess.run(['ffmpeg','-y','-v','error','-i','/tmp/claude-0/t_.wav','-af',f'atempo={sp}','/tmp/claude-0/u_.wav'],check=True);w,_=sf.read('/tmp/claude-0/u_.wav');d=len(w)/sr
-        gap=.10 if TR[(n,l)][seg].rstrip()[-1]==',' else .20
+        gap=.20 if TR[(n,l)][seg].rstrip()[-1]==',' else .42
         nf=round((d+gap)*30);D=nf/30;w=np.pad(w,(0,max(0,round(D*sr)-len(w))))[:round(D*sr)];w=w/ (np.sqrt((w[np.abs(w)>.01]**2).mean())+1e-9)*.1
         fa,fb=mp0[round(a*30)],mp0[min(len(mp0),round(b*30))-1];r=(fb-fa)/max(1,nf-1)
         if r<.9:
@@ -29,7 +29,7 @@ for key in sys.argv[1:]:
     asr=[[x.word,x.start,x.end] for q in m.transcribe(f+'.wav',language=l,word_timestamps=True,beam_size=3,condition_on_previous_text=False,initial_prompt='WeLockIn, App Store, TikTok, Polytechnique Paris, EPFL.')[0] for x in q.words]
     words=[]
     for i,(seg,a,b) in enumerate(T[n]['segs']):
-        t0,t1=K[i][0],K[i+1][0]-(.08 if TR[(n,l)][seg].rstrip()[-1]==',' else .17);txt=re.sub(r' ([?!:;»])','\u00a0\\1',TR[(n,l)][seg]).replace('« ','«\u00a0').split(' ')
+        t0,t1=K[i][0],K[i+1][0]-(.16 if TR[(n,l)][seg].rstrip()[-1]==',' else .36);txt=re.sub(r' ([?!:;»])','\u00a0\\1',TR[(n,l)][seg]).replace('« ','«\u00a0').split(' ')
         h=[x for x in asr if x[1]>t0-.15 and x[1]<t1+.05];ca=''.join(nz(x) for x in txt);pos=[];q=0
         for x in txt: pos.append((q,q+len(nz(x))));q+=len(nz(x))
         cb='';tm=[]
