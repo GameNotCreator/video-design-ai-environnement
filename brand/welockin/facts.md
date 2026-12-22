@@ -35,8 +35,8 @@ use it as written (it is the founder's script) and add it here with "source: scr
     (video-153, video-159);
   - study blocks scheduled ahead, distractions block themselves at the time (video-156);
   - a block until a date, protected by a code a friend keeps (video-157);
-  - focus leaderboard between universities, finished sessions add hours to your school (video-158). "EPFL is first" is a
-    claim of that clip only: a ranking changes, do not repeat it elsewhere without checking.
+  - focus leaderboard between universities, finished sessions add hours to your school (video-158). "EPFL is first" was
+    confirmed by the client on 22/12/2026; a ranking changes, so check again before reusing it.
 - Set-up: "From install to locked-in in under a minute." Three steps: choose what to block, set it and lock in, select
   your devices.
 

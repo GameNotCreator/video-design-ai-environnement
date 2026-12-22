@@ -66,7 +66,7 @@ Règles :
 | 155 | An access problem (EN, UGC) | video/video-155/output/video-155_v2.mp4 (v2 ; la v1 n'est pas acceptée, ne pas la programmer) | accepted | Welockin3 : Instagram + TikTok + YouTube 22/12 23:00 |
 | 156 | My study plan (EN, UGC) | video/video-156/output/video-156_v2.mp4 (v2 ; la v1 n'est pas acceptée, ne pas la programmer) | accepted | Welockin2 : Instagram + TikTok + YouTube 22/12 21:00 |
 | 157 | Only my best friend has the code (EN, UGC, paris : sujet sensible) | video/video-157/output/video-157_v2.mp4 (v2 ; la v1 n'est pas acceptée, ne pas la programmer) | accepted | Welockin4 : Instagram + TikTok + YouTube 23/12 09:00 |
-| 158 | Help your university win (EN, UGC ; classement EPFL à confirmer) | video/video-158/output/video-158_v2.mp4 (v2 ; la v1 n'est pas acceptée, ne pas la programmer) | accepted | Welockin2 : Instagram + TikTok + YouTube 23/12 21:00 |
+| 158 | Help your university win (EN, UGC ; EPFL première : confirmé par le client le 22/12) | video/video-158/output/video-158_v2.mp4 (v2 ; la v1 n'est pas acceptée, ne pas la programmer) | accepted | Welockin2 : Instagram + TikTok + YouTube 23/12 21:00 |
 | 159 | Lock in together (EN, UGC) | video/video-159/output/video-159_v2.mp4 (v2 ; la v1 n'est pas acceptée, ne pas la programmer) | accepted | Welockin3 : Instagram + TikTok + YouTube 23/12 11:00 |
 
 Réponse du client le 22/12 (vers 12:45) : « Accepter les 7 v2 ». Les v2 de 153 à 159 sont acceptées et programmées une fois chacune (section « 22/12 » de `docs/posting-log.md`) ; les v1 restent **pas acceptées**.

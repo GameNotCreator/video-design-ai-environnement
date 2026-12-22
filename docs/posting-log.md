@@ -872,7 +872,7 @@ chaque post tombe 12 h après le précédent de sa marque. Aucune vidéo n'est s
 Le client : « Accepter les 7 v2 ». Créé le 22/12 vers 12:50 (Zurich), média = MP4 brut GitHub au commit a37344f (vérifié 200),
 légende, titre et cover tirés de `output/video-N_v2_tiktok.md`. Étiquette « contenu IA » activée sur les trois réseaux (personnes et
 voix générées). 153 et 154 (français) : TikTok Welockin seulement, jamais YouTube ni les marques en anglais. 157 (paris) sur Welockin4 ;
-158 (EPFL première, non vérifié) en dernier pour laisser au client le temps de corriger. La légende de 153 a été corrigée une minute
+158 en dernier, le temps que le client confirme qu'EPFL est première (« EPFL est bien première », 22/12). La légende de 153 a été corrigée une minute
 après sa création (texte de la v1 mis par erreur).
 
 | Date (Zurich) | Vidéo | Marque | Réseaux | Id Metricool | Lien |
