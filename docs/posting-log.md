@@ -932,3 +932,19 @@ Titres de 186, 187 et 188 écrits ici (absents de leur fiche). Étiquette « con
 | 2026-12-26 21:00 | video-187 v1 | Welockin2 (8497660) | Instagram Reel + TikTok + YouTube Short | 481452186 | https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-8125657966335342016 |
 
 Fin de file après cet ajout : Welockin et Welockin4 le 25/12 17:00, Welockin3 le 26/12 19:00, Welockin2 le 26/12 21:00.
+
+### 23/12 (00:37) : 189 à 194, montages de Codex envoyés par le client, comptes choisis par lui
+
+Mêmes clips que 154 à 159. Média épinglé sur 11a3665 (vérifié 200), étiquette « contenu IA » activée. 192 (français) au créneau de jour de
+Welockin4, sans YouTube : le créneau du 26/12 01:00 reste libre sur cette marque ; même clip que 154 v3, sortie la veille à 09:00 au même endroit.
+
+| Date (Zurich) | Vidéo | Marque | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|---|
+| 2026-12-26 01:00 | video-193 v1 | Welockin (8360223) | TikTok + YouTube Short | 481463107 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=2929110142218488999 |
+| 2026-12-26 09:00 | video-189 v1 | Welockin (8360223) | TikTok + YouTube Short | 481463139 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-4512396490342838490 |
+| 2026-12-26 09:00 | video-192 v1 | Welockin4 (8942506) | Instagram Reel + TikTok | 481463255 | https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=2136324486818317858 |
+| 2026-12-27 03:00 | video-191 v1 | Welockin3 (8650494) | Instagram Reel + TikTok + YouTube Short | 481463467 | https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=7548087137865125227 |
+| 2026-12-27 05:00 | video-194 v1 | Welockin2 (8497660) | Instagram Reel + TikTok + YouTube Short | 481463546 | https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-1718252736473445682 |
+| 2026-12-27 13:00 | video-190 v1 | Welockin2 (8497660) | Instagram Reel + TikTok + YouTube Short | 481463602 | https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=5374469834799926725 |
+
+Fin de file après cet ajout : Welockin et Welockin4 le 26/12 09:00, Welockin3 le 27/12 03:00, Welockin2 le 27/12 13:00.

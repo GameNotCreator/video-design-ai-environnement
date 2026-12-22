@@ -8,7 +8,7 @@ Ton record de temps d'écran cette semaine ? L'app est gratuite : welock.in
 
 Characters: 158 / 2200
 
-Title (YouTube / TikTok title field): Pas le temps de réviser ? Si, il était sur TikTok
+Title (YouTube / TikTok title field): Pas le temps de réviser ?
 
 ## Settings
 - Viewer: PUBLIC_TO_EVERYONE

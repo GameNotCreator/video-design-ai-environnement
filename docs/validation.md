@@ -157,7 +157,7 @@ Welockin4 à partir du 22/12 21:00, Welockin3 à partir du 22/12 11:00).
 
 ## 23/12 : choix du client pour les vidéos des 21 et 22/12
 
-Le client a répondu avec un compte par vidéo (30 acceptées, 4 refusées ; puis 175, 186, 187 et 188 à 00:27). Fichiers sur les branches des sessions qui les ont faites ;
+Le client a répondu avec un compte par vidéo (30 acceptées, 4 refusées ; puis 175, 186, 187 et 188 à 00:27, et 189 à 194 à 00:37). Fichiers sur les branches des sessions qui les ont faites ;
 ids Metricool : `docs/posting-log.md`, section du 23/12. Rythme : 3 par jour, une toutes les 8 h (`docs/strategie.md` §0i).
 
 | Vidéo | Statut | Programmée |
@@ -196,6 +196,12 @@ ids Metricool : `docs/posting-log.md`, section du 23/12. Rythme : 3 par jour, un
 | 175 v1 | accepted | Welockin4 : Instagram Reel + TikTok + YouTube Short 25/12 17:00 |
 | 188 v1 | accepted | Welockin3 : Instagram Reel + TikTok + YouTube Short 26/12 19:00 |
 | 187 v1 | accepted | Welockin2 : Instagram Reel + TikTok + YouTube Short 26/12 21:00 |
+| 189 v1 (Codex) | accepted | Welockin : TikTok + YouTube Short 26/12 09:00 |
+| 190 v1 (Codex) | accepted | Welockin2 : Instagram Reel + TikTok + YouTube Short 27/12 13:00 |
+| 191 v1 (Codex) | accepted | Welockin3 : Instagram Reel + TikTok + YouTube Short 27/12 03:00 |
+| 192 v1 (Codex) | accepted | Welockin4 : Instagram Reel + TikTok 26/12 09:00 |
+| 193 v1 (Codex) | accepted | Welockin : TikTok + YouTube Short 26/12 01:00 |
+| 194 v1 (Codex) | accepted | Welockin2 : Instagram Reel + TikTok + YouTube Short 27/12 05:00 |
 | 152 v1 | refusé | non |
 | 162 v1 | refusé | non |
 | 164 v1 | refusé | non |
