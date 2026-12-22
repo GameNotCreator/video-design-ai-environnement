@@ -96,6 +96,9 @@ Règles :
 | 169 | Le même ex toxique (relais) (EN, mix des clips du 22/12) | video/video-169/output/video-169_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
 | 170 | Le groupe de révision (4 écrans) (EN, mix des clips du 22/12) | video/video-170/output/video-170_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
 | 171 | Partiels et temps d'écran (duo) (FR, mix des clips du 22/12) | video/video-171/output/video-171_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
+| 180 | Popcorn brain, le diaporama (EN, montage de la prise du 22/12) | video/video-180/output/video-180_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
+| 181 | Popcorn brain, montage mèmes (EN, montage de la prise du 22/12) | video/video-181/output/video-181_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
+| 182 | Popcorn brain, le fil qui refuse (EN, montage de la prise du 22/12) | video/video-182/output/video-182_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
 
 Réponse du client le 22/12 (vers 12:45) : « Accepter les 7 v2 ». Les v2 de 153 à 159 sont acceptées et programmées une fois chacune (section « 22/12 » de `docs/posting-log.md`) ; les v1 restent **pas acceptées**.
 

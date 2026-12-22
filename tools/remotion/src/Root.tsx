@@ -10,6 +10,7 @@ import { D as MIX, Mix167, TAIL } from "./mix167/film";
 import { Mix3, len3 } from "./mix3/films";
 import { EDITS3, duration3 } from "./ugc3";
 import { DEFS, UgcEdit, durationOf } from "./ugc/edits";
+import { FILMS_POP, durPop } from "./pop";
 
 // 1080x1920 at 30 fps (TikTok). Every remocn length is counted at 30 fps, so no doubling here.
 export const RemotionRoot: React.FC = () => (
@@ -26,6 +27,9 @@ export const RemotionRoot: React.FC = () => (
   })}
   {["169", "170", "171"].map((v) => (
     <Composition key={v} id={`mix-${v}`} component={Mix3} width={1080} height={1920} fps={30} durationInFrames={len3(v)} defaultProps={{ v }} />
+  ))}
+  {Object.entries(FILMS_POP).map(([id, c]) => (
+    <Composition key={id} id={`pop-${id}`} component={c} width={1080} height={1920} fps={30} durationInFrames={durPop(id)} />
   ))}
   <Composition id="mix-167" component={Mix167} width={1080} height={1920} fps={30} durationInFrames={MIX.frames + Math.round(TAIL * 30)} />
   {Object.entries(EDITS3).map(([id, c]) => (

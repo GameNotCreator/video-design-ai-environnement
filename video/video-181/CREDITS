@@ -1,0 +1,20 @@
+video-181: third-party material
+
+Speaker: take supplied by the client (AI-generated presenter, client's own script).
+Music: HYFR (Instrumental), Drake. File supplied by the client; commercial recording, rights not verified.
+Pictures (public domain, Spawning PD12M dataset; files in tools/remotion/public/pop/ and ugc3/):
+- yawn: https://creativecommons.org/publicdomain/zero/1.0/, PD12M id 6e02d5c874fdf86fd5c76fb4f3d2a736, https://pd12m.s3.us-west-2.amazonaws.com/images/e61a9728-336c-5275-9f5f-5a8975702498.jpeg
+- lemur: https://creativecommons.org/publicdomain/zero/1.0/, PD12M id 0047a4a40fbdb174d4b0e49f7fbc634d, https://pd12m.s3.us-west-2.amazonaws.com/images/ceafb702-cf54-5701-9931-02002004eebe.jpeg
+- flat: https://creativecommons.org/publicdomain/zero/1.0/, PD12M id bbe1bea596ecae7b6325f63e0ba70c3c, https://pd12m.s3.us-west-2.amazonaws.com/images/28f110a3-b9cd-532c-b5de-30220e4e03d1.jpeg
+- meerkat: https://creativecommons.org/publicdomain/zero/1.0/, PD12M id b2824222abd475215f843c82d7ab42d6, https://pd12m.s3.us-west-2.amazonaws.com/images/9915be3a-7e54-5975-b280-676a87057934.jpeg
+- panda: https://creativecommons.org/publicdomain/zero/1.0/, PD12M id b7c3145cc99edad6f470606b92398594, https://pd12m.s3.us-west-2.amazonaws.com/images/28b4122c-06be-5c4d-896b-75de8623ba53.jpeg
+- facepalm: https://creativecommons.org/publicdomain/zero/1.0/, PD12M id 6299974d01c21f7e9346c4a2449bfda4, https://pd12m.s3.us-west-2.amazonaws.com/images/c328a825-0f38-567e-96dd-f01e18a04434.jpeg
+- tilt: https://creativecommons.org/publicdomain/zero/1.0/, PD12M id 2cbd3ba3c9b002717b2711fa9f73d512, https://pd12m.s3.us-west-2.amazonaws.com/images/98da9e36-661a-5ff1-b0ef-7b5c6f37f619.jpeg
+- beg: https://creativecommons.org/publicdomain/zero/1.0/, PD12M id a7bcfe53f53b422a0c214a20bcec04a4, https://pd12m.s3.us-west-2.amazonaws.com/images/b6b152ed-64a1-57b7-9e2b-5f278cf3ef0b.jpeg
+- judge: https://creativecommons.org/publicdomain/zero/1.0/, PD12M id a1eb147f574bc98f8e75210ff257a327, https://pd12m.s3.us-west-2.amazonaws.com/images/77a2e1ff-b4ce-5802-9795-23a9b818dd42.jpeg
+- boilly (painting): CC0 1.0, PD12M id 3c748c110df160d2ba2e1d62f4252a4e, https://pd12m.s3.us-west-2.amazonaws.com/images/f3cff79f-2e5a-576e-aefe-4c99b784126d.jpeg
+App icons: Simple Icons (CC0). Names and logos belong to their owners, shown only as apps the product can block or that stay on the phone.
+"Download on the App Store" badge: Apple, unmodified. WeLockIn logo: brand/welockin/logo-mascot.png.
+Fonts (SIL OFL, licences in tools/remotion/public/fonts/): Bricolage Grotesque, Instrument Serif, EB Garamond, Figtree, Anton.
+Tools: Remotion (free licence up to 3 people), Robust Video Matting (GPL-3.0 tool), Real-ESRGAN general-x4v3 (BSD-3).
+Sound effects: original, synthesised in tools/ugc_mix.py.
