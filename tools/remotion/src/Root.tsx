@@ -8,6 +8,9 @@ import DUBS from "./ugc2/dubs.json";
 const dubbed = (p: { id: string; lang: string }) => <DubEdit {...p} def={(p.lang === "es" ? ES : FR)[p.id]} />;
 import { D as MIX, Mix167, TAIL } from "./mix167/film";
 import { Mix3, len3 } from "./mix3/films";
+import { F186, len186 } from "./mix4/crime";
+import { F187, len187 } from "./mix4/league";
+import { F188, len188 } from "./mix4/store";
 import { EDITS3, duration3 } from "./ugc3";
 import { DEFS, UgcEdit, durationOf } from "./ugc/edits";
 
@@ -27,6 +30,9 @@ export const RemotionRoot: React.FC = () => (
   {["169", "170", "171", "184", "185"].map((v) => (
     <Composition key={v} id={`mix-${v}`} component={Mix3} width={1080} height={1920} fps={30} durationInFrames={len3(v)} defaultProps={{ v }} />
   ))}
+  <Composition id="mix-186" component={F186} width={1080} height={1920} fps={30} durationInFrames={len186} />
+  <Composition id="mix-187" component={F187} width={1080} height={1920} fps={30} durationInFrames={len187} />
+  <Composition id="mix-188" component={F188} width={1080} height={1920} fps={30} durationInFrames={len188} />
   <Composition id="mix-167" component={Mix167} width={1080} height={1920} fps={30} durationInFrames={MIX.frames + Math.round(TAIL * 30)} />
   {Object.entries(EDITS3).map(([id, c]) => (
     <Composition key={id} id={`ugc3-${id}`} component={c} width={1080} height={1920} fps={30} durationInFrames={duration3(id)} />

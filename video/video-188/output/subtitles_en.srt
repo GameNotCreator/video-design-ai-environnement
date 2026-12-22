@@ -1,0 +1,35 @@
+1
+00:00:00,000 --> 00:00:01,200
+Did you check this new app?
+
+2
+00:00:01,200 --> 00:00:03,800
+WeLockIn locks my apps until the timer ends.
+
+3
+00:00:03,800 --> 00:00:06,267
+You can't open them, and you can't switch the lock off.
+
+4
+00:00:06,267 --> 00:00:08,733
+When the time comes, my distractions block themselves.
+
+5
+00:00:08,733 --> 00:00:11,033
+Same timer, everyone's distractions blocked.
+
+6
+00:00:11,033 --> 00:00:14,400
+protected by a code I gave to my best friend, I can't cheat it,
+
+7
+00:00:14,400 --> 00:00:16,067
+It even has ambient sounds,
+
+8
+00:00:16,067 --> 00:00:17,500
+My evenings are mine again.
+
+9
+00:00:17,500 --> 00:00:19,400
+Get WeLockIn on the App Store.
