@@ -67,6 +67,9 @@ room and the head, slides carry a pop-out card of the speaker, app screens are r
 2. `cut.sh`: picture of each phrase, 24 → 30 fps by motion interpolation. 3. `bake.py <id>`: grade, frames, MODNet cut-out, head positions;
    then `heads.py`. 4. `cues.py`: music drop and effects from the same word times → `video/video-N/sound.json`.
 5. `rm -rf $UGC_BUNDLE; node ugc-render.mjs bundle x x`, then `tools/ugc3/stills.sh <id> out.jpg t1,t2,…` to look at any moment (1 s a frame).
+Traps found on this batch: put the line height inside the `font` shorthand (`84px/1.1 X`): when only the size changes, React rewrites
+`font` and a separate `lineHeight` (or font variation) is lost, so some words of a caption sit higher; this shows in the video render, not in
+stills. No `LEMO_COLOR=bt709` in `mux.sh` for Remotion pictures: they are already limited range, blacks turn grey.
 6. `sh video/video-N/build.sh master` then `deliver 1`. Frames live in `public/work/` (not committed): `build.sh frames` makes them again.
 
 ## Files
