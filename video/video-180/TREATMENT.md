@@ -5,7 +5,7 @@ Logline : il présente un diaporama plein écran ; chaque phrase est une slide, 
 Format : montage d'un face caméra fourni par le client, donc pas de pixel art.
 
 Beats (secondes du montage)
-- 0,0 hook : « what doomscrolling does to your brain », le mot défile comme un fil
+- 0,0 hook : « doomscrolling is cooking your brain », le mot défile comme un fil
 - 3,0 popcorn brain, le pop-corn part de sa tête
 - 4,4 mur de reels, compteur jusqu'à 214
 - 7,2 real life en 0,5× (tortue)

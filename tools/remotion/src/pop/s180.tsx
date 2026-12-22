@@ -12,9 +12,8 @@ const T = { pop: w("popcorn") - 0.12, feed: w("so") - 0.3, slow: w("real") - 0.1
 // 1 — the word scrolls like a feed
 const S1: React.FC = () => { const t = useT(), y = -(t * 260) % 176; return <AbsoluteFill style={{ background: CREAM, overflow: "hidden" }}>
   {Array.from({ length: 13 }, (_, i) => <Abs key={i} x={-30} y={y + i * 176 - 60} w={1200} s={{ ...big(186), lineHeight: "176px", color: "#e6d6bd", whiteSpace: "nowrap" }}>doomscrolling</Abs>)}
-  <Abs x={64} y={232} s={{ font: `italic 400 112px/1 ${INS}`, color: INK, letterSpacing: -3 }}>what</Abs>
-  <Abs x={50} y={346} s={{ background: RED, padding: "0 26px 24px 20px", borderRadius: 22 }}><div style={{ ...big(139), lineHeight: "136px", color: "#fff8ea", whiteSpace: "nowrap" }}>doomscrolling</div></Abs>
-  <Abs x={64} y={518} s={{ font: `italic 400 112px/1 ${INS}`, color: INK, letterSpacing: -3 }}>does to your brain</Abs>
+  <Abs x={50} y={228} s={{ background: RED, padding: "0 26px 24px 20px", borderRadius: 22 }}><div style={{ ...big(139), lineHeight: "136px", color: "#fff8ea", whiteSpace: "nowrap" }}>doomscrolling</div></Abs>
+  <Abs x={58} y={404} s={{ ...big(139), lineHeight: "142px", color: INK, WebkitTextStroke: `22px ${CREAM}`, paintOrder: "stroke fill" }}>is cooking<br />your brain</Abs>
 </AbsoluteFill>; };
 // 2 — popcorn brain
 const S2: React.FC = () => { const t = useT(), p = pop(t, T.pop + 0.1, 0.25), q = pop(t, w("brain") - 0.05, 0.25); return <AbsoluteFill style={{ background: RED, overflow: "hidden" }}>
