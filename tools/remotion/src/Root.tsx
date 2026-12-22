@@ -9,6 +9,7 @@ const dubbed = (p: { id: string; lang: string }) => <DubEdit {...p} def={(p.lang
 import { D as MIX, Mix167, TAIL } from "./mix167/film";
 import { Mix3, len3 } from "./mix3/films";
 import { EDITS3, duration3 } from "./ugc3";
+import { EDITS4, duration4 } from "./ugc4";
 import { DEFS, UgcEdit, durationOf } from "./ugc/edits";
 
 // 1080x1920 at 30 fps (TikTok). Every remocn length is counted at 30 fps, so no doubling here.
@@ -30,6 +31,9 @@ export const RemotionRoot: React.FC = () => (
   <Composition id="mix-167" component={Mix167} width={1080} height={1920} fps={30} durationInFrames={MIX.frames + Math.round(TAIL * 30)} />
   {Object.entries(EDITS3).map(([id, c]) => (
     <Composition key={id} id={`ugc3-${id}`} component={c} width={1080} height={1920} fps={30} durationInFrames={duration3(id)} />
+  ))}
+  {Object.entries(EDITS4).map(([id, c]) => (
+    <Composition key={id} id={`ugc4-${id}`} component={c} width={1080} height={1920} fps={30} durationInFrames={duration4(id)} />
   ))}
   <Composition
     id="HookCard"

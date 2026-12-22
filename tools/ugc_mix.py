@@ -84,6 +84,22 @@ def amb_rain(d):
     for h, q in zip(hits, g): y[h:h + 300] += q * 1.6 * np.sin(2 * np.pi * (1800 + 2600 * q) * t) * np.exp(-t / .0016)
     return y / (np.sqrt((y ** 2).mean()) + 1e-9)
 
+# fourth set (video-172 to 175): popcorn, chalkboard, projector, gallery
+def _lay(d, L):  # [(t, sound, gain)] on one strip
+    x = np.zeros(int(d * SR)); [x.__setitem__(slice(int(q * SR), int(q * SR) + len(c)), x[int(q * SR):int(q * SR) + len(c)] + g * c[:max(0, len(x) - int(q * SR))]) for q, c, g in L if int(q * SR) + len(c) <= len(x)]; return x
+def s_kern(): t = T(.09); return n1(1.1 * np.sin(2 * np.pi * np.cumsum(210 + 520 * np.exp(-t / .006)) / SR) * np.exp(-t / .016) + .9 * flt(nz(.09), [1200, 6500], 'band') * np.exp(-t / .005))
+def s_burst(): return n1(_lay(.95, [(q, s_kern(), g) for q, g in zip(np.sort(R.random(15) ** 1.4 * .8), .35 + .65 * R.random(15))]))
+def s_pour(): return n1(_lay(2.2, [(q, flt(s_kern(), 3200, 'low'), g) for q, g in zip(np.sort(R.random(120)) * 2.05, .15 + .5 * R.random(120))]))
+def s_suck(): t = T(1.35); w = (t / 1.35) ** 1.6; return n1(sweep(1.35, 240, 4200, .7)[:len(t)] * w * np.clip((1.35 - t) / .02, 0, 1) + .5 * np.pad(s_burst(), (0, len(t) - int(.95 * SR)))[:len(t)] * (1 - t / 1.35))
+def s_swipe(): t = T(.24); return n1(sweep(.24, 900, 3600)[:len(t)] * np.sin(np.pi * np.clip(t / .24, 0, 1)) ** 2)
+def s_chalk(): d = .42; t = T(d); g = np.repeat(.35 + .65 * R.random(int(d * 46) + 1), SR // 46)[:len(t)]; return n1((flt(nz(d), [2300, 6800], 'band') + .5 * flt(nz(d), [700, 1500], 'band')) * g * np.clip(t / .012, 0, 1) * np.clip((d - t) / .06, 0, 1) + _lay(d, [(0, s_thud()[:int(.05 * SR)], .8)]))
+def s_tapc(): return n1(_lay(.3, [(q, flt(s_tick(), 2600, 'low'), g) for q, g in ((0, 1), (.09, .7), (.17, .85))]))
+def s_erase(): t = T(.4); return n1(flt(nz(.4), [350, 1900], 'band') * np.sin(np.pi * np.clip(t / .4, 0, 1)) ** 1.3)
+def s_unroll(): t = T(.86); return n1(flt(nz(.86), [500, 3000], 'band') * (.5 + .5 * (np.sin(2 * np.pi * np.cumsum(46 - 24 * t) / SR) > .2)) * np.clip(t / .04, 0, 1) * np.clip((.8 - t) / .05, 0, 1) + _lay(.86, [(.7, s_thud()[:int(.15 * SR)], 1.7)]))
+def s_steps(): return n1(_lay(.8, [(q, flt(s_thud(), 1500, 'low')[:int(.2 * SR)], g) for q, g in ((0, .8), (.27, 1), (.54, .75))]))
+def s_spot(): t = T(1.2); return n1(_lay(1.2, [(0, s_switch(), 1.0), (.0, s_stamp(), .8)]) + .22 * np.sin(2 * np.pi * 100 * t) * np.exp(-t / .5))
+def s_call(): return n1(_lay(.7, [(0, bell(784, .4, .09), 1), (.12, bell(1047, .5, .13), 1)]))
+
 # voice: rumble out, a little presence, gentle compression, −17 LUFS before the final master
 v = load(os.path.join(HERE, J.get('voice', 'assets/voice.m4a')), ch=1, af='highpass=f=85,equalizer=f=280:t=q:w=1:g=-2,equalizer=f=3600:t=q:w=1.1:g=2.5,acompressor=threshold=-20dB:ratio=3:attack=6:release=90:makeup=2,loudnorm=I=-17:TP=-2:LRA=7')[:, 0]
 v = np.pad(v, (0, max(0, N - len(v))))[:N]
