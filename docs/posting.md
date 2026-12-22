@@ -17,7 +17,7 @@ planificateur Metricool avant son heure (lien `plannerUrl` donné à chaque fois
 | YouTube | @welockin-students (UCESYUmes8WTPj_a0-2hPmYw) | oui, en Short, **toujours en anglais** (public anglophone ; jamais de français, 28/11) |
 | Instagram | welock.in | oui, en Reel, en français (autorisé par le client le 26/11) |
 | LinkedIn | page entreprise WeLockIn (`urn:li:organization:146995699`, reliée par le client le 07/12 : « tu peux l'exploiter ») | oui, en français, une vidéo par jour ouvré à 11:00 (`docs/strategie.md` §7) |
-| comptes perso (TikTok « Hedi Fourati », Threads, profils LinkedIn) | — | **jamais** sans demande explicite |
+| comptes perso (TikTok « Hedi Fourati », Threads, profils LinkedIn) | — | **jamais** sans demande explicite (exception demandée le 23/12 : la chaîne YouTube « Hedi Fourati » reliée à Welockin2) |
 
 ## Rythme (demandes du client le 26/11 : « 4 vidéos par jour », puis « pas assez » et « un à 8 h du matin puis
 3 heures entre chaque vidéo »)

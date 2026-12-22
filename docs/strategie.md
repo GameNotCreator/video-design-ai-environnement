@@ -103,6 +103,8 @@ Le client, le 13/12 : « Passe en anglais sur la langue du insta pour voir si ç
   officiels, jamais de français sur YouTube.
 - Il faut 12 vidéos acceptées par jour pour les 4 marques.
 - Contrôle, une marque par fichier : `python3 tools/check_spacing.py --hours 8 --per-day 3 <fichier>`.
+- **YouTube de Welockin2** (UCpZ6rMCtIjkvEBMBrAxe12A) : la chaîne s'appelle « Hedi Fourati ». Le client a répondu « Garder YouTube W2 »
+  (23/12) : on continue d'y publier les vidéos en anglais de Welockin2.
 
 ## 0h. Demande du 20/12 : deux fois plus de posts le week-end (remplacée le 23/12 par le §0i)
 
