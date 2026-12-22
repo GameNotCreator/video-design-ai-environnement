@@ -27,3 +27,10 @@ Règles de zone sûre respectées : texte dans x 60 à 940, y 210 à 1480.
 - Sous-titres : grande italique soulignée en rouge. Mèmes : alarmes de 8:00 à 11:40, raton laveur « LIES », « the plan » contre « me, day 2 ».
 - Voix : timbre converti vers une voix synthétique (Chatterbox VC, référence Kokoro) ; le rythme ne change pas, donc les lèvres restent calées.
 - Musique : Can You Hear The Music, drop à 8.72 s ; nouveaux effets (sound_v2.json).
+
+## v3 et v4 (22/12)
+- v3 : cheveux noirs, peau brune, lunettes rondes, pull vert ; voix : plus aiguë.
+- v4_fr : rousse, taches de rousseur, yeux verts, pull bleu marine ; voix : nouvelle voix de femme.
+- Comment : segmentation de chaque image (cheveux, peau, vêtements) et 478 repères du visage, puis nouvelle teinte, nouvelle forme du visage et
+  accessoires dessinés sur les repères (tools/ugc3/look.py). Versions traduites : lignes adaptées à l'oral, voix de synthèse multilingue, bouche
+  redessinée sur la nouvelle voix (MuseTalk 1.5), montage v2 étiré phrase par phrase (dubs.json).

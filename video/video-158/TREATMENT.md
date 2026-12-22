@@ -27,3 +27,10 @@ Règles de zone sûre respectées : texte dans x 60 à 940, y 210 à 1480.
 - Sous-titres : bandeau télé incliné. Mèmes : « PLAYER 2 HAS JOINED » (raton laveur), course avec flamme.
 - Voix : timbre converti vers une voix synthétique (Chatterbox VC, référence Kokoro) ; le rythme ne change pas, donc les lèvres restent calées.
 - Musique : HYFR (instrumental), second drop, drop à 9.2 s ; nouveaux effets (sound_v2.json).
+
+## v3 et v4 (22/12)
+- v3 : cheveux auburn, teint plus clair, taches de rousseur, sweat vert ; voix : plus grave.
+- v4_fr : cheveux noirs, peau plus foncée, lunettes papillon, sweat lilas ; voix : nouvelle voix de femme.
+- Comment : segmentation de chaque image (cheveux, peau, vêtements) et 478 repères du visage, puis nouvelle teinte, nouvelle forme du visage et
+  accessoires dessinés sur les repères (tools/ugc3/look.py). Versions traduites : lignes adaptées à l'oral, voix de synthèse multilingue, bouche
+  redessinée sur la nouvelle voix (MuseTalk 1.5), montage v2 étiré phrase par phrase (dubs.json).

@@ -27,3 +27,11 @@ v2 additions
 - Cut-out: MODNet portrait matting (ZHKKKe, Apache 2.0). Light, sets and drawings: tools/ugc2, tools/remotion/src/ugc2.
 - Fonts (licences in tools/remotion/public/fonts/): Permanent Marker (Apache 2.0), Archivo Black, Space Mono, Bebas Neue, Instrument Serif,
   Bricolage Grotesque (SIL OFL 1.1).
+
+v3 / v4 additions
+- Source clips made by the client with Muse (C2PA: AI-generated). No real person is modified.
+- Segmentation and face landmarks: MediaPipe Selfie Multiclass and Face Landmarker (Google, Apache 2.0). Cut-out: MODNet (Apache 2.0).
+- v3 voices: Chatterbox VC; v4 voices: Chatterbox Multilingual (Resemble AI, MIT, inaudible watermark kept), synthetic Kokoro references.
+- v4 lips: MuseTalk 1.5 (Tencent Music, MIT code; weights "available for any purpose, even commercially", trained partly on the HDTF dataset:
+  its NOTICE asks to contact the HDTF owner about commercial use). VAE: sd-vae-ft-mse (MIT). Whisper tiny (OpenAI).
+- Same music, pictures, fonts and product screens as v1 (v3) and v2 (v4).

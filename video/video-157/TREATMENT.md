@@ -26,3 +26,10 @@ Règles de zone sûre respectées : texte dans x 60 à 940, y 210 à 1480.
 - Sous-titres : machine à écrire. Mèmes : aucun (sujet sensible) ; reçu « until: exam day, refund: none ».
 - Voix : timbre converti vers une voix synthétique (Chatterbox VC, référence Kokoro) ; le rythme ne change pas, donc les lèvres restent calées.
 - Musique : you lost - Scheming (instrumental slowed), drop à 12.12 s ; nouveaux effets (sound_v2.json).
+
+## v3 et v4 (22/12)
+- v3 : châtain, yeux clairs, lunettes rondes, pull bleu gris ; voix : plus aiguë.
+- v4_fr : cheveux noirs, barbe, peau brune, pull beige ; voix : nouvelle voix d'homme.
+- Comment : segmentation de chaque image (cheveux, peau, vêtements) et 478 repères du visage, puis nouvelle teinte, nouvelle forme du visage et
+  accessoires dessinés sur les repères (tools/ugc3/look.py). Versions traduites : lignes adaptées à l'oral, voix de synthèse multilingue, bouche
+  redessinée sur la nouvelle voix (MuseTalk 1.5), montage v2 étiré phrase par phrase (dubs.json).

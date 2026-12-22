@@ -12,7 +12,8 @@ const serveUrl = process.env.UGC_BUNDLE && fs.existsSync(path.join(process.env.U
 if (mode === "bundle") process.exit(0);
 const browserExecutable = process.env.REMOTION_CHROME ?? "/opt/pw-browsers/chromium";
 const chromiumOptions = { gl: "swiftshader" };
-const inputProps = { id, ...(process.env.UGC_BADGE ? { badge: process.env.UGC_BADGE } : {}) };
+const [pid, plang] = id.split("-"); // "155" or, for a dubbed edit, "155-fr"
+const inputProps = { id: pid, ...(plang ? { lang: plang } : {}), ...(process.env.UGC_BADGE ? { badge: process.env.UGC_BADGE } : {}), ...(process.env.UGC_FOOTAGE ? { footage: `${pid}_${process.env.UGC_FOOTAGE}` } : {}) };
 const composition = await selectComposition({ serveUrl, id: `${process.env.UGC_COMP ?? "ugc"}-${id}`, inputProps, browserExecutable, chromiumOptions });
 if (mode === "stills") {
   fs.mkdirSync(out, { recursive: true });

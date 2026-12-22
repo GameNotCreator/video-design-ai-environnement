@@ -15,7 +15,17 @@ export const BIG = "Anton, sans-serif";
 const u = (f: string) => staticFile(`ugc/${f}`);
 const cl = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 
-export const useT = () => useCurrentFrame() / 30;
+/** Dubbed versions: the edit keeps its own clock; `knots` = [seconds in the film, seconds in the edit]. */
+export type Dub = { lang: string; knots: [number, number][] };
+export const DubCtx = React.createContext<Dub | null>(null);
+const pw = (k: [number, number][], x: number, i: 0 | 1, j: 0 | 1) => {
+  let q = 0; while (q + 2 < k.length && x >= k[q + 1][i]) q++;
+  const a = k[q], b = k[q + 1];
+  return a[j] + (x - a[i]) * (x > k[k.length - 1][i] ? 1 : (b[j] - a[j]) / (b[i] - a[i]));
+};
+export const useT = () => { const d = React.useContext(DubCtx), t = useCurrentFrame() / 30; return d ? pw(d.knots, t, 0, 1) : t; };
+/** edit time -> film time */
+export const useFilmTime = () => { const d = React.useContext(DubCtx); return (t: number) => (d ? pw(d.knots, t, 1, 0) : t); };
 export const mix = (a: number, b: number, p: number) => a + (b - a) * p;
 export const ease = (t: number, a: number, d = 0.3) => interpolate(t, [a, a + d], [0, 1], { ...cl, easing: Easing.out(Easing.cubic) });
 export const pop = (t: number, a: number, d = 0.28) => interpolate(t, [a, a + d], [0, 1], { ...cl, easing: Easing.out(Easing.back(1.5)) });
@@ -189,12 +199,12 @@ export const SlideTitle: React.FC<{ a: number; children: string; n?: string; y?:
 };
 /** A crop of the real product video (public/ugc/app-demo.mp4, from welock.in), played from `from` at `rate`. */
 export const Demo: React.FC<{ a: number; b: number; from: number; rate?: number; hold?: number; crop: [number, number, number, number]; x: number; y: number; w: number; rad?: number }> = ({ a, b, from, rate = 1, hold, crop, x, y, w, rad = 34 }) => {
-  const t = useT();
+  const t = useT(), film = useFilmTime(), now = useCurrentFrame();
   if (t < a || t >= b) return null;
   const s = w / crop[2], p = ease(t, a, 0.3);
   const len = hold ? Math.round(((hold - from) / rate) * 30) : 1e6;
   const vid = <OffthreadVideo muted src={u("app-demo.mp4")} startFrom={Math.round(from * 30)} playbackRate={rate} style={{ position: "absolute", maxWidth: "none", width: 1280 * s, height: 720 * s, left: -crop[0] * s, top: -crop[1] * s }} />;
-  const f0 = Math.round(a * 30), f = Math.round(t * 30) - f0;
+  const f0 = Math.round(film(a) * 30), f = now - f0;
   return (
     <div style={{ position: "absolute", left: x, top: y + (1 - p) * 90, opacity: p, width: w, height: crop[3] * s, borderRadius: rad, overflow: "hidden", boxShadow: "0 26px 70px rgba(26,23,20,.30), 0 0 0 2px rgba(26,23,20,.08)", background: C.light }}>
       <Sequence from={f0} layout="none"><Freeze frame={len} active={f >= len}>{vid}</Freeze></Sequence>

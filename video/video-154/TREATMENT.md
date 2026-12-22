@@ -26,3 +26,10 @@ Règles de zone sûre respectées : texte dans x 60 à 940, y 210 à 1480.
 - Sous-titres : pastille noire, mots qui s'allument. Mèmes : le plus petit violon du monde.
 - Voix : timbre converti vers une voix synthétique (Chatterbox VC, référence Kokoro) ; le rythme ne change pas, donc les lèvres restent calées.
 - Musique : I'll Do It (instrumental), drop à 9.4 s ; nouveaux effets (sound_v2.json).
+
+## v3 et v4 (22/12)
+- v3 : châtain clair doré, yeux bleus, visage plus fin, pull bleu ciel ; voix : plus grave.
+- v4_es : cheveux noirs, peau brune, lunettes rondes dorées, pull moutarde ; voix : voix espagnole.
+- Comment : segmentation de chaque image (cheveux, peau, vêtements) et 478 repères du visage, puis nouvelle teinte, nouvelle forme du visage et
+  accessoires dessinés sur les repères (tools/ugc3/look.py). Versions traduites : lignes adaptées à l'oral, voix de synthèse multilingue, bouche
+  redessinée sur la nouvelle voix (MuseTalk 1.5), montage v2 étiré phrase par phrase (dubs.json).

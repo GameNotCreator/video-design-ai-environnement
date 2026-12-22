@@ -26,3 +26,11 @@ Règles de zone sûre respectées : texte dans x 60 à 940, y 210 à 1480.
 - Sous-titres : un seul mot géant à la fois. Mèmes : fenêtre d'erreur « discipline.exe », raton laveur « last one, I swear », applis en photo d'identité judiciaire.
 - Voix : timbre converti vers une voix synthétique (Chatterbox VC, référence Kokoro) ; le rythme ne change pas, donc les lèvres restent calées.
 - Musique : Acid Rain (slowed), drop à 7.12 s ; nouveaux effets (sound_v2.json).
+
+## v3 et v4 (22/12)
+- v3 : cheveux noirs, barbe, peau brune, sweat vert ; voix : plus grave.
+- v4_fr : blond foncé, yeux bleus, lunettes carrées, sweat bordeaux ; voix : nouvelle voix d'homme.
+- v4_es : brun, barbe courte, teint olive, sweat clair ; voix : voix espagnole.
+- Comment : segmentation de chaque image (cheveux, peau, vêtements) et 478 repères du visage, puis nouvelle teinte, nouvelle forme du visage et
+  accessoires dessinés sur les repères (tools/ugc3/look.py). Versions traduites : lignes adaptées à l'oral, voix de synthèse multilingue, bouche
+  redessinée sur la nouvelle voix (MuseTalk 1.5), montage v2 étiré phrase par phrase (dubs.json).

@@ -1,13 +1,13 @@
 // The seven "v2" edits: same clips, new order of the lines, new sets, new light, new memes, new voices.
 import React from "react";
 import { AbsoluteFill, Img, staticFile } from "remotion";
-import { C, Demo, Feed, Lock, SANS, SelectApps, Sprite, ease, fmt, lin, mix, pop, useT } from "../ugc/kit";
+import { C, Demo, DubCtx, Feed, Lock, SANS, SelectApps, Sprite, ease, fmt, lin, mix, pop, useT } from "../ugc/kit";
 import { Abs, AppBadge, BEB, BLK, BRI, Cap2, Captions2, Dialog, Emo, End2, INS, Key, Logo, MARK, MONO, Me, Note, On, PhoneMonster, Photo, PopOut, Slap, T2, Tape, camera, io } from "./kit2";
 
 const u = (f: string) => staticFile(`ugc/${f}`);
 const DEMO = { time: [360, 212, 606, 300], hard: [322, 150, 640, 392], lock: [470, 0, 340, 380] } as Record<string, [number, number, number, number]>;
 const S = (id: string, k: string) => T2[id].segs.find((s) => s[0] === k)![1];
-type Def = { id: string; lang: "fr" | "en"; tail: number; cap: Cap2; capY: (t: number) => number; hide?: [number, number][]; tone?: "cream" | "red" | "ink"; cta?: string; line?: string; Film: React.FC };
+export type Def = { id: string; lang: "fr" | "en"; tail: number; cap: Cap2; capY: (t: number) => number; hide?: [number, number][]; tone?: "cream" | "red" | "ink"; cta?: string; line?: string; Film: React.FC };
 
 // ═════════ 153 · collage on school paper
 const Sheet: React.FC<{ c: string; line: string; children?: React.ReactNode }> = ({ c, line }) => <AbsoluteFill style={{ background: c, backgroundImage: `linear-gradient(${line} 2.5px, transparent 2.5px), linear-gradient(90deg, ${line} 2.5px, transparent 2.5px)`, backgroundSize: "68px 68px" }} />;
@@ -23,7 +23,7 @@ const Film153: React.FC = () => {
       <Sheet c={bg[0]} line={bg[1]} />
       <On a={10.52} b={11.02}>{Array.from({ length: 7 }, (_, i) => <Abs key={i} x={(i % 2) * -160 - 60} y={i * 270 - 30} s={{ font: `400 270px ${BLK}`, color: "rgba(255,255,255,.2)", whiteSpace: "nowrap", letterSpacing: -10 }}>NON NON NON</Abs>)}</On>
       <Me id="153" shot={camera(cam153, t)} style={CUT} />
-      <On a={0} b={1.57}><PhoneMonster a={-0.3} x={40} y={330} w={330} /><Slap a={-1} x={420} y={236} r={3}><div style={{ font: `400 96px ${MARK}`, lineHeight: 0.98, color: "#fff", textShadow: "0 6px 0 rgba(0,0,0,.45)" }}>il bouffe<br />mes révisions</div></Slap></On>
+      <On a={0} b={1.57}><PhoneMonster a={-0.3} x={40} y={330} w={330} eats={["maths", "droit", "éco"]} /><Slap a={-1} x={420} y={236} r={3}><div style={{ font: `400 96px ${MARK}`, lineHeight: 0.98, color: "#fff", textShadow: "0 6px 0 rgba(0,0,0,.45)" }}>il bouffe<br />mes révisions</div></Slap></On>
       <Slap a={1.62} b={2.67} x={520} y={232} r={5}><Photo src="raccoon.webp" w={370} h={360} pos="40% 20%" zoom={1.15} cap="toi, à 2h du mat" /></Slap><On a={1.62} b={2.67}><Tape x={630} y={214} r={8} /></On>
       <Slap a={2.72} b={4.38} x={70} y={222} r={-3}><Jan a={2.72} /></Slap>
       <Slap a={4.42} b={5.13} x={96} y={236} r={-5}><div style={{ font: `400 120px ${MARK}`, whiteSpace: "nowrap", color: "#fff", background: C.red, padding: "0 36px 12px", boxShadow: "0 16px 40px rgba(0,0,0,.5)" }}>AU SECOURS</div></Slap>
@@ -224,14 +224,21 @@ export const DEFS2: Record<string, Def> = {
   "158": { id: "158", lang: "en", tail: 3.1, cap: "bar", capY: () => 1395, Film: Film158, tone: "red", line: "free on iPhone,\nMac and Windows" },
   "159": { id: "159", lang: "en", tail: 3.1, cap: "cc", capY: () => 1385, Film: Film159, tone: "cream", line: "free on iPhone,\nMac and Windows" },
 };
+/** Same edit, another language: its own words and film clock (dubs.json), translated copy of this file. */
+export const DubEdit: React.FC<{ id: string; lang: string; def: Def }> = ({ id, lang, def: d }) => {
+  const k = `${id}_${lang}`, D = T2[k], end = D.end;
+  return <DubCtx.Provider value={{ lang, knots: D.knots! }}><Shell d={d} words={D.words} end={end} /></DubCtx.Provider>;
+};
+export const durationDub = (id: string, lang: string, tail: number) => T2[`${id}_${lang}`].frames + Math.round(tail * 30);
 export const duration2 = (id: string) => Math.round((T2[id].end + DEFS2[id].tail) * 30);
-export const Edit2: React.FC<{ id: string }> = ({ id }) => {
-  const d = DEFS2[id], t = useT(), end = T2[id].end;
+export const Edit2: React.FC<{ id: string }> = ({ id }) => <Shell d={DEFS2[id]} words={T2[id].words} end={T2[id].end} />;
+const Shell: React.FC<{ d: Def; words: (typeof T2)[string]["words"]; end: number }> = ({ d, words, end }) => {
+  const t = useT();
   return (
     <AbsoluteFill style={{ background: "#110e0c" }}>
-      <On a={-1} b={end + 0.3}><d.Film /><Captions2 words={T2[id].words} kind={d.cap} y={d.capY} hide={[...(d.hide ?? []), [end, 999]]} /></On>
+      <On a={-1} b={end + 0.3}><d.Film /><Captions2 words={words} kind={d.cap} y={d.capY} hide={[...(d.hide ?? []), [end, 999]]} /></On>
       <End2 a={end} cta={d.cta ?? "Download\nnow"} line={d.line ?? ""} tone={d.tone} />
-      {t < -1 ? S(id, "cta") : null}
+      {t < -1 ? S(d.id, "cta") : null}
     </AbsoluteFill>
   );
 };

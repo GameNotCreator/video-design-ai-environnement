@@ -8,7 +8,7 @@ import {
   Paper, Peek, Ring, SANS, SelectApps, SERIF, Shade, SlideTitle, Sprite, Stamp, Sticker, Word, ease, fmt, lin, mix, pop, useT,
 } from "./kit";
 
-type Def = { id: string; lang: "fr" | "en"; end: number; tail: number; cam: CamKey[]; face: Face; style: CapStyle; grade?: (t: number) => string; shake?: number[]; flash?: number[]; capHide?: [number, number][]; capFull?: number; darkPip?: [number, number][]; Under: React.FC; Over: React.FC; endLine: string };
+type Def = { src?: string; id: string; lang: "fr" | "en"; end: number; tail: number; cam: CamKey[]; face: Face; style: CapStyle; grade?: (t: number) => string; shake?: number[]; flash?: number[]; capHide?: [number, number][]; capFull?: number; darkPip?: [number, number][]; Under: React.FC; Over: React.FC; endLine: string };
 export const END: Record<string, number> = CUTS.dur as Record<string, number>;
 
 // Captions sit on the chest in full frame, lower when a slide takes the top half, under the round portrait on full slides.
@@ -367,15 +367,15 @@ export const DEFS: Record<string, Def> = {
 const camAt = (cam: CamKey[], t: number) => cam.reduce((c, k) => (t >= k[0] - 0.02 ? k[1] : c), "full" as Cam);
 const shadeAt = (cam: CamKey[], t: number) => { let i = 0; while (i + 1 < cam.length && t >= cam[i + 1][0]) i++; if (cam[i][1] === "pip") return 0; return i > 0 && cam[i][1] === "full" && cam[i - 1][1] !== "full" ? lin(t, cam[i][0] + 0.12, cam[i][0] + 0.34) : 1; };
 const onPaper = (d: Def, t: number) => camAt(d.cam, t - 0.1) === "pip" && camAt(d.cam, t) === "pip" && !(d.darkPip ?? []).some(([a, b]) => t >= a && t < b);
-export const UgcEdit: React.FC<{ id: string; badge?: string }> = ({ id, badge }) => {
-  const d = DEFS[id], t = useT();
+export const UgcEdit: React.FC<{ id: string; badge?: string; footage?: string }> = ({ id, badge, footage }) => {
+  const d = { ...DEFS[id], ...(footage ? { src: footage } : {}) }, t = useT();
   const fr = d.lang === "fr";
   return (
     <AbsoluteFill style={{ background: "#110e0c" }}>
       <At a={0} b={d.end} out={0}>
         <Backdrop d={d} />
         {/* full-frame picture first, then slides, then the portrait again when it sits on a slide */}
-        <Footage src={`work/ugc/${id}.mp4`} cam={d.cam} cuts={CUTS.cuts[id as "153"]} face={d.face} grade={d.grade} shake={d.shake} end={d.end} />
+        <Footage src={`work/ugc/${d.src ?? id}.mp4`} cam={d.cam} cuts={CUTS.cuts[id as "153"]} face={d.face} grade={d.grade} shake={d.shake} end={d.end} />
         <Shade o={shadeAt(d.cam, t)} />
       </At>
       <At a={0} b={d.end} out={0}><d.Under /></At>
@@ -396,7 +396,7 @@ const Pip: React.FC<{ d: Def }> = ({ d }) => {
   let i = 0;
   while (i + 1 < d.cam.length && t >= d.cam[i + 1][0]) i++;
   if (d.cam[i][1] !== "pip" || t >= d.end) return null;
-  return <Footage src={`work/ugc/${d.id}.mp4`} cam={d.cam} cuts={CUTS.cuts[d.id as "153"]} face={d.face} grade={d.grade} end={d.end} />;
+  return <Footage src={`work/ugc/${d.src ?? d.id}.mp4`} cam={d.cam} cuts={CUTS.cuts[d.id as "153"]} face={d.face} grade={d.grade} end={d.end} />;
 };
 /** Slide colour behind the picture while it shrinks into or grows out of a slide, so no black shows for a few frames. */
 const DARK: Record<string, [number, number][]> = { "157": [[5.16, 6.62], [11.3, 12.98]], "158": [[6.3, 7.9]] };

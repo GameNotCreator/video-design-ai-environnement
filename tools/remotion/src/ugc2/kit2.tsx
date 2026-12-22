@@ -1,18 +1,20 @@
 // Second edit kit ("v2"): the speaker is a relit cut-out (frames baked by tools/ugc2/bake.py) placed inside drawn sets.
 // Pure function of the frame; times are seconds of the v2 cut (timeline.json).
 import React from "react";
-import { AbsoluteFill, Easing, Img, interpolate, staticFile } from "remotion";
+import { AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { loadFont } from "@remotion/fonts";
 import TL from "./timeline.json";
 import TRACK from "./track.json";
-import { C, SANS, Sprite, Word, ease, groupWords, lin, mix, pop, useT } from "../ugc/kit";
+import DUBS from "./dubs.json";
+import { C, DubCtx, SANS, Sprite, Word, ease, groupWords, lin, mix, pop, useT } from "../ugc/kit";
 
 const F = (family: string, file: string, weight = "400", style = "normal") => loadFont({ family, url: staticFile(`fonts/${file}.woff2`), weight, style });
 F("Marker", "PermanentMarker"); F("Archivo Black", "ArchivoBlack"); F("Space Mono", "SpaceMono-Bold", "700"); F("Bebas Neue", "BebasNeue");
 F("Instrument Serif", "InstrumentSerif-Italic", "400", "italic"); F("Bricolage", "BricolageGrotesque-800", "800");
 export const MARK = "Marker, cursive", BLK = "'Archivo Black', sans-serif", MONO = "'Space Mono', monospace", BEB = "'Bebas Neue', sans-serif", INS = "'Instrument Serif', serif", BRI = "Bricolage, sans-serif";
 export type Id = keyof typeof TL;
-export const T2 = TL as unknown as Record<string, { end: number; frames: number; segs: [string, number, number][]; words: Word[] }>;
+type TL2 = { end: number; frames: number; segs: [string, number, number][]; words: Word[]; knots?: [number, number][] };
+export const T2 = { ...(TL as unknown as Record<string, TL2>), ...(DUBS as unknown as Record<string, TL2>) };
 const u = (f: string) => staticFile(`ugc/${f}`);
 const cl = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 export const io = (t: number, a: number, d = 0.4) => interpolate(t, [a, a + d], [0, 1], { ...cl, easing: Easing.inOut(Easing.cubic) });
@@ -26,10 +28,10 @@ const pad = (n: number) => String(n).padStart(5, "0");
 export type Shot = { z: number; x?: number; y?: number; r?: number }; // zoom, where the face sits (px), tilt
 /** Speaker (alpha) or the matching room picture, face centred on (x, y) of its container. */
 export const Me: React.FC<{ id: string; shot: Shot; room?: boolean; style?: React.CSSProperties; blur?: number }> = ({ id, shot, room, style, blur }) => {
-  const t = useT(), f = Math.max(0, Math.min(T2[id].frames - 1, Math.round(t * 30))), k = (TRACK as unknown as Record<string, [number, number][]>)[id]?.[f], fx = k ? k[0] : FACE[id][0], fy = FACE[id][1], { x = 540, y = 800, r = 0 } = shot;
+  const dub = React.useContext(DubCtx), key = dub ? `${id}_${dub.lang}` : id, now = useCurrentFrame(), f = Math.max(0, Math.min(T2[key].frames - 1, now)), k = (TRACK as unknown as Record<string, [number, number][]>)[key]?.[f], fx = k ? k[0] : FACE[id][0], fy = FACE[id][1], { x = 540, y = 800, r = 0 } = shot;
   // the room always fills the frame, even when the face sits low
   const z = room && !style ? Math.max(shot.z, (y + 30) / (fy * 1920), (x + 30) / (fx * 1080), (1110 - x) / ((1 - fx) * 1080)) : shot.z;
-  return <Img src={staticFile(`work/v2/${id}/${room ? "b" : "p"}${pad(f)}.${room ? "jpg" : "webp"}`)} style={{ position: "absolute", maxWidth: "none", width: 1080 * z, height: 1920 * z, left: x - fx * 1080 * z, top: y - fy * 1920 * z, transformOrigin: `${fx * 100}% ${fy * 100}%`, transform: r ? `rotate(${r}deg)` : undefined, filter: blur ? `blur(${blur}px)` : undefined, ...style }} />;
+  return <Img src={staticFile(`work/v2/${key}/${room ? "b" : "p"}${pad(f)}.${room ? "jpg" : "webp"}`)} style={{ position: "absolute", maxWidth: "none", width: 1080 * z, height: 1920 * z, left: x - fx * 1080 * z, top: y - fy * 1920 * z, transformOrigin: `${fx * 100}% ${fy * 100}%`, transform: r ? `rotate(${r}deg)` : undefined, filter: blur ? `blur(${blur}px)` : undefined, ...style }} />;
 };
 /** Camera list: [time, shot, move seconds (0 = hard cut)], with a slow push while a shot holds. */
 export type Key = [number, Shot, number?];
@@ -56,7 +58,7 @@ export const PopOut: React.FC<{ id: string; cx: number; cy: number; R: number; z
 export type Cap2 = "strip" | "chip" | "one" | "sweep" | "mono" | "bar" | "cc";
 const LIM: Record<Cap2, [number, number]> = { strip: [16, 3], chip: [20, 4], one: [11, 1], sweep: [18, 4], mono: [24, 5], bar: [22, 5], cc: [26, 6] };
 export const Captions2: React.FC<{ words: Word[]; kind: Cap2; y: (t: number) => number; hide?: [number, number][]; dark?: (t: number) => boolean }> = ({ words, kind, y, hide = [], dark }) => {
-  const t = useT(), gs = React.useMemo(() => groupWords(words, ...LIM[kind]), [words, kind]);
+  const me = { fr: "Moi", es: "Yo" }[React.useContext(DubCtx)?.lang ?? ""] ?? "Me", t = useT(), gs = React.useMemo(() => groupWords(words, ...LIM[kind]), [words, kind]);
   const gi = gs.findIndex((x) => t >= x.a - 0.03 && t < x.b), g = gs[gi];
   if (!g || hide.some(([a, b]) => t >= a && t < b)) return null;
   const now = g.w.reduce((k, w, i) => (t >= w[1] - 0.03 ? i : k), 0), txt = g.w.map((w) => w[0]).join(" "), n = txt.length, Y = y(t);
@@ -68,7 +70,7 @@ export const Captions2: React.FC<{ words: Word[]; kind: Cap2; y: (t: number) => 
   if (kind === "mono") { const k = Math.floor(lin(t, g.a - 0.03, Math.max(g.a + 0.1, g.w[g.w.length - 1][1] + 0.12)) * n); return row({ justifyContent: "flex-start", left: 80 }, <div style={{ font: `700 ${n > 20 ? 58 : 64}px ${MONO}`, letterSpacing: -3, color: "#f1ebe0", background: "rgba(8,8,9,.72)", padding: "8px 22px 14px", borderLeft: `12px solid ${C.red}` }}>{txt.slice(0, k)}<span style={{ color: C.red }}>▌</span></div>); }
   if (kind === "bar") return row({ justifyContent: "flex-start", left: 60 }, <div style={{ display: "flex", transform: "skewX(-9deg)", boxShadow: "0 16px 40px rgba(0,0,0,.5)" }}><div style={{ width: 26, background: C.red }} /><div style={{ font: `400 ${n > 18 ? 92 : 104}px ${BEB}`, lineHeight: 1, letterSpacing: 1, color: "#111", background: "#fff", padding: "16px 34px 6px", whiteSpace: "nowrap" }}><div style={{ transform: "skewX(9deg)" }}>{g.w.map((w, i) => <span key={i} style={{ color: i === now ? C.red : i < now ? "#111" : "#b9b4ae" }}>{w[0]}{i < g.w.length - 1 ? " " : ""}</span>)}</div></div></div>);
   void dark;
-  return row({ justifyContent: "flex-start", left: 60, width: 880 }, <div style={{ width: "100%", boxSizing: "border-box", background: "rgba(16,18,24,.86)", borderRadius: 30, padding: "18px 32px 24px" }}><div style={{ font: `700 36px ${SANS}`, color: "#8fa4bd" }}>Me</div><div style={{ font: `700 ${n > 23 ? 60 : 66}px ${SANS}`, letterSpacing: -1.6, color: "#fff", lineHeight: 1.12 }}>{g.w.slice(0, now + 1).map((w) => w[0]).join(" ")}</div></div>);
+  return row({ justifyContent: "flex-start", left: 60, width: 880 }, <div style={{ width: "100%", boxSizing: "border-box", background: "rgba(16,18,24,.86)", borderRadius: 30, padding: "18px 32px 24px" }}><div style={{ font: `700 36px ${SANS}`, color: "#8fa4bd" }}>{me}</div><div style={{ font: `700 ${n > 23 ? 60 : 66}px ${SANS}`, letterSpacing: -1.6, color: "#fff", lineHeight: 1.12 }}>{g.w.slice(0, now + 1).map((w) => w[0]).join(" ")}</div></div>);
 };
 
 // ───────── props
@@ -79,11 +81,11 @@ export const Photo: React.FC<{ src?: string; w: number; h: number; cap?: string;
   <div style={{ background: "#fff", padding: 18, paddingBottom: cap ? 0 : 18, boxShadow: "0 18px 44px rgba(0,0,0,.34)" }}><div style={{ position: "relative", width: w, height: h, overflow: "hidden", background: "#e9e1d3" }}>{src ? <Img src={u(src)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: pos, transform: `scale(${zoom})`, transformOrigin: "60% 42%" }} /> : children}</div>{cap && <div style={{ font: `400 58px ${font}`, color: C.ink, textAlign: "center", padding: "10px 0 16px", maxWidth: w, whiteSpace: "pre-line", lineHeight: 1.05 }}>{cap}</div>}</div>
 );
 /** A hungry phone (original drawing): the screen is a mouth that eats revision sheets. */
-export const PhoneMonster: React.FC<{ a: number; x: number; y: number; w: number }> = ({ a, x, y, w }) => {
+export const PhoneMonster: React.FC<{ a: number; x: number; y: number; w: number; eats?: string[] }> = ({ a, x, y, w, eats = ["maths", "droit", "éco"] }) => {
   const t = useT() - a, j = Math.abs(Math.sin(t * 9)), k = w / 300;
   return (
     <div style={{ position: "absolute", left: x, top: y, width: 300 * k, height: 560 * k }}>
-      {[0, 1, 2].map((i) => { const q = ((t * 1.5 + i / 3) % 1), sx = (i - 1) * 60; return <div key={i} style={{ position: "absolute", left: (110 + sx * (1 - q)) * k, top: mix(-170, 250, q * q) * k, width: 92 * k, height: 116 * k, background: "#fffdf7", transform: `rotate(${(i - 1) * 24 * (1 - q)}deg) scale(${1 - 0.45 * q})`, boxShadow: "0 6px 14px rgba(0,0,0,.25)", font: `400 ${27 * k}px ${MARK}`, color: C.red, textAlign: "center", paddingTop: 14 * k, boxSizing: "border-box", zIndex: q > 0.8 ? 0 : 3 }}>{["maths", "droit", "éco"][i]}<div style={{ height: 5 * k, margin: `${8 * k}px ${14 * k}px 0`, background: "#cfc6b6", boxShadow: `0 ${13 * k}px 0 #cfc6b6, 0 ${26 * k}px 0 #cfc6b6` }} /></div>; })}
+      {[0, 1, 2].map((i) => { const q = ((t * 1.5 + i / 3) % 1), sx = (i - 1) * 60; return <div key={i} style={{ position: "absolute", left: (110 + sx * (1 - q)) * k, top: mix(-170, 250, q * q) * k, width: 92 * k, height: 116 * k, background: "#fffdf7", transform: `rotate(${(i - 1) * 24 * (1 - q)}deg) scale(${1 - 0.45 * q})`, boxShadow: "0 6px 14px rgba(0,0,0,.25)", font: `400 ${27 * k}px ${MARK}`, color: C.red, textAlign: "center", paddingTop: 14 * k, boxSizing: "border-box", zIndex: q > 0.8 ? 0 : 3 }}>{eats[i]}<div style={{ height: 5 * k, margin: `${8 * k}px ${14 * k}px 0`, background: "#cfc6b6", boxShadow: `0 ${13 * k}px 0 #cfc6b6, 0 ${26 * k}px 0 #cfc6b6` }} /></div>; })}
       <svg width={300 * k} height={560 * k} viewBox="0 0 300 560" style={{ position: "absolute", zIndex: 1 }}>
         <rect x="22" y="60" width="256" height="480" rx="46" fill="#15120f" /><rect x="38" y="78" width="224" height="444" rx="32" fill="#2b2622" />
         <circle cx="105" cy="160" r="38" fill="#fff" /><circle cx="195" cy="160" r="38" fill="#fff" /><circle cx={105 + 8 * Math.sin(t * 5)} cy="150" r="17" fill="#15120f" /><circle cx={195 + 8 * Math.sin(t * 5)} cy="150" r="17" fill="#15120f" />
