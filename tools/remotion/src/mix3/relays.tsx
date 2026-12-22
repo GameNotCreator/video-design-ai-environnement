@@ -1,4 +1,4 @@
-// video-180 and 181: the relay of video-169 with two other stories (same wall, same type, same cut language).
+// video-184 and 185: the relay of video-169 with two other stories (same wall, same type, same cut language).
 import React from "react";
 import { AbsoluteFill, Img, staticFile, useCurrentFrame } from "remotion";
 import { C, Feed, ImgCard, SANS, ease, lin, mix, pop, useT } from "../ugc/kit";
@@ -14,10 +14,10 @@ const Speaker: React.FC<{ v: string; half?: boolean; fh?: number; flt?: string; 
 };
 const hit = (t: number, a: number) => (t >= a ? Math.max(0, 1 - (t - a) / 0.35) : 0);
 
-// ───────────────────────── 180 · someone wants your spot
+// ───────────────────────── 184 · someone wants your spot
 const G1 = ["165", "162", "163", "158", "160", "161", "164", "156", "157"], G2 = ["165", "162", "158", "160", "163", "161", "164", "156", "157"];
-export const F180: React.FC = () => {
-  const t = useT(), v = "180", { A, B, W, at } = api(v), now = useCurrentFrame(), [seg, , a0] = at(now), a = a0 / 30, lock = W("lock", "locked"), half = seg === "lect" || seg === "climb", pers = W("pers", "personally") - 0.05, back = W("back", "focus");
+export const F184: React.FC = () => {
+  const t = useT(), v = "184", { A, B, W, at } = api(v), now = useCurrentFrame(), [seg, , a0] = at(now), a = a0 / 30, lock = W("lock", "locked"), half = seg === "lect" || seg === "climb", pers = W("pers", "personally") - 0.05, back = W("back", "focus");
   const n = Math.max(0, Math.min(7, 1 + Math.floor((t - A("climb") - 0.35) / 0.55)));
   return <>
     {seg === "right" && t < 2.1 ? <Wall v={v} grid={G1} z={io(t, 1.62, 0.46)} /> : seg === "lock" && t >= lock - 0.02 ? <Wall v={v} grid={G2} z={1 - ease(t, lock - 0.02, 0.26)} lock={lock} /> : <Speaker v={v} half={half} fh={seg === "lock" ? mix(205, 190, 0) + 9 * Math.max(0, lock - t) - 7 * (t - a) : seg === "pers" ? 200 + 70 * ease(t, pers, 0.2) : 212} flt={seg === "pers" && t >= pers ? "contrast(1.2) brightness(.78)" : ""} shake={hit(t, pers) * (seg === "pers" ? 1 : 0)} />}
@@ -41,10 +41,10 @@ export const F180: React.FC = () => {
   </>;
 };
 
-// ───────────────────────── 181 · someone paid for these hours
+// ───────────────────────── 185 · someone paid for these hours
 const G3 = ["155", "165", "161", "163", "162", "160", "158", "156", "164"], G4 = ["155", "165", "161", "163", "156", "160", "158", "162", "164"];
-export const F181: React.FC = () => {
-  const t = useT(), v = "181", { f, A, B, W, at } = api(v), now = useCurrentFrame(), [seg, , a0] = at(now), a = a0 / 30, waste = W("mum", "wasting") - 0.12, lock = f.words.find((w) => w[0] === "block")![1], when = W("sched", "when") - 0.03, week = W("sched", "scheduled") - 0.1;
+export const F185: React.FC = () => {
+  const t = useT(), v = "185", { f, A, B, W, at } = api(v), now = useCurrentFrame(), [seg, , a0] = at(now), a = a0 / 30, waste = W("mum", "wasting") - 0.12, lock = f.words.find((w) => w[0] === "block")![1], when = W("sched", "when") - 0.03, week = W("sched", "scheduled") - 0.1;
   const half = (seg === "mum" && t >= waste) || (seg === "sched" && t >= week && t < when), hrs = Math.min(12, Math.round(12 * lin(t, W("mum", "12-hour"), W("mum", "12-hour") + 0.7))), dont = W("her", "don't") - 0.03;
   return <>
     {seg === "pay" && t < 2.1 ? <Wall v={v} grid={G3} z={io(t, 1.62, 0.46)} /> : seg === "sched" && t >= lock - 0.02 ? <Wall v={v} grid={G4} z={1 - ease(t, lock - 0.02, 0.26)} lock={lock} /> : <Speaker v={v} half={half} fh={seg === "her" ? 196 + 34 * io(t, dont, 0.6) : seg === "mum" ? 200 : 212} flt={seg === "her" && t < dont ? "brightness(.94)" : ""} />}

@@ -1,4 +1,4 @@
-# video-180 v1 — TikTok
+# video-184 v1 — TikTok
 
 ## Caption
 Same exam. Same grade. One spot.
@@ -13,7 +13,7 @@ Characters: 125 / 2200
 - Comments: on · Duet: off · Stitch: off
 - Content disclosure: "Your brand" on (commercialContent + brandOrganic)
 - AI-generated content label: on
-- Cover: 0:00.4 (output/video-180_v1_poster.jpg), à régler à la main sur chaque plateforme
+- Cover: 0:00.4 (output/video-184_v1_poster.jpg), à régler à la main sur chaque plateforme
 - Sound: original audio
 
 ## On-screen hook (0–3 s)

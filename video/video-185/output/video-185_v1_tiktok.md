@@ -1,4 +1,4 @@
-# video-181 v1 — TikTok
+# video-185 v1 — TikTok
 
 ## Caption
 Who's paying for the hours you study?
@@ -13,7 +13,7 @@ Characters: 127 / 2200
 - Comments: on · Duet: off · Stitch: off
 - Content disclosure: "Your brand" on (commercialContent + brandOrganic)
 - AI-generated content label: on
-- Cover: 0:00.4 (output/video-181_v1_poster.jpg), à régler à la main sur chaque plateforme
+- Cover: 0:00.4 (output/video-185_v1_poster.jpg), à régler à la main sur chaque plateforme
 - Sound: original audio
 
 ## On-screen hook (0–3 s)

@@ -7,7 +7,7 @@ import { AbsoluteFill, Img, staticFile, useCurrentFrame } from "remotion";
 import TL from "./tl.json";
 import FACES from "./faces.json";
 import { C, Feed, Lock, Notif, Ring, SANS, SelectApps, Word, ease, fmt, groupWords, lin, mix, pop, useT } from "../ugc/kit";
-import { F180, F181 } from "./relays";
+import { F184, F185 } from "./relays";
 import { Abs, AppBadge, BLK, Emo, End2, INS, Logo, On, Slap, io } from "../ugc2/kit2";
 
 type Seg = [string, string, number, number, number]; // name, clip, first film frame, last + 1, first clip frame
@@ -157,5 +157,5 @@ const F171: React.FC = () => {
     <Cap v="171" y={up ? 1020 : 1390} size={82} chars={19} bar={false} />
   </>;
 };
-const FILMS = (): Record<string, [React.FC, string, string, "red" | "ink" | "cream"]> => ({ "169": [F169, "Download\nnow", "free to download,\niPhone, Mac, Windows", "red"], "170": [F170, "Download\nnow", "free to download,\niPhone, Mac, Windows", "ink"], "171": [F171, "Télécharge\nmaintenant", "sur iPhone,\nMac et Windows", "red"], "180": [F180, "Download\nnow", "free to download,\niPhone, Mac, Windows", "ink"], "181": [F181, "Download\nnow", "free to download,\niPhone, Mac, Windows", "cream"] });
+const FILMS = (): Record<string, [React.FC, string, string, "red" | "ink" | "cream"]> => ({ "169": [F169, "Download\nnow", "free to download,\niPhone, Mac, Windows", "red"], "170": [F170, "Download\nnow", "free to download,\niPhone, Mac, Windows", "ink"], "171": [F171, "Télécharge\nmaintenant", "sur iPhone,\nMac et Windows", "red"], "184": [F184, "Download\nnow", "free to download,\niPhone, Mac, Windows", "ink"], "185": [F185, "Download\nnow", "free to download,\niPhone, Mac, Windows", "cream"] });
 export const Mix3: React.FC<{ v: string }> = ({ v }) => { const t = useT(), [Body, cta, line, tone] = FILMS()[v], e = T[v].end; return <AbsoluteFill style={{ background: "#110e0c", overflow: "hidden" }}>{t < e + 0.3 && <Body />}<End2 a={e} cta={cta} line={line} tone={tone} /></AbsoluteFill>; };

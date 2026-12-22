@@ -95,8 +95,8 @@ Règles :
 | 169 | Le même ex toxique (relais) (EN, mix des clips du 22/12) | video/video-169/output/video-169_v1.mp4 | pas accepté | « Jaime bien la premiere continue » (22/12) ; pas encore programmée (livrée le 22/12 au soir) |
 | 170 | Le groupe de révision (4 écrans) (EN, mix des clips du 22/12) | video/video-170/output/video-170_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
 | 171 | Partiels et temps d'écran (duo) (FR, mix des clips du 22/12) | video/video-171/output/video-171_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
-| 180 | Someone wants your spot (relais 2) (EN, mix des clips du 22/12) | video/video-180/output/video-180_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
-| 181 | Someone paid for these hours (relais 3) (EN, mix des clips du 22/12) | video/video-181/output/video-181_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
+| 184 | Someone wants your spot (relais 2) (EN, mix des clips du 22/12) | video/video-184/output/video-184_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
+| 185 | Someone paid for these hours (relais 3) (EN, mix des clips du 22/12) | video/video-185/output/video-185_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
 
 Réponse du client le 22/12 (vers 12:45) : « Accepter les 7 v2 ». Les v2 de 153 à 159 sont acceptées et programmées une fois chacune (section « 22/12 » de `docs/posting-log.md`) ; les v1 restent **pas acceptées**.
 

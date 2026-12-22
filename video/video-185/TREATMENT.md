@@ -1,4 +1,4 @@
-# video-181 : traitement
+# video-185 : traitement
 
 **Logline** : Des études qui coûtent cher, une mère qui fait des journées de 12 heures : le temps perdu a été payé par quelqu'un.
 **Structure** : mur de 9 clips → 12 heures → « gone by Friday » → planning → « block themselves » : le mur se verrouille (temps fort de la musique) → « she bought these hours » → App Store.
