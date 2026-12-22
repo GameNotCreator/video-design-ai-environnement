@@ -1,13 +1,13 @@
 """tts.py key…  (key = id_lang): every line of tr.py -> v3/tts/<id>_<lang>_<seg>.wav, checked by speech recognition, up to 3 takes"""
 import os,sys,glob,time,re,difflib,unicodedata,json,subprocess,numpy as np,torch,soundfile as sf,warnings;warnings.filterwarnings('ignore')
 os.environ['HF_HUB_OFFLINE']='1';S='/tmp/claude-0/s/316158959075/scratchpad/v3/';sys.path.insert(0,S);from tr import TR
-torch.set_num_threads(3)
+torch.set_num_threads(4)
 from chatterbox.mtl_tts import ChatterboxMultilingualTTS as C
 from pathlib import Path
 import librosa
 m=C.from_local(Path(glob.glob('/root/.cache/huggingface/hub/models--ResembleAI--chatterbox/snapshots/*/t3_mtl23ls_v2.safetensors')[0]).parent,'cpu')
 os.makedirs(S+'tts',exist_ok=True)
-SAY={'fr':[('WeLockIn','Oui Loquine'),("l'App Store","l'App Store")],'es':[('WeLockIn','Güi Loquin')]}
+SAY={'fr':[('WeLockIn','Oui Loquine'),("l'App Store","l'App Store")],'es':[('WeLockIn','Wi lók in')]}
 for key in sys.argv[1:]:
     n,l=key.split('_');m.prepare_conditionals(S+f'ref/{key}.wav',exaggeration=.6)
     for seg,t in TR[(n,l)].items():

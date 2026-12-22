@@ -9,16 +9,27 @@ from diffusers import UNet2DConditionModel,AutoencoderKL
 from transformers import WhisperModel
 import look as K
 S='/tmp/claude-0/s/316158959075/scratchpad/';n,lg=sys.argv[1:3];lim=int(sys.argv[3]) if len(sys.argv)>3 else 10**9
-D=S+f'v3/dub/{n}_{lg}';J=json.load(open(D+'.json'));mp=np.array(J['map'],np.float64)[:lim]
+D=S+f'v3/dub/{n}_{lg}';J=json.load(open(D+'.json'));mp=np.array(J['map'],np.float64)[:lim];TAG=os.environ.get('TAG','')
 torch.set_num_threads(int(os.environ.get('T','4')));G=lambda r,f:glob.glob(f'/root/.cache/huggingface/hub/models--{r}/snapshots/*/{f}')[0]
 u=UNet2DConditionModel(**json.load(open(G('TMElyralab--MuseTalk','musetalkV15/musetalk.json'))));u.load_state_dict(torch.load(G('TMElyralab--MuseTalk','musetalkV15/unet.pth'),map_location='cpu'));u=u.eval().to(memory_format=torch.channels_last)
 v=AutoencoderKL.from_pretrained(os.path.dirname(G('stabilityai--sd-vae-ft-mse','config.json'))).eval().to(memory_format=torch.channels_last);sf=v.config.scaling_factor;pe=PositionalEncoding(384)
 wd=os.path.dirname(G('openai--whisper-tiny','config.json'));ap=AudioProcessor(wd);wh=WhisperModel.from_pretrained(wd).eval()
 with torch.no_grad(): fe,ln=ap.get_audio_feature(D+'.wav');au=ap.get_whisper_chunk(fe,'cpu',torch.float32,wh,ln,fps=30)
-while len(au)<len(mp): au=torch.cat([au,au[-1:]])
+SH=int(os.environ.get('SHIFT','3'))   # the model answers about 0.1 s late: feed it the sound of 3 frames ahead
+au=torch.cat([au[SH:],au[-1:].repeat(SH+max(0,len(mp)-len(au)),1,1)])
+OFF=int(os.environ.get('OFF','0'));au=au[OFF:];mp=mp[OFF:]
 L0=np.load(S+f'v3/seg/{n}.npz')['l'];L=K.smooth_lm(L0,[round(c*30) for c in json.load(open(S+f'cut/{n}.json'))['cuts']])
+# reference picture for each frame: near in time and in head pose, but with the mouth closed, so the old words do not leak
+CU=sorted({0,len(L)}|{round(c*30) for c in json.load(open(S+f'cut/{n}.json'))['cuts']})
+op=np.linalg.norm(L[:,14,:2]-L[:,13,:2],axis=1)/np.linalg.norm(L[:,152,:2]-L[:,10,:2],axis=1)
+yaw=(L[:,4,0]-(L[:,234,0]+L[:,454,0])/2)/(L[:,454,0]-L[:,234,0]);pit=(L[:,4,1]-L[:,10,1])/(L[:,152,1]-L[:,10,1])
+def refof(x):
+    i=min(len(L)-1,int(round(x)))
+    if os.environ.get('REF','1')=='0': return i
+    a=max(c for c in CU if c<=i);b=min(c for c in CU if c>i);j=np.arange(max(a,i-60),min(b,i+60));return int(j[np.argmin(op[j]*6+np.abs(yaw[j]-yaw[i])*5+np.abs(pit[j]-pit[i])*8+np.abs(j-i)*.0004)])
+RF=[refof(x) for x in mp]
 # frames of the cut clip, fractional positions interpolated along the optical flow
-cap=cv2.VideoCapture(S+f'cut/{n}.mp4');need=sorted({int(math.floor(x)) for x in mp}|{min(len(L)-1,int(math.ceil(x))) for x in mp});src={};i=0
+cap=cv2.VideoCapture(S+f'cut/{n}.mp4');need=sorted({int(math.floor(x)) for x in mp}|{min(len(L)-1,int(math.ceil(x))) for x in mp}|set(RF));src={};i=0
 import threading
 def grab():
     global i
@@ -42,7 +53,7 @@ def frame(x):
 lm=lambda x:(1-(x-math.floor(x)))*L[int(math.floor(x))]+(x-math.floor(x))*L[min(len(L)-1,int(math.floor(x))+1)]
 def box(l):
     o=l[K.OVAL,:2];y2=l[[152,148,377],1].max();r=l[[5,195],1].mean();h=y2-r;return np.array([o[:,0].min(),r-h,o[:,0].max(),y2+.045*2*h])
-q=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','bgr24','-s','1080x1920','-r','30','-i','-','-c:v','libx264','-preset','veryfast','-crf','12','-pix_fmt','yuv420p','-color_range','tv','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',D+'_lips.mp4'],stdin=subprocess.PIPE)
+q=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','bgr24','-s','1080x1920','-r','30','-i','-','-c:v','libx264','-preset','veryfast','-crf','12','-pix_fmt','yuv420p','-color_range','tv','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',D+TAG+'_lips.mp4'],stdin=subprocess.PIPE)
 nm=lambda a:torch.from_numpy(np.ascontiguousarray(a[...,::-1])).permute(0,3,1,2).float()/127.5-1
 t0=time.time();B=8
 with torch.no_grad(),torch.autocast('cpu',dtype=torch.bfloat16):
@@ -50,8 +61,11 @@ with torch.no_grad(),torch.autocast('cpu',dtype=torch.bfloat16):
         xs=mp[s:s+B];fr=[frame(x) for x in xs];ls=[lm(x) for x in xs];bx=[np.round(box(l)).astype(int) for l in ls];cr=[]
         for f,b in zip(fr,bx):
             b[0]=max(0,b[0]);b[1]=max(0,b[1]);b[2]=min(1080,b[2]);b[3]=min(1920,b[3]);cr.append(cv2.resize(f[b[1]:b[3],b[0]:b[2]],(256,256),interpolation=cv2.INTER_AREA))
-        im=nm(np.stack(cr));ma=im.clone();ma[:,:,128:]=-1
-        z=torch.cat([v.encode(ma).latent_dist.mode(),v.encode(im).latent_dist.mode()],1)*sf
+        rc=[]
+        for j in RF[s:s+B]:
+            b=np.round(box(L[j])).astype(int);f=dec(j);rc.append(cv2.resize(f[max(0,b[1]):b[3],max(0,b[0]):b[2]],(256,256),interpolation=cv2.INTER_AREA))
+        rf=nm(np.stack(rc));im=nm(np.stack(cr));ma=im.clone();ma[:,:,128:]=-1
+        z=torch.cat([v.encode(ma).latent_dist.mode(),v.encode(rf).latent_dist.mode()],1)*sf
         o=u(z,torch.tensor([0]),encoder_hidden_states=pe(au[s:s+len(xs)])).sample
         r=(v.decode(o/sf).sample.float()/2+.5).clamp(0,1).permute(0,2,3,1).numpy()[...,::-1]
         for f,b,l,g,c in zip(fr,bx,ls,r,cr):

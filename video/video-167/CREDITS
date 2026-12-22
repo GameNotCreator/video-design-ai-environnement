@@ -1,0 +1,6 @@
+video-167 : assets tiers
+- Clip podcast : envoyé par le client (généré par IA, Muse, selon le client). Étudiante : clip du client de video-156, look et voix v3.
+- Musique : Do Not Disturb (Instrumental), Drake. Fournie par le client, droits non vérifiés (enregistrement commercial).
+- Real-ESRGAN (realesr-general-x4v3, BSD-3), MediaPipe (Apache 2.0), Remotion (licence gratuite jusqu'à 3 personnes).
+- Emojis animés Noto (Google, CC BY 4.0) ; badge « Download on the App Store » (Apple) ; icône TikTok tirée d'une capture de l'app WeLockIn.
+- Polices : voir video/video-156/CREDITS (mêmes fichiers, OFL).

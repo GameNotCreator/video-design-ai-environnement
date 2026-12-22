@@ -2,7 +2,7 @@
 import sys,os,glob,json,re,difflib,unicodedata,soundfile as sf
 S='/tmp/claude-0/s/316158959075/scratchpad/v3/';sys.path.insert(0,S);from tr import TR
 from faster_whisper import WhisperModel
-m=WhisperModel('small',device='cpu',compute_type='int8',cpu_threads=2)
+m=WhisperModel('small',device='cpu',compute_type='int8',cpu_threads=4)
 nz=lambda s:re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFD',s.lower()).encode('ascii','ignore').decode())
 NUM={'cinq':'5','deux':'2','dix':'10','dixhuit':'18','cinco':'5','dos':'2','seis':'6'}
 P=json.load(open(S+'tts/pick.json')) if os.path.exists(S+'tts/pick.json') else {}

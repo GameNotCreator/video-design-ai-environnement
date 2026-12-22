@@ -81,7 +81,7 @@ def apply(f,m,l,look,ref,al=None):
     if 'cloth' in look:
         Mc=up(cloth)
         if ref.get('hem'):   # trousers are 'clothes' too: stop at the hem of the hoodie, where the cloth turns darker
-            v=(np.arange(H,dtype=np.float32)-l[4,1])/F.s;Mc=Mc*(1-ss(v,6.4,7.1))[:,None]
+            v=(np.arange(H,dtype=np.float32)-l[4,1])/F.s;Mc=Mc*(1-ss(v,7.0,7.6))[:,None]
         La=recolor(La,Mc,ref['cloth'],look['cloth'])
     if 'hair' in look:
         h=look['hair'];M=up(hair)*np.clip(1-up(eyes),0,1);L=La[...,0];nl=np.clip(h['gain']*100*(L/100)**h['gam']+h.get('lift',0),0,97);C=h['C']*np.clip(nl/45,.08,1.5)**.75;A=np.deg2rad(h['hue'])
