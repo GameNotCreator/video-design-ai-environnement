@@ -8,6 +8,7 @@ from musetalk.utils.audio_processor import AudioProcessor
 from diffusers import UNet2DConditionModel,AutoencoderKL
 from transformers import WhisperModel
 import look as K
+if os.path.exists('/tmp/claude-0/s/316158959075/scratchpad/v3/hold') and not os.environ.get('GO'): sys.exit('held')
 S='/tmp/claude-0/s/316158959075/scratchpad/';n,lg=sys.argv[1:3];lim=int(sys.argv[3]) if len(sys.argv)>3 else 10**9
 D=S+f'v3/dub/{n}_{lg}';J=json.load(open(D+'.json'));mp=np.array(J['map'],np.float64)[:lim];TAG=os.environ.get('TAG','')
 torch.set_num_threads(int(os.environ.get('T','4')));G=lambda r,f:glob.glob(f'/root/.cache/huggingface/hub/models--{r}/snapshots/*/{f}')[0]
@@ -15,7 +16,7 @@ u=UNet2DConditionModel(**json.load(open(G('TMElyralab--MuseTalk','musetalkV15/mu
 v=AutoencoderKL.from_pretrained(os.path.dirname(G('stabilityai--sd-vae-ft-mse','config.json'))).eval().to(memory_format=torch.channels_last);sf=v.config.scaling_factor;pe=PositionalEncoding(384)
 wd=os.path.dirname(G('openai--whisper-tiny','config.json'));ap=AudioProcessor(wd);wh=WhisperModel.from_pretrained(wd).eval()
 with torch.no_grad(): fe,ln=ap.get_audio_feature(D+'.wav');au=ap.get_whisper_chunk(fe,'cpu',torch.float32,wh,ln,fps=30)
-SH=int(os.environ.get('SHIFT','3'))   # the model answers about 0.1 s late: feed it the sound of 3 frames ahead
+SH=int(os.environ.get('SHIFT','3'))   # early on purpose: lag.py measures each video afterwards, relip.py puts it back in time
 au=torch.cat([au[SH:],au[-1:].repeat(SH+max(0,len(mp)-len(au)),1,1)])
 OFF=int(os.environ.get('OFF','0'));au=au[OFF:];mp=mp[OFF:]
 L0=np.load(S+f'v3/seg/{n}.npz')['l'];L=K.smooth_lm(L0,[round(c*30) for c in json.load(open(S+f'cut/{n}.json'))['cuts']])
@@ -66,7 +67,7 @@ with torch.no_grad(),torch.autocast('cpu',dtype=torch.bfloat16):
         for j in new:
             b=np.round(box(L[j])).astype(int);f=dec(j);rc.append(cv2.resize(f[max(0,b[1]):b[3],max(0,b[0]):b[2]],(256,256),interpolation=cv2.INTER_AREA))
         if new:
-            for j,q in zip(new,v.encode(nm(np.stack(rc))).latent_dist.mode()): ZR[j]=q
+            for j,zr in zip(new,v.encode(nm(np.stack(rc))).latent_dist.mode()): ZR[j]=zr
         im=nm(np.stack(cr));ma=im.clone();ma[:,:,128:]=-1
         z=torch.cat([v.encode(ma).latent_dist.mode(),torch.stack([ZR[j] for j in RF[s:s+B]])],1)*sf
         o=u(z,torch.tensor([0]),encoder_hidden_states=pe(au[s:s+len(xs)])).sample
