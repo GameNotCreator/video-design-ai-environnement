@@ -61,7 +61,7 @@ export const Film181: React.FC = () => {
         {t >= w("quit") - 0.05 && <Abs y={596} w={1010} s={{ display: "flex", justifyContent: "center", transform: `scale(${pop(t, w("quit") - 0.05, 0.2)}) rotate(-3deg)` }}><div style={{ position: "relative", font: `400 120px/1 ${BIG}`, textTransform: "uppercase", color: INK, background: "#fff", padding: "20px 40px 26px", borderRadius: 26 }}>brain rot<i style={{ position: "absolute", left: 14, top: "48%", height: 20, width: `${93 * ease(t, rot + 0.15, 0.3)}%`, background: RED, borderRadius: 10 }} /></div></Abs>}</On>
       <On a={a("cta")} b={end}><Abs x={540 - 140} y={232} s={{ transform: `scale(${pop(t, a("cta") + 0.1, 0.28)})` }}><Icon s={280} /></Abs><Badge a={w("off") - 0.1} x={540} y={552} w={640} /></On>
       {[w("set") + 0.1, w("timer") + 0.25].map((h, k) => <Touch key={k} x={k ? 880 : 610} y={k ? 893 : 520} o={t < a("set") + 1.4 ? lin(t, h - 0.1, h) * (1 - lin(t, h + 0.14, h + 0.24)) : 0} s={104} press={t > h ? 0.8 : 1} />)}
-      <Caps id={I} kind="meme" y={() => (t >= T.two - 1e-3 && t < a("set") - 1e-3 ? 963 : 1400)} hide={[[T.mee, T.him2]]} />
+      <Caps id={I} kind="meme" y={() => (t >= T.two - 1e-3 && t < a("set") - 1e-3 ? 963 : 1400)} hide={[[T.mee, T.him2], [T.judge, w("simply") - 0.13]]} />
     </AbsoluteFill>
   );
 };
