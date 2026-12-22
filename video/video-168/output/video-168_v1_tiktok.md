@@ -6,7 +6,7 @@ your apps stay. the scrolling stops when the timer starts. welock.in
 
 #studytok #popcornbrain #doomscrolling #focus #screentime
 
-Characters: 186 / 2200
+Characters: 194 / 2200
 
 ## Settings
 - Viewer: PUBLIC_TO_EVERYONE

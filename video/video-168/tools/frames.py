@@ -16,7 +16,9 @@ while 1:
     ins=any(x+.2<t<y-.05 for x,y in INS)
     big=up(f[Y:Y+H,X:X+W]).astype(np.float32)
     if ins:
-        cv2.imwrite(p+'.jpg',cv2.GaussianBlur(big,(0,0),17).clip(0,255).astype(np.uint8),[1,92]);continue
+        z=cv2.GaussianBlur(big,(0,0),17).clip(0,255).astype(np.uint8);cv2.imwrite(p+'.jpg',z,[1,92])
+        if t<27.95 or t<34.35 and t>33.9 or t>37.9:cv2.imwrite(p+'b.jpg',z,[1,92])          # main.js asks for the b copy near the cuts
+        continue
     q=f[fy0:fy1,fx0:fx1];r=s.run(None,{'in':q[...,::-1].transpose(2,0,1)[None].astype(np.float32)/255})[0][0].transpose(1,2,0)[...,::-1].clip(0,1)*255
     w,h=round(q.shape[1]*K),round(q.shape[0]*K);ox,oy=round((fx0-X)*K),round((fy0-Y)*K)
     r=cv2.resize(r,(w,h),interpolation=cv2.INTER_AREA);mm=cv2.resize(mask,(w,h))[...,None]*.55
