@@ -85,6 +85,13 @@ Règles :
 | 155 v4 es | An access problem (espagnol, voix et lèvres doublées, nouveau personnage) | video/video-155/output/video-155_v4_es.mp4 | pas accepté (envoyée le 22/12, en attente du client) | non |
 | 159 v4 es | Lock in together (espagnol, voix et lèvres doublées, nouveau personnage) | video/video-159/output/video-159_v4_es.mp4 | pas accepté (envoyée le 22/12, en attente du client) | non |
 | 167 v1 | Popcorn brain, podcast x vraie vie (EN) | video/video-167/output/video-167_v1.mp4 | pas accepté (envoyée le 22/12, en attente du client) | non |
+| 160 | Someone wants your spot (EN, UGC) | video/video-160/output/video-160_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
+| 161 | My phone is my toxic ex (EN, UGC) | video/video-161/output/video-161_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
+| 162 | Paying tuition to watch strangers dance (EN, UGC) | video/video-162/output/video-162_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
+| 163 | Twelve hours (EN, UGC) | video/video-163/output/video-163_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
+| 164 | 27 tabs open (EN, UGC, TDAH : pas d'allégation de santé) | video/video-164/output/video-164_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
+| 165 | The code (EN, UGC, addiction : sujet sensible) | video/video-165/output/video-165_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
+| 166 | The world ranking issue (EN, UGC) | video/video-166/output/video-166_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
 
 Réponse du client le 22/12 (vers 12:45) : « Accepter les 7 v2 ». Les v2 de 153 à 159 sont acceptées et programmées une fois chacune (section « 22/12 » de `docs/posting-log.md`) ; les v1 restent **pas acceptées**.
 

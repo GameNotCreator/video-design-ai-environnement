@@ -1,0 +1,29 @@
+video-163 "Twelve hours": third-party material and licences
+
+Footage and voice
+- assets/footage.mp4, assets/voice.wav: clip supplied by the client (welockin-parents-sacrifice-raw.mp4), cut and interpolated to 30 fps. AI-generated person and voice.
+
+Music
+- Cameras / Good Ones Go (Instrumental), Drake. File: assets/music/client-cameras__*.mp3 (supplied by the client). RIGHTS NOT VERIFIED: commercial recording, may be muted
+  or claimed when posted. Without music: set "gain" to 0 in sound.json and run build.sh again.
+
+Product
+- App screens: https://welock.in (client's own product): Select apps, Lock in panel; timer, locked screen and sound bar redrawn from the demo video.
+- Logo: brand/welockin/logo-mascot.png. "Download on the App Store" badge: Apple, brand/welockin/app-store-badge.svg, used unmodified.
+  App Store is a trademark of Apple Inc. App icons shown on screen belong to their owners; shown as the apps being blocked.
+
+Pictures (public domain, from the Spawning PD12M dataset; files in tools/remotion/public/ugc3/)
+- bus: CC0 1.0, PD12M id 8e272cc3c7603c001ee4f527f808c0cd, https://pd12m.s3.us-west-2.amazonaws.com/images/4777bf88-a500-5dff-b7fb-27903d66a9eb.jpeg
+- ostrich: CC0 1.0, PD12M id c07755568c2e91a4e760c1d2cabb4435, https://pd12m.s3.us-west-2.amazonaws.com/images/69f0e84f-db02-5a0d-aa9b-63b6234699fd.jpeg
+- frenchie: CC0 1.0, PD12M id 90b1da62cd59cc7135dcf983f7d2d7d7, https://pd12m.s3.us-west-2.amazonaws.com/images/fdb306fe-e2df-54b7-9e33-d396a48e7d8a.jpeg
+- cat-box: CC0 1.0, PD12M id 3f3153a92532cf569fcb8e7d88ce8a2a, https://pd12m.s3.us-west-2.amazonaws.com/images/0008e8a3-79a0-58a8-b817-e480cf5d0540.jpeg
+- squirrel: CC0 1.0, PD12M id cd676ad95f0468c798718b6693202fb4, https://pd12m.s3.us-west-2.amazonaws.com/images/d6f838df-e768-5916-a20e-054934c0750c.jpeg
+- monkey: CC0 1.0, PD12M id 280c3dc8365dd7e0ae2ba053caf69376, https://pd12m.s3.us-west-2.amazonaws.com/images/b2a76db7-b99c-5916-903d-e58f5599cc65.jpeg
+- orang: CC0 1.0, PD12M id 8ab6d1dd953c29a60b2f89cd69cc11e9, https://pd12m.s3.us-west-2.amazonaws.com/images/ba734966-8319-50f9-9296-9f71530c8972.jpeg
+- sunrise: CC0 1.0, PD12M id b90ff3bc78e569856627fccdd55229e5, https://pd12m.s3.us-west-2.amazonaws.com/images/4b80cc6a-1020-5518-8de1-d889ec639d97.jpeg
+
+Cut-out: MODNet portrait matting (ZHKKKe, Apache 2.0). Emoji: Noto Animated Emoji, Google, CC BY 4.0. Land outline of the globe: Natural Earth, public domain.
+Sound effects: synthesised in tools/ugc_mix.py.
+Fonts (SIL OFL 1.1 unless noted, licences in tools/remotion/public/fonts/): Figtree, Anton, EB Garamond, Archivo Black, Space Mono, Instrument Serif,
+Bricolage Grotesque, Bodoni Moda, Barlow Condensed.
+Code: tools/remotion/src/ugc3/ on Remotion (free licence up to 3 people).

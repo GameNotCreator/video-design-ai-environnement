@@ -67,19 +67,40 @@ def s_switch(): t = T(.16); return n1(np.sin(2 * np.pi * 900 * t) * np.exp(-t / 
 def s_crowd(): t = T(1.6); return n1(flt(nz(1.6), [350, 2400], 'band') * np.sin(np.pi * np.clip(t / 1.6, 0, 1)) ** .8)
 def s_pluck(): x = np.zeros(int(2.0 * SR)); [x.__setitem__(slice(int(q * SR), int(q * SR) + int(1.4 * SR)), x[int(q * SR):int(q * SR) + int(1.4 * SR)] + np.sin(2 * np.pi * f * T(1.4)) * np.exp(-T(1.4) / .35) + .3 * np.sin(4 * np.pi * f * T(1.4)) * np.exp(-T(1.4) / .12)) for q, f in ((0, 440), (.09, 554), (.18, 659), (.27, 880))]; return n1(x)
 
+# third set (video-160 to 166)
+def s_cash(): x = np.zeros(int(1.3 * SR)); a = s_click(); x[:len(a)] += .8 * a; k = int(.11 * SR); b = bell(2637, 1.1, .28) + .7 * bell(3136, 1.1, .24); x[k:k + len(b)] += b[:len(x) - k]; return n1(x)
+def s_shutter(): x = np.zeros(int(.2 * SR)); [x.__setitem__(slice(int(q * SR), int(q * SR) + int(.05 * SR)), g * flt(nz(.05), [1200, 8000], 'band') * np.exp(-T(.05) / .009)) for q, g in ((0, 1), (.085, .7))]; return n1(x)
+def s_page(): t = T(.42); return n1(flt(nz(.42), [900, 7000], 'band') * np.sin(np.pi * np.clip(t / .42, 0, 1)) ** 2 * (.6 + .4 * np.sin(2 * np.pi * 23 * t)))
+def s_tape(): t = T(.36); return n1(flt(nz(.36), [1800, 9000], 'band') * (.4 + .6 * (np.sin(2 * np.pi * 95 * t) > 0)) * np.clip(t / .02, 0, 1) * np.clip((.36 - t) / .03, 0, 1))
+def s_shine(): x = np.zeros(int(1.5 * SR)); [x.__setitem__(slice(int(q * SR), int(q * SR) + int(.9 * SR)), x[int(q * SR):int(q * SR) + int(.9 * SR)] + bell(f, .9, .22)) for q, f in ((0, 2093), (.07, 2637), (.14, 3136), (.21, 4186))]; return n1(x)
+def s_msg(): return _two(1175, 1568)
+def s_hit():  # low impact with a long tail
+    t = T(2.2); return n1(np.tanh(3 * np.sin(2 * np.pi * np.cumsum(34 + 80 * np.exp(-t / .04)) / SR) * np.exp(-t / .7)) + .5 * flt(nz(2.2), 1400, 'low') * np.exp(-t / .09))
+def s_meow():
+    t = T(.62); f = 520 + 420 * np.sin(np.pi * np.clip(t / .5, 0, 1)) ** 1.2; ph = 2 * np.pi * np.cumsum(f) / SR; y = sum(np.sin(k * ph) / k ** 1.1 for k in range(1, 9)); return n1(flt(y, [700, 3400], 'band') * np.sin(np.pi * np.clip(t / .62, 0, 1)) ** .7)
+def s_tick12(): x = np.zeros(int(.8 * SR)); k = s_tick(); [x.__setitem__(slice(int(q * SR), int(q * SR) + len(k)), k) for q in np.arange(0, .67, .056)]; return n1(x)
+def amb_rain(d):
+    n = int(d * SR); y = .35 * flt(R.standard_normal(n), [900, 9000], 'band'); hits = R.integers(0, n - 400, int(d * 220)); g = R.random(len(hits)) ** 3; t = np.arange(300) / SR
+    for h, q in zip(hits, g): y[h:h + 300] += q * 1.6 * np.sin(2 * np.pi * (1800 + 2600 * q) * t) * np.exp(-t / .0016)
+    return y / (np.sqrt((y ** 2).mean()) + 1e-9)
+
 # voice: rumble out, a little presence, gentle compression, −17 LUFS before the final master
 v = load(os.path.join(HERE, J.get('voice', 'assets/voice.m4a')), ch=1, af='highpass=f=85,equalizer=f=280:t=q:w=1:g=-2,equalizer=f=3600:t=q:w=1.1:g=2.5,acompressor=threshold=-20dB:ratio=3:attack=6:release=90:makeup=2,loudnorm=I=-17:TP=-2:LRA=7')[:, 0]
 v = np.pad(v, (0, max(0, N - len(v))))[:N]
+for a, b in J.get('bleep', []):  # censored word: the voice gives way to a tone
+    i, j = int(a * SR), int(b * SR); v[i:j] = .16 * np.sin(2 * np.pi * 1000 * np.arange(j - i) / SR) * np.clip(np.minimum(np.arange(j - i), j - i - np.arange(j - i)) / 200, 0, 1)
 env = np.sqrt(sosfiltfilt(butter(1, 5, fs=SR, output='sos'), v ** 2).clip(0)); duck = 1 - .5 * np.clip(env / .05, 0, 1)
 # music: its drop on the reveal; before it, muffled; 0.16 s of air just before the hit
 M = J['music']; f = glob.glob(os.path.join(STUDIO, f"assets/music/{M['id']}__*.mp3"))[0]; rev = J['reveal']; ss = M['drop'] - rev
 m = load(f, ss, J['dur'] + 1); m = np.vstack([np.zeros((int(max(0, -ss) * SR), 2)), m]); m = np.pad(m, ((0, max(0, N - len(m))), (0, 0)))[:N]
 k = int(rev * SR); post = m[k:k + 8 * SR]; m = m / (np.sqrt((post ** 2).mean()) + 1e-9) * 10 ** (-26 / 20) * M.get('gain', 1)
-pre = np.stack([sosfilt(butter(2, 900, fs=SR, output='sos'), m[:, c]) for c in range(2)], 1); prms = np.sqrt((pre[:k] ** 2).mean()) + 1e-9
-pre *= min(4, 10 ** (-30 / 20) / prms); x = np.arange(N) / SR
+pre = np.stack([sosfilt(butter(2, M.get('pre_lp', 900), fs=SR, output='sos'), m[:, c]) for c in range(2)], 1); prms = np.sqrt((pre[:k] ** 2).mean()) + 1e-9
+pre *= min(4, 10 ** (M.get('pre_db', -30) / 20) / prms); x = np.arange(N) / SR
 g = np.clip((x - rev) / .012, 0, 1)[:, None]; mus = pre * (1 - g) + m * g; mus *= (1 - np.clip((x - rev + .18) / .03, 0, 1) * (x < rev))[:, None]
 e = J['end']; lift = 1 + 1.5 * np.clip((x - e) / .25, 0, 1); mus *= (duck * lift * np.clip((J['dur'] - x) / .7, 0, 1) * np.clip(x / .05, 0, 1))[:, None]
 fx = np.zeros((N + 3 * SR, 2)); cache = {}
+for a, b, name, gain in J.get('amb', []):
+    y = globals()['amb_' + name](b - a); x2 = np.arange(len(y)) / SR; y = y * 10 ** (-32 / 20) * gain * np.clip(x2 / .4, 0, 1) * np.clip((b - a - x2) / .5, 0, 1); i = int(a * SR); fx[i:i + len(y)] += y[:, None]
 for i, (t, name, gain) in enumerate(J['sfx']):
     s = cache.setdefault(name, globals()['s_' + name]()); a = int(max(0, t) * SR); pan = (0, -.18, .18)[i % 3] if name in ('pop', 'whoosh', 'notif', 'tick') else 0
     fx[a:a + len(s), 0] += s * gain * (1 - pan) * .32; fx[a:a + len(s), 1] += s * gain * (1 + pan) * .32

@@ -10,11 +10,13 @@ CRF=${3:-21}
 command -v ffmpeg >/dev/null || { echo "ffmpeg not on PATH: run  . tools/env.sh"; exit 1; }
 mkdir -p "$(dirname "$OUT")"
 TMP="${OUT%.mp4}.tmp.mp4"
+# audio already mastered as AAC (mux.sh) is copied: a second encode pushes the true peak above -1 dBTP
+if [ "$(ffprobe -v error -select_streams a:0 -show_entries stream=codec_name -of csv=p=0 "$IN")" = aac ]; then AUD="-c:a copy"; else AUD="-c:a aac -b:a 192k -ar 48000 -ac 2"; fi
 ffmpeg -y -loglevel error -i "$IN" \
   -vf "scale=1080:1920:flags=lanczos:out_range=tv:out_color_matrix=bt709,format=yuv420p" \
   -c:v libx264 -preset slow -crf "$CRF" -maxrate 8M -bufsize 16M -profile:v high -level:v 4.2 \
   -color_range tv -colorspace bt709 -color_primaries bt709 -color_trc bt709 \
-  -c:a aac -b:a 192k -ar 48000 -ac 2 \
+  $AUD \
   -movflags +faststart "$TMP"
 mv "$TMP" "$OUT"
 ffprobe -v error -show_entries format=duration,size,bit_rate -show_entries stream=codec_name,width,height,r_frame_rate \

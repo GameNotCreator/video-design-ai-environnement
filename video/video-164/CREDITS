@@ -1,0 +1,26 @@
+video-164 "27 tabs open": third-party material and licences
+
+Footage and voice
+- assets/footage.mp4, assets/voice.wav: clip supplied by the client (welockin-adhd-focus-raw.mp4), cut and interpolated to 30 fps. AI-generated person and voice.
+
+Music
+- Teenage Fever (Instrumental, reprod. Wocki Beats), Drake. File: assets/music/client-teenage-fever__*.mp3 (supplied by the client). RIGHTS NOT VERIFIED: commercial recording, may be muted
+  or claimed when posted. Without music: set "gain" to 0 in sound.json and run build.sh again.
+
+Product
+- App screens: https://welock.in (client's own product): Select apps, Lock in panel; timer, locked screen and sound bar redrawn from the demo video.
+- Logo: brand/welockin/logo-mascot.png. "Download on the App Store" badge: Apple, brand/welockin/app-store-badge.svg, used unmodified.
+  App Store is a trademark of Apple Inc. App icons shown on screen belong to their owners; shown as the apps being blocked.
+
+Pictures (public domain, from the Spawning PD12M dataset; files in tools/remotion/public/ugc3/)
+- squirrel: CC0 1.0, PD12M id cd676ad95f0468c798718b6693202fb4, https://pd12m.s3.us-west-2.amazonaws.com/images/d6f838df-e768-5916-a20e-054934c0750c.jpeg
+- cat-box: CC0 1.0, PD12M id 3f3153a92532cf569fcb8e7d88ce8a2a, https://pd12m.s3.us-west-2.amazonaws.com/images/0008e8a3-79a0-58a8-b817-e480cf5d0540.jpeg
+- rain: CC0 1.0, PD12M id dbaa69a32ee565a67bf9320e9d8de690, https://pd12m.s3.us-west-2.amazonaws.com/images/2dda56b4-6a0a-5040-81e2-aa1fc377717b.jpeg
+- forest: CC0 1.0, PD12M id 8ca5a3f2c3243f89c077f9de19f7acdd, https://pd12m.s3.us-west-2.amazonaws.com/images/0c2c56a7-b704-5489-9a7a-334adb61d223.jpeg
+- sunrise: CC0 1.0, PD12M id b90ff3bc78e569856627fccdd55229e5, https://pd12m.s3.us-west-2.amazonaws.com/images/4b80cc6a-1020-5518-8de1-d889ec639d97.jpeg
+
+Cut-out: MODNet portrait matting (ZHKKKe, Apache 2.0). Emoji: Noto Animated Emoji, Google, CC BY 4.0. Land outline of the globe: Natural Earth, public domain.
+Sound effects: synthesised in tools/ugc_mix.py.
+Fonts (SIL OFL 1.1 unless noted, licences in tools/remotion/public/fonts/): Figtree, Anton, EB Garamond, Archivo Black, Space Mono, Instrument Serif,
+Bricolage Grotesque, Bodoni Moda, Barlow Condensed.
+Code: tools/remotion/src/ugc3/ on Remotion (free licence up to 3 people).
