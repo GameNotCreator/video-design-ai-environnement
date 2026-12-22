@@ -15,7 +15,7 @@ Title (YouTube / TikTok title field): Doomscrolling is cooking your brain
 - Comments: on · Duet: off · Stitch: off
 - Content disclosure: "Your brand" on (commercialContent + brandOrganic: on promeut notre propre produit)
 - AI-generated content: **on** (personne et voix générées par IA)
-- Cover: 3.6 s (output/video-180_v1_poster.jpg) — à régler à la main sur chaque plateforme
+- Cover: 0.5 s (output/video-180_v1_poster.jpg) — à régler à la main sur chaque plateforme
 - Sound: original audio (contient un instrumental commercial de Drake : risque de réclamation ou de son coupé, surtout sur YouTube)
 - Langue : anglais ; réseaux et marque : après l'accord du client (docs/validation.md)
 
