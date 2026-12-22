@@ -18,7 +18,7 @@ const composition = await selectComposition({ serveUrl, id: `${process.env.UGC_C
 if (mode === "stills") {
   fs.mkdirSync(out, { recursive: true });
   const puppeteerInstance = await openBrowser("chrome", { browserExecutable, chromiumOptions });
-  for (const t of arg.split(",").map(Number)) await renderStill({ serveUrl, composition, inputProps, frame: Math.min(composition.durationInFrames - 1, Math.round(t * 30)), output: path.join(out, `${t.toFixed(2).padStart(6, "0")}.jpg`), imageFormat: "jpeg", jpegQuality: 88, scale: 0.4, puppeteerInstance });
+  for (const t of arg.split(",").map(Number)) await renderStill({ serveUrl, composition, inputProps, frame: Math.min(composition.durationInFrames - 1, Math.round(t * 30)), output: path.join(out, `${t.toFixed(2).padStart(6, "0")}.jpg`), imageFormat: "jpeg", jpegQuality: 88, scale: Number(process.env.UGC_SCALE ?? 0.4), puppeteerInstance });
   await puppeteerInstance.close({ silent: true });
 } else {
   const t0 = Date.now();
