@@ -1,43 +1,59 @@
 1
-00:00:00,000 --> 00:00:01,567
+00:00:00,033 --> 00:00:01,485
 That sh*t made me furious.
 
 2
-00:00:01,567 --> 00:00:06,933
-It was eating my time, my focus, my motivation, studying felt impossible.
+00:00:01,607 --> 00:00:03,656
+It was eating my time, my focus,
 
 3
-00:00:06,933 --> 00:00:09,233
-It wakes up with me, it sleeps with me,
+00:00:04,069 --> 00:00:06,838
+my motivation, studying felt impossible.
 
 4
-00:00:09,233 --> 00:00:10,733
-and it gives me nothing back.
+00:00:06,970 --> 00:00:09,233
+It wakes up with me, it sleeps with me,
 
 5
-00:00:10,733 --> 00:00:13,600
-I don't have a discipline problem, I have an access problem.
+00:00:09,276 --> 00:00:10,642
+and it gives me nothing back.
 
 6
-00:00:13,600 --> 00:00:15,733
-Now my apps go in a cage with WeLockIn
+00:00:10,773 --> 00:00:12,053
+I don't have a discipline problem,
 
 7
-00:00:15,733 --> 00:00:17,200
-until my exams are over,
+00:00:12,313 --> 00:00:13,413
+I have an access problem.
 
 8
-00:00:17,200 --> 00:00:20,067
-protected by a code only my best friend has.
+00:00:13,653 --> 00:00:15,730
+Now my apps go in a cage with WeLockIn
 
 9
-00:00:20,067 --> 00:00:21,433
-No unboxing early.
+00:00:15,773 --> 00:00:17,100
+until my exams are over,
 
 10
-00:00:21,433 --> 00:00:22,967
-my focus is coming back.
+00:00:17,240 --> 00:00:19,760
+protected by a code only my best friend
 
 11
-00:00:22,967 --> 00:00:26,033
-If you need that too, get WeLockIn on the App Store.
+00:00:19,760 --> 00:00:20,020
+has.
+
+12
+00:00:20,119 --> 00:00:21,281
+No unboxing early.
+
+13
+00:00:21,472 --> 00:00:22,953
+my focus is coming back.
+
+14
+00:00:23,017 --> 00:00:25,537
+If you need that too, get WeLockIn on the
+
+15
+00:00:25,537 --> 00:00:25,937
+App Store.

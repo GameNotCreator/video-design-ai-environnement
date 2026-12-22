@@ -1,35 +1,47 @@
 1
-00:00:00,000 --> 00:00:01,200
+00:00:00,053 --> 00:00:01,148
 Did you check this new app?
 
 2
-00:00:01,200 --> 00:00:03,800
+00:00:01,243 --> 00:00:03,762
 WeLockIn locks my apps until the timer ends.
 
 3
-00:00:03,800 --> 00:00:06,267
-You can't open them, and you can't switch the lock off.
+00:00:03,840 --> 00:00:05,520
+You can't open them, and you can't switch
 
 4
-00:00:06,267 --> 00:00:08,733
-When the time comes, my distractions block themselves.
+00:00:05,520 --> 00:00:06,120
+the lock off.
 
 5
-00:00:08,733 --> 00:00:11,033
-Same timer, everyone's distractions blocked.
+00:00:06,307 --> 00:00:08,167
+When the time comes, my distractions block
 
 6
-00:00:11,033 --> 00:00:14,400
-protected by a code I gave to my best friend, I can't cheat it,
+00:00:08,167 --> 00:00:08,607
+themselves.
 
 7
-00:00:14,400 --> 00:00:16,067
-It even has ambient sounds,
+00:00:08,773 --> 00:00:10,833
+Same timer, everyone's distractions blocked.
 
 8
-00:00:16,067 --> 00:00:17,500
-My evenings are mine again.
+00:00:11,070 --> 00:00:13,108
+protected by a code I gave to my best friend,
 
 9
-00:00:17,500 --> 00:00:19,400
+00:00:13,303 --> 00:00:14,400
+I can't cheat it,
+
+10
+00:00:14,453 --> 00:00:15,949
+It even has ambient sounds,
+
+11
+00:00:16,127 --> 00:00:17,227
+My evenings are mine again.
+
+12
+00:00:17,537 --> 00:00:19,210
 Get WeLockIn on the App Store.
