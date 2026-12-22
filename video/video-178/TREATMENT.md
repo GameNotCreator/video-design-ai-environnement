@@ -8,7 +8,7 @@ Structures envisagées pour la prise : 1) démo de l'app sur un seul téléphone
 
 Beats (secondes du montage)
 - 0,0 hook : la chouette, « you, 2:47 am », compteur 46
-- 0,9 swipe : lui (47)
+- 0,9 swipe : lui (47), « there’s a name for that. » derrière sa tête
 - 4,6 swipe : le boxer, popcorn brain (48)
 - 5,9 le feed recule : il est une vidéo parmi quinze, le compteur s’emballe
 - 9,1 real life : le paresseux, barre de lecture qui n’avance pas
