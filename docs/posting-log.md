@@ -918,3 +918,17 @@ légende et cover tirées de `output/video-N_vK_tiktok.md` ; titre écrit ici po
 Contrôle : relecture des 4 marques dans Metricool après création, 8 h pile entre deux posts d'une même marque à partir du 23/12
 (avec 154, 157, 158 et 159 v2, déjà programmées), 3 posts par jour au plus. Fin de file : Welockin et Welockin4 le 25/12 09:00,
 Welockin3 le 26/12 11:00, Welockin2 le 26/12 13:00.
+
+### 23/12 (00:27) : 175, 186, 187 et 188, comptes choisis par le client
+
+Au premier créneau libre de chaque marque, 8 h après le post précédent. Média épinglé sur 9711249 (175) et cbd27c6 (186 à 188), vérifié 200.
+Titres de 186, 187 et 188 écrits ici (absents de leur fiche). Étiquette « contenu IA » activée.
+
+| Date (Zurich) | Vidéo | Marque | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|---|
+| 2026-12-25 17:00 | video-186 v1 | Welockin (8360223) | TikTok + YouTube Short | 481451981 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=780686302295180542 |
+| 2026-12-25 17:00 | video-175 v1 | Welockin4 (8942506) | Instagram Reel + TikTok + YouTube Short | 481452045 | https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=7710439187386090036 |
+| 2026-12-26 19:00 | video-188 v1 | Welockin3 (8650494) | Instagram Reel + TikTok + YouTube Short | 481452123 | https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-263471385858324989 |
+| 2026-12-26 21:00 | video-187 v1 | Welockin2 (8497660) | Instagram Reel + TikTok + YouTube Short | 481452186 | https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-8125657966335342016 |
+
+Fin de file après cet ajout : Welockin et Welockin4 le 25/12 17:00, Welockin3 le 26/12 19:00, Welockin2 le 26/12 21:00.
