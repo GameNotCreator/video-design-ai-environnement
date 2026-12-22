@@ -1,0 +1,26 @@
+video-168: third-party material
+
+Speaker: take supplied by the client (AI-generated presenter, client's own prompt and script).
+Edit structure: after a reference ad supplied by the client; none of its pictures, sound, names or characters are used.
+
+Photographs (Open Images dataset, Flickr, CC BY 2.0: https://creativecommons.org/licenses/by/2.0/). Attribution is required:
+- "Misty Road" by Leszek Kozlowski, CC BY 2.0, https://www.flickr.com/photos/bilk/2531012499 (cropped, regraded; file f1f26b2f9caa6037.jpg)
+- "Rooksdown in the mist" by Charles D P Miller, CC BY 2.0, https://www.flickr.com/photos/cdpm/6368383163 (cropped, regraded; file 0bd3d413eb90a326.jpg)
+- "DSC03232" by jaido2012, CC BY 2.0, https://www.flickr.com/photos/61131881@N08/5562814307 (cropped, regraded; file bb8e4cf0385bb22a.jpg)
+- "L'homme qui marche" by esyckr, CC BY 2.0, https://www.flickr.com/photos/lifestar/6132959519 (cropped, regraded; file 22aca783bb6470af.jpg)
+- "Pause" by Emmanuel Zensz, CC BY 2.0, https://www.flickr.com/photos/emmanuelzensz/15015869828 (cropped, regraded; file d32e6abb4018fc0b.jpg)
+- "Livres Ouverts" by martingreffe, CC BY 2.0, https://www.flickr.com/photos/splinter66/3999757899 (cropped, regraded; file 9e6dcbec738debb7.jpg)
+- "No love lost, no love found" by Simon Li, CC BY 2.0, https://www.flickr.com/photos/sevenhungrybadgers/5323642674 (cropped, regraded; file a92b40d572a2af0d.jpg)
+- "#Huasteca #sinCuerdas #noRopes #rockClimb" by El Garro, CC BY 2.0, https://www.flickr.com/photos/24292386@N08/8328581888 (cropped, regraded; file 8e7005f4933e2b6b.jpg)
+- "BU &quot;suspicious package&quot; text" by Mark Zastrow, CC BY 2.0, https://www.flickr.com/photos/alshain49/8657097562 (cropped, regraded; file 232c131b2a688b96.jpg)
+- "140604 M pl Lycksele399" by Region Västerbotten, CC BY 2.0, https://www.flickr.com/photos/regionvasterbotten/14374422053 (cropped, regraded; file 40c3540c8c703e75.jpg)
+- "Reacting to the Past Conference 2010" by Anthony Crider, CC BY 2.0, https://www.flickr.com/photos/acrider/4739755387 (cropped, regraded; file 4f5fc0fb382ef886.jpg)
+- "Dimma" by Frugan, CC BY 2.0, https://www.flickr.com/photos/frugan/2048350460 (cropped, regraded; file d0730dc159468c5e.jpg)
+
+Animals in the phone feeds: public domain (PD12M), files from tools/remotion/public/ugc3 (see CREDITS of video-160 to 166).
+Brain surface: fsaverage5 (FreeSurfer), as shipped with nilearn (BSD-3). Rendered in Blender 5.3 (bpy).
+Cut-out: Robust Video Matting (GPL-3.0 tool). Face restoration: Real-ESRGAN general-x4v3 (BSD-3).
+App icons: Simple Icons (CC0). Names and logos belong to their owners, shown only as apps the product can block or that stay on the phone.
+"Download on the App Store" badge: Apple, unmodified.
+Fonts: Lexend, Figtree, EB Garamond (SIL OFL, licences in fonts/).
+Music and effects: original, synthesised in mix.py.
