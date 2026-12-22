@@ -6,7 +6,7 @@ Format : montage d'un clip face caméra (demande du client), pas un film pixel a
 
 Beats (secondes du montage)
 - 0,0 hook : I pay thousands to watch TikTok, éventail de billets derrière sa tête
-- 2,1 €€€€
+- 2,1 THOUSANDS, gros plan
 - 2,9 le ticket s'imprime : 1 x degree, TikTok, lectures, refund lol no
 - 8,3 mème : La Danse de la mariée (Bruegel, vers 1566) en LIVE, strangers dancing
 - 10,6 image rouge, bip sur le gros mot

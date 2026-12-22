@@ -120,7 +120,7 @@ const Line: React.FC<{ a: number; l: string; r: string; red?: boolean }> = ({ a,
 const Bars: React.FC<{ a: number; h: number }> = ({ a, h }) => { const t = useT(); return <>{[0, 1, 2, 3, 4, 5].map((i) => { const p = ease(t, a + i * 0.07, 0.13); return <div key={i} style={{ position: "absolute", left: 178 + i * 132, top: -h + h * p - 20, width: 34, height: h + 20, borderRadius: 12, background: "linear-gradient(90deg,#3c3a38,#c9c4bb 38%,#7d7871 62%,#262422)", boxShadow: "0 14px 26px rgba(0,0,0,.45)" }} />; })}{[0.16, 0.8].map((q, i) => <div key={i} style={{ position: "absolute", left: 140, top: 210 + h * q * 0.9, width: 800 * ease(t, a + 0.42, 0.14), height: 34, borderRadius: 12, background: "linear-gradient(180deg,#c9c4bb,#5b5752 70%,#262422)" }} />)}</>; };
 export const E162: React.FC = () => {
   const t = useT(), id = "162", w = (x: string, k = 0) => say(id, x, k), D = seg(id, "cage")[0], end = T3[id].end, th = seg(id, "thousands")[0], so = seg(id, "some")[0], da = seg(id, "dance")[0], tu = w("tuition"), fu = seg(id, "furious")[0], fr = w("furious"), cg = w("cage"), un = w("until"), fut = seg(id, "future")[0], ct = seg(id, "cta")[0], bp = beat(t, D, 140.3, 2), b2 = beat(t, tu, 140.3, 1);
-  const s = cam(id, t, { pay: { z: 1.0, ty: 2000, push: 0.02 }, thousands: { z: 1.34, ty: 780, push: 0.08 }, dance: { z: 1.2 }, furious: { z: 1.22, push: 0.14 }, future: { z: 1.06, push: 0.03 }, cta: { z: 1.2 } });
+  const s = cam(id, t, { pay: { z: 1.0, ty: 2000, push: 0.02 }, thousands: { z: 1.24, ty: 440, push: 0.05 }, dance: { z: 1.2 }, furious: { z: 1.22, push: 0.14 }, future: { z: 1.06, push: 0.03 }, cta: { z: 1.2 } });
   const k1 = shake(t, th + 0.06, 1.1), k2 = shake(t, fr, 1.6, 0.6), k3 = shake(t, cg + 0.1, 0.7), sk = [k1[0] + k2[0] + k3[0], k1[1] + k2[1] + k3[1]];
   const fan = (x: number, y: number, r: number, i: number, sc = 1) => <Img key={i} src={g3("euros.webp")} style={{ position: "absolute", left: x - 310 * sc, top: y - 223 * sc, width: 620 * sc, transform: `rotate(${r + 5 * Math.sin(t * 3 + i)}deg) scale(${t < 0.02 ? 1 : 0.92 + 0.08 * ease(t, 0, 0.3)})`, filter: "drop-shadow(0 18px 30px rgba(0,0,0,.4))" }} />;
   return (
@@ -128,7 +128,7 @@ export const E162: React.FC = () => {
       <On a={0} b={so}><Deep id={id} o={0.4} shot={s}>
         <On a={0} b={th}>{fan(190, 640, -34, 0)}{fan(890, 640, 30, 1)}{fan(540, 420, -4, 2, 1.1)}</On>
       </Deep>
-        <On a={th} b={so}><Box x={-60} y={1240} w={1130} s={{ textAlign: "center", font: `400 134px/1 ${BLK}`, letterSpacing: -8, color: "#f5d13d", WebkitTextStroke: "18px #14110c", paintOrder: "stroke fill", transform: `rotate(-4deg) scale(${mix(1.6, 1, ease(t, th + 0.04, 0.14))})` }}>THOUSANDS</Box></On>
+        <On a={th} b={so}><Box x={-60} y={1300} w={1130} s={{ textAlign: "center", font: `400 134px/1 ${BLK}`, letterSpacing: -8, color: "#f5d13d", WebkitTextStroke: "18px #14110c", paintOrder: "stroke fill", transform: `rotate(-4deg) scale(${mix(1.6, 1, ease(t, th + 0.04, 0.14))})` }}>THOUSANDS</Box></On>
         <On a={0} b={th}><Box x={62} y={1120} w={880} s={{ textAlign: "center", transform: "rotate(-2.5deg)" }}><span style={{ font: `400 88px/1.25 ${BLK}`, letterSpacing: -4, color: "#14110c", background: "#f5d13d", boxDecorationBreak: "clone", WebkitBoxDecorationBreak: "clone", padding: "4px 26px 12px" }}>I pay thousands<br />to watch TikTok</span></Box></On></On>
       <On a={so} b={da}>
         <AbsoluteFill style={{ background: `radial-gradient(circle, rgba(255,255,255,.10) 3px, transparent 3.5px) 0 0/48px 48px, ${G}` }} />
