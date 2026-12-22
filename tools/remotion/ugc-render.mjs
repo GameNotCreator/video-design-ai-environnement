@@ -8,8 +8,8 @@ import { openBrowser, renderMedia, renderStill, selectComposition } from "@remot
 const [mode, id, out, arg] = process.argv.slice(2);
 const root = path.dirname(new URL(import.meta.url).pathname);
 const alias = (c) => ({ ...c, resolve: { ...c.resolve, alias: { ...(c.resolve?.alias ?? {}), "@": path.join(root, "src") } } });
-const serveUrl = process.env.UGC_BUNDLE && fs.existsSync(path.join(process.env.UGC_BUNDLE, "index.html")) ? process.env.UGC_BUNDLE : await bundle({ entryPoint: path.join(root, "src/index.ts"), webpackOverride: alias, outDir: process.env.UGC_BUNDLE });
-if (mode === "bundle") process.exit(0);
+const serveUrl = process.env.UGC_BUNDLE && fs.existsSync(path.join(process.env.UGC_BUNDLE, "index.html")) ? process.env.UGC_BUNDLE : await bundle({ entryPoint: path.join(root, "src/index.ts"), webpackOverride: alias, outDir: process.env.UGC_BUNDLE, symlinkPublicDir: true });
+if (mode === "bundle") process.exit(0); // remove UGC_BUNDLE first to rebuild
 const browserExecutable = process.env.REMOTION_CHROME ?? "/opt/pw-browsers/chromium";
 const chromiumOptions = { gl: "swiftshader" };
 const inputProps = { id, ...(process.env.UGC_BADGE ? { badge: process.env.UGC_BADGE } : {}) };

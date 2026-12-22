@@ -1,5 +1,6 @@
 import { Composition } from "remotion";
 import { HookCard, hookCardSchema } from "./HookCard";
+import { EDITS3, duration3 } from "./ugc3";
 import { DEFS2, Edit2, duration2 } from "./ugc2/edits2";
 import { DEFS, UgcEdit, durationOf } from "./ugc/edits";
 
@@ -11,6 +12,9 @@ export const RemotionRoot: React.FC = () => (
   ))}
   {Object.keys(DEFS2).map((id) => (
     <Composition key={id} id={`ugc2-${id}`} component={Edit2} width={1080} height={1920} fps={30} durationInFrames={duration2(id)} defaultProps={{ id }} />
+  ))}
+  {Object.entries(EDITS3).map(([id, c]) => (
+    <Composition key={id} id={`ugc3-${id}`} component={c} width={1080} height={1920} fps={30} durationInFrames={duration3(id)} />
   ))}
   <Composition
     id="HookCard"

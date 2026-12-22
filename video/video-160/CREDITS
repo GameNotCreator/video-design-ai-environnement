@@ -1,0 +1,24 @@
+video-160 "Someone wants your spot": third-party material and licences
+
+Footage and voice
+- assets/footage.mp4, assets/voice.wav: clip supplied by the client (welockin-rival-raw.mp4), cut and interpolated to 30 fps. AI-generated person and voice.
+
+Music
+- Cameras (Instrumental), Drake. File: assets/music/client-cameras__*.mp3 (supplied by the client). RIGHTS NOT VERIFIED: commercial recording, may be muted
+  or claimed when posted. Without music: set "gain" to 0 in sound.json and run build.sh again.
+
+Product
+- App screens: https://welock.in (client's own product): Select apps, Lock in panel; timer, locked screen and sound bar redrawn from the demo video.
+- Logo: brand/welockin/logo-mascot.png. "Download on the App Store" badge: Apple, brand/welockin/app-store-badge.svg, used unmodified.
+  App Store is a trademark of Apple Inc. App icons shown on screen belong to their owners; shown as the apps being blocked.
+
+Pictures (public domain, from the Spawning PD12M dataset; files in tools/remotion/public/ugc3/)
+- turtle: CC0 1.0, PD12M id 16f6e267bfd3313ef1cb764947ed487f, https://pd12m.s3.us-west-2.amazonaws.com/images/ceb08b51-d669-536a-8a36-67c8505d1c24.jpeg
+- cat-stare: CC0 1.0, PD12M id 140160a3a6dde81c4a1fe5e84102c0c6, https://pd12m.s3.us-west-2.amazonaws.com/images/654a230a-05e3-572a-89c0-8970f8b01083.jpeg
+- boilly: CC0 1.0, PD12M id 3c748c110df160d2ba2e1d62f4252a4e, https://pd12m.s3.us-west-2.amazonaws.com/images/f3cff79f-2e5a-576e-aefe-4c99b784126d.jpeg
+
+Cut-out: MODNet portrait matting (ZHKKKe, Apache 2.0). Emoji: Noto Animated Emoji, Google, CC BY 4.0. Land outline of the globe: Natural Earth, public domain.
+Sound effects: synthesised in tools/ugc_mix.py.
+Fonts (SIL OFL 1.1 unless noted, licences in tools/remotion/public/fonts/): Figtree, Anton, EB Garamond, Archivo Black, Space Mono, Instrument Serif,
+Bricolage Grotesque, Bodoni Moda, Barlow Condensed.
+Code: tools/remotion/src/ugc3/ on Remotion (free licence up to 3 people).

@@ -57,6 +57,18 @@ frame by frame (`bake.py`: one light per video), then placed in a drawn set. The
 another timbre with the same timing (`refs.py`, `vc.py`: synthetic reference voices only), `track.py` keeps a walking head centred.
 `sh video/video-N/build_v2.sh master` rebuilds everything from `video/video-N/assets/`.
 
+## Third batch, raw clips (video-160 to 166, 22/12)
+
+`src/ugc3/` (kit3.tsx, edits3a.tsx, edits3b.tsx) + `tools/ugc3/`. The speaker keeps the real room and voice; type goes between the
+room and the head, slides carry a pop-out card of the speaker, app screens are redrawn sharp, pictures are public domain (PD12M).
+
+1. `timeline.py`: cut list (seconds of the clip) → voice, word times, `timeline.json`. Needs `UGC3_WORK/raw/<clip>.mp4` and `.words.json`
+   (faster-whisper). Check the cut voice with a second transcription: AI clips swallow words ("Down WeLockIn", "Nike up").
+2. `cut.sh`: picture of each phrase, 24 → 30 fps by motion interpolation. 3. `bake.py <id>`: grade, frames, MODNet cut-out, head positions;
+   then `heads.py`. 4. `cues.py`: music drop and effects from the same word times → `video/video-N/sound.json`.
+5. `rm -rf $UGC_BUNDLE; node ugc-render.mjs bundle x x`, then `tools/ugc3/stills.sh <id> out.jpg t1,t2,…` to look at any moment (1 s a frame).
+6. `sh video/video-N/build.sh master` then `deliver 1`. Frames live in `public/work/` (not committed): `build.sh frames` makes them again.
+
 ## Files
 
 | Path | What |
