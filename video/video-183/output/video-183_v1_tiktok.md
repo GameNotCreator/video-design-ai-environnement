@@ -13,7 +13,7 @@ Characters: 276 / 2200
 - Comments: on · Duet: off · Stitch: off
 - Content disclosure: "Your brand" on (commercialContent + brandOrganic)
 - AI-generated content: ON (the presenter and the illustrations are AI-generated; TikTok requires the label for realistic people)
-- Cover: 0:01.5 (output/video-183_v1_poster.jpg), to set by hand on each platform
+- Cover: 0:01.1 (output/video-183_v1_poster.jpg), to set by hand on each platform
 - Sound: original audio
 
 ## On-screen hook (0–3 s)

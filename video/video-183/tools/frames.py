@@ -23,6 +23,7 @@ def at(p):
     if u<.06: return F[i]
     if u>.94: return F[i+1]
     a,b=F[i],F[i+1]; ga,gb=cv2.cvtColor(a,6),cv2.cvtColor(b,6); fl=dis.calc(ga,gb,None); bl=dis.calc(gb,ga,None)
+    if np.percentile(np.hypot(fl[...,0],fl[...,1]),99.3)>15: return a if u<.5 else b                # fast gesture: a real frame, an in-between would tear
     gy,gx=np.mgrid[0:a.shape[0],0:a.shape[1]].astype(np.float32)
     wa=cv2.remap(a,gx-fl[...,0]*u,gy-fl[...,1]*u,1,borderMode=1).astype(np.float32); wb=cv2.remap(b,gx-bl[...,0]*(1-u),gy-bl[...,1]*(1-u),1,borderMode=1).astype(np.float32)
     return (wa*(1-u)+wb*u).round().astype(np.uint8)

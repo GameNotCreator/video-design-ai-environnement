@@ -15,11 +15,13 @@ M=np.array(M,float); N=len(M)
 CUT=[450,518,689,763,841,1039,1119,1206]                          # hard cuts already in the take: the picture never shows the frame before one
 def pic(m):
     for c in CUT:
-        if c-3<=m<c and np.any((M>=c)&(M<c+3)) and not np.any((M>=c-8)&(M<c-3)): m=c
+        if c-3<=m<c and np.any((M>=c)&(M<c+3)) and not np.any((M>=c-5)&(M<c-3)): m=c
     if m<763: return m
     if m<841: return 763+(m-763)*60/77
     return m-17
-P=np.array([pic(m) for m in M]); np.save(H+'/out/seq.npy',P)
+P=np.array([pic(m) for m in M])
+k=int(np.argmax(M>=763)); P[k:k+7]=[763,764,765,766,767,767.45,768]    # the hand flies up: real frames, no in-betweens
+np.save(H+'/out/seq.npy',P)
 at=lambda m:int(np.argmax(M>=m-.01))                              # output frame of the source frame m
 w={}; 
 for i,(x,a,b) in enumerate(W): w.setdefault(x,[]).append(a)
