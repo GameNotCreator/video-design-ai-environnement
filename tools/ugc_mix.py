@@ -1,0 +1,74 @@
+"""Sound of a UGC edit (video-153 …): cleaned voice, one library track whose drop lands on the reveal, synced effects.
+usage: ugc_mix.py <video dir>   reads <dir>/sound.json and <dir>/assets/voice.m4a, writes <dir>/out/mix.wav (48 kHz)
+sound.json: dur, end (end card), reveal, music {id, drop, gain}, sfx [[t, name, gain], …]"""
+import json, os, subprocess, sys
+import numpy as np
+from scipy.signal import butter, sosfilt, sosfiltfilt
+HERE = os.path.abspath(sys.argv[1]); STUDIO = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
+import glob
+SR = 48000; J = json.load(open(os.path.join(HERE, 'sound.json'))); N = int(J['dur'] * SR); R = np.random.default_rng(7)
+def load(f, ss=0, d=None, af='anull', ch=2):
+    c = ['ffmpeg', '-v', 'error', '-ss', str(max(0, ss))] + (['-t', str(d)] if d else []) + ['-i', f, '-af', af, '-ac', str(ch), '-ar', str(SR), '-f', 'f32le', '-']
+    return np.frombuffer(subprocess.run(c, capture_output=True, check=True).stdout, np.float32).reshape(-1, ch).astype(np.float64)
+def T(d): return np.arange(int(d * SR)) / SR
+def flt(x, f, kind): return sosfilt(butter(2, f, kind, fs=SR, output='sos'), x)
+def nz(d): return R.standard_normal(int(d * SR))
+def n1(x): return x / (np.abs(x).max() + 1e-9)
+def sweep(d, a, b, w=.6):   # noise through a moving band: overlap-added 20 ms grains
+    x = nz(d); y = np.zeros_like(x); h = int(.01 * SR); win = np.hanning(2 * h)
+    for i in range(0, len(x) - 2 * h, h):
+        f = a * (b / a) ** (i / len(x)); y[i:i + 2 * h] += flt(x[i:i + 2 * h] * win, [f * (1 - w / 2), min(f * (1 + w / 2), 20000)], 'band')
+    return y
+def s_whoosh(): t = T(.42); return n1(sweep(.42, 500, 5200) [:len(t)] * np.sin(np.pi * np.clip(t / .42, 0, 1)) ** 1.6)
+def s_pop(): t = T(.11); return n1(np.sin(2 * np.pi * np.cumsum(420 + 900 * (t / .11)) / SR) * np.exp(-t / .03))
+def s_boom():
+    t = T(1.5); f = 44 + 90 * np.exp(-t / .05); b = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / .42)
+    return n1(np.tanh(3.2 * b) + .35 * flt(nz(1.5), 900, 'low') * np.exp(-t / .05))
+def s_stamp(): t = T(.35); return n1(np.sin(2 * np.pi * np.cumsum(70 + 130 * np.exp(-t / .02)) / SR) * np.exp(-t / .07) + .6 * flt(nz(.35), 2400, 'low') * np.exp(-t / .018))
+def bell(f, d, tau): t = T(d); return np.sin(2 * np.pi * f * t) * np.exp(-t / tau) + .35 * np.sin(2 * np.pi * 2.76 * f * t) * np.exp(-t / (tau * .35))
+def s_notif(): x = np.zeros(int(.7 * SR)); a = bell(1318, .5, .1); b = bell(1760, .55, .14); x[:len(a)] += a; k = int(.1 * SR); x[k:k + len(b)] += b[:len(x) - k]; return n1(x)
+def s_ding(): return n1(bell(2093, 1.1, .3))
+def s_tick(): t = T(.05); return n1(flt(nz(.05), [2200, 6000], 'band') * np.exp(-t / .006) + .6 * np.sin(2 * np.pi * 1900 * t) * np.exp(-t / .008))
+def s_lock():
+    x = np.zeros(int(.4 * SR))
+    for at, f, g in ((0, 2600, .6), (.075, 1500, 1.)):
+        t = T(.25); c = (np.sin(2 * np.pi * f * t) + .7 * np.sin(2 * np.pi * f * 1.53 * t) + .5 * np.sin(2 * np.pi * f * 2.31 * t)) * np.exp(-t / .022) + 1.3 * flt(nz(.25), 3000, 'high') * np.exp(-t / .006) + .9 * np.sin(2 * np.pi * 160 * t) * np.exp(-t / .03)
+        k = int(at * SR); x[k:k + len(c)] += g * c
+    return n1(x)
+def s_clank():
+    t = T(1.1); x = sum(g * np.sin(2 * np.pi * f * t) * np.exp(-t / d) for f, g, d in ((212, 1, .25), (563, .8, .3), (941, .6, .22), (1487, .5, .16), (2310, .35, .1)))
+    return n1(x + 1.4 * flt(nz(1.1), 1800, 'high') * np.exp(-t / .012) + 1.2 * np.sin(2 * np.pi * 58 * t) * np.exp(-t / .12))
+def s_scratch():
+    d = .42; t = T(d); r = np.abs(np.sin(2 * np.pi * 3.1 * t + .4)); x = nz(d); y = np.zeros_like(x); h = 240; w = np.hanning(2 * h)
+    for i in range(0, len(x) - 2 * h, h): f = 500 + 3800 * r[i]; y[i:i + 2 * h] += flt(x[i:i + 2 * h] * w, [f * .8, f * 1.25], 'band')
+    return n1(y * (r ** .7) * np.clip((d - t) / .05, 0, 1))
+def s_error(): t = T(.5); return n1(np.sign(np.sin(2 * np.pi * 155 * t)) * ((t % .24) < .17) * np.clip((.45 - t) * 30, 0, 1)) * .8
+def s_riser(): t = T(.9); return n1((sweep(.9, 300, 7000, .5) + 0) * (t / .9) ** 2.2)
+def s_ticks(): x = np.zeros(int(1.3 * SR)); k = s_tick(); [x.__setitem__(slice(int(q * SR), int(q * SR) + len(k)), x[int(q * SR):int(q * SR) + len(k)] + k) for q in np.arange(0, 1.2, .085)]; return x
+def s_siren(): t = T(.8); return n1(np.tanh(2 * np.sin(2 * np.pi * np.cumsum(np.where((t % .4) < .2, 880, 660)) / SR))) * np.clip((.8 - t) * 12, 0, 1) * .8
+def s_chime(): x = np.zeros(int(2.2 * SR)); [x.__setitem__(slice(int(q * SR), int(q * SR) + int(1.6 * SR)), x[int(q * SR):int(q * SR) + int(1.6 * SR)] + bell(f, 1.6, .5)) for q, f in ((0, 784), (.1, 988), (.2, 1175), (.32, 1568))]; return n1(x)
+def s_type(): x = np.zeros(int(.6 * SR)); k = s_tick(); [x.__setitem__(slice(int(q * SR), int(q * SR) + len(k)), k) for q in (0, .13, .25, .38)]; return x
+
+# voice: rumble out, a little presence, gentle compression, −17 LUFS before the final master
+v = load(os.path.join(HERE, 'assets/voice.m4a'), ch=1, af='highpass=f=85,equalizer=f=280:t=q:w=1:g=-2,equalizer=f=3600:t=q:w=1.1:g=2.5,acompressor=threshold=-20dB:ratio=3:attack=6:release=90:makeup=2,loudnorm=I=-17:TP=-2:LRA=7')[:, 0]
+v = np.pad(v, (0, max(0, N - len(v))))[:N]
+env = np.sqrt(sosfiltfilt(butter(1, 5, fs=SR, output='sos'), v ** 2).clip(0)); duck = 1 - .5 * np.clip(env / .05, 0, 1)
+# music: its drop on the reveal; before it, muffled; 0.16 s of air just before the hit
+M = J['music']; f = glob.glob(os.path.join(STUDIO, f"assets/music/{M['id']}__*.mp3"))[0]; rev = J['reveal']; ss = M['drop'] - rev
+m = load(f, ss, J['dur'] + 1); m = np.vstack([np.zeros((int(max(0, -ss) * SR), 2)), m]); m = np.pad(m, ((0, max(0, N - len(m))), (0, 0)))[:N]
+k = int(rev * SR); post = m[k:k + 8 * SR]; m = m / (np.sqrt((post ** 2).mean()) + 1e-9) * 10 ** (-26 / 20) * M.get('gain', 1)
+pre = np.stack([sosfilt(butter(2, 900, fs=SR, output='sos'), m[:, c]) for c in range(2)], 1); prms = np.sqrt((pre[:k] ** 2).mean()) + 1e-9
+pre *= min(4, 10 ** (-30 / 20) / prms); x = np.arange(N) / SR
+g = np.clip((x - rev) / .012, 0, 1)[:, None]; mus = pre * (1 - g) + m * g; mus *= (1 - np.clip((x - rev + .18) / .03, 0, 1) * (x < rev))[:, None]
+e = J['end']; lift = 1 + 1.5 * np.clip((x - e) / .25, 0, 1); mus *= (duck * lift * np.clip((J['dur'] - x) / .7, 0, 1) * np.clip(x / .05, 0, 1))[:, None]
+fx = np.zeros((N + 3 * SR, 2)); cache = {}
+for i, (t, name, gain) in enumerate(J['sfx']):
+    s = cache.setdefault(name, globals()['s_' + name]()); a = int(max(0, t) * SR); pan = (0, -.18, .18)[i % 3] if name in ('pop', 'whoosh', 'notif', 'tick') else 0
+    fx[a:a + len(s), 0] += s * gain * (1 - pan) * .32; fx[a:a + len(s), 1] += s * gain * (1 + pan) * .32
+wet = np.stack([sosfilt(butter(2, 5000, fs=SR, output='sos'), np.convolve(fx[:, c], (nz(.5) * np.exp(-T(.5) / .11))[::1], 'full')[:len(fx)]) if False else fx[:, c] for c in range(2)], 1)
+out = v[:, None] + mus + wet[:N]; out = np.tanh(out * 1.02)
+os.makedirs(os.path.join(HERE, 'out'), exist_ok=True)
+import soundfile as sf
+sf.write(os.path.join(HERE, 'out/mix.wav'), out.astype(np.float32), SR, subtype='FLOAT')
+db = lambda y: 20 * np.log10(np.sqrt((y ** 2).mean()) + 1e-9)
+print(os.path.basename(HERE), f"voice {db(v[:int(e*SR)]):.1f} music pre {db(mus[:k]):.1f} post {db(mus[k:int(e*SR)]):.1f} end {db(mus[int(e*SR):]):.1f} fx {db(wet[:N]):.1f} dBFS, music from {ss:.2f}s")

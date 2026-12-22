@@ -1,0 +1,21 @@
+# video-153 « Partiels de janvier » — traitement (montage UGC)
+
+Logline : Une étudiante en plein mois de janvier : TikTok lui mange son temps, ses potes et elle s'enferment dehors ensemble.
+
+Format : montage d'un clip face caméra (demande du client), pas un film pixel art. Silences coupés, recadrages au rythme de la
+voix, slides et vrais écrans de l'appli, mèmes maison, sous-titres mot à mot, carte de fin avec le badge App Store.
+
+Beats (secondes du film)
+- 0 titre PARTIELS EN JANVIER, tête de mort sur « merde »
+- 2,6 slide : le fil TikTok défile au-dessus d'elle
+- 4,4 la mascotte passe la tête : « toi aussi, hein ? »
+- 7,1 logo WeLockIn + drop musical
+- 8,0 la vraie appli : on choisit la durée
+- 10,3 mème « Moi à 22h : allez, juste un TikTok », puis tampon NON.
+- 13,6 notifications des potes : « on t'a vue », « RETOURNE BOSSER »
+- 17,8 badge App Store, puis carte de fin (18,9)
+
+Son : voix du clip ; HYFR (instrumental), Drake ft. Lil Wayne, étouffée avant 7.12 s puis pleine, son drop calé sur ce moment (43.25 s du morceau) ;
+effets synthétisés (sound.json, tools/ugc_mix.py) ; −14 LUFS, true peak ≤ −1 dBTP.
+Vrais écrans : vidéo de démonstration et captures de welock.in. Les notifications des potes (Rose, Léa, Sam) sont des illustrations écrites pour le montage, pas des captures de l'appli.
+Règles de zone sûre respectées : texte dans x 60 à 940, y 210 à 1480.

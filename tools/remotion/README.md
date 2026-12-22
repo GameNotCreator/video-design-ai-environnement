@@ -37,6 +37,19 @@ Installed: `cooling-type` (typewriter hook line that cools from hot to ink, one 
 **Local change**: it loads the brand fonts from `public/fonts/` (`src/lib/brand-fonts.ts`) instead of Google Fonts,
 so a render never depends on a font download.
 
+## UGC edits (talking-head clips, 22/12)
+
+`src/ugc/kit.tsx` (captions word by word, slides, app demo, memes, notifications, end card with the App Store badge),
+`src/ugc/edits.tsx` (one definition per video: camera cuts, slides, stickers), `words.json` (word timings), `cuts.json`.
+
+1. Cut the silences of the clip and make it 1080×1920 at 30 fps → `video/video-N/assets/footage.mp4` + `voice.m4a`;
+   word timings with faster-whisper → `words.json` (correct the text by hand).
+2. Add the video to `DEFS` in `edits.tsx`; check frames with `node ugc-render.mjs stills N outDir 0.5,2,…`.
+3. Sound: `video/video-N/sound.json` (music, drop, effects), mixed by `tools/ugc_mix.py`.
+4. `sh video/video-N/build.sh master && sh video/video-N/build.sh deliver K` (about 2.5 min for 22 s on 4 cores).
+
+Slides that cover the picture need the backdrop colour (`Backdrop`): without it black shows for 3–5 frames on each cut.
+
 ## Files
 
 | Path | What |

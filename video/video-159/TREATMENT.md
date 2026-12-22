@@ -1,0 +1,21 @@
+# video-159 « Lock in together » — traitement (montage UGC)
+
+Logline : Le groupe se retrouve à la biblio et scrolle ; même minuteur pour tous, et quand Leo veut partir, tout le monde est prévenu.
+
+Format : montage d'un clip face caméra (demande du client), pas un film pixel art. Silences coupés, recadrages au rythme de la
+voix, slides et vrais écrans de l'appli, mèmes maison, sous-titres mot à mot, carte de fin avec le badge App Store.
+
+Beats (secondes du film)
+- 0 le groupe s'écrit : « library at 6? »
+- 2,7 slide « 18:05 at the library » : quatre téléphones qui scrollent
+- 7,3 logo WeLockIn + drop musical
+- 8,6 slide « Same timer. Everyone. »
+- 12,6 LEO. plein écran, noir et blanc
+- 13,4 notifications : « Leo is trying to quit », « LEO. SIT DOWN. »
+- 15,3 deux heures passent, fête
+- 18,4 badge App Store, puis carte de fin (21,2)
+
+Son : voix du clip ; Teenage Fever (instrumental, reprod. Wocki Beats), Drake, étouffée avant 7.34 s puis pleine, son drop calé sur ce moment (20.3 s du morceau) ;
+effets synthétisés (sound.json, tools/ugc_mix.py) ; −14 LUFS, true peak ≤ −1 dBTP.
+Vrais écrans : vidéo de démonstration et captures de welock.in. La conversation et l'alerte « Leo is trying to quit » sont des illustrations, pas des captures de l'appli.
+Règles de zone sûre respectées : texte dans x 60 à 940, y 210 à 1480.

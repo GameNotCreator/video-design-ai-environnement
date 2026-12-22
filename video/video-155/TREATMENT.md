@@ -1,0 +1,21 @@
+# video-155 « An access problem » — traitement (montage UGC)
+
+Logline : Cinq minutes deviennent deux heures : le problème n'est pas la discipline, c'est l'accès, alors il met ses applis en cage.
+
+Format : montage d'un clip face caméra (demande du client), pas un film pixel art. Silences coupés, recadrages au rythme de la
+voix, slides et vrais écrans de l'appli, mèmes maison, sous-titres mot à mot, carte de fin avec le badge App Store.
+
+Beats (secondes du film)
+- 0 compteur « just 5 minutes » qui s'emballe jusqu'à 2:00:00
+- 3,2 noir et blanc, tête de mort
+- 4,4 DISCIPLINE barré, puis ACCESS PROBLEM
+- 7,9 WeLockIn + drop musical
+- 8,9 slide : les applis de l'écran de sélection entrent dans une cage
+- 11,6 le minuteur tourne jusqu'à zéro
+- 13,7 la vraie appli : hard lock-in
+- 18,6 badge App Store, puis carte de fin (19,9)
+
+Son : voix du clip ; Trust Issues (instrumental), Drake, étouffée avant 7.9 s puis pleine, son drop calé sur ce moment (17.25 s du morceau) ;
+effets synthétisés (sound.json, tools/ugc_mix.py) ; −14 LUFS, true peak ≤ −1 dBTP.
+Vrais écrans : vidéo de démonstration et captures de welock.in. Le compteur, la cage et l'anneau du minuteur sont des illustrations ; les icônes viennent de l'écran de sélection du site.
+Règles de zone sûre respectées : texte dans x 60 à 940, y 210 à 1480.

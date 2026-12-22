@@ -1,0 +1,21 @@
+video-154 « Mon temps d'écran » — third-party material and licences
+
+Footage and voice
+- assets/footage.mp4, assets/voice.m4a: clip supplied by the client (welockin-screen-time-fr-raw.mp4), cut and upscaled. AI-generated person.
+
+Music
+- Do Not Disturb (instrumental), Drake. File: assets/music/client-do-not-disturb__*.mp3 (supplied by the client). RIGHTS NOT VERIFIED: commercial recording, may be muted or
+  claimed when posted. Without music: set "gain" to 0 in sound.json and run build.sh again.
+
+Product
+- App video and screens: https://welock.in (client's own product). Logo: brand/welockin/logo-mascot.png.
+- "Download on the App Store" badge: Apple, brand/welockin/app-store-badge.svg, used unmodified. App Store is a trademark of Apple Inc.
+
+Pictures
+- Animated emoji: Noto Animated Emoji, Google, CC BY 4.0 (https://googlefonts.github.io/noto-emoji-animation/).
+- Cat photo: "chelsea" from scikit-image, Stefan van der Walt, CC0.
+- App icons shown in slides belong to their owners; shown as the apps being blocked.
+
+Sound effects: synthesised in tools/ugc_mix.py.
+Fonts (SIL OFL 1.1, licences in tools/remotion/public/fonts/): Figtree (Erik Kennedy), Anton (Vernon Adams), EB Garamond (Georg Duffner, Octavio Pardo).
+Code: tools/remotion/src/ugc/ on Remotion (free licence up to 3 people).

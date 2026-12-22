@@ -29,6 +29,14 @@ use it as written (it is the founder's script) and add it here with "source: scr
 - Sync: one session locks every connected device at once ("Block it once. Locked everywhere.").
 - Scheduling (recurring focus blocks), timed breaks inside a session, focus sounds (rain, lo-fi, forest), password lock
   on settings.
+- Said in the client's own clips of 22/12/2026 (allowed because the client wrote them; source: script video-N). Real screens
+  of these features not seen yet, so show them as illustrations, never as captures of the app:
+  - group session: same timer for everyone, everyone's distractions blocked, the group is warned when a friend tries to quit
+    (video-153, video-159);
+  - study blocks scheduled ahead, distractions block themselves at the time (video-156);
+  - a block until a date, protected by a code a friend keeps (video-157);
+  - focus leaderboard between universities, finished sessions add hours to your school (video-158). "EPFL is first" is a
+    claim of that clip only: a ranking changes, do not repeat it elsewhere without checking.
 - Set-up: "From install to locked-in in under a minute." Three steps: choose what to block, set it and lock in, select
   your devices.
 
@@ -40,6 +48,7 @@ use it as written (it is the founder's script) and add it here with "source: scr
 ## Do not use (without the founder's explicit OK)
 
 - The live counter on the home page ("87 focus sessions active right now"): it changes every minute.
-- University names or logos ("Used by students at" MIT, EPFL, …): third-party trademarks.
+- University names or logos ("Used by students at" MIT, EPFL, …): third-party trademarks. Exception: video-158, where the
+  client's own clip names two schools (names only, no logo).
 - Testimonials and the names or photos of the people who wrote them.
 - Prices or subscription terms other than "free" (see Identity): not stated on the home page.
