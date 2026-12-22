@@ -11,4 +11,4 @@ I kept telling myself, tonight, no betting app. 10 minutes later, I was back on 
 Puis, avec six instrumentales : « peut etre utilise les si tu pense que ca va bien donner avec les videos que tu fais ».
 
 ## Versions
-- v1 (22/12) : premier montage. 
+- v1 (22/12) : premier montage.

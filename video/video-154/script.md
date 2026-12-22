@@ -11,4 +11,4 @@ Coupé : un bout de phrase incompréhensible après « j'ai arrêté » (22,75 �
 Puis, avec six instrumentales : « peut etre utilise les si tu pense que ca va bien donner avec les videos que tu fais ».
 
 ## Versions
-- v1 (22/12) : premier montage. 
+- v1 (22/12) : premier montage.

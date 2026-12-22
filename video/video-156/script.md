@@ -11,4 +11,4 @@ My finals are in two weeks and my study plan? I never followed it. Every morning
 Puis, avec six instrumentales : « peut etre utilise les si tu pense que ca va bien donner avec les videos que tu fais ».
 
 ## Versions
-- v1 (22/12) : premier montage. 
+- v1 (22/12) : premier montage.
