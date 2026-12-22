@@ -27,8 +27,8 @@ Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
   peut-être une règle sur les armes. À vérifier dans l'appli.
 - **Welockin4** : son TikTok reste à 0 vue sur ses 5 derniers posts.
 - **Planning** : conforme jusqu'au 23/12, avec les vidéos 153 à 159 programmées par une autre session Claude ; la file
-  s'arrête le 23/12. Un carrousel FR est programmé ce soir à 18:30 sur l'Instagram et le Facebook officiels (créé à 08:34
-  par un autre que Claude) : on n'y touche pas (`docs/strategie.md` §0f), on le signale au client.
+  s'arrête le 23/12. Un carrousel FR est programmé ce soir à 18:30 sur l'Instagram et le Facebook officiels (créé à 08:34) :
+  c'est un post du client (« J'ai mis des posts dans la queue », 22/12) ; on n'y touche pas (`docs/strategie.md` §0f).
 
 ## Analyse du 21/12 (12:50) : @welockin.study sort du plateau le 20/12 ; le TikTok de Welockin4 n'est pas distribué
 

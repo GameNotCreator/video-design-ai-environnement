@@ -866,3 +866,11 @@ le compte officiel, et pas sur Welockin2, qui a déjà 121, 122 et 136 sur le sc
 
 Contrôle : `tools/check_spacing.py` sur Welockin3 et Welockin4 → 0 écart de moins de 3 h, 0 jour à plus de 2 posts ;
 chaque post tombe 12 h après le précédent de sa marque. Aucune vidéo n'est sur deux marques.
+
+### 22/12 : posts mis par le client
+
+Le client : « J'ai mis des posts dans la queue » (22/12, 13:10). Dans Metricool, du 22/12 13:00 au 28/12, les seuls posts
+actifs sont son carrousel FR sur l'Instagram et le Facebook officiels (Welockin, 22/12 18:30, id 479941982, créé à 08:34 ;
+on n'y touche pas, `docs/strategie.md` §0f) et les vidéos 153 à 159 qu'il a acceptées dans une autre session Claude
+(branche `claude/epic-meitner-wis1qj`). Contrôle `tools/check_spacing.py --per-day 2 --per-day-weekend 4`, une marque par
+fichier : 0 écart de moins de 3 h, 0 jour à plus de 2 posts par réseau. Rien n'est programmé après le 23/12 21:00.
