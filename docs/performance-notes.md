@@ -1,6 +1,6 @@
 # Ce qui marche — stats réelles et règles qui en découlent
 
-Mise à jour : **2026-12-21** (analyse du jour et bilan de la semaine du 14 au 20/12 ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
+Mise à jour : **2026-12-22** (analyse du jour ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
 - **stats privées Windsor.ai** (TikTok Studio + YouTube Studio : rétention seconde par seconde, pays, sources de
   trafic) → `docs/stats/2026-11-25/windsor_*.csv`, procédure `docs/stats/windsor.md` ;
 - stats publiques (`python3 tools/stats.py`) → `docs/stats/2026-11-25/youtube.csv`, `tiktok.csv`.
@@ -11,6 +11,24 @@ Instagram `mystudy.skills`, Facebook `Welockin` (Instagram et Facebook : reliés
 Limites : petits volumes (quelques centaines de vues), une vidéo par concept. Ce sont des tendances à confirmer, pas
 des lois. Une vidéo de moins de 48 h n'est pas encore jugée (video-17, video-22 au 25/11). Les chiffres YouTube de
 Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
+
+## Analyse du 22/12 (12:50) : deux comptes TikTok montent le même jour ; video-137 n'est plus en ligne
+
+- **TikTok @welockin.study** : 4 posts de suite entre 660 et 803 vues depuis le 20/12 (video-133 728 à 52 h, video-139
+  803 à 40 h, video-135 660 à 28 h, video-144 662 à 16 h), contre 176–267 du 15 au 19/12. video-133 a plus de 48 h ;
+  demain video-139 aussi, et la règle « Où juger un script » (20/12) sera retirée.
+- **Pourquoi** : @welockin.korea monte le même jour avec d'autres vidéos (video-142 608 à 40 h, video-128 543 à 52 h,
+  contre 106–340 avant). Deux comptes, des vidéos différentes, la même date : c'est la période (début des vacances), pas
+  la vidéo. Aucune règle de script ne change pour ça.
+- **YouTube** : video-133 1 142 à 52 h ; video-130 184 en 4 h ; video-135 81 à 28 h, le Short de jour le plus faible
+  depuis le 16/12.
+- **study_lock.in** (Welockin3) : video-140 493 vues en 14 h, le meilleur départ de Claude sur ce compte. **video-137 a
+  disparu de TikTok** (« Video not available », code 10231). Cause inconnue ; le reel d'origine montre un tireur d'élite,
+  peut-être une règle sur les armes. À vérifier dans l'appli.
+- **Welockin4** : son TikTok reste à 0 vue sur ses 5 derniers posts.
+- **Planning** : conforme jusqu'au 23/12, avec les vidéos 153 à 159 programmées par une autre session Claude ; la file
+  s'arrête le 23/12. Un carrousel FR est programmé ce soir à 18:30 sur l'Instagram et le Facebook officiels (créé à 08:34
+  par un autre que Claude) : on n'y touche pas (`docs/strategie.md` §0f), on le signale au client.
 
 ## Analyse du 21/12 (12:50) : @welockin.study sort du plateau le 20/12 ; le TikTok de Welockin4 n'est pas distribué
 
