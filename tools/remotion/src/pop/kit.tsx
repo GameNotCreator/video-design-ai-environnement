@@ -111,7 +111,7 @@ export const QD = {
 /** A desk picture (1000 x 1550, rendered in Blender for this studio), camera = [zoom, x, y] of the picture point kept at `at`. */
 export const Desk: React.FC<{ img: string; cam: [number, number, number]; at?: [number, number]; children: React.ReactNode }> = ({ img, cam: [z, cx, cy], at = [540, 700], children }) => (
   <AbsoluteFill style={{ background: "#7b5334", overflow: "hidden" }}><div style={{ position: "absolute", width: 1080, height: 1674, transformOrigin: "0 0", transform: `translate(${Math.min(0, Math.max(1080 - 1080 * z, at[0] - cx * 1080 * z))}px, ${Math.min(0, at[1] - cy * 1674 * z)}px) scale(${z})` }}>
-    <Img src={px(img)} style={{ position: "absolute", width: 1080, height: 1674 }} /><Img src={px(img)} style={{ position: "absolute", width: 1080, height: 1674, top: 1673, transform: "scaleY(-1)" }} />{children}</div></AbsoluteFill>);
+    <Img src={px(img)} style={{ position: "absolute", width: 1080, height: 1674 }} /><Img src={px(img)} style={{ position: "absolute", width: 1080, height: 1674, top: 1673, transform: "scaleY(-1)" }} />{children}</div><AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(38,21,10,0) 76%, rgba(38,21,10,.94) 97%)" }} /></AbsoluteFill>);
 
 // ───────── captions
 const strip = (w: string) => w.replace(/[.,]$/, "");

@@ -8,7 +8,7 @@ which slide are you? I'm the "I deleted it" week. Tuesday, specifically. welock.
 
 Characters: 229 / 2200
 
-Title (YouTube / TikTok title field): What doomscrolling does to your brain, in 13 slides
+Title (YouTube / TikTok title field): What doomscrolling does to your brain, in 14 slides
 
 ## Settings
 - Viewer: PUBLIC_TO_EVERYONE

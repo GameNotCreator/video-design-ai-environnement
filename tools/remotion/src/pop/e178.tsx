@@ -21,10 +21,10 @@ export const E178: React.FC = () => {
   type Post = [number, string, React.FC];
   const POSTS: Post[] = [
     [-9, "46", () => <Pic src={px("owl-v.webp")} a={0} z={[1.1, 1.22]} dy={5} light><T y={905} size={156}>you, 2:47 am</T></Pic>],
-    [sw, "47", () => <Him a={sw} />],
+    [sw, "47", () => <Him a={sw}>{[["there’s a name", W("name") - 0.06], ["for that.", W("doomscrolling") - 0.06]].map(([s, a], i) => t >= (a as number) ? <Box key={i} x={0} y={344 + i * 128} w={1080} s={{ textAlign: "center", font: `900 126px/1 ${SANS}`, letterSpacing: -6, color: i ? C.red : C.ink, opacity: ease(t, a as number, 0.18), transform: `translateY(${(1 - ease(t, a as number, 0.3)) * 26}px)` }}>{s}</Box> : null)}</Him>],
     [bx, "48", () => <Pic src={px("boxer-v.webp")} a={bx}><T y={360} size={186} a={W("popcorn") - 0.06}>popcorn</T><T y={538} size={186} a={W("brain", 0) - 0.06}>brain</T></Pic>],
-    [us, "", () => <Wall a={us} />],
-    [rl, "113", () => <Pic src={px("sloth-v.webp")} a={rl} z={[1.0, 1.05]}><T y={360} size={150}>real life</T><Box x={90} y={560} w={900} h={18} s={{ borderRadius: 9, background: "rgba(255,255,255,.35)" }}><div style={{ width: `${4 + 5 * lin(t, rl, dl)}%`, height: "100%", borderRadius: 9, background: "#fff" }} /></Box></Pic>],
+    [us, "112", () => <Wall a={us} />],
+    [rl, "113", () => <Pic src={px("sloth-v.webp")} a={rl} z={[1.0, 1.05]}><T y={860} size={176}>real life</T><Box x={90} y={1080} w={900} h={20} s={{ borderRadius: 9, background: "rgba(255,255,255,.35)" }}><div style={{ width: `${4 + 5 * lin(t, rl, dl)}%`, height: "100%", borderRadius: 9, background: "#fff" }} /></Box></Pic>],
     [dl, "114", () => <Him a={dl} z={1.2} />],
     [sn, "115", () => <Pic src={g3("sunrise-v.webp")} a={sn} z={[1.05, 1.1]}><T y={360} size={132}>an actual<br />sunrise</T><Box x={700} y={1140} s={{ font: `800 62px/1 ${SANS}`, letterSpacing: -1.5, color: "#111", background: "#fff", borderRadius: 60, padding: "28px 50px 34px", transform: `scale(${pop(t, sn + 0.5, 0.26)})`, boxShadow: "0 16px 40px rgba(0,0,0,.4)" }}>skip ›</Box></Pic>],
     [rd, "116", () => <Pic src={px("gorilla-v.webp")} a={rd} z={[1.02, 1.1]}><T y={360} size={112}>reading the same<br />line again</T></Pic>],
