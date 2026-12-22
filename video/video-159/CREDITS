@@ -1,0 +1,28 @@
+video-159 « Lock in together » — third-party material and licences
+
+Footage and voice
+- assets/footage.mp4, assets/voice.m4a: clip supplied by the client (welockin-exp5-lock-in-together-raw.mp4), cut and upscaled. AI-generated person.
+
+Music
+- Teenage Fever (instrumental, reprod. Wocki Beats), Drake. File: assets/music/client-teenage-fever__*.mp3 (supplied by the client). RIGHTS NOT VERIFIED: commercial recording, may be muted or
+  claimed when posted. Without music: set "gain" to 0 in sound.json and run build.sh again.
+
+Product
+- App video and screens: https://welock.in (client's own product). Logo: brand/welockin/logo-mascot.png.
+- "Download on the App Store" badge: Apple, brand/welockin/app-store-badge.svg, used unmodified. App Store is a trademark of Apple Inc.
+
+Pictures
+- Animated emoji: Noto Animated Emoji, Google, CC BY 4.0 (https://googlefonts.github.io/noto-emoji-animation/).
+- App icons shown in slides belong to their owners; shown as the apps being blocked.
+
+Sound effects: synthesised in tools/ugc_mix.py.
+Fonts (SIL OFL 1.1, licences in tools/remotion/public/fonts/): Figtree (Erik Kennedy), Anton (Vernon Adams), EB Garamond (Georg Duffner, Octavio Pardo).
+Code: tools/remotion/src/ugc/ on Remotion (free licence up to 3 people).
+
+v2 additions
+- Music: Stranger Things Main Theme, assets/music/01qStKYB7ts__*.mp3 (supplied by the client). RIGHTS NOT VERIFIED.
+- Voice: timbre converted with Chatterbox VC (Resemble AI, MIT; inaudible Perth watermark kept). Reference voices are synthetic
+  (Kokoro-82M, Apache 2.0): no real person's voice is copied.
+- Cut-out: MODNet portrait matting (ZHKKKe, Apache 2.0). Light, sets and drawings: tools/ugc2, tools/remotion/src/ugc2.
+- Fonts (licences in tools/remotion/public/fonts/): Permanent Marker (Apache 2.0), Archivo Black, Space Mono, Bebas Neue, Instrument Serif,
+  Bricolage Grotesque (SIL OFL 1.1).

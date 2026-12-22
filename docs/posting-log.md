@@ -874,3 +874,21 @@ actifs sont son carrousel FR sur l'Instagram et le Facebook officiels (Welockin,
 on n'y touche pas, `docs/strategie.md` §0f) et les vidéos 153 à 159 qu'il a acceptées dans une autre session Claude
 (branche `claude/epic-meitner-wis1qj`). Contrôle `tools/check_spacing.py --per-day 2 --per-day-weekend 4`, une marque par
 fichier : 0 écart de moins de 3 h, 0 jour à plus de 2 posts par réseau. Rien n'est programmé après le 23/12 21:00.
+
+### 22/12 : les 7 v2 UGC acceptées (153 à 159)
+
+Le client : « Accepter les 7 v2 ». Créé le 22/12 vers 12:50 (Zurich), média = MP4 brut GitHub au commit a37344f (vérifié 200),
+légende, titre et cover tirés de `output/video-N_v2_tiktok.md`. Étiquette « contenu IA » activée sur les trois réseaux (personnes et
+voix générées). 153 et 154 (français) : TikTok Welockin seulement, jamais YouTube ni les marques en anglais. 157 (paris) sur Welockin4 ;
+158 en dernier, le temps que le client confirme qu'EPFL est première (« EPFL est bien première », 22/12). La légende de 153 a été corrigée une minute
+après sa création (texte de la v1 mis par erreur).
+
+| Date (Zurich) | Vidéo | Marque | Réseaux | Id Metricool | Lien |
+|---|---|---|---|---|---|
+| 2026-12-22 21:00 | video-153 v2 | Welockin (8360223) | TikTok | 480298916 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=7379167878961906099 |
+| 2026-12-22 21:00 | video-156 v2 | Welockin2 (8497660) | Instagram Reel + TikTok + YouTube Short | 480299300 | https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-354609708881853784 |
+| 2026-12-22 23:00 | video-155 v2 | Welockin3 (8650494) | Instagram Reel + TikTok + YouTube Short | 480299549 | https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-6062515742351077636 |
+| 2026-12-23 09:00 | video-154 v2 | Welockin (8360223) | TikTok | 480299062 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-7364954111782073416 |
+| 2026-12-23 09:00 | video-157 v2 | Welockin4 (8942506) | Instagram Reel + TikTok + YouTube Short | 480299690 | https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=6631788954116246523 |
+| 2026-12-23 11:00 | video-159 v2 | Welockin3 (8650494) | Instagram Reel + TikTok + YouTube Short | 480299621 | https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-8281132933199212731 |
+| 2026-12-23 21:00 | video-158 v2 | Welockin2 (8497660) | Instagram Reel + TikTok + YouTube Short | 480299462 | https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=1354036353554859148 |
