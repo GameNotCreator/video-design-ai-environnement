@@ -12,9 +12,9 @@ def H(i):
     p=S+f'mix/h/{i:05d}.jpg';q=cv2.imread(p) if os.path.exists(p) else None
     b=cv2.resize(raw[i],(1087,1920),interpolation=cv2.INTER_CUBIC)[:,3:1083]
     return b if q is None else cv2.addWeighted(q,.72,b,.28,0)   # half super-resolution, half camera: sharp without the painted look
-def grade(f):   # his room is a touch cooler and flatter than hers: bring it to the same evening warmth
-    x=f.astype(np.float32)/255;x=x+.06*(x-.5)*(1-np.abs(2*x-1));x*=np.float32([.955,.995,1.03]);return (np.clip(x,0,1)*255).astype(np.uint8)
-v=cv2.VideoCapture(S+'v3/vid/156_v3.mp4');G={};i=0;need={int(round(f)) for k,f in M if k=='S'}
+def grade(f): return f   # no colour work on anybody
+def big(f): q=cv2.resize(f,(1080,1920),interpolation=cv2.INTER_LANCZOS4);return cv2.addWeighted(q,1.45,cv2.GaussianBlur(q,(0,0),1.6),-.45,0)
+v=cv2.VideoCapture(S+'mix/s_raw.mp4');G={};i=0;need={int(f+1e-6) for k,f in M if k=='S'}
 import mediapipe as mp
 sys.path.insert(0,S+'v3');sys.argv=['x','156'];import importlib;P=importlib.import_module('prepg');L=np.load(S+'mix/lm.npy');L=L*np.float32([1087/480,1920/848,1])-np.float32([3,0,0])
 def save(n,im): cv2.imwrite(D+f'f{n:05d}.jpg',im,[1,93])
@@ -33,8 +33,8 @@ while True:
     if i>10**6:break
     G.setdefault(len(G),f if len(G) in need else None)
 for n,(k,f) in enumerate(M):
-    if k=='S' and (not W or n in W): ex.submit(save,n,G[int(round(f))])
-B=[grade(H(i)).astype(np.float32) for i in range(393,406)]   # he listens: his silent half second, slowed and swung back and forth
-for j in range(80):
-    u=6-6*np.cos(j/80*2*np.pi*1.5);a=int(u);b=min(12,a+1);cv2.imwrite(D+f'l{j:05d}.jpg',np.clip(B[a]*(1-u+a)+B[b]*(u-a),0,255).astype(np.uint8),[1,93])
+    if k=='S' and (not W or n in W): ex.submit(save,n,big(G[min(len(G)-1,int(f+1e-6))]))
+B=[grade(H(i)).astype(np.float32) for i in range(711,714)]   # he listens: his silent half second, slowed and swung back and forth
+for j in range(130):
+    u=1-1*np.cos(j/130*2*np.pi*2);a=int(u);b=min(2,a+1);cv2.imwrite(D+f'l{j:05d}.jpg',np.clip(B[a]*(1-u+a)+B[b]*(u-a),0,255).astype(np.uint8),[1,93])
 ex.shutdown();print('done',len(os.listdir(D)))

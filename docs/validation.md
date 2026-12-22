@@ -84,7 +84,8 @@ Règles :
 | 154 v4 es | Mon temps d'écran (espagnol, voix et lèvres doublées, nouveau personnage) | video/video-154/output/video-154_v4_es.mp4 | pas accepté (envoyée le 22/12, en attente du client) | non |
 | 155 v4 es | An access problem (espagnol, voix et lèvres doublées, nouveau personnage) | video/video-155/output/video-155_v4_es.mp4 | pas accepté (envoyée le 22/12, en attente du client) | non |
 | 159 v4 es | Lock in together (espagnol, voix et lèvres doublées, nouveau personnage) | video/video-159/output/video-159_v4_es.mp4 | pas accepté (envoyée le 22/12, en attente du client) | non |
-| 167 v1 | Popcorn brain, podcast x vraie vie (EN) | video/video-167/output/video-167_v1.mp4 | pas accepté (envoyée le 22/12, en attente du client) | non |
+| 167 v1 | Popcorn brain, podcast x vraie vie (EN) | video/video-167/output/video-167_v1.mp4 | remplacée par la v2 (trop rapide, personnage modifié) | non |
+| 167 v2 | Popcorn brain, mix normal, vitesse naturelle (EN) | video/video-167/output/video-167_v2.mp4 | pas accepté (envoyée le 22/12, en attente du client) | non |
 | 160 | Someone wants your spot (EN, UGC) | video/video-160/output/video-160_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
 | 161 | My phone is my toxic ex (EN, UGC) | video/video-161/output/video-161_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
 | 162 | Paying tuition to watch strangers dance (EN, UGC) | video/video-162/output/video-162_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |

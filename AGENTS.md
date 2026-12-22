@@ -25,6 +25,7 @@ Ordre de priorité quand deux règles se contredisent :
 | **Format** | **TikTok** : vertical 9:16, 1080×1920. |
 | **Livrables à chaque output** | 1) la vidéo **MP4 compressée** ; 2) la **description TikTok** qui va avec. |
 | **Script reçu = vidéo à générer** | Quand le client envoie un script, on produit la vidéo de bout en bout, sans aller-retour. |
+| **Rythme** | Pas trop rapide (demande du client, 22/12 : « tes vidéos sont trop speed ») : voix à vitesse réelle, jamais accélérées ; pauses naturelles gardées entre les phrases (0,3 à 0,5 s) ; transitions d'environ 0,4 s ; un texte ou un panneau reste à l'écran le temps d'être lu. Quand on mélange deux clips, garder les personnages d'origine (peau, voix, pas de lunettes ajoutées) sauf demande contraire. |
 | **Modifications** | Quand le client demande des changements, on les **applique sans discuter**, on re-rend, et on renvoie un **nouvel output + nouvelle description** (version suivante, même dossier). |
 | **Assets** | Le client enverra des assets : ils vont dans `assets/` (partagés) ou `video/video-N/assets/` (propres à une vidéo), avec une ligne dans le README correspondant. |
 

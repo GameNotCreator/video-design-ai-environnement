@@ -18,3 +18,6 @@
 
 **Musique** : `client-do-not-disturb`, temps fort de 45,0 s calé sur 24,4 s.
 **Image** : clip reçu en 480x848 (WhatsApp), agrandi en 1080x1920 avec Real-ESRGAN mélangé à moitié avec l'original.
+
+## v2 : même idée, rythme naturel
+0,0 lui (hook, popcorn brain) · 3,8 lui (fils, real life 3 %) · 8,3 lui (téléphone) · 9,7 elle (8:00, 8:05, 11:40, lies) · 14,4 lui (focus, même ligne ×4) · 19,0 elle, il l'écoute (examens, planning) · 24,1 lui (volonté, app réinstallée) · **29,4 elle, bascule musicale** (blocs, 14:00, nope, App Store) · 38,5 carte de fin.

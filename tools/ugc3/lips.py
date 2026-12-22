@@ -56,16 +56,19 @@ def box(l):
 q=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','bgr24','-s','1080x1920','-r','30','-i','-','-c:v','libx264','-preset','veryfast','-crf','12','-pix_fmt','yuv420p','-color_range','tv','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',D+TAG+'_lips.mp4'],stdin=subprocess.PIPE)
 nm=lambda a:torch.from_numpy(np.ascontiguousarray(a[...,::-1])).permute(0,3,1,2).float()/127.5-1
 t0=time.time();B=8
+ZR={}
 with torch.no_grad(),torch.autocast('cpu',dtype=torch.bfloat16):
     for s in range(0,len(mp),B):
         xs=mp[s:s+B];fr=[frame(x) for x in xs];ls=[lm(x) for x in xs];bx=[np.round(box(l)).astype(int) for l in ls];cr=[]
         for f,b in zip(fr,bx):
             b[0]=max(0,b[0]);b[1]=max(0,b[1]);b[2]=min(1080,b[2]);b[3]=min(1920,b[3]);cr.append(cv2.resize(f[b[1]:b[3],b[0]:b[2]],(256,256),interpolation=cv2.INTER_AREA))
-        rc=[]
-        for j in RF[s:s+B]:
+        new=sorted(set(RF[s:s+B])-set(ZR));rc=[]   # each reference picture is encoded once
+        for j in new:
             b=np.round(box(L[j])).astype(int);f=dec(j);rc.append(cv2.resize(f[max(0,b[1]):b[3],max(0,b[0]):b[2]],(256,256),interpolation=cv2.INTER_AREA))
-        rf=nm(np.stack(rc));im=nm(np.stack(cr));ma=im.clone();ma[:,:,128:]=-1
-        z=torch.cat([v.encode(ma).latent_dist.mode(),v.encode(rf).latent_dist.mode()],1)*sf
+        if new:
+            for j,q in zip(new,v.encode(nm(np.stack(rc))).latent_dist.mode()): ZR[j]=q
+        im=nm(np.stack(cr));ma=im.clone();ma[:,:,128:]=-1
+        z=torch.cat([v.encode(ma).latent_dist.mode(),torch.stack([ZR[j] for j in RF[s:s+B]])],1)*sf
         o=u(z,torch.tensor([0]),encoder_hidden_states=pe(au[s:s+len(xs)])).sample
         r=(v.decode(o/sf).sample.float()/2+.5).clamp(0,1).permute(0,2,3,1).numpy()[...,::-1]
         for f,b,l,g,c in zip(fr,bx,ls,r,cr):
