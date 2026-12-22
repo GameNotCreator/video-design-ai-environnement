@@ -1,0 +1,31 @@
+video-176 "Keep your apps": third-party material and licences
+
+Footage and voice
+- Take supplied by the client (popcorn-brain_v1_sans-sous-titres.mp4), AI-generated presenter and voice. Cut only; face, voice and speed untouched.
+
+Music
+- Cameras / Good Ones Go (Instrumental), Drake. File: assets/music/client-cameras__*.mp3 (supplied by the client). RIGHTS NOT VERIFIED: commercial recording, may be
+  muted or claimed when posted. Without music: set "gain" to 0 in sound.json and run build.sh again.
+
+Product
+- App screens: https://welock.in (client's own product): Lock in panel, Select apps, Focus week; timer, locked screen and blocked page redrawn from the demo video.
+- Logo: brand/welockin/logo-mascot.png. "Download on the App Store" badge: Apple, unmodified. App Store is a trademark of Apple Inc.
+- App icons: Simple Icons (CC0) and the app's own capture; names and logos belong to their owners, shown only as apps the product can block or that stay on the phone.
+
+Pictures (public domain, Spawning PD12M dataset; files in tools/remotion/public/pop/)
+- seal: CC0 1.0, iNaturalist, https://pd12m.s3.us-west-2.amazonaws.com/images/74df3d43-6915-5531-a49b-1e6a3e1382bc.jpeg
+- boxer: CC0 1.0, Wikimedia Commons, https://pd12m.s3.us-west-2.amazonaws.com/images/d9c1cc70-d3fe-5b64-823f-ae1dea4422f1.jpeg
+- owl: CC0 1.0, iNaturalist, https://pd12m.s3.us-west-2.amazonaws.com/images/1dbdabb1-b0e4-5ec6-b24c-98596d0477e8.jpeg
+- capybara: CC0 1.0, Wikimedia Commons, https://pd12m.s3.us-west-2.amazonaws.com/images/1705ac87-e1d1-587a-ad50-83d6d303f899.jpeg
+- side-eye: CC0 1.0, Wikimedia Commons, https://pd12m.s3.us-west-2.amazonaws.com/images/37bf51d3-16dd-53f8-ae4b-c1dd7f19255c.jpeg
+- husky: CC0 1.0, Wikimedia Commons, https://pd12m.s3.us-west-2.amazonaws.com/images/7123c670-1e21-5f90-82ab-f21bd9fb7e33.jpeg
+- pug-fur: CC0 1.0, Wikimedia Commons, https://pd12m.s3.us-west-2.amazonaws.com/images/dbe91e10-2fc8-5643-9d88-b75729531c4f.jpeg
+- lioness: CC0 1.0, Wikimedia Commons, https://pd12m.s3.us-west-2.amazonaws.com/images/59916274-ecc7-5698-8e5d-0f514ea7359b.jpeg
+- bars: CC0 1.0, Wikimedia Commons, https://pd12m.s3.us-west-2.amazonaws.com/images/3b223504-9ada-5332-8c68-17448b71b5c3.jpeg
+- sloth: CC0 1.0, iNaturalist, https://pd12m.s3.us-west-2.amazonaws.com/images/092326bf-921d-5b71-b8db-1f59b87611e6.jpeg
+
+3D pictures (desk, phone, laptop, brain): rendered in Blender for video-168 by this studio; brain surface fsaverage5 (FreeSurfer, via nilearn, BSD-3).
+
+Cut-out: Robust Video Matting (GPL-3.0 tool). Sound effects: synthesised in tools/ugc_mix.py.
+Fonts (SIL OFL 1.1 or Apache 2.0, licences in tools/remotion/public/fonts/): Figtree, Anton, EB Garamond, Bricolage Grotesque, Instrument Serif, Permanent Marker.
+Code: tools/remotion/src/pop/ on Remotion (free licence up to 3 people).

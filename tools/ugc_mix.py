@@ -97,7 +97,7 @@ k = int(rev * SR); post = m[k:k + 8 * SR]; m = m / (np.sqrt((post ** 2).mean()) 
 pre = np.stack([sosfilt(butter(2, M.get('pre_lp', 900), fs=SR, output='sos'), m[:, c]) for c in range(2)], 1); prms = np.sqrt((pre[:k] ** 2).mean()) + 1e-9
 pre *= min(4, 10 ** (M.get('pre_db', -30) / 20) / prms); x = np.arange(N) / SR
 g = np.clip((x - rev) / .012, 0, 1)[:, None]; mus = pre * (1 - g) + m * g; mus *= (1 - np.clip((x - rev + .18) / .03, 0, 1) * (x < rev))[:, None]
-e = J['end']; lift = 1 + 1.5 * np.clip((x - e) / .25, 0, 1); mus *= (duck * lift * np.clip((J['dur'] - x) / .7, 0, 1) * np.clip(x / .05, 0, 1))[:, None]
+e = J['end']; lift = 1 + J.get('lift', 1.5) * np.clip((x - e) / .25, 0, 1); mus *= (duck * lift * np.clip((J['dur'] - x) / .7, 0, 1) * np.clip(x / .05, 0, 1))[:, None]
 fx = np.zeros((N + 3 * SR, 2)); cache = {}
 for a, b, name, gain in J.get('amb', []):
     y = globals()['amb_' + name](b - a); x2 = np.arange(len(y)) / SR; y = y * 10 ** (-32 / 20) * gain * np.clip(x2 / .4, 0, 1) * np.clip((b - a - x2) / .5, 0, 1); i = int(a * SR); fx[i:i + len(y)] += y[:, None]
