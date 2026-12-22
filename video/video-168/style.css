@@ -21,3 +21,4 @@
 .def{background:#FAF7F1;position:absolute;inset:0;padding:30px 28px}
 .def h1{font:600 57px/56px Garamond;letter-spacing:-1.4px;white-space:nowrap}.def i{font:italic 400 27px/34px Garamond;color:#8a7f70;display:block;margin:4px 0 14px}.def p{font:500 38px/46px Garamond;color:#2b2621}.def u{text-decoration:none;background:linear-gradient(#f3b9ae,#f3b9ae) 0 80%/100% 40% no-repeat}
 .ic{border-radius:24%;position:relative;display:flex;align-items:center;justify-content:center}.ic svg{width:60%;height:60%}
+.lap .blocked{padding-right:230px}
