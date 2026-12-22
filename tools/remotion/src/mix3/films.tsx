@@ -7,21 +7,22 @@ import { AbsoluteFill, Img, staticFile, useCurrentFrame } from "remotion";
 import TL from "./tl.json";
 import FACES from "./faces.json";
 import { C, Feed, Lock, Notif, Ring, SANS, SelectApps, Word, ease, fmt, groupWords, lin, mix, pop, useT } from "../ugc/kit";
+import { F180, F181 } from "./relays";
 import { Abs, AppBadge, BLK, Emo, End2, INS, Logo, On, Slap, io } from "../ugc2/kit2";
 
 type Seg = [string, string, number, number, number]; // name, clip, first film frame, last + 1, first clip frame
-type Film = { end: number; segs: Seg[]; words: [string, number, number, string][] };
+export type Film = { end: number; segs: Seg[]; words: [string, number, number, string][] };
 type Box = [number, number, number, number];
-const T = TL as unknown as Record<string, Film>, F = FACES as unknown as Record<string, { n: number; k: number[][] }>;
+export const T = TL as unknown as Record<string, Film>, F = FACES as unknown as Record<string, { n: number; k: number[][] }>;
 export const TAIL3 = 3;
 export const len3 = (v: string) => Math.round((T[v].end + TAIL3) * 30);
-const api = (v: string) => { const f = T[v], s = (n: string) => f.segs.find((q) => q[0] === n)!; const A = (n: string) => s(n)[2] / 30, B = (n: string) => s(n)[3] / 30; return { f, A, B, W: (n: string, w: string, k = 0) => f.words.filter((q) => q[1] >= A(n) - 0.1 && q[1] < B(n) && q[0].toLowerCase().startsWith(w))[k][1], at: (now: number) => f.segs.find((q) => now < q[3]) ?? f.segs[f.segs.length - 1] }; };
+export const api = (v: string) => { const f = T[v], s = (n: string) => f.segs.find((q) => q[0] === n)!; const A = (n: string) => s(n)[2] / 30, B = (n: string) => s(n)[3] / 30; return { f, A, B, W: (n: string, w: string, k = 0) => f.words.filter((q) => q[1] >= A(n) - 0.1 && q[1] < B(n) && q[0].toLowerCase().startsWith(w))[k][1], at: (now: number) => f.segs.find((q) => now < q[3]) ?? f.segs[f.segs.length - 1] }; };
 
 // ───────── pictures
 const med = Object.fromEntries(Object.entries(F).map(([n, { k }]) => [n, [0, 1, 2].map((j) => [...k.map((q) => q[j])].sort((a, b) => a - b)[k.length >> 1])]));
 const URL_ = (id: string, i: number, big: boolean) => staticFile(`work/src/${id}/${big ? "f" : "s"}${String(i).padStart(4, "0")}.jpg`);
 /** One clip in a box. fh = half height of the face in px, (cx, cy) = where the face sits in the box. `i` may be fractional (slow motion blends two frames). */
-const Shot: React.FC<{ id: string; i: number; box?: Box; fh?: number; cx?: number; cy?: number; big?: boolean; flt?: string; children?: React.ReactNode; border?: number; dx?: number }> = ({ id, i, box = [0, 0, 1080, 1920], fh = 205, cx, cy, big = true, flt = "", children, border = 0, dx = 0 }) => {
+export const Shot: React.FC<{ id: string; i: number; box?: Box; fh?: number; cx?: number; cy?: number; big?: boolean; flt?: string; children?: React.ReactNode; border?: number; dx?: number }> = ({ id, i, box = [0, 0, 1080, 1920], fh = 205, cx, cy, big = true, flt = "", children, border = 0, dx = 0 }) => {
   const [x, y, w, h] = box, { n, k } = F[id], q = Math.max(0, Math.min(n - 1, i)), j = Math.min(k.length - 2, Math.floor(q / 5)), p = Math.min(1, q / 5 - j);
   const f = [0, 1].map((m) => mix(k[j][m], k[j + 1][m], p)), s = Math.max(fh / (1920 * med[id][2]), w / 1080, h / 1920), a = cx ?? w / 2, b = cy ?? h * 0.48;
   const st: React.CSSProperties = { position: "absolute", maxWidth: "none", left: Math.min(0, Math.max(w - 1080 * s, a - f[0] * 1080 * s)), top: Math.min(0, Math.max(h - 1920 * s, b - f[1] * 1920 * s)), width: 1080 * s, height: 1920 * s, filter: `contrast(1.05) saturate(1.06) ${flt}` };
@@ -31,24 +32,25 @@ const Shot: React.FC<{ id: string; i: number; box?: Box; fh?: number; cx?: numbe
 /** Someone listening: a moment between two words, mouth at rest, breathing back and forth in slow motion. */
 const REST: Record<string, [number, number]> = { "159": [162, 172], "161": [328, 337], "156": [227, 235], "164": [558, 567], "153": [233, 240], "154": [261, 267] };
 const rest = (id: string, t: number) => { const [a, b] = REST[id]; return mix(a, b, 0.5 - 0.5 * Math.cos((t + Number(id) * 0.37) * 1.9)); };
-const Shade: React.FC<{ o?: number }> = ({ o = 1 }) => <AbsoluteFill style={{ opacity: o, background: "linear-gradient(180deg, rgba(12,8,5,.5) 0%, rgba(0,0,0,0) 26%, rgba(0,0,0,0) 58%, rgba(12,8,5,.62) 84%)" }} />;
+export const Shade: React.FC<{ o?: number }> = ({ o = 1 }) => <AbsoluteFill style={{ opacity: o, background: "linear-gradient(180deg, rgba(12,8,5,.5) 0%, rgba(0,0,0,0) 26%, rgba(0,0,0,0) 58%, rgba(12,8,5,.62) 84%)" }} />;
 
 // ───────── type
-const Cap: React.FC<{ v: string; x?: number; y: number; w?: number; size?: number; bar?: boolean; chars?: number; hide?: [number, number][] }> = ({ v, x = 500, y, w = 880, size = 84, bar, chars = 18, hide = [] }) => {
+export const Cap: React.FC<{ v: string; x?: number; y: number; w?: number; size?: number; bar?: boolean; chars?: number; hide?: [number, number][] }> = ({ v, x = 500, y, w = 880, size = 84, bar, chars = 18, hide = [] }) => {
   const t = useT(), f = T[v], gs = React.useMemo(() => f.segs.flatMap(([, , a, b]) => groupWords(f.words.filter((q) => q[1] >= a / 30 - 0.08 && q[1] < b / 30 - 0.02).map((q) => [q[0], q[1], q[2]] as Word), chars, 4).map((g) => ({ ...g, b: Math.min(g.b, b / 30) }))), [f, chars]);
   const g = gs.find((q) => t >= q.a - 0.001 && t < q.b); if (!g || t >= f.end || hide.some(([a, b]) => t >= a && t < b)) return null;
   const now = g.w.reduce((k, q, i) => (t >= q[1] - 0.03 ? i : k), 0), n = g.w.reduce((k, q) => k + q[0].length + 1, 0), s = size * (n > chars - 1 ? 0.9 : 1);
   return <div style={{ position: "absolute", left: x - w / 2, width: w, top: y, display: "flex", justifyContent: "center", transform: `translateY(-50%) scale(${0.92 + 0.08 * pop(t, g.a, 0.14)})` }}><div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "4px 6px", ...(bar ? { background: "rgba(17,14,12,.95)", borderRadius: 34, padding: "12px 18px 14px", boxShadow: "0 14px 40px rgba(0,0,0,.4)" } : {}) }}>{g.w.map((q, i) => <span key={i} style={{ font: `900 ${s}px ${SANS}`, letterSpacing: -s * 0.024, lineHeight: 1.12, padding: `0 ${s * 0.16}px ${s * 0.09}px`, borderRadius: s * 0.22, whiteSpace: "nowrap", color: "#fff", background: i === now ? C.red : "transparent", textShadow: i === now ? "none" : "0 0 16px rgba(0,0,0,.8), 0 5px 0 rgba(0,0,0,.5)" }}>{q[0]}</span>)}</div></div>;
 };
-const Tab: React.FC<{ children: React.ReactNode; red?: boolean; size?: number; strike?: number }> = ({ children, red, size = 100, strike = 0 }) => <div style={{ position: "relative", font: `900 ${size}px/1 ${SANS}`, letterSpacing: -size * 0.05, whiteSpace: "nowrap", color: red ? "#fff" : C.ink, background: red ? C.red : "#fff", padding: `${size * 0.12}px ${size * 0.32}px ${size * 0.22}px`, borderRadius: size * 0.27, boxShadow: "0 16px 40px rgba(20,10,5,.35)" }}>{children}{strike > 0 && <i style={{ position: "absolute", left: size * 0.18, top: "50%", height: size * 0.13, width: `calc(${strike * 100}% - ${size * 0.36}px)`, background: C.red, borderRadius: 9 }} />}</div>;
-const Huge: React.FC<{ a: number; b: number; y: number; size: number; children: React.ReactNode; x?: number; w?: number }> = ({ a, b, y, size, children, x = 0, w = 1000 }) => { const t = useT(); return t < a || t >= b ? null : <Abs x={x} y={y} w={w} s={{ textAlign: "center", font: `400 ${size}px/1 ${BLK}`, letterSpacing: -size * 0.06, color: "#fff", textShadow: `0 ${size * 0.035}px 0 #000, 0 0 50px rgba(0,0,0,.5)`, transform: `rotate(-4deg) scale(${mix(1.5, 1, lin(t, a, a + 0.1))})` }}>{children}</Abs>; };
+export const Tab: React.FC<{ children: React.ReactNode; red?: boolean; size?: number; strike?: number }> = ({ children, red, size = 100, strike = 0 }) => <div style={{ position: "relative", font: `900 ${size}px/1 ${SANS}`, letterSpacing: -size * 0.05, whiteSpace: "nowrap", color: red ? "#fff" : C.ink, background: red ? C.red : "#fff", padding: `${size * 0.12}px ${size * 0.32}px ${size * 0.22}px`, borderRadius: size * 0.27, boxShadow: "0 16px 40px rgba(20,10,5,.35)" }}>{children}{strike > 0 && <i style={{ position: "absolute", left: size * 0.18, top: "50%", height: size * 0.13, width: `calc(${strike * 100}% - ${size * 0.36}px)`, background: C.red, borderRadius: 9 }} />}</div>;
+export const Huge: React.FC<{ a: number; b: number; y: number; size: number; children: React.ReactNode; x?: number; w?: number }> = ({ a, b, y, size, children, x = 0, w = 1000 }) => { const t = useT(); return t < a || t >= b ? null : <Abs x={x} y={y} w={w} s={{ textAlign: "center", font: `400 ${size}px/1 ${BLK}`, letterSpacing: -size * 0.06, color: "#fff", textShadow: `0 ${size * 0.035}px 0 #000, 0 0 50px rgba(0,0,0,.5)`, transform: `rotate(-4deg) scale(${mix(1.5, 1, lin(t, a, a + 0.1))})` }}>{children}</Abs>; };
 
 // ───────────────────────── 169 · the relay
 const GRID9 = ["155", "162", "157", "163", "161", "160", "165", "156", "164"], OFF9: Record<string, number> = { "155": 20, "162": 230, "157": 90, "163": 120, "160": 180, "165": 60, "156": 130, "164": 110 };
-const Wall: React.FC<{ z: number; lock?: number }> = ({ z, lock }) => {
-  const t = useT(), now = useCurrentFrame(), s = api("169").at(now);
-  return <AbsoluteFill style={{ background: "#110e0c", transform: `scale(${mix(1, 3, z)})` }}>{GRID9.map((id, k) => { const c = k % 3, r = Math.floor(k / 3), mid = k === 4, order = [0, 5, 2, 7, 9, 1, 6, 3, 8][k], a = lock === undefined || mid ? 99 : lock + 0.05 + order * 0.05, on = lin(t, a, a + 0.08), g = mix(6, 0, z);
-    return <Shot key={id} id={id} i={mid ? s[4] + now - s[2] : OFF9[id] + (t < a ? now % 100 : (a * 30) % 100)} box={[c * 360 + g / 2, r * 640 + g / 2, 360 - g, 640 - g]} fh={205 / 3} big={mid} flt={on ? `grayscale(${on}) brightness(${1 - 0.5 * on})` : ""}>{on > 0 && <><AbsoluteFill style={{ background: "rgba(196,25,25,.38)" }} /><Abs x={120} y={236} s={{ transform: `scale(${mix(1.8, 1, on)})` }}><Lock size={120} p={lin(t, a, a + 0.12)} color="#fff" /></Abs></>}</Shot>; })}</AbsoluteFill>;
+/** Nine clips at once around the speaker (middle tile); z = 1 fills the frame with the middle one; lock = time the others shut. */
+export const Wall: React.FC<{ z: number; lock?: number; v?: string; grid?: string[] }> = ({ z, lock, v = "169", grid = GRID9 }) => {
+  const t = useT(), now = useCurrentFrame(), s = api(v).at(now);
+  return <AbsoluteFill style={{ background: "#110e0c", transform: `scale(${mix(1, 3, z)})` }}>{grid.map((id, k) => { const c = k % 3, r = Math.floor(k / 3), mid = k === 4, order = [0, 5, 2, 7, 9, 1, 6, 3, 8][k], a = lock === undefined || mid ? 99 : lock + 0.05 + order * 0.05, on = lin(t, a, a + 0.08), g = mix(6, 0, z);
+    return <Shot key={id} id={id} i={mid ? s[4] + now - s[2] : (OFF9[id] ?? 40) + (t < a ? now % 100 : (a * 30) % 100)} box={[c * 360 + g / 2, r * 640 + g / 2, 360 - g, 640 - g]} fh={205 / 3} big={mid} flt={on ? `grayscale(${on}) brightness(${1 - 0.5 * on})` : ""}>{on > 0 && <><AbsoluteFill style={{ background: "rgba(196,25,25,.38)" }} /><Abs x={120} y={236} s={{ transform: `scale(${mix(1.8, 1, on)})` }}><Lock size={120} p={lin(t, a, a + 0.12)} color="#fff" /></Abs></>}</Shot>; })}</AbsoluteFill>;
 };
 const F169: React.FC = () => {
   const t = useT(), now = useCurrentFrame(), { A, B, W, at } = api("169"), [seg, id, a0, , c0] = at(now), i = c0 + now - a0, a = a0 / 30, cut = W("cut", "cut"), half = seg === "tuition" || seg === "cage", lies = W("morning", "lies");
@@ -155,5 +157,5 @@ const F171: React.FC = () => {
     <Cap v="171" y={up ? 1020 : 1390} size={82} chars={19} bar={false} />
   </>;
 };
-const FILMS: Record<string, [React.FC, string, string, "red" | "ink" | "cream"]> = { "169": [F169, "Download\nnow", "free to download,\niPhone, Mac, Windows", "red"], "170": [F170, "Download\nnow", "free to download,\niPhone, Mac, Windows", "ink"], "171": [F171, "Télécharge\nmaintenant", "sur iPhone,\nMac et Windows", "red"] };
-export const Mix3: React.FC<{ v: string }> = ({ v }) => { const t = useT(), [Body, cta, line, tone] = FILMS[v], e = T[v].end; return <AbsoluteFill style={{ background: "#110e0c", overflow: "hidden" }}>{t < e + 0.3 && <Body />}<End2 a={e} cta={cta} line={line} tone={tone} /></AbsoluteFill>; };
+const FILMS = (): Record<string, [React.FC, string, string, "red" | "ink" | "cream"]> => ({ "169": [F169, "Download\nnow", "free to download,\niPhone, Mac, Windows", "red"], "170": [F170, "Download\nnow", "free to download,\niPhone, Mac, Windows", "ink"], "171": [F171, "Télécharge\nmaintenant", "sur iPhone,\nMac et Windows", "red"], "180": [F180, "Download\nnow", "free to download,\niPhone, Mac, Windows", "ink"], "181": [F181, "Download\nnow", "free to download,\niPhone, Mac, Windows", "cream"] });
+export const Mix3: React.FC<{ v: string }> = ({ v }) => { const t = useT(), [Body, cta, line, tone] = FILMS()[v], e = T[v].end; return <AbsoluteFill style={{ background: "#110e0c", overflow: "hidden" }}>{t < e + 0.3 && <Body />}<End2 a={e} cta={cta} line={line} tone={tone} /></AbsoluteFill>; };

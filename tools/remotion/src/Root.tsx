@@ -24,7 +24,7 @@ export const RemotionRoot: React.FC = () => (
     const [id, lang] = k.split("_");
     return <Composition key={k} id={`dub-${id}-${lang}`} component={dubbed} width={1080} height={1920} fps={30} durationInFrames={durationDub(id, lang, 3.2)} defaultProps={{ id, lang }} />;
   })}
-  {["169", "170", "171"].map((v) => (
+  {["169", "170", "171", "180", "181"].map((v) => (
     <Composition key={v} id={`mix-${v}`} component={Mix3} width={1080} height={1920} fps={30} durationInFrames={len3(v)} defaultProps={{ v }} />
   ))}
   <Composition id="mix-167" component={Mix167} width={1080} height={1920} fps={30} durationInFrames={MIX.frames + Math.round(TAIL * 30)} />
