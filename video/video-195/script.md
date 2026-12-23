@@ -25,3 +25,7 @@ Exception au style hd-2d : montage de sa vidéo, rien d'autre n'est ajouté que 
   le dernier mot (« Store »), presque inaudible, est remonté de 8 dB.
   Retiré : le passage par le sélecteur d'apps (images 418 à 455 de la source), où l'on lit des noms de contacts WhatsApp.
   Les chiffres de la carte Screen Time sont une illustration (6h 42m, dont 51m « Education »), pas une vraie capture.
+- v2a, v2b, v2c, v2d (23/12) : le client demande « Essaye d'autres titres ». Même montage que la v1, quatre nouveaux titres :
+  a « tag the friend who says "after Christmas" » (règle « Tag … » de docs/performance-notes.md ; à publier avant le 25/12) ;
+  b « how long were you on your phone today? » (question sur la vie du spectateur ; la carte Screen Time répond) ;
+  c « you're not lazy. your phone is unlocked. » (il déculpabilise, puis pique) ; d « my phone said no to Instagram » (humour).

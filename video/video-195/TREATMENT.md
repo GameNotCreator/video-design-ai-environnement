@@ -19,3 +19,6 @@ Titre : Figtree 800, blanc, 2 lignes centrées à y = 318, aussi gros que 880 px
 Quatre titres, un angle chacun (score `hookscore.py`) : a l'aveu, ses mots (34, mais lisible en un coup d'œil et illustré par
 la carte) ; b l'interpellation (78) ; c le « comment » (52) ; d la curiosité, prouvée par la démo Instagram (81).
 Une seule variable change entre les quatre : c'est un vrai test de hook.
+
+Série v2 (mêmes images) : a « Tag … » (18 Reels sur 33 au-dessus de 1 000 vues, contre 1 sur 21 pour « Sois honnête … ») ;
+b question sur la vie du spectateur ; c et d plus courts et plus provocants. `python titles.py 2` les rend depuis out/video.mp4.

@@ -21,11 +21,16 @@
   {"id":"check","a":601,"n":26,"z":1.18,"cx":500,"cy":800}
  ],
  "title": [0,111],
+ "_titles": "hook title of each output: version + letter",
  "titles": {
-  "a": "my screen time >\nmy study time",
-  "b": "finals in January and\nyou're still scrolling?",
-  "c": "how I stop scrolling\nbefore finals",
-  "d": "I can't open Instagram\nuntil the timer ends"
+  "1a": "my screen time >\nmy study time",
+  "1b": "finals in January and\nyou're still scrolling?",
+  "1c": "how I stop scrolling\nbefore finals",
+  "1d": "I can't open Instagram\nuntil the timer ends",
+  "2a": "tag the friend who says\n\"after Christmas\"",
+  "2b": "how long were you\non your phone today?",
+  "2c": "you're not lazy.\nyour phone is unlocked.",
+  "2d": "my phone said no\nto Instagram"
  },
  "card": [43,111],
  "end": [589,658],
