@@ -1,6 +1,6 @@
 """video-176 to 179, step 3: music and effects, written from the same word times as the picture -> video/video-<id>/sound.json (read by tools/ugc_mix.py)."""
 import json, os, re, sys
-R = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '../..')) + '/'; TL = json.load(open(R + 'tools/remotion/src/pop/tl.json')); END = 2.9
+R = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '../..')) + '/'; TL = json.load(open(R + 'tools/remotion/src/pop176/tl.json')); END = 2.9
 def E(n):
     d = TL[n]; return (lambda w, k=0: [q[1] for q in d['words'] if re.sub(r'[^a-z0-9]', '', q[0].lower()).startswith(w)][k]), (lambda s: next(q[1] for q in d['segs'] if q[0] == s)), d['end']
 def out(n, reveal, music, sfx, **kw):

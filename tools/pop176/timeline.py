@@ -1,6 +1,6 @@
 """video-176 to 179, step 1: one take, four cuts, real speed (client: "tes vidéos sont trop speed").
 usage: timeline.py <take.mp4> <words.json from faster-whisper>
--> tools/remotion/src/pop/tl.json (source frame of every film frame, phrases, words) and video/video-<id>/assets/voice.wav
+-> tools/remotion/src/pop176/tl.json (source frame of every film frame, phrases, words) and video/video-<id>/assets/voice.wav
 A phrase = (name, in, out) in seconds of the take."""
 import json, os, subprocess, sys
 import numpy as np, soundfile as sf
@@ -47,4 +47,4 @@ for n, names in CUT.items():
     O[n] = dict(end=round(t, 4), frames=len(src), src=src, segs=seg, words=words)
     os.makedirs(R + f'video/video-{n}/assets', exist_ok=True); sf.write(R + f'video/video-{n}/assets/voice.wav', np.concatenate(au), SR, subtype='PCM_16')
     print(n, round(t, 2), 's', ' '.join(f'{k}@{a:.2f}' for k, a, b in seg)); print('   ', ' '.join(f'{w}@{a:.2f}' for w, a, b in words))
-json.dump(O, open(R + 'tools/remotion/src/pop/tl.json', 'w'), separators=(',', ':'))
+json.dump(O, open(R + 'tools/remotion/src/pop176/tl.json', 'w'), separators=(',', ':'))

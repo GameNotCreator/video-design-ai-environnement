@@ -12,7 +12,7 @@ Product
 - Logo: brand/welockin/logo-mascot.png. "Download on the App Store" badge: Apple, unmodified. App Store is a trademark of Apple Inc.
 - App icons: Simple Icons (CC0) and the app's own capture; names and logos belong to their owners, shown only as apps the product can block or that stay on the phone.
 
-Pictures (public domain, Spawning PD12M dataset; files in tools/remotion/public/pop/)
+Pictures (public domain, Spawning PD12M dataset; files in tools/remotion/public/pop176/)
 - side-eye: CC0 1.0, Wikimedia Commons, https://pd12m.s3.us-west-2.amazonaws.com/images/37bf51d3-16dd-53f8-ae4b-c1dd7f19255c.jpeg
 - loaf: CC0 1.0, Wikimedia Commons, https://pd12m.s3.us-west-2.amazonaws.com/images/e09ce985-ce2e-5e91-af3f-62c8bf0718f5.jpeg
 - cat-laptop: CC0 1.0, Wikimedia Commons, https://pd12m.s3.us-west-2.amazonaws.com/images/a190ba36-22b2-5995-9873-60e0877ce47f.jpeg
@@ -24,4 +24,4 @@ Pictures (public domain, Spawning PD12M dataset; files in tools/remotion/public/
 
 Cut-out: Robust Video Matting (GPL-3.0 tool). Sound effects: synthesised in tools/ugc_mix.py.
 Fonts (SIL OFL 1.1 or Apache 2.0, licences in tools/remotion/public/fonts/): Figtree, Anton, EB Garamond, Bricolage Grotesque, Instrument Serif, Permanent Marker.
-Code: tools/remotion/src/pop/ on Remotion (free licence up to 3 people).
+Code: tools/remotion/src/pop176/ on Remotion (free licence up to 3 people).

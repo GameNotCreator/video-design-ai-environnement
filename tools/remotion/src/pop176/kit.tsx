@@ -13,7 +13,7 @@ export type Seg = [string, number, number];
 export const TL = TLJ as unknown as Record<string, { end: number; frames: number; src: number[]; segs: Seg[]; words: Word[] }>;
 const SHOTS = HEAD as unknown as [number, number, number, number, number][]; // first frame, head centre x, head top, highest top, head width
 const cl = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
-export const px = (f: string) => staticFile(`pop/${f}`);
+export const px = (f: string) => staticFile(`pop176/${f}`);
 export const g3 = (f: string) => staticFile(`ugc3/${f}`);
 export const g1 = (f: string) => staticFile(`ugc/${f}`);
 /** soft in-out move: 0.42 s by default (the client finds 0.2 s swipes too fast) */
@@ -29,7 +29,7 @@ export const shotOf = (f: number) => { let i = 0; while (i + 1 < SHOTS.length &&
 export const Man: React.FC<{ id: string; z?: number; x?: number; y?: number; cut?: boolean; full?: boolean; f?: number; style?: React.CSSProperties }> = ({ id, z = 1, x = 540, y = 606, cut, full = true, f, style }) => {
   const t = useT(), n = f ?? srcAt(id, t), { hx, top, k } = shotOf(n), s = full ? Math.max(1, z / k) : z / k;
   let l = x - hx * s, u = y - top * s; if (full) { l = Math.min(0, Math.max(1080 - 1080 * s, l)); u = Math.min(0, Math.max(1920 - 1920 * s, u)); }
-  return <Img src={staticFile(`work/pop/${cut ? "p" : "f"}${String(n).padStart(5, "0")}.${cut ? "webp" : "jpg"}`)} style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1920, maxWidth: "none", transformOrigin: "0 0", transform: `translate(${l.toFixed(2)}px,${u.toFixed(2)}px) scale(${s.toFixed(5)})`, ...style }} />;
+  return <Img src={staticFile(`work/pop176/${cut ? "p" : "f"}${String(n).padStart(5, "0")}.${cut ? "webp" : "jpg"}`)} style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1920, maxWidth: "none", transformOrigin: "0 0", transform: `translate(${l.toFixed(2)}px,${u.toFixed(2)}px) scale(${s.toFixed(5)})`, ...style }} />;
 };
 /** Room, then type or pictures, then him on top of them. */
 export const Behind: React.FC<{ id: string; z?: number; x?: number; y?: number; dim?: number; children?: React.ReactNode }> = ({ id, z, x, y, dim = 0, children }) => <><Man id={id} z={z} x={x} y={y} />{dim > 0 && <AbsoluteFill style={{ background: "#120c06", opacity: dim }} />}{children}<Man id={id} z={z} x={x} y={y} cut /></>;

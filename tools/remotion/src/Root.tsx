@@ -9,7 +9,7 @@ const dubbed = (p: { id: string; lang: string }) => <DubEdit {...p} def={(p.lang
 import { D as MIX, Mix167, TAIL } from "./mix167/film";
 import { Mix3, len3 } from "./mix3/films";
 import { EDITS3, duration3 } from "./ugc3";
-import { POP, popFrames } from "./pop";
+import { POP, popFrames } from "./pop176";
 import { DEFS, UgcEdit, durationOf } from "./ugc/edits";
 
 // 1080x1920 at 30 fps (TikTok). Every remocn length is counted at 30 fps, so no doubling here.

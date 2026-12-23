@@ -22,6 +22,6 @@ Beats (secondes du montage)
 - 33,0 Every app stays, The rot goes, badge, carte de fin (38,6)
 
 Rythme : voix à vitesse réelle, pauses d'origine, transitions de 0,42 à 0,46 s (le client trouvait video-167 v1 « trop speed »).
-Son : voix du clip ; Do Not Disturb (Instrumental), Drake : drop à 45,16 s du morceau sur « That’s exactly why we designed this app » (21,8 s), étouffée avant, pleine après ; effets synthétisés calés sur les mots (`sound.json`, `tools/pop/cues.py`, `tools/ugc_mix.py`) ; −14 LUFS, true peak ≤ −1 dBTP.
+Son : voix du clip ; Do Not Disturb (Instrumental), Drake : drop à 45,16 s du morceau sur « That’s exactly why we designed this app » (21,8 s), étouffée avant, pleine après ; effets synthétisés calés sur les mots (`sound.json`, `tools/pop176/cues.py`, `tools/ugc_mix.py`) ; −14 LUFS, true peak ≤ −1 dBTP.
 Écrans de l'app : vraies captures (panneau Lock in, Select apps, Focus week) animées (heures, coches) ; minuteur, écran verrouillé et page bloquée redessinés d'après la démo du site.
 Compteurs, courbe et barres : dessins ou blagues, jamais présentés comme des mesures.

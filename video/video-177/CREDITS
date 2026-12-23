@@ -12,7 +12,7 @@ Product
 - Logo: brand/welockin/logo-mascot.png. "Download on the App Store" badge: Apple, unmodified. App Store is a trademark of Apple Inc.
 - App icons: Simple Icons (CC0) and the app's own capture; names and logos belong to their owners, shown only as apps the product can block or that stay on the phone.
 
-Pictures (public domain, Spawning PD12M dataset; files in tools/remotion/public/pop/)
+Pictures (public domain, Spawning PD12M dataset; files in tools/remotion/public/pop176/)
 - pug-fur: CC0 1.0, Wikimedia Commons, https://pd12m.s3.us-west-2.amazonaws.com/images/dbe91e10-2fc8-5643-9d88-b75729531c4f.jpeg
 - desk-dog: CC0 1.0, Wikimedia Commons, https://pd12m.s3.us-west-2.amazonaws.com/images/0f073704-af41-5da3-922a-b22d0c528fb4.jpeg
 - sloth: CC0 1.0, iNaturalist, https://pd12m.s3.us-west-2.amazonaws.com/images/092326bf-921d-5b71-b8db-1f59b87611e6.jpeg
@@ -28,4 +28,4 @@ Book text: A Tale of Two Cities, Charles Dickens (public domain).
 
 Cut-out: Robust Video Matting (GPL-3.0 tool). Sound effects: synthesised in tools/ugc_mix.py.
 Fonts (SIL OFL 1.1 or Apache 2.0, licences in tools/remotion/public/fonts/): Figtree, Anton, EB Garamond, Bricolage Grotesque, Instrument Serif, Permanent Marker.
-Code: tools/remotion/src/pop/ on Remotion (free licence up to 3 people).
+Code: tools/remotion/src/pop176/ on Remotion (free licence up to 3 people).
