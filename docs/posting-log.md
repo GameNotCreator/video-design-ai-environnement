@@ -862,7 +862,7 @@ le compte officiel, et pas sur Welockin2, qui a déjà 121, 122 et 136 sur le sc
 | Date (Zurich) | Vidéo | Marque | Réseaux | Id Metricool | Lien |
 |---|---|---|---|---|---|
 | 2026-12-22 11:00 | video-149 v1 | Welockin3 (8650494) | Instagram Reel + TikTok + YouTube Short | 476193071 | https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-1670537022110020945 ; publié : https://www.instagram.com/reel/DhPysPLqWwD/ , https://www.tiktok.com/@study_lock.in/video/7722066817275186450 , https://www.youtube.com/shorts/JR9aX19yQLw |
-| 2026-12-22 21:00 | video-150 v2 | Welockin4 (8942506) | Instagram Reel + TikTok + YouTube Short | 476193131 | https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=-6673527816776495498 |
+| 2026-12-22 21:00 | video-150 v2 | Welockin4 (8942506) | Instagram Reel + TikTok + YouTube Short | 476193131 | https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=-6673527816776495498 ; publié : https://www.instagram.com/reel/DhQ3UyThH4F/ , https://www.tiktok.com/@mystudyskills.ita/video/7722221280698699030 , https://www.youtube.com/shorts/WxnNZzxL6TM |
 
 Contrôle : `tools/check_spacing.py` sur Welockin3 et Welockin4 → 0 écart de moins de 3 h, 0 jour à plus de 2 posts ;
 chaque post tombe 12 h après le précédent de sa marque. Aucune vidéo n'est sur deux marques.
@@ -874,3 +874,13 @@ actifs sont son carrousel FR sur l'Instagram et le Facebook officiels (Welockin,
 on n'y touche pas, `docs/strategie.md` §0f) et les vidéos 153 à 159 qu'il a acceptées dans une autre session Claude
 (branche `claude/epic-meitner-wis1qj`). Contrôle `tools/check_spacing.py --per-day 2 --per-day-weekend 4`, une marque par
 fichier : 0 écart de moins de 3 h, 0 jour à plus de 2 posts par réseau. Rien n'est programmé après le 23/12 21:00.
+Publié le 22/12 à 18:30 : https://www.instagram.com/p/DhQmO8niIZQ/ et https://facebook.com/122110966431549635/posts/122122527543549635 .
+
+### 23/12 : nouveau rythme (3 par jour et par marque) et un écart de 2 h
+
+Dans une autre session, le 23/12 vers 00:15, le client a demandé « 3 vidéos par jour, une toutes les 8 h » ; 30 vidéos
+(160 à 194, choisies par lui) sont programmées jusqu'au 25/12 (branche `claude/stoic-goodall-m97ue9`). Le client a aussi
+programmé à 08:33 un carrousel « Soft Lock ou Nuclear Lock ? » : Instagram et Facebook officiels à 18:30 (id 481888533) et
+TikTok en mode photo à 19:00 (id 481888619). Contrôle `tools/check_spacing.py --per-day 3`, une marque par fichier : un seul
+écart, sur le TikTok de Welockin, video-167 à 17:00 (481439582) puis ce carrousel photo à 19:00 (2 h). Rien n'est déplacé
+sans l'accord du client (ce sont ses posts) ; proposition : le carrousel TikTok à 20:00.

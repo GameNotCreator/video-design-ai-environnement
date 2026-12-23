@@ -1,6 +1,6 @@
 # Ce qui marche — stats réelles et règles qui en découlent
 
-Mise à jour : **2026-12-22** (analyse du jour ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
+Mise à jour : **2026-12-23** (analyse du jour ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
 - **stats privées Windsor.ai** (TikTok Studio + YouTube Studio : rétention seconde par seconde, pays, sources de
   trafic) → `docs/stats/2026-11-25/windsor_*.csv`, procédure `docs/stats/windsor.md` ;
 - stats publiques (`python3 tools/stats.py`) → `docs/stats/2026-11-25/youtube.csv`, `tiktok.csv`.
@@ -11,6 +11,21 @@ Instagram `mystudy.skills`, Facebook `Welockin` (Instagram et Facebook : reliés
 Limites : petits volumes (quelques centaines de vues), une vidéo par concept. Ce sont des tendances à confirmer, pas
 des lois. Une vidéo de moins de 48 h n'est pas encore jugée (video-17, video-22 au 25/11). Les chiffres YouTube de
 Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
+
+## Analyse du 23/12 (12:50) : @welockin.study tient autour de 700 ; règle « Où juger un script » retirée
+
+- **TikTok @welockin.study** : 6 posts de suite entre 660 et 804 vues depuis le 20/12 : video-139 804 (64 h), video-144
+  730 (40 h), video-133 728 (76 h), video-153 711 (16 h, vidéo UGC en français d'une autre session), video-130 697 (28 h),
+  video-135 660 (52 h). Deux vidéos de plus de 48 h au-dessus de l'ancien plafond : **règle « Où juger un script » retirée**.
+- **YouTube** : rien de neuf depuis le 22/12 09:00 (les posts du 22/12 21:00 et du 23/12 09:00 sont en TikTok seul) ;
+  video-130 233 à 28 h, video-144 166, video-135 99 à 52 h : les Shorts de Welockin des 21–22/12 sont faibles.
+- **study_lock.in** (Welockin3) : video-149 442 à 26 h (70 à 2 h), video-140 498 à 38 h ; video-155 (autre session) 385 en 14 h.
+- **@welockin.korea** : video-129 382 (28 h), video-136 406 (40 h), video-117 402 (52 h) ; video-156 (autre session) 164 en 16 h.
+  **@mystudyskills.ita** : toujours 0 (video-150 compris).
+- **Planning** : depuis le 23/12, 3 vidéos par jour et par marque, une toutes les 8 h (demande du client du 23/12 à 00:15,
+  dans une autre session ; 30 vidéos programmées jusqu'au 25/12). Contrôle `--per-day 3` : un seul écart, sur le TikTok de
+  Welockin le 23/12 : video-167 à 17:00 puis le carrousel photo du client à 19:00 (2 h). Proposé au client : décaler le
+  carrousel à 20:00.
 
 ## Analyse du 22/12 (12:50) : deux comptes TikTok montent le même jour ; video-137 n'est plus en ligne
 
@@ -634,9 +649,11 @@ Historique (20/11) : le pixel 2.5D écrase le motion design plat (48 vues contre
 - **YouTube : créneaux de jour** (19/12) : les Shorts publiés à 09:00 ou 21:00 avec le TikTok de la marque font
   474–1 067 vues à plus de 48 h (video-104, video-106, video-107), ceux de 02:00 / 05:00 du 15/12 font 43 et 135. Ne plus
   programmer de Short seul la nuit : YouTube part au créneau de 12 h de la marque.
-- **Où juger un script** (20/12) : sur YouTube @welockin-students et TikTok @study_lock.in. Depuis le 15/12, TikTok
-  @welockin.study donne ~250 vues à chaque post, quelle que soit la vidéo (video-109 : 8 s de temps moyen, 266 vues ;
-  video-108 : 2 s, 260 vues), alors que YouTube les sépare (1 102 contre 278).
+- ~~**Où juger un script** (20/12)~~ **retirée le 23/12** : le plafond de ~250 vues de @welockin.study (15–19/12) a
+  disparu le 20/12. Deux vidéos de plus de 48 h le montrent : video-133 728 vues à 76 h, video-139 804 à 64 h (et
+  video-135 660 à 52 h). On juge de nouveau un script sur tous les comptes, YouTube compris. Ancien texte : « sur YouTube
+  @welockin-students et TikTok @study_lock.in ; depuis le 15/12, TikTok @welockin.study donne ~250 vues à chaque post,
+  quelle que soit la vidéo ».
 
 ## Ce qu'il faudrait au client pour aller plus loin
 
