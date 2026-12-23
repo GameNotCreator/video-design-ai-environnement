@@ -976,3 +976,35 @@ après sa création (texte de la v1 mis par erreur).
 | 2026-12-23 09:00 | video-157 v2 | Welockin4 (8942506) | Instagram Reel + TikTok + YouTube Short | 480299690 | https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=6631788954116246523 |
 | 2026-12-23 11:00 | video-159 v2 | Welockin3 (8650494) | Instagram Reel + TikTok + YouTube Short | 480299621 | https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-8281132933199212731 |
 | 2026-12-23 21:00 | video-158 v2 | Welockin2 (8497660) | Instagram Reel + TikTok + YouTube Short | 480299462 | https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=1354036353554859148 |
+
+### 23/12 (soir) : relevé des 4 marques après la fusion des branches
+
+File Metricool relue du 22/12 au 15/01 pour les 4 marques : chaque post programmé correspond au registre (`docs/validation.md`), marque,
+date et réseaux. Fin de file : Welockin et Welockin4 le 26/12 09:00, Welockin3 le 27/12 03:00, Welockin2 le 27/12 13:00 ; puis un seul post,
+le Short de video-112 (Welockin, 01/01 14:00, id 470288210).
+
+**En erreur** : le carrousel TikTok du client « Soft Lock ou Nuclear Lock ? » (23/12 19:00, id 481888619) n'est pas sorti :
+« The 'image/png' type is not allowed ». TikTok refuse le PNG en mode photo : il faut des images JPEG ou WebP. Rien n'est refait sans lui.
+Son double Instagram et Facebook de 18:30 est publié : https://www.instagram.com/p/DhTK7JiDne5/ ,
+https://facebook.com/122110966431549635/posts/122122916775549635 .
+
+Liens publics des posts des 22 et 23/12 :
+
+| Vidéo | Marque | Id | Liens |
+|---|---|---|---|
+| video-129 v1 | Welockin2 | 475686623 | https://www.instagram.com/reel/DhPk-jrB2Q6/ , https://www.tiktok.com/@welockin.korea/video/7722035782101306644 , https://www.youtube.com/shorts/2kROjidWwLA |
+| video-130 v1 | Welockin | 475686154 | https://www.tiktok.com/@welockin.study/video/7722035755937189159 , https://www.youtube.com/shorts/Mn5FIb1ZF4I |
+| video-138 v1 | Welockin4 | 475687295 | https://www.instagram.com/reel/DhPlBNlJpjc/ , https://www.tiktok.com/@mystudyskills.ita/video/7722035817161493782 , https://www.youtube.com/shorts/JrlZd1OHPsw |
+| video-149 v1 | Welockin3 | 476193071 | https://www.instagram.com/reel/DhPysPLqWwD/ , https://www.tiktok.com/@study_lock.in/video/7722066817275186450 , https://www.youtube.com/shorts/JR9aX19yQLw |
+| video-150 v2 | Welockin4 | 476193131 | https://www.instagram.com/reel/DhQ3UyThH4F/ , https://www.tiktok.com/@mystudyskills.ita/video/7722221280698699030 , https://www.youtube.com/shorts/WxnNZzxL6TM |
+| video-153 v2 | Welockin | 480298916 | https://www.tiktok.com/@welockin.study/video/7722222134566767911 |
+| video-154 v2 | Welockin | 480299062 | https://www.tiktok.com/@welockin.study/video/7722407341097749799 |
+| video-155 v2 | Welockin3 | 480299549 | https://www.instagram.com/reel/DhRFTnAq9wM/ , https://www.tiktok.com/@study_lock.in/video/7722252630755511553 , https://www.youtube.com/shorts/gr9TQEr3wic |
+| video-156 v2 | Welockin2 | 480299300 | https://www.instagram.com/reel/DhQ3guhg4zj/ , https://www.tiktok.com/@welockin.korea/video/7722221572466969874 , https://www.youtube.com/shorts/KGz7YFpwwto |
+| video-157 v2 | Welockin4 | 480299690 | https://www.instagram.com/reel/DhSJ-4jJpip/ , TikTok 7722407218490345495 (en attente de confirmation), https://www.youtube.com/shorts/TLXlwRcTYP0 |
+| video-158 v2 | Welockin2 | 480299462 | https://www.instagram.com/reel/DhTcP3XoaxL/ , https://www.tiktok.com/@welockin.korea/video/7722592469803732244 , https://www.youtube.com/shorts/T-kaAUW2e2c |
+| video-159 v2 | Welockin3 | 480299621 | https://www.instagram.com/reel/DhSXk22QSY-/ , https://www.tiktok.com/@study_lock.in/video/7722437878977940744 , https://www.youtube.com/shorts/jmPOn1Y_UBs |
+| video-161 v1 | Welockin2 | 481439402 | https://www.instagram.com/reel/DhSlR8oBUMO/ , https://www.tiktok.com/@welockin.korea/video/7722468678482152722 , https://www.youtube.com/shorts/JirkVTabqH8 |
+| video-163 v1 | Welockin3 | 481441384 | https://www.instagram.com/reel/DhTOnBkpMTq/ , https://www.tiktok.com/@study_lock.in/video/7722561693187984647 , https://www.youtube.com/shorts/LtPYxGr5QTM |
+| video-167 v2 | Welockin | 481439582 | https://www.tiktok.com/@welockin.study/video/7722532749378145575 , https://www.youtube.com/shorts/HKkxXMAdy-c |
+| video-171 v1 | Welockin4 | 481440124 | https://www.instagram.com/reel/DhTA_HUhGC7/ , https://www.tiktok.com/@mystudyskills.ita/video/7722531180821728534 |

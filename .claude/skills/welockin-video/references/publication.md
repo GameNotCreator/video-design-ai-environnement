@@ -1,6 +1,7 @@
 # Description et publication
 
-Référence complète dans le dépôt : `AGENTS.md` §8, `docs/strategie.md`, `docs/posting.md`.
+Référence complète dans le dépôt : `AGENTS.md` §8, `docs/posting.md`, `docs/usine.md`. La légende française sert là où le français est permis ; la
+légende anglaise partout ailleurs. « Free to download » / « Gratuit à télécharger », jamais « free » seul.
 
 ## La description : `output/video-N_vK_tiktok.md`
 
@@ -31,7 +32,6 @@ Same <X>, same student. Downstairs, he locked his phone <when> and <what he live
 - Content disclosure: "Your brand" on
 - Cover: <timestamp> (<ce qu'on voit>), output/video-N_vK_poster.jpg
 - Sound: original audio (<piste, artiste, droits>)
-- Premier commentaire (Instagram et Facebook) : « Haut ou bas ? Un seul mot. »
 - Créneau : <jour heure>
 
 ## On-screen hook (0–3 s)
@@ -44,20 +44,8 @@ spécifique) ; welock.in une fois ; pas de tiret cadratin ; pas de mots « IA »
 game-changer, booster, optimiser). Vérifier avec `python3 .claude/skills/ig-caption/caption.py` et
 `python3 .claude/skills/ig-human/detect.py`.
 
-## Programmer (Metricool, blogId 8360223, fuseau Europe/Zurich)
+## Programmer
 
-1. Lire le planning (`getScheduledPosts`, de −6 h à +10 jours, fenêtres de 2–3 jours), sauver les sorties en JSON,
-   `python3 tools/check_spacing.py <fichiers>`.
-2. Créneau FR : le premier libre parmi 08:00, 11:00, 14:00, 18:00, 21:00, 00:00, au moins 3 h après maintenant **et**
-   à au moins 3 h de tout post non brouillon (publié ou à venir) sur TikTok, Instagram et Facebook.
-3. Créneau YouTube : le premier libre parmi 02:00 et 05:00 (2 par nuit depuis le 07/12), à au moins 3 h de tout autre Short.
-   Créneau LinkedIn (page WeLockIn) : le premier 11:00 du lundi au vendredi sans post LinkedIn, s'il tombe dans les 48 h ;
-   sinon rien sur LinkedIn (`docs/strategie.md` §7).
-4. URL du média : `https://raw.githubusercontent.com/<owner>/<repo>/<sha du commit>/video/video-N/output/<fichier>.mp4`,
-   vérifiée en HTTP 200.
-5. `createScheduledPost` : FR = un post sur TikTok + Facebook (Reel) + Instagram (Reel), `firstCommentText`
-   « Haut ou bas ? Un seul mot. », couverture 1,5 s ; EN = un YouTube Short (titre, texte et tags en anglais).
-6. Relancer `check_spacing.py` : 0 écart à venir. Noter les deux posts dans `docs/posting-log.md` (id, uuid, lien du
-   planner), cocher la ligne de `docs/backlog.md`, commit + push.
-
-Jamais : un profil LinkedIn perso ou les autres comptes perso, une ancienne vidéo, un post à moins de 3 h d'un autre sur le même compte.
+Seulement après le oui du client. La procédure complète est dans `docs/posting.md`, les marques, comptes, créneaux et langues du jour dans
+`docs/usine.md` §3 et §4 : ils changent, ne pas les recopier ici. En bref : une seule marque, le premier créneau libre de cette marque,
+URL brute GitHub épinglée sur le commit (HTTP 200), `check_spacing.py` avant et après, journal, registre, `python3 tools/usine.py`.

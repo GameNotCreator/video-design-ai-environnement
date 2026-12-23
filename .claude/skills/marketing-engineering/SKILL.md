@@ -20,8 +20,8 @@ Ce skill ne fait rien seul : il dit **quel fichier ouvrir**. Chaque procédure e
 2. **Lecture seule.** Une procédure recommande ; rien n'est créé, activé ni modifié dans un compte sans le oui du client.
 3. Données : Windsor.ai (`facebook` pour Meta Ads, `tiktok` pour TikTok Ads, 30 derniers jours) ou l'export demandé dans « Input ».
    Une colonne manque : la demander, ne jamais l'estimer. Ne pas demander au client de connecter le MCP de Ryze.
-4. L'appli est gratuite : « purchase », « ROAS » et « revenue » n'ont pas de valeur ici. Remplacer par l'installation, puis la
-   première session terminée, et dire quand la donnée n'existe pas encore (`docs/meta-ads.md` §7).
+4. « Purchase », « ROAS » et « revenue » : seulement quand le client a donné ses prix et que les paiements sont mesurés. Sinon, prendre le
+   dernier maillon mesuré (essai, première session terminée, installation, clic) et le dire (`docs/meta-ads.md` §7).
 5. Moins de données que le seuil du fichier : répondre « trop tôt », pas un verdict.
 
 ## Quel fichier ouvrir

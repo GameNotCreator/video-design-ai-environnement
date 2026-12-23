@@ -13,15 +13,15 @@ mkdir -p "$W/brand" "$W/examples/$EP" "$W/rules"
 cp "$STUDIO/brand/welockin/facts.md" "$STUDIO/brand/welockin/BRAND.md" "$STUDIO/brand/welockin/ig-voice.md" "$W/brand/"
 for f in script.md TREATMENT.md CREDITS story.js scene.js extra.js mix.py; do [ -f "$E/$f" ] && cp "$E/$f" "$W/examples/$EP/"; done
 cp "$E"/output/*_tiktok.md "$W/examples/$EP/" 2>/dev/null || true
-cp "$STUDIO/AGENTS.md" "$W/rules/AGENTS.md"; cp "$STUDIO/docs/strategie.md" "$W/rules/strategie.md"
+cp "$STUDIO/AGENTS.md" "$W/rules/AGENTS.md"; for d in usine strategie meta-ads posting; do cp "$STUDIO/docs/$d.md" "$W/rules/$d.md"; done
 awk '/^## Règles/{on=1} /^## Ce qu.il faudrait/{on=0} on' "$STUDIO/docs/performance-notes.md" > "$W/rules/regles-performance.md"
 cat > "$W/README.md" <<EOF
 # welockin-video (skill)
 
 Built $(date -u +%Y-%m-%d) from the studio repository. Start with SKILL.md.
 Without the repository, the files it points to are here: brand/ (facts, brand kit, voice), examples/$EP/ (a complete
-episode: script, treatment, story.js, scene.js, extra.js, mix.py, description), rules/ (AGENTS.md, posting strategy,
-the performance rules). Rendering needs the repository: see references/sans-le-depot.md.
+episode: script, treatment, story.js, scene.js, extra.js, mix.py, description), rules/ (usine.md: the map and the
+rules of the day, AGENTS.md, the client's requests, posting, Meta ads, the performance rules). Rendering needs the repository: see references/sans-le-depot.md.
 EOF
 mkdir -p "$STUDIO/docs/chatgpt"; OUT="$STUDIO/docs/chatgpt/welockin-video-skill.zip"; rm -f "$OUT"
 (cd "$TMP" && python3 -c "import shutil; shutil.make_archive('$TMP/pkg', 'zip', '$TMP', 'welockin-video')") && mv "$TMP/pkg.zip" "$OUT"

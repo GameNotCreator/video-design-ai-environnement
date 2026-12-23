@@ -1,8 +1,45 @@
-# Stratégie et instructions de publication (mise à jour du 09/12/2026)
+# Stratégie : les demandes du client, mot pour mot
 
-Ce fichier regroupe les **instructions en vigueur** pour la production et la publication automatiques. Il complète
-`AGENTS.md` (le studio) et `docs/posting.md` (la procédure Metricool) ; en cas de conflit, la demande du client la plus
-récente, notée ici, l'emporte. Chaque tâche planifiée le lit au début de son passage.
+Ce fichier garde **les demandes du client avec leur date et leur citation**, y compris celles qui ont été remplacées. **Les valeurs qui
+s'appliquent aujourd'hui (cadence, créneaux, comptes, langues) sont dans `docs/usine.md` §3 et §4** : lire cette page d'abord. Ici, la
+demande la plus récente l'emporte sur les plus anciennes.
+
+| § | Demande | État au 23/12/2026 |
+|---|---|---|
+| 0l | instructions refaites, branches réunies, skills Meta Ads, Pinterest (23/12) | **en vigueur** |
+| 0j | appli payante, gratuite à installer (23/12) | **en vigueur** |
+| 0i | 3 vidéos par jour et par marque, une toutes les 8 h (23/12) | **en vigueur** |
+| 0f | plus rien sur l'Instagram et le Facebook officiels (14/12) | **en vigueur** |
+| 0g | 4 marques, une vidéo par marque, accord avant de programmer (15 et 18/12) | en vigueur, sauf la cadence de 12 h (0i) |
+| 0 | au moins 3 h entre deux posts d'un compte (02/12) | en vigueur ; ses créneaux sont remplacés (0i) |
+| 0d | montrer la vidéo avant de la programmer (12/12) | en vigueur, précisé par 0g |
+| 0c | alterner avec un format plus original (12/12) | devenu le format B, puis l'UGC (`docs/usine.md` §5) |
+| 0h | deux fois plus de posts le week-end (20/12) | remplacée par 0i |
+| 0e | Instagram en anglais, test (13/12) | arrêtée par 0f sur le compte officiel ; les autres marques sont en anglais |
+| 0b | 3 vidéos FR par jour au maximum, 08:00, 14:00, 21:00 (09/12) | remplacée par 0i |
+| 1, 1b, 2, 3 | demandes des 01 et 07/12, calendrier, comptes | historique, sauf « jamais les comptes perso » et « jamais nommer un concurrent » |
+| 4 à 7 | Metricool Starter, concurrents, mesure, LinkedIn | méthode toujours utile ; heures et comptes : `docs/usine.md` |
+
+## 0l. Demandes du 23/12 (soir) : l'usine, Meta Ads, Pinterest
+
+> « Merge toutes les branches sans perdre de données, de skills, de vidéos, d'outils, update les instructions pour qu'elles soient plus complètes et
+> avancées. Règle les données pour qu'elles soient précises dans l'USINE, tout doit bien être compréhensible pour tout agent. »
+
+- 18 branches réunies, 0 fichier perdu ; carte du studio : `docs/usine.md` ; catalogue : `docs/registre.csv`, contrôlé par `tools/usine.py`.
+- Deux documents sur Meta Ads (« informations capitales, beaucoup se baser dessus ») : `docs/meta-ads.md`. Skills ajoutés : `docs/skills.md`.
+- « Ajoute ça pour récupérer des images : github.com/terryso/mcp-pinterest » : `docs/pinterest.md`.
+
+## 0j. Demande du 23/12 (soir, prioritaire) : l'appli n'est plus gratuite
+
+> « c'est plus gratuit à partir de ce soir, c'est passé en payant », puis « C'est gratuit à installer et puis y a des offres payantes dans l'app »
+> (23/12, entre 23:20 et 23:35).
+
+- On écrit « Free to download » / « Gratuit à télécharger », jamais « free » ou « gratuit » seul (`brand/welockin/facts.md`).
+- **17 posts déjà programmés** du 24/12 01:00 au 27/12 disent encore « free » : 12 dans l'image finale (« Free on iPhone, Mac & Windows » : 153 v3, 154 v3,
+  155 v3, 155 v4_fr, 156 v3, 157 v3, 158 v3, 159 v3, 172 à 175) et 5 dans la légende seulement (189 à 193). Question posée au client : **« Ne rien
+  toucher »**. Ils partent tels quels.
+- Toute nouvelle version ou nouvelle vidéo suit la nouvelle règle. Les textes « free on iPhone… » restent dans `tools/remotion/src/ugc2/`, `ugc4/` et
+  `mix167/` : à changer avant de réutiliser ces kits.
 
 ## 0. Règle du 02/12 (prioritaire) : au moins 3 h entre deux publications
 
@@ -27,7 +64,7 @@ aucune vue. Efface les mauvais trucs. » Le 02/12, @welockin.study avait reçu 4
   une republication ne peut prendre que la place d'une vidéo, sur demande du client.
 - Un post déjà publié ne se supprime pas par l'API Metricool : il se supprime dans l'appli du réseau.
 
-## 0b. Règle du 09/12 (prioritaire) : 3 vidéos FR par jour au maximum
+## 0b. Règle du 09/12 : 3 vidéos FR par jour au maximum (remplacée le 23/12 par le §0i)
 
 Le client, le 09/12 vers 08:30 : « baisse un peu le rythme du nombre de vidéos par jour, genre fais 2-3 max. Parce que
 j'ai l'impression que sur TikTok et sur YouTube, […] on fait du 0 vue. […] Facebook, il n'y a pas eu de problème, mais
@@ -71,7 +108,7 @@ celle-là par exemple (exactement) https://www.instagram.com/reel/Dg04QQFOpy9/ ,
   deux cartons de texte qui retournent la phrase ; il verrouille son téléphone et s'assoit au bureau au lever du jour ;
   phrase finale en carton, puis l'écran de fin call to action. Lignes du backlog : 80 à 84.
 
-## 0e. Demande du 13/12 (soir) : Instagram en anglais (test)
+## 0e. Demande du 13/12 (soir) : Instagram en anglais (test, arrêté le 14/12 par le §0f)
 
 Le client, le 13/12 : « Passe en anglais sur la langue du insta pour voir si ça marche bien ».
 
@@ -84,7 +121,7 @@ Le client, le 13/12 : « Passe en anglais sur la langue du insta pour voir si ç
   10 Reels sur 21 au-dessus de 1 000, 36 % de zappeurs, 12,2 s regardées. Repère : video-98 (anglais) 176 vues et 47 %
   de zappeurs à 23 h. On ne revient au français que si le client le demande.
 
-## 0g. Demande du 15/12 (prioritaire) : 4 marques Metricool, une vidéo toutes les 12 h, validation avant de programmer
+## 0g. Demande du 15/12 (prioritaire) : 4 marques Metricool, validation avant de programmer (cadence de 12 h remplacée par le §0i)
 
 - Marques : Welockin (8360223, TikTok + YouTube + LinkedIn, jamais Instagram ni Facebook), Welockin2 (8497660) et
   Welockin4 (8942506) sur tous leurs réseaux (Instagram, TikTok, YouTube) : Claude. Welockin3 (8650494) : **Claude depuis le 17/12** (avant : Codex), tout en anglais.
@@ -153,7 +190,7 @@ Demandes plus anciennes toujours en vigueur : ~~6 vidéos FR par jour~~ (3 au ma
 ni de remake), YouTube toujours en anglais (2 par nuit depuis le 07/12), LinkedIn seulement sur la page WeLockIn, jamais les comptes perso (TikTok « Hedi Fourati »,
 Threads), analyser l'impact à chaque passage, aucun fait inventé (`brand/welockin/facts.md`).
 
-## 2. Calendrier
+## 2. Calendrier (historique, jusqu'au 14/12 ; aujourd'hui : `docs/usine.md` §3)
 
 | Quoi | Où | Quand (heure de Zurich) |
 |---|---|---|
@@ -170,7 +207,7 @@ Threads), analyser l'impact à chaque passage, aucun fait inventé (`brand/weloc
 - Les publications déjà programmées à 17:00 ont été déplacées à 18:00 (01/12, 02/12, 03/12) ; les republications
   prévues à 18:30 à 16:00, pour ne pas tomber 30 minutes après la vidéo de 18:00.
 
-## 3. Comptes
+## 3. Comptes (historique, début décembre ; aujourd'hui : `docs/usine.md` §4)
 
 | Réseau | Compte | Langue |
 |---|---|---|

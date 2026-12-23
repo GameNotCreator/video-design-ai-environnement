@@ -7,4 +7,7 @@ l'a créé ; on ne travaille que dans ses propres dossiers.
 - Les livrables (MP4 compressé TikTok + description) sont dans `video-N/output/` : `video-N_vK.mp4` et
   `video-N_vK_tiktok.md`, une paire par version.
 
-Règles complètes : `/AGENTS.md`.
+- Toutes les vidéos en un tableau : `/docs/registre.csv` (une ligne par version : agent, format, langue, statut, fichier).
+- Statut (accepté, refusé, en attente) : `/docs/validation.md`.
+
+La carte de l'usine : `/docs/usine.md`. Règles complètes : `/AGENTS.md`.

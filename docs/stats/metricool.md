@@ -1,5 +1,7 @@
 # Metricool : les stats privées (rétention) des 4 plateformes
 
+> **Depuis le 15/12, 4 marques** : relever chacune avec son blogId (`docs/usine.md` §4). Ce qui suit décrit la première, au 26/11.
+
 > Depuis le 26/11/2026, le client a relié à Metricool (marque « Welockin », blogId 8360223) : TikTok `study_lock.in`,
 > la page Facebook, Instagram `welock.in` et YouTube `@welockin-students`. C'est la source des stats de ces comptes
 > (Windsor ne connaît que l'ancien TikTok @welockin.study et YouTube). Analyse quotidienne : `docs/analyse.md`.

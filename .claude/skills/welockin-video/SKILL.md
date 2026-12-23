@@ -1,19 +1,20 @@
 ---
 name: welockin-video
 description: >
-  Make a WeLockIn TikTok video to the studio's quality bar: an episode of the « Deux trajectoires » series (2.5D
-  pixel art, a cut-away house with the same student on two floors: upstairs he scrolls, downstairs he locks his
-  phone, ending on « Haut ou bas ? »), French for TikTok / Instagram / Facebook and English for YouTube, rendered in
-  code, checked, delivered with its description and scheduled at least 3 h from any other post. Use when asked for a
-  new WeLockIn video or episode, when a script arrives, when a video must be revised (v2, v3), or when asked how the
-  studio makes its videos. Works in the video-design-ai-environnement repository (Codex, Claude Code); without the
-  repository it produces the full creative package and hands the render off.
+  Make a WeLockIn drawn film to the studio's quality bar: an episode of the « Deux trajectoires » series (2.5D pixel art, a
+  cut-away house with the same student on two floors: upstairs he scrolls, downstairs he locks his phone, ending on « Haut ou
+  bas ? »), rendered in code, checked and delivered with its description, waiting for the client's yes before it is scheduled.
+  Use when asked for a new WeLockIn episode or drawn video, when a script arrives without a clip or a reel, when such a video
+  must be revised (v2, v3), or when asked how the studio makes its videos. For a talking-head clip or a reel to redraw, read
+  docs/usine.md §5 and tools/README.md first. Works in the video-design-ai-environnement repository (Codex, Claude Code);
+  without the repository it produces the full creative package and hands the render off.
 ---
 
 # WeLockIn : faire une vidéo au niveau du studio
 
 Ce skill résume comment les vidéos WeLockIn sont faites, de l'idée au post programmé. Il ne remplace pas `AGENTS.md`
-du dépôt : en cas de doute, `AGENTS.md` gagne, puis `docs/strategie.md` (planning et règles du client).
+du dépôt : en cas de doute, `docs/usine.md` (règles et comptes du jour) gagne, puis `AGENTS.md`, puis `docs/strategie.md`.
+C'est le format des vidéos 34 à 97 ; depuis le 15/12 la production vient surtout des reels et des clips du client.
 On parle au client **en français**.
 
 ## 0. Où tu es
@@ -21,26 +22,26 @@ On parle au client **en français**.
 - **Dans le dépôt** (`gamenotcreator/video-design-ai-environnement`, branche de ton agent) : suis le §3 à la lettre.
   Les commandes supposent la racine du dépôt comme dossier courant.
 - **Sans le dépôt** (ChatGPT, skill importé en zip) : les fichiers du dépôt cités ici sont copiés dans le zip :
-  `brand/` (`facts.md`, `BRAND.md`, `ig-voice.md`), `examples/video-67/` (un épisode complet), `rules/` (`AGENTS.md`,
-  `strategie.md`, les règles de performance). Fais le §1, le §2 et les étapes 1 à 5 du §3 par écrit (script,
+  `brand/` (`facts.md`, `BRAND.md`, `ig-voice.md`), `examples/video-67/` (un épisode complet), `rules/` (`usine.md`, `AGENTS.md`,
+  `strategie.md`, `meta-ads.md`, les règles de performance). Fais le §1, le §2 et les étapes 1 à 5 du §3 par écrit (script,
   traitement, `story.js`, descriptions), puis dis au client que le rendu se lance dans le dépôt
   (`references/sans-le-depot.md`). N'invente jamais un MP4 ni des chiffres de stats.
 
 ## 1. Les règles du client (jamais négociables)
 
 1. **Faits** : seulement ceux de `brand/welockin/facts.md` (Nuclear lock : rien ne l'arrête avant la fin du timer, même
-   un redémarrage ou une désinstallation ; iOS, macOS, Windows ; Android « bientôt », jamais montré dispo). Aucun
+   un redémarrage ou une désinstallation ; iOS, macOS, Windows ; Android « bientôt », jamais montré dispo). **Gratuit à installer,
+   offres payantes dans l'appli** : « Free to download » / « Gratuit à télécharger », jamais « free » seul. Aucun
    chiffre, prix, classement, témoignage ou nom d'université inventé.
-2. **Langues** : vidéo en **français** pour TikTok, Instagram, Facebook ; version **anglaise** pour YouTube, toujours.
+2. **Langues** : une version anglaise et une française ; laquelle va où : `docs/usine.md` §3 (anglais par défaut, jamais de français sur YouTube).
 3. **Format** : 1080×1920, 9:16, 20–25 s, sous-titres et textes brûlés dans l'image, zone sûre x 60–940, y 210–1480.
 4. **Style** : 2.5D pixel art (`hd-2d`), un seul accent saturé : le rouge fez `#C41919`, porté par le héros.
 5. **Concurrents** (Opal, Brainrot) : jamais nommés, montrés ni comparés, ni à l'écran ni dans une légende.
-6. **Publication** : **au moins 3 h entre deux posts sur un même compte**, tous agents et formats confondus. Créneaux
-   FR 08:00, 11:00, 14:00, 18:00, 21:00, 00:00 ; YouTube 02:00, 05:00 ; page LinkedIn WeLockIn 11:00 en semaine
-   (heure de Zurich). Que des vidéos neuves.
+6. **Publication** : seulement après le **oui du client**, sur **une seule marque**, au créneau libre de cette marque (`docs/usine.md` §3 et §4),
+   jamais à moins de 3 h d'un autre post du compte. Jamais l'Instagram ni le Facebook officiels. Que des vidéos neuves.
 7. **Le texte du client** n'est jamais réécrit : on dérive le texte à l'écran ; un problème se signale en une ligne.
 8. **Pas d'aller-retour** : un script reçu = une vidéo livrée. Une demande de modif = appliquée telle quelle, version suivante.
-9. Jamais les comptes perso (la page LinkedIn WeLockIn est permise) ; jamais publier ou répondre à un commentaire sans accord.
+9. Jamais les comptes perso ; jamais publier ou répondre à un commentaire sans accord.
 
 ## 2. Le niveau de qualité (ce qui fait la différence)
 
@@ -60,7 +61,7 @@ Une vidéo n'est livrée que si **tout** ceci est vrai (`references/niveau-quali
 8. **Lisible sur un téléphone** : boîtes de dialogue en serif italique ≥ 58 px, hook ≥ 72 px, `readcheck` OK dans les
    **deux** langues.
 9. **Fin** : « Même X. Deux Y. » puis « Haut ou bas ? » sur noir, puis l'écran de fin (client, 08/12) : fond sombre,
-   l'icône de l'app seule au centre (vrai logo sur carré crème arrondi), aucun texte, tenue 2,5–3,2 s.
+   l'icône de l'app (vrai logo sur carré crème arrondi), « Télécharge maintenant » / « Download now » et le badge App Store officiel, tenue 2,5–3,2 s.
 10. **Revue honnête** : chaque plan noté /10 (lisibilité, rythme, continuité, branding, hook), tout ce qui est ≤ 7
     corrigé, 2 à 4 rounds. Le test « une phrase sans le son » passe.
 
@@ -72,7 +73,7 @@ Une vidéo n'est livrée que si **tout** ceci est vrai (`references/niveau-quali
 2. **Choisir l'idée** : la ligne « à faire » de `docs/backlog.md` que les stats désignent (meilleure vidéo du moment,
    ce qu'elle a de différent), sujet à son heure (un match du samedi publié le samedi matin). Pas de remake.
 3. **Créneaux d'abord** : lire le planning Metricool (publiés et à venir), le sauver en JSON, lancer
-   `python3 tools/check_spacing.py <fichiers>` ; choisir le premier créneau FR et YouTube à ≥ 3 h de tout post.
+   `python3 tools/check_spacing.py --hours 8 --per-day 3 <fichier>`, une marque par fichier ; repérer le premier créneau libre.
 4. **Réserver** : `sh tools/new-video.sh <agent> "<titre>"`, puis `git add video/video-N/CLAIM && git commit -m
    "video-N: claim" && git push` **tout de suite** (sinon l'autre agent prend le même numéro). Puis
    `sh tools/videotpl/mk.sh N`.
@@ -98,11 +99,11 @@ Une vidéo n'est livrée que si **tout** ceci est vrai (`references/niveau-quali
    `video-N_v1_sheet.jpg`, cover facultative (`tools/remotion/render-cover.mjs`), `CREDITS` à jour.
 10. **Contrôle final** : `python3 .claude/skills/welockin-video/scripts/preflight.py video/video-N` doit finir sur
     `PASS` (taille, durée, loudness, légendes, mots interdits). Regarder les dernières secondes du film.
-11. **Livrer** : commit (`video-N: …`) + push ; programmer (FR : TikTok + Facebook Reel + Instagram Reel en un post,
-    premier commentaire « Haut ou bas ? Un seul mot. » ; EN : YouTube Short) avec une URL brute GitHub épinglée sur le
-    commit et vérifiée en 200 ; relancer `check_spacing.py` avant et après ; noter dans `docs/posting-log.md`.
-12. **Dire au client** en français, en quelques lignes : ce qui est fait, où et quand ça sort, l'impact de la dernière
-    vidéo, le résultat du contrôle des 3 h. Envoyer le MP4 et la description.
+11. **Livrer** : une ligne « pas accepté » par version dans `docs/validation.md`, `python3 tools/usine.py` (PASS), commit (`video-N: …`) + push.
+    Envoyer au client le MP4 et la description, en français, en quelques lignes : ce qui est fait, l'impact de la dernière vidéo, la question
+    « oui ou non, et sur quelle marque ? ».
+12. **Après son oui, et seulement alors** : programmer (`docs/posting.md`) avec une URL brute GitHub épinglée sur le commit et vérifiée en 200,
+    relancer `check_spacing.py`, noter dans `docs/posting-log.md` et dans le registre, dire où et quand ça sort.
 
 ## 4. Pièges connus (ils ont tous coûté un rendu)
 

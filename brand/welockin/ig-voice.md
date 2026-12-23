@@ -8,9 +8,9 @@ file. Facts: `brand/welockin/facts.md` only. If this file and `AGENTS.md` disagr
 ## Who I am
 
 - **Name:** WeLockIn
-- **Handle:** Instagram `mystudy.skills`, TikTok `@welockin.study`, Facebook page `Welockin`, YouTube `@welockin-students`
+- **Handle:** one per brand, see `docs/usine.md` §4 (Instagram: `thestudystack1`, `mystudy.skills`, `game_notcreator`; never the official `welock.in`)
 - **What I do, in one sentence:** an app that blocks the apps that distract you, and with the Nuclear lock nothing turns it off before the timer ends.
-- **Who I am talking to:** French-speaking university students in exam season who lose their evenings to the phone (English-speaking students on YouTube only).
+- **Who I am talking to:** university students in exam season who lose their evenings to the phone. English by default since 15/12; French only where `docs/usine.md` §3 allows it.
 - **What I sell:** WeLockIn, for iOS, macOS and Windows, at welock.in. Made by students, for students.
 
 ## What I sound like
@@ -24,7 +24,7 @@ file. Facts: `brand/welockin/facts.md` only. If this file and `AGENTS.md` disagr
 - **Words I would never say out loud:** productivité, optimiser, booster, game-changer, « unlock », « level up », « follow for more », « dans un monde où ».
 - **Do I swear:** no
 - **Emoji in captions:** never
-- **Face on camera:** faceless (pixel-art films; the hero wears a red fez)
+- **Face on camera:** faceless in the drawn films (the hero wears a red fez); talking-head clips (often AI-generated, labelled) since 22/12
 - **Voiceover or to-camera:** voiceover and on-screen text; most episodes are music plus burned-in text.
 - **Pace:** 150 words per minute (French voiceover)
 
@@ -37,7 +37,7 @@ file. Facts: `brand/welockin/facts.md` only. If this file and `AGENTS.md` disagr
 ## Off limits
 
 - **Topics I do not post about:** competitors by name (never name, show or compare another app), politics, health claims.
-- **Clients, numbers or names I cannot say publicly:** the live session counter on welock.in, user counts, university names or logos, testimonials, prices or subscription terms.
+- **Clients, numbers or names I cannot say publicly:** the live session counter on welock.in, user counts, university names or logos, testimonials, any price. Never « free » alone: « Free to download » (paid plans inside the app since 23/12).
 - **Claims I am not allowed to make:** Android availability (it is "coming soon"), anything not in `brand/welockin/facts.md`.
 
 ## Proof I can use

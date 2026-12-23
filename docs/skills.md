@@ -1,9 +1,31 @@
-# Skills ajoutés le 02/12 (demande du client)
+# Les skills : lesquels, d'où, pour quoi
+
+Quel skill pour quelle tâche, en deux tableaux : `docs/usine.md` §1 (le studio) et `docs/meta-ads.md` §11 (les pubs). Ici : les sources, les licences
+et ce qui a été modifié. Un skill ne gagne jamais sur `docs/usine.md`, `AGENTS.md` ou `docs/meta-ads.md`.
+
+## 23/12 : Meta Ads, pubs payantes, rédaction (demande du client)
+
+| Skill | Source (commit) | Licence | Remarques |
+|---|---|---|---|
+| `meta-ads-optimizer`, `meta-ads-account-audit`, `meta-ads-creative-engine`, `ad-spend-allocator`, `paid-media-reporter` | github.com/narayan-metaflow/metaflow-marketing-skills (`c39f71a`) | MIT | copies exactes. `meta-ads-optimizer` cite « meta-ads-audit » : c'est `meta-ads-account-audit` |
+| `meta-ads-tracking-setup` | le même dépôt | MIT | **ajouté en plus de la liste du client** : trois des cinq skills ci-dessus y renvoient pour la mesure |
+| `facebook-ads`, `tiktok-ads`, `seo-content-writer` | github.com/dgtldept/claude-marketing (`eda04b5`) | MIT (Rebecca Rae Barton) | copies exactes. `facebook-ads` contient un modèle de clés (`.env.example`) : ne rien y écrire, les données passent par Windsor |
+| `marketing-engineering` (54 procédures dans `skills/`) | github.com/Ryze-AI-Adgent/marketing-engineering-skills (`401a570`) | MIT d'après son README et son `plugin.json` | rangé en **un seul skill avec un sommaire**, comme `tiktok-marketing`. Modifié : la section « connecter Ryze » de chaque fichier est remplacée par notre règle (données par Windsor ou par export) |
+
+Ces skills viennent de vendeurs différents et se contredisent sur des seuils (fréquence, nombre de pubs, AEM). Les arbitrages sont dans
+`docs/meta-ads.md` §9. Leurs chiffres de référence sont surtout ceux de boutiques en ligne américaines : des repères, pas nos cibles.
+
+Mettre à jour : recloner le dépôt, recopier le dossier du skill dans `.claude/skills/`, refaire la modification ci-dessus pour
+`marketing-engineering`, garder le lien dans `.agents/skills/`, noter le nouveau commit ici, `python3 tools/usine.py`.
+
+Hors skills : le serveur MCP **Pinterest** (github.com/terryso/mcp-pinterest, `f9a0b71`, MIT) : `docs/pinterest.md`.
+
+## 02/12 : Instagram, marketing, Remotion (demande du client)
 
 Demande du client : « utilise les skills suivants : Instagram-agent-skill by jakeschincariol, marketingskills by
 coreyhaines31, skills by remotion-dev, remocn by remocn ». Ils sont copiés dans `.claude/skills/` (commités, donc
 présents dans chaque session cloud) et liés dans `.agents/skills/` pour Codex. S'ils contredisent `AGENTS.md`,
-`AGENTS.md` gagne (langue, faits de `facts.md`, style hd-2d, règle des 3 h).
+`AGENTS.md` gagne (langue, faits de `facts.md`, style, écart entre les posts).
 
 | Collection | Source (commit) | Licence | Installés |
 |---|---|---|---|
@@ -23,7 +45,7 @@ Licences MIT : `docs/skills-licenses/`. Pour mettre à jour : recloner le dépô
 | 3b. Ce qui marche | `ig-audit`, `ig-viral`, `reverse-engineer-marketing`, `competitor-profiling`, `marketing-psychology`, `ab-testing` | lire les stats (Windsor, Metricool) comme un post-mortem ; comprendre ce que font les concurrents (jamais nommés à l'écran) ; une règle ne change qu'avec deux vidéos de plus de 48 h dans le même sens. |
 | 10. Description | `ig-caption` (`caption.py`), `social`, `copy-editing` | `caption.py caption.txt --keywords "..."` : la première ligne tient avant « … plus », 3 à 5 hashtags sous le pli, mots de recherche présents. Pour Instagram et Facebook, même texte (règle de publication). |
 | Cover | `remotion-*`, `remocn*` | `tools/remotion/render-cover.mjs` : cover 1080×1920 avec le hook sur une image propre du film (`tools/remotion/README.md`). |
-| Planning | `ig-plan`, `content-strategy`, `marketing-plan`, `social` | proposer des idées et une semaine ; **le calendrier reste celui de `docs/strategie.md`** (6 FR + 2 Shorts par jour + 1 post LinkedIn en semaine, 3 h minimum). |
+| Planning | `ig-plan`, `content-strategy`, `marketing-plan`, `social` | proposer des idées et une semaine ; **le calendrier reste celui de `docs/usine.md` §3**. |
 | LinkedIn | `social-media-skills:linkedin-post-writer`, `linkedin-company-pages` | légende de la page WeLockIn (vouvoiement, première ligne avant « voir plus », vraie question, lien en premier commentaire) : `docs/strategie.md` §7. |
 | Profil, carrousels, stories | `ig-profile`, `ig-carousel`, `ig-story` | sur demande du client seulement (les carrousels sont le terrain de Codex). |
 | Commentaires, DM | `ig-reply`, `ig-comment`, `ig-dm` | brouillons seulement : rien n'est publié ni envoyé sans l'accord du client. |
@@ -40,7 +62,7 @@ co-marketing, community-marketing, competitor-profiling, competitors, content-st
 customer-research, image, influencer-marketing, launch, marketing-ideas, marketing-loops, marketing-plan,
 marketing-psychology, product-marketing, referrals, reverse-engineer-marketing, social, video.
 
-Laissés de côté (B2B, SaaS ou site web, hors du travail de ce studio) : ads, ai-seo, attribution, churn-prevention,
+Laissés de côté (B2B, SaaS ou site web ; pour les pubs, les skills du 23/12 couvrent `ads`) : ads, ai-seo, attribution, churn-prevention,
 cold-email, conversion-tracking, cro, directory-submissions, emails, events, free-tools, lead-magnets, link-building,
 marketing-council, offers, onboarding, paywalls, popups, pricing, programmatic-seo, prospecting, public-relations,
 revops, sales-enablement, schema, seo-audit, signup, site-architecture, sms. Pour en ajouter un : copier

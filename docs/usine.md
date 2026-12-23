@@ -1,0 +1,196 @@
+# L'usine : la carte du studio
+
+**À lire en premier, par tout agent** (Claude Code, Codex, tâche planifiée). Cette page dit où on en est, quelles règles s'appliquent
+aujourd'hui et où vit chaque donnée. État vérifié le **23/12/2026** à 23 h (Zurich).
+
+> L'usine prend une idée, un reel ou un clip du client ; elle en fait une vidéo ; le client dit oui ou non ; elle la publie sur la bonne
+> marque ; elle mesure ; ce qu'elle apprend choisit l'idée suivante. Demain, ce qui a marché devient une pub Meta.
+
+```
+idée ou lien du client → numéro réservé → vidéo + description → « pas accepté » → oui du client
+   ↑                                                                                  ↓
+règles et backlog ← mesure à 24 h, 48 h, 7 j ← publiée ← programmée sur UNE marque ←───┘
+                                 └→ gagnante → candidate pour une pub Meta (docs/meta-ads.md)
+```
+
+## 1. Commencer (5 minutes)
+
+1. Partir de la **branche par défaut du dépôt**, à jour. Elle contient tout ; aucune autre branche n'est à consulter pour travailler.
+2. Lire cette page, puis `AGENTS.md` (comment on fait), puis le document de sa tâche :
+
+| Ta tâche | Lis | Skill |
+|---|---|---|
+| Faire une vidéo | `AGENTS.md` §5 à §8, `brand/welockin/facts.md`, `docs/performance-notes.md` (section « Règles ») | `welockin-video`, `lemo-opuscar` |
+| Monter un clip face caméra du client | §5 ci-dessous, `tools/README.md` | `autoclip` |
+| Programmer | §3, §4, `docs/posting.md` | – |
+| Analyser | `docs/analyse.md`, `docs/stats/windsor.md`, `docs/stats/metricool.md` | `ig-audit` |
+| Préparer des pubs | `docs/meta-ads.md` | `meta-ads-creative-engine`, `facebook-ads` |
+| Chercher des images | `docs/pinterest.md` | serveur MCP `pinterest` |
+
+3. `sh tools/setup.sh`, puis `. tools/env.sh` dans chaque commande de rendu.
+4. `python3 tools/usine.py` : doit finir sur **PASS**. Sinon, corriger la donnée avant de travailler.
+
+## 2. Qui dit vrai
+
+Quand deux textes se contredisent, le premier de la liste gagne :
+
+1. ce que le client écrit dans la conversation, maintenant ;
+2. **cette page** (§3 et §4) pour les règles et les comptes du jour ;
+3. `AGENTS.md` ;
+4. `docs/strategie.md` : les demandes du client mot pour mot, avec leur date, y compris celles qui ont été remplacées ;
+5. les autres documents, puis les skills.
+
+**Le client change une règle ?** Le même jour : (a) corriger la ligne du §3 ici, (b) ajouter la citation datée dans `docs/strategie.md`,
+(c) barrer l'ancienne. Une valeur (heure, compte, cadence) ne s'écrit **qu'ici** ; ailleurs, on renvoie vers cette page.
+
+## 3. Les règles en vigueur
+
+| Sujet | Règle | Depuis | Source |
+|---|---|---|---|
+| Accord | aucune vidéo programmée sans le oui du client, version par version | 15/12 | `docs/validation.md` |
+| Cadence | **3 vidéos par jour et par marque, une toutes les 8 h**, tous les jours, week-end compris | 23/12 | `docs/strategie.md` §0i |
+| Créneaux (Zurich) | Welockin et Welockin4 : 01:00, 09:00, 17:00 · Welockin2 : 05:00, 13:00, 21:00 · Welockin3 : 03:00, 11:00, 19:00 | 23/12 | §0i |
+| Écart minimal | jamais moins de 3 h entre deux posts d'un même compte, posts du client compris | 02/12 | §0 |
+| Une vidéo, une marque | jamais la même vidéo sur deux marques ; une version différente, seulement si le client choisit | 18/12 | `docs/validation.md` |
+| Instagram et Facebook officiels | **rien** : ni post, ni commentaire (compte `welock.in`, page Welockin) | 14/12 | §0f |
+| Langue | anglais par défaut. Français : seulement le TikTok de Welockin, et le TikTok et l'Instagram de Welockin4, aux créneaux de jour (09:00, 17:00) ; **jamais sur YouTube** | 23/12 | §0i |
+| Marque Welockin3 | tout en anglais | 17/12 | `docs/validation.md` |
+| Style | le client envoie un reel ou un clip : on suit sa demande. Sinon 2.5D pixel art (`hd-2d`) | 12/12, 22/12 | §5 |
+| Rythme d'un montage | pas trop rapide : voix à vitesse réelle, pauses gardées (0,3 à 0,5 s), transitions d'environ 0,4 s | 22/12 | `AGENTS.md` §1 |
+| Fin | « Download now » / « Télécharge maintenant » + badge App Store officiel, 2 s ou plus | 08/12 | `AGENTS.md` §7 |
+| Prix | **gratuit à installer, offres payantes dans l'appli.** Écrire « Free to download » / « Gratuit à télécharger », jamais « free » ou « gratuit » seul. Les posts déjà programmés au 23/12 partent tels quels (choix du client) | 23/12 soir | `docs/strategie.md` §0j |
+| Contenu IA | étiquette activée dès qu'un visage ou une voix est généré | 22/12 | `docs/posting-log.md` |
+| Nouveautés | jamais d'ancienne vidéo ni de remake d'une ancienne | 27/11 | `docs/strategie.md` §1b |
+| Comptes perso | jamais (TikTok « Hedi Fourati », Threads, profils LinkedIn) ; seule exception : la chaîne YouTube reliée à Welockin2 | 23/12 | §0i |
+| Argent (pubs) | rien n'est créé, activé ni augmenté sans un oui écrit sur le montant | 23/12 | `docs/meta-ads.md` §1 |
+
+**Remplacé, à ne plus appliquer** : 6 vidéos par jour ; 08:00 / 14:00 / 21:00 ; YouTube la nuit à 02:00 et 05:00 ; une vidéo toutes les 12 h ;
+4 posts par jour le week-end ; Instagram et Facebook en français ; Welockin3 géré par Codex ; « Haut ou bas ? » en premier commentaire partout.
+
+## 4. Les marques et les comptes
+
+Lu dans Metricool (`getBrandSettings`) le 23/12/2026. Fuseau : Europe/Zurich. Les noms TikTok changent : relire avant de les citer.
+
+| Marque Metricool | blogId | TikTok | YouTube | Instagram | Autres |
+|---|---|---|---|---|---|
+| **Welockin** | 8360223 | @welockin.study | @welockin-students (`UCESYUmes8WTPj_a0-2hPmYw`) | welock.in : **interdit** | Facebook 1426570190546010 : **interdit** · LinkedIn, page WeLockIn (`urn:li:organization:146995699`) : permis, rien publié depuis le 15/12 |
+| **Welockin2** | 8497660 | @welockin.korea | `UCpZ6rMCtIjkvEBMBrAxe12A` (« Hedi Fourati », gardée à la demande du client) | thestudystack1 | – |
+| **Welockin3** | 8650494 | @study_lock.in | `UCTfh9F_XTrBTDltXp8s69-g` | mystudy.skills | – |
+| **Welockin4** | 8942506 | @mystudyskills.ita (**0 à 2 vues par post depuis le 16/12** : compte non distribué) | `UC7Qol6CoI6gJ0HwY0-FkRxQ` | game_notcreator | – |
+
+Autres outils : **Windsor.ai** (stats privées, 30 derniers jours ; comptes publicitaires Meta reliés, aucune diffusion sur ces 30 jours), App Store
+(id 6796330736), site welock.in.
+
+**File au 23/12** : pleine jusqu'au 26/12 09:00 (Welockin, Welockin4), 27/12 03:00 (Welockin3), 27/12 13:00 (Welockin2). Il faut 12 vidéos
+acceptées par jour pour les 4 marques. Attendent une réponse du client : 195 (8 titres), 168 v2, et les versions françaises 155 v5, 156 à 159 v4
+(leur image finale dit « gratuit » : à refaire avant de les programmer).
+
+## 5. Les formats
+
+| Format | Numéros | C'est quoi | Pour en refaire un |
+|---|---|---|---|
+| **Récit pixel** | 1 à 33 | une histoire courte en 2.5D pixel art | `AGENTS.md` §5 ; modèle video-26 |
+| **Deux trajectoires** | 34 à 97 | écran partagé, le même étudiant scrolle en haut, verrouille en bas, « Haut ou bas ? » | skill `welockin-video`, `tools/videotpl/` ; modèle video-67 |
+| **Format B** | 98 à 150 | la structure d'un reel envoyé par le client, redessinée en code | `tools/reeltpl/` ; modèle video-133 |
+| **UGC** | 152 à 166, 168, 172 à 183, 189 à 195 | un clip face caméra monté : sous-titres, slides, démo de l'appli, carte de fin | `tools/remotion/README.md` ; modèle video-161 |
+| **Mix UGC** | 167, 169 à 171, 184 à 188 | plusieurs clips qui se répondent | `tools/mix3/README.md`, `tools/mix4/README.md` ; modèle video-186 |
+
+Images du dépôt, son et droits : voir `CREDITS` de chaque vidéo. **Le son de presque tous les formats B vient d'un autre créateur, et les
+musiques de `assets/music/` sont commerciales** : la plateforme peut les couper, et elles ne vont pas dans une pub (`docs/meta-ads.md` §10).
+
+Quel outil a fait quelle vidéo, et quel fichier lancer : `tools/README.md`.
+
+## 6. La vie d'une vidéo
+
+| État | Ce qui le prouve | Qui change l'état |
+|---|---|---|
+| **réservée** | `video/video-N/CLAIM` poussé | l'agent, avec `sh tools/new-video.sh` |
+| **livrée** | `output/video-N_vK.mp4` et `_tiktok.md` ; ligne `pas accepté` dans le registre | l'agent |
+| **accepted** ou **refusé** | la réponse du client, notée avec sa date | **le client seul** |
+| **remplacée** | une version plus récente existe | l'agent |
+| **programmée** | id Metricool dans `docs/posting-log.md`, marque et heure dans le registre | l'agent, après le oui |
+| **publiée** | statut `PUBLISHED` et lien public dans le journal | la tâche ou l'agent qui relit Metricool |
+| **mesurée** | lignes à 24 h, 48 h et 7 j dans `docs/stats/evolution.md` | l'analyse quotidienne |
+
+Une version ne change jamais après livraison : une correction = la version suivante. Un post en `ERROR` se dit au client le jour même.
+
+## 7. Où vit chaque donnée
+
+| Donnée | Le seul endroit où l'écrire | Écrit par |
+|---|---|---|
+| Règles et comptes du jour | `docs/usine.md` §3 et §4 | l'agent qui reçoit la demande |
+| Demandes du client, mot pour mot | `docs/strategie.md` | idem |
+| Ce qu'on a le droit de dire du produit | `brand/welockin/facts.md` | idem, avec la source |
+| Statut de chaque version | `docs/validation.md` | l'agent qui livre ou qui reçoit la réponse |
+| Catalogue de toutes les vidéos | `docs/registre.csv` (**généré**, ne pas éditer) | `python3 tools/usine.py` |
+| Posts, ids Metricool, liens publics | `docs/posting-log.md` | celui qui programme ou relit |
+| Ids publics par vidéo | `docs/stats/videos.csv` | l'analyse quotidienne |
+| Chiffres bruts du jour | `docs/stats/AAAA-MM-JJ/` | l'analyse quotidienne |
+| Courbe de chaque vidéo | `docs/stats/evolution.md` (on ajoute, on n'efface pas) | l'analyse quotidienne |
+| Ce qui marche, règles de script | `docs/performance-notes.md` | l'analyse quotidienne |
+| Idées à produire | `docs/backlog.md` | l'analyse et le bilan |
+| Bilans de semaine | `docs/reports/` | la tâche du dimanche |
+| Script, traitement, droits d'une vidéo | `video/video-N/` : `script.md`, `TREATMENT.md`, `CREDITS` | l'agent de la vidéo |
+| Musiques et où elles ont servi | `assets/music/README.md` | l'agent de la vidéo |
+| Images d'inspiration (Pinterest) | `video/video-N/stills/`, jamais dans git ; règles : `docs/pinterest.md` | l'agent de la vidéo |
+| Public, objections, mots des étudiants | `.agents/product-marketing.md` | l'analyse et le bilan |
+| Pubs : méthode et décisions | `docs/meta-ads.md` ; **jamais les montants** (dépôt public) | – |
+
+Archives, à lire seulement pour l'historique :
+- `welockin2/`, `welockin3/` : production et relevés de Codex pour ces deux marques (allemand, coréen, portugais, anglais), du 02 au 17/12 ;
+- `carousels/` : carrousels de Codex des 01 et 02/12 ;
+- `docs/scripts/` : 20 scripts de novembre, sans voix ;
+- `docs/alternatives-metricool.md`, `docs/prompts/` ;
+- `widget-posts/` : le widget iPhone qui suit les posts (vivant, mis à jour chaque matin par sa tâche).
+
+## 8. Le registre et son contrôle
+
+`python3 tools/usine.py` relit tout, refait `docs/registre.csv` et finit sur PASS ou sur la liste des erreurs. `--check` ne modifie rien.
+
+Colonnes : `video`, `version`, `agent`, `format`, `langue`, `titre`, `statut`, `programmation`, `mp4`, `description`, `reserve_le`,
+`youtube_id`, `tiktok_id`, `note`. Une ligne par version. « avant le registre » = vidéos 1 à 110 sans décision notée une par une.
+
+Il refuse : un statut inventé, une version livrée sans ligne de registre ou sans description, une vidéo programmée sans accord, sur deux
+marques, sur l'Instagram ou le Facebook officiels, du français sur YouTube, un skill que Codex ne voit pas, un document d'entrée qui cite un
+fichier absent. **Le lancer avant chaque push** qui touche `docs/validation.md`, `video/` ou les skills.
+
+## 9. Les automatismes
+
+| Tâche | Quand (Zurich) | État au 23/12 |
+|---|---|---|
+| Analyse quotidienne | chaque jour, 12:47 | active |
+| Bilan de la semaine | dimanche, 20:13 | active |
+| Widget « Posts WeLockIn » | chaque jour, 06:53 | active, lecture seule |
+| Post WeLockIn (3 par jour) | 02:36, 08:36, 14:36 | **arrêtée** depuis le 09/12 : la production se fait à la demande |
+
+Leurs textes citent encore d'anciennes règles (3 vidéos FR par jour, YouTube la nuit). **Cette page gagne.** Elles partent de la branche par
+défaut : une règle qui n'y est pas fusionnée n'existe pas pour elles.
+
+## 10. Travailler à plusieurs sans rien perdre
+
+- **Une session = une branche courte, fusionnée dans la branche par défaut à la fin.** Le 23/12, il a fallu réunir 18 branches : règles,
+  statuts et musiques étaient éparpillés. Ne pas recommencer.
+- Réserver le numéro et pousser le `CLAIM` avant de produire : `tools/new-video.sh` lit toutes les branches. La 168 a été réservée deux fois à
+  une minute d'écart.
+- **Un nouvel outil = un nouveau nom**, avec le numéro de la première vidéo (`tools/pop176`). Deux sessions avaient créé deux kits `pop`
+  différents, et deux sons `s_swipe` différents dans `tools/ugc_mix.py`.
+- Conflit dans `docs/validation.md` ou `docs/posting-log.md` : garder les lignes des deux côtés, puis `python3 tools/usine.py`.
+  Dans `assets/music/README.md` : réunir les listes « Utilisée dans ». Dans `tools/remotion/src/Root.tsx` : garder les deux blocs.
+- **Fusionner avec un vrai commit de fusion, jamais en écrasant (squash)** : les posts Metricool pointent vers des fichiers épinglés sur les
+  commits d'origine.
+- Avant de supprimer une branche : `git merge-base --is-ancestor <branche> HEAD` doit réussir.
+
+## 11. Les mots de l'usine
+
+| Mot | Sens |
+|---|---|
+| marque | un des 4 espaces Metricool, avec ses comptes ; pas une autre entreprise |
+| version, `vK` | un rendu livré d'une vidéo ; `_en`, `_fr`, `_es` = langue ; `v1a`, `v1b` = même montage, autre titre |
+| créneau | une heure de publication d'une marque |
+| brouillon | post Metricool avec `draft: true` : ne part pas, ne compte pas |
+| hook | ce qu'on voit et entend dans les 3 premières secondes |
+| Nuclear lock | le verrou que rien n'arrête avant la fin du timer ; « Hard Lock » sur l'App Store |
+| zappeurs (skip) | part des gens partis avant 3 s ; sur Instagram, 36 % ou moins pour percer |
+| UGC | clip face caméra ; ici, souvent une personne générée par IA |
+| prise | le clip brut d'où sortent plusieurs montages |
+| registre | `docs/validation.md` pour les statuts, `docs/registre.csv` pour le catalogue |

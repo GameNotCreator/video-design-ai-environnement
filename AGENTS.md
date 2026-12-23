@@ -1,16 +1,19 @@
 # Studio vidéo WeLockIn : instructions pour les agents (Claude Code et Codex)
 
-Ce dépôt est un studio de motion design piloté par agents. Il fabrique des vidéos TikTok pour **WeLockIn**
-(https://welock.in), entièrement en code, dans le style **2.5D Pixel Art** (`hd-2d`) de la bibliothèque Lemo-Opuscar.
-Deux agents y travaillent en parallèle (Claude Code et Codex), chacun dans **ses propres** dossiers `video/video-N/`.
+Ce dépôt est **l'usine à contenu de WeLockIn** (https://welock.in) : des agents y fabriquent des vidéos verticales par le code et par le montage, les
+publient sur 4 marques après l'accord du client, mesurent, et préparent les pubs Meta.
+
+**Commence par `docs/usine.md`** : la carte du studio, les règles et les comptes **du jour**, l'état de chaque donnée. Ce fichier-ci dit
+**comment** on travaille ; il ne répète pas les heures, les comptes ni la cadence, qui changent.
 
 Ordre de priorité quand deux règles se contredisent :
 1. ce que le client écrit dans la conversation ;
-2. ce fichier (`AGENTS.md`) ;
-3. `STYLE.md` du style hd-2d (le look, fixe) ;
-4. les guides Lemo-Opuscar (`DIRECTOR.md`, `TECHNIQUE.md`) ;
-5. le playbook motion design (`docs/playbook-motion-design-fr.md`, intégré en §6 ci-dessous) ;
-6. les skills TikTok (`tiktok-marketing`).
+2. `docs/usine.md` §3 et §4 (règles et comptes en vigueur) ;
+3. ce fichier (`AGENTS.md`) ;
+4. `docs/strategie.md` (les demandes du client, datées), et `docs/meta-ads.md` pour les pubs ;
+5. pour une vidéo pixel : `STYLE.md` du style hd-2d (le look, fixe), les guides Lemo-Opuscar (`DIRECTOR.md`, `TECHNIQUE.md`), le playbook
+   motion design (`docs/playbook-motion-design-fr.md`, intégré en §6) ;
+6. les skills.
 
 ---
 
@@ -19,17 +22,19 @@ Ordre de priorité quand deux règles se contredisent :
 | Règle | Détail |
 |---|---|
 | **Un dossier par vidéo** | Chaque demande de nouvelle vidéo crée `video/video-N/` (N = numéro suivant libre, §3). |
-| **Style** | **Toujours** 2.5D Pixel Art (`hd-2d`) : https://lemomo-ai.github.io/lemo-opuscar/styles/hd-2d/ — sauf si le client demande explicitement autre chose. |
-| **Produit** | WeLockIn, bloqueur d'apps cross-platform fait par des étudiants pour des étudiants. iOS, Windows, macOS. Mode *hard lock-in* : impossible à désactiver avant la fin du timer. Faits autorisés : `brand/welockin/facts.md`. |
-| **Langue** | Vidéo en **français** pour TikTok et Facebook, version **anglaise** pour YouTube, **toujours**, et pour Instagram depuis le 13/12 (test demandé par le client, `docs/strategie.md` §0e) (jamais de français sur YouTube ; demandes du client, 25–26/11 et 28/11 : public TikTok francophone, YouTube anglophone ; `docs/performance-notes.md`). Voix, sous-titres, textes à l'écran et description suivent la langue de la version. On parle au client dans sa langue (français). |
+| **Accord avant publication** | Toute version livrée est « pas accepté » jusqu'au oui du client ; rien n'est programmé avant (`docs/validation.md`). |
+| **Style** | **Ce que le client envoie décide.** Un reel : sa structure redessinée (format B). Un clip face caméra : un montage UGC. Sans modèle : 2.5D Pixel Art (`hd-2d`), https://lemomo-ai.github.io/lemo-opuscar/styles/hd-2d/. Les formats, leurs outils et leurs vidéos modèles : `docs/usine.md` §5. |
+| **Produit** | WeLockIn, bloqueur d'apps cross-platform fait par des étudiants pour des étudiants. iOS, Windows, macOS. Mode *hard lock-in* : impossible à désactiver avant la fin du timer. **Gratuit à installer, offres payantes dans l'appli** : écrire « Free to download » / « Gratuit à télécharger », jamais « free » seul (23/12). Faits autorisés : `brand/welockin/facts.md`. |
+| **Langue** | Chaque marque a sa langue (`docs/usine.md` §3) : **anglais par défaut**, français seulement là où cette page le permet, **jamais de français sur YouTube**. Voix, sous-titres, textes à l'écran et description suivent la langue de la version. On parle au client en français. |
 | **Format** | **TikTok** : vertical 9:16, 1080×1920. |
 | **Livrables à chaque output** | 1) la vidéo **MP4 compressée** ; 2) la **description TikTok** qui va avec. |
 | **Script reçu = vidéo à générer** | Quand le client envoie un script, on produit la vidéo de bout en bout, sans aller-retour. |
+| **Pubs payantes** | Rien n'est créé, activé ni augmenté sans un oui écrit sur le montant (§10, `docs/meta-ads.md` §1). |
 | **Rythme** | Pas trop rapide (demande du client, 22/12 : « tes vidéos sont trop speed ») : voix à vitesse réelle, jamais accélérées ; pauses naturelles gardées entre les phrases (0,3 à 0,5 s) ; transitions d'environ 0,4 s ; un texte ou un panneau reste à l'écran le temps d'être lu. Quand on mélange deux clips, garder les personnages d'origine (peau, voix, pas de lunettes ajoutées) sauf demande contraire. |
 | **Modifications** | Quand le client demande des changements, on les **applique sans discuter**, on re-rend, et on renvoie un **nouvel output + nouvelle description** (version suivante, même dossier). |
-| **Assets** | Le client enverra des assets : ils vont dans `assets/` (partagés) ou `video/video-N/assets/` (propres à une vidéo), avec une ligne dans le README correspondant. |
+| **Assets** | Le client enverra des assets : ils vont dans `assets/` (partagés) ou `video/video-N/assets/` (propres à une vidéo), avec une ligne dans le README correspondant. **Le dépôt est public** : aucun fichier où l'on lit un nom, un contact, un compte ou un montant. |
 
-Conséquence sur les guides : **pas de tour de questions, pas d'attente de validation**. Le "brief" de Lemo-Opuscar
+Conséquence sur les guides : **pas de tour de questions, pas d'attente de validation pendant la production** (l'accord du client vient après, sur la vidéo finie). Le "brief" de Lemo-Opuscar
 (AGENTS.md de la bibliothèque, Workflow §1) et les étapes "attendre mon OK" du playbook sont déjà répondus par ce
 fichier. Les beats, stills et contact sheets se font quand même, mais comme **contrôles internes**. On ne revient vers
 le client que pour quelque chose que lui seul peut fournir (un fait manquant, un asset), et même là on livre d'abord
@@ -52,6 +57,7 @@ sh tools/setup.sh      # bibliothèque Lemo-Opuscar dans .lemo-opuscar/ + paquet
 - ffmpeg : `mux.sh` exige ffmpeg 7+. Si le système a une version plus ancienne, `setup.sh` installe le binaire statique
   du paquet PyPI `imageio-ffmpeg` dans `.tools/` et `env.sh` le met en tête du `PATH`.
 - Sans GPU (VM cloud), `env.sh` exporte `LEMO_ANGLE=swiftshader` : sinon les rendus WebGL du style sortent noirs.
+- Pinterest (images d'inspiration) : `tools/mcp-pinterest.sh`, déclaré dans `.mcp.json` ; usages et droits : `docs/pinterest.md`.
 - La reconnaissance vocale (`asr_check.py`, faster-whisper) télécharge son modèle depuis Hugging Face au premier usage.
 
 ### Skills installés
@@ -65,12 +71,16 @@ sh tools/setup.sh      # bibliothèque Lemo-Opuscar dans .lemo-opuscar/ + paquet
 | AutoClip (github.com/zhouxiaoka/autoclip, 19/12) | `sh tools/autoclip.sh` (s'installe au premier usage dans `.tools/autoclip`) ; skill `autoclip` | vidéo longue ou reel → clips 9:16, sans clé API : `ingest` (transcription locale) → plan écrit par l'agent → `render` (coupes, recadrage sur le visage) ; puis notre fin. Procédure et limites : `docs/autoclip.md` |
 | `social-media-skills` (plugin claude.ai, Claude Code) | plugin « Social Media Skills » | idées et scripts : `tiktok-script`, `reels-script`, `youtube-shorts`, `short-form-video-script`, `hook-writer`, `viral-reverse-engineering` ; croissance : `tiktok-growth`, `instagram-growth`, `facebook-strategy` ; mesure : `analytics-and-reporting`, `experimentation-and-ab-testing`, `thumbnail-design` |
 | `marketing` (plugin claude.ai, Claude Code) | plugin « Marketing » d'Anthropic | `campaign-plan`, `performance-report`, `competitive-brief`, `brand-review` |
-| Windsor.ai for Social Media (connecteur claude.ai) | outils `mcp__Windsor_ai_for_Social_Media__*` | **source principale** des stats privées : TikTok et YouTube reliés (rétention seconde par seconde, pays, sources de trafic) ; Instagram et Facebook à relier : `docs/stats/windsor.md` |
-| Metricool (connecteur claude.ai) | outils `mcp__Metricool_Social_Media_Management__*` | secours, aucun réseau relié au 25/11 ; meilleure heure de publication : `docs/stats/metricool.md` |
+| Windsor.ai (deux connecteurs claude.ai) | `mcp__Windsor_ai_for_Social_Media__*`, `mcp__Windsor_ai__*` | stats privées TikTok et YouTube (rétention seconde par seconde, pays, sources de trafic) : `docs/stats/windsor.md` ; **Meta Ads** (`facebook`) : `docs/meta-ads.md`. 30 derniers jours seulement |
+| Metricool (connecteur claude.ai) | outils `mcp__Metricool_Social_Media_Management__*` | **programmer et mesurer les 4 marques** : `docs/posting.md`, `docs/stats/metricool.md` |
 | Instagram agent skill (13 `ig-*`, 02/12) | `.claude/skills/ig-*/` | hook et beats (`ig-reel` : `beats.py`, `hookscore.py`), texte humain (`ig-human` : `detect.py`), légende (`ig-caption` : `caption.py`), post-mortem (`ig-audit`), tendances (`ig-viral`) ; voix : `brand/welockin/ig-voice.md` |
 | marketingskills (24 skills, 02/12) | `.claude/skills/<nom>/` (`social`, `copywriting`, `marketing-psychology`…) | stratégie, concurrents (jamais nommés à l'écran), tests ; contexte : `.agents/product-marketing.md` |
 | Remotion (14 `remotion-*`) + remocn (5 `remocn*`, 02/12) | `.claude/skills/` ; espace `tools/remotion/` | covers et cartes de hook (`tools/remotion/render-cover.mjs`) ; les films restent en Lemo-Opuscar. Licence Remotion gratuite jusqu'à 3 personnes |
 | `welockin-video` (02/12, écrit par Claude) | `.claude/skills/welockin-video/` ; zip pour ChatGPT : `docs/chatgpt/welockin-video-skill.zip` | la méthode du studio en un skill : règles, niveau de qualité chiffré, pipeline commande par commande, pièges connus ; contrôle final `scripts/preflight.py video/video-N` (doit finir sur PASS) |
+
+| Meta Ads et pubs (23/12) : `facebook-ads`, `tiktok-ads`, `meta-ads-optimizer`, `meta-ads-account-audit`, `meta-ads-creative-engine`, `meta-ads-tracking-setup`, `ad-spend-allocator`, `paid-media-reporter`, `seo-content-writer` | `.claude/skills/<nom>/` | lire `docs/meta-ads.md` d'abord ; son §11 dit lequel ouvrir pour quoi |
+| `marketing-engineering` (23/12) : 54 procédures chiffrées | `.claude/skills/marketing-engineering/skills/<nom>/SKILL.md` | juger un export de pub toujours de la même façon (usure, test A/B, UTM, audit de page) |
+| Pinterest (serveur MCP, 23/12) | `.mcp.json`, `tools/mcp-pinterest.sh` | chercher des images d'inspiration : `docs/pinterest.md` |
 
 Ces skills/plugins complètent `tiktok-marketing` sans le remplacer ; s'ils contredisent ce fichier, ce fichier gagne.
 Les skills du 02/12 : où chacun sert, sources et licences dans `docs/skills.md`.
@@ -92,6 +102,9 @@ Codex trouve les mêmes skills via les liens symboliques de `.agents/skills/`. S
   de l'autre agent se fait dans une nouvelle version **dans son dossier** seulement si le client le demande explicitement.
 - Les fichiers partagés (`AGENTS.md`, `brand/`, `assets/`, `tools/`) : modifications petites et ciblées, pour limiter les
   conflits entre branches.
+- Un nouvel outil prend un **nom nouveau**, avec le numéro de sa première vidéo (`tools/pop176`) : deux sessions avaient créé deux kits `pop`.
+- Partir de la branche par défaut à jour et y **fusionner à la fin de la session** : une règle ou un statut resté sur une branche n'existe pas
+  pour les autres. Fusionner sans rien perdre : `docs/usine.md` §10.
 - Ne jamais tuer un processus qu'on n'a pas lancé (l'autre agent peut être en train de rendre).
 
 ---
@@ -121,11 +134,15 @@ video/video-N/
     └── subtitles_en.srt         sous-titres (brûlés dans l'image, donc pas nommés comme la vidéo)
 ```
 
-Les versions précédentes restent dans `output/` (on ne les écrase pas).
+Les versions précédentes restent dans `output/` (on ne les écrase pas). Suffixes : `_en`, `_fr`, `_es` pour une langue ; `v1a`, `v1b` pour le même
+montage avec un autre titre. Toutes les vidéos, une ligne par version : `docs/registre.csv` (généré par `python3 tools/usine.py`).
 
 ---
 
 ## 5. Le pipeline d'une vidéo (script → MP4 + description)
+
+Ce pipeline est celui des **vidéos pixel et format B**. Pour un **clip face caméra**, les étapes 1, 2, 3, 3b, 7 et 9 à 12 restent, le milieu
+change (§5b).
 
 Lire d'abord, à chaque vidéo : `$LIB/AGENTS.md` (Style and story, Workflow), `$LIB/DIRECTOR.md`, `$LIB/TECHNIQUE.md`,
 `$LIB/styles/hd-2d/STYLE.md`, `brand/welockin/BRAND.md`, `brand/welockin/facts.md`.
@@ -141,12 +158,11 @@ Lire d'abord, à chaque vidéo : `$LIB/AGENTS.md` (Style and story, Workflow), `
 3b. **Ce qui marche (boucle d'amélioration, à chaque nouvelle vidéo ou proposition de scripts)** :
    1. Rafraîchir les stats :
       - **Windsor.ai** (connecteur claude.ai) : rétention seconde par seconde, temps moyen, % vus en entier, pays et
-        sources de trafic de chaque vidéo TikTok et YouTube (et Instagram/Facebook une fois reliés). Procédure, appels
+        sources de trafic de chaque vidéo TikTok et YouTube de la marque Welockin. Procédure, appels
         et fusion (`tools/windsor_merge.py`) : `docs/stats/windsor.md`. Essai limité aux 30 derniers jours.
-      - **Metricool** (si des comptes y sont reliés) : `docs/stats/metricool.md`.
-      - Toujours en plus : `. tools/env.sh && python3 tools/stats.py` → `docs/stats/<date>/youtube.csv` et `tiktok.csv`
-        (stats publiques : YouTube `@welockin-students`, TikTok `@welockin.study` ; Instagram `mystudy.skills` et
-        Facebook `Welockin` n'en ont pas sans connexion). Si le réseau bloque, prendre la dernière date de `docs/stats/`.
+      - **Metricool**, les 4 marques : `docs/stats/metricool.md`.
+      - Toujours en plus : `. tools/env.sh && python3 tools/stats.py` → `docs/stats/<date>/youtube.csv` et `tiktok.csv` (stats publiques de
+        YouTube `@welockin-students` et TikTok `@welockin.study`). Si le réseau bloque, prendre la dernière date de `docs/stats/`.
    2. Ajouter dans `docs/stats/videos.csv` les vidéos publiées depuis (dossier ↔ id YouTube ↔ id TikTok ↔ concept).
    3. Mettre à jour `docs/performance-notes.md` : tableau, ce qui monte, ce qui descend, et ce que ça change aux règles
       (comparer des vidéos publiées le même jour ; une vidéo de moins de 48 h n'est pas encore jugée).
@@ -177,7 +193,7 @@ Lire d'abord, à chaque vidéo : `$LIB/AGENTS.md` (Style and story, Workflow), `
 11. **Contrôles finaux** (DIRECTOR.md §11) : pas de frames noires/NaN, loudness, sous-titres en sync et hors du sujet,
     `grep -rniE "lemo ?lab|opus 5\.5|hd-2d|octopath|square enix" video/video-N --exclude-dir=out --exclude=TREATMENT.md`
     ne trouve rien à l'écran ; regarder les dernières secondes du film.
-12. **Livrer** : commit + push (`output/`, sources, `TREATMENT.md`, `CREDITS`, `build.sh`) ; envoyer au client le MP4 et
+12. **Livrer** : une ligne « pas accepté » par version dans `docs/validation.md`, `python3 tools/usine.py` (PASS), commit + push (`output/`, sources, `TREATMENT.md`, `CREDITS`, `build.sh`) ; envoyer au client le MP4 et
     la description (Claude Code : `SendUserFile` ; et coller la description dans le message). Dire où est le dossier,
     que `CREDITS` liste les assets tiers.
 
@@ -199,6 +215,19 @@ case "${1:-master}" in
   deliver) N=$(basename "$HERE"); sh "$STUDIO/tools/compress.sh" "$HERE/out/master.mp4" "$HERE/output/${N}_v${2:?version}.mp4" ;;
 esac
 ```
+
+### 5b. Monter un clip face caméra (UGC)
+
+1. **Garder la personne telle qu'elle est** : peau, voix, vitesse réelle. Changer un visage ou une voix : seulement sur un clip généré par IA, et seulement
+   si le client le demande (`tools/ugc3/README.md`).
+2. Couper les silences sans accélérer ; pauses de 0,3 à 0,5 s, transitions d'environ 0,4 s. Horodater chaque mot (faster-whisper), corriger à la main,
+   puis **réécouter la voix coupée** par une seconde transcription : les clips IA avalent des mots.
+3. Un montage = une définition dans `tools/remotion/src/` ; quel kit copier : `tools/README.md`.
+4. Un titre de hook dès la première image, des sous-titres hors de la bouche, l'appli à l'écran quand on en parle, la carte de fin (§7).
+5. **Vie privée** : relire chaque plan du clip. Un nom de contact, une notification, un sélecteur d'apps = coupé ou masqué, et la source brute reste
+   hors du dépôt (exemple : video-195).
+6. Son : `sound.json` + `tools/ugc_mix.py`, −14 LUFS. Musique commerciale : dire au client que la plateforme peut la couper.
+7. Étiquette « contenu IA » si un visage ou une voix est généré.
 
 ### Modifications (v2, v3…)
 
@@ -313,15 +342,10 @@ Characters: <nombre> / 2200
 
 - 3 à 5 hashtags, portée mixte (un large type `#studytok`, un ou deux de niche `#focus` `#productivity`, un spécifique).
 - Pas de vocabulaire "IA" (`leverage`, `streamline`, `unlock`…), tirets cadratins quasi absents, noms propres en capitales.
-- **Au moins 3 h entre deux publications sur un même compte** (TikTok, Instagram, Facebook, YouTube), quel que soit l'agent (Claude, Codex) et le format (vidéo, carrousel, republication) : demande du client du 02/12. Lire le planning Metricool avant de programmer.
-- Publication : **automatique, 3 vidéos FR par jour au maximum (09/12), nouvelles vidéos seulement** (27/11), à 08:00, 14:00 et 21:00 (6 par jour à 08:00, 11:00, 14:00, 18:00, 21:00, 00:00 jusqu'au 09/12 : demande du client, TikTok et YouTube tombés à 0 vue), par Metricool (plan Starter depuis le 01/12 ; demandes du client le 26/11 ; **instructions en vigueur : `docs/strategie.md`**) : comptes, réglages et
-  procédure dans `docs/posting.md`, journal dans `docs/posting-log.md`, file d'attente dans `docs/backlog.md`. Réseaux :
-  **plus jamais Instagram ni Facebook** (comptes officiels WeLockIn : demande du client du 14/12, `docs/strategie.md` §0f) ;
-  TikTok, YouTube (EN, **2 par nuit à 02:00 et 05:00** pour les États-Unis, 28/11, 02/12 et 07/12)
-  et la **page LinkedIn WeLockIn** (FR, une vidéo par jour ouvré à 11:00, autorisée par le client le 07/12 ; procédure :
-  `docs/posting.md`). Jamais les comptes perso sans demande explicite du client.
-  **Depuis le 15/12** : marques Metricool Welockin2 (8497660) et Welockin4 (8942506) aussi, **3 vidéos par jour et par
-  marque, une toutes les 8 h, depuis le 23/12** (`docs/strategie.md` §0i) ; Welockin3 (8650494) = Claude depuis le 17/12, tout en anglais (avant : Codex) ; **jamais la même vidéo sur deux marques** (chaque marque a sa propre liste, risque de shadowban : demande du client du 18/12) ; rien n'est programmé avant le oui du client (`docs/validation.md`, `docs/strategie.md` §0g).
+- **Pas de « free » ni « gratuit » seul** : « Free to download », « Gratuit à télécharger » (`brand/welockin/facts.md`).
+- **Publier** : après le oui du client, sur une seule marque, au créneau libre de cette marque, à 3 h ou plus de tout autre post du compte. Marques,
+  comptes, créneaux et cadence du jour : `docs/usine.md` §3 et §4. Procédure Metricool : `docs/posting.md`. Journal : `docs/posting-log.md`.
+  **Jamais** l'Instagram ni le Facebook officiels, jamais les comptes perso, jamais la même vidéo sur deux marques.
 
 ---
 
@@ -330,4 +354,28 @@ Characters: <nombre> / 2200
 - Committer : sources de la vidéo, `TREATMENT.md`, `CREDITS`, `build.sh`, `script.md`, `output/` (MP4 compressé,
   description, poster, contact sheet, srt). Ne pas committer `out/`, `stills/`, la bibliothèque `.lemo-opuscar/`, `.tools/`.
 - Messages de commit : `video-N: <ce qui a changé>`.
-- Ne jamais committer de secrets (`.env`, clés Publora/Apify).
+- Ne jamais committer de secrets (`.env`, clés Publora/Apify, jetons Meta), de montants de pub ni d'images Pinterest : **le dépôt est public**.
+- Avant chaque push qui touche `docs/validation.md`, `video/` ou les skills : `python3 tools/usine.py` doit finir sur PASS.
+- Fusionner avec un vrai commit de fusion, jamais en écrasant l'historique : les posts programmés pointent vers des commits précis.
+
+---
+
+## 10. Meta Ads (Facebook et Instagram payants)
+
+Page complète, à lire avant toute question de pub : **`docs/meta-ads.md`** (deux documents du client, « des informations capitales », traduits pour
+WeLockIn). Ce qu'aucun agent ne doit oublier :
+
+1. **L'argent** : tout se crée en pause ; compte, budget, dates et créations demandent un oui écrit. Une hausse aussi.
+2. **La création fait le ciblage** : public large, création très précise. On change de public en changeant la pub.
+3. **Du volume neuf chaque semaine** : une gagnante → des variantes du texte, puis des titres, puis de l'image. Images fixes pour le volume, UGC pour
+   la preuve.
+4. **Ne pas ressembler à une pub** ; partir de ce qui a déjà marché en organique (`docs/performance-notes.md`).
+5. **Un problème, une solution, un message**, lisibles sans le son en 3 secondes.
+6. **La page tient la promesse** : le titre gagnant de la pub devient le titre de la page.
+7. **Recibler avec une autre raison** : l'objection, la preuve, un autre usage. Pas la même pub en boucle.
+8. **Viser le client payant** et son coût maximal, pas un joli pourcentage. Clic et installation ne sont que des étapes.
+9. **Laisser apprendre** : environ 50 résultats par semaine et par ensemble, 7 jours sans y toucher ; ensuite +20 % au plus tous les 3 jours.
+10. **Les droits d'abord** : son, image, faits, santé, IA. Presque aucune vidéo du catalogue n'est utilisable en pub telle quelle, à cause du son.
+
+Les points 2 à 5 servent aussi à l'**organique**. À l'étape 3b : partir de la meilleure vidéo du moment, la décliner pour un groupe précis (médecine,
+droit, prépa, finals…) et garder le format qui a marché.

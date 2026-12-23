@@ -1,6 +1,6 @@
 # Product Marketing Context
 
-**Document version:** v7
+**Document version:** v8
 **Last updated:** 2026-12-23
 
 Read by the `marketingskills` skills (`.claude/skills/<name>/`) before they ask anything. Sources: `brand/welockin/facts.md`
@@ -12,7 +12,7 @@ If this file and `AGENTS.md` disagree, `AGENTS.md` wins.
 **What it does:** Cross-platform app, website and notification blocker. One session locks every connected device at once. Strictness goes from Soft Lock (pause or stop early allowed) to Nuclear Lock (no pausing, no stopping, survives restarts and uninstalling the app). Blocklists, recurring schedules, timed breaks, focus sounds, password lock on settings. "From install to locked-in in under a minute."
 **Product category:** focus app / app blocker / screen-time blocker.
 **Product type:** consumer app (iOS, iPadOS, macOS, Windows). Android is "coming soon": never show it as available.
-**Business model:** not stated publicly. Never quote a price or a subscription term.
+**Business model:** free to install, paid plans inside the app (founder, 23/12/2026): monthly (3-day trial), yearly (7-day trial) or lifetime licence, read on the App Store. Never quote an amount. Write "Free to download", never "free" alone.
 
 ## Target Audience
 **Target companies:** none (B2C).
@@ -28,7 +28,7 @@ If this file and `AGENTS.md` disagree, `AGENTS.md` wins.
 - Real-life moments: dinner, sport, a trip, a friend's party.
 
 ## Personas
-B2C, one persona: French-speaking university student (TikTok, Instagram, Facebook), English-speaking student (YouTube, US evening).
+B2C, one persona: the university student who loses evenings to the phone. English on every brand since 15/12, French on a few TikTok and Instagram slots (`docs/usine.md` §3). Groups to test in ads: medicine, law, prépa, engineering, thesis, finals (`docs/meta-ads.md` §4.2).
 
 ## Problems & Pain Points
 **Core problem:** the phone wins every time the decision is made again ("just five minutes"), so the evening goes and the work, the sleep or the moment with someone doesn't happen.
@@ -98,7 +98,7 @@ B2C, one persona: French-speaking university student (TikTok, Instagram, Faceboo
 
 ## Goals
 **Business goal:** installs and sign-ups at welock.in.
-**Conversion action:** visit welock.in, install on iOS, macOS or Windows.
+**Conversion action:** install (App Store or welock.in), then finish a first session, start a trial, pay. The number that counts is the paying customer (`docs/meta-ads.md` §7).
 **Current metrics:** TikTok @welockin.study ~650–690 views per "Deux trajectoires" episode, average watch 3.4–5.5 s of ~24 s (Windsor, 02/12); Instagram best ~1,300 views (late-evening question hooks); YouTube Shorts 100–1,000 views.
 
 ## Learnings
@@ -106,6 +106,7 @@ B2C, one persona: French-speaking university student (TikTok, Instagram, Faceboo
 | Date | Learning | Evidence | Applies to | Status |
 |------|----------|----------|------------|--------|
 | 2026-12-20 | Judge a script on YouTube @welockin-students and TikTok @study_lock.in, not on TikTok @welockin.study: since 15/12 that account gives every post ~250 views whatever the video. | video-109 266 views at 51 h with 8 s average watch and 9.8 % likes, video-108 260 (2 s), video-104 227 (2 s); the same three on YouTube: 1,102 / 278 / 813. | analysis, script tests | retired 2026-12-23 |
+| 2026-12-23 | Paid ads: the creative does the targeting; broad audience, very specific creative; native look; start from organic winners; ad and page say the same thing. Claims of two outside videos, not measured here yet. | Client documents of 23/12, `docs/meta-ads.md`. | ads, hooks | to test |
 | 2026-12-23 | Retired: "judge scripts away from @welockin.study". The ~250-view cap of 15–19/12 is gone: judge a script on every account again, YouTube included. | video-133 728 views at 76 h, video-139 804 at 64 h, video-135 660 at 52 h (10 posts of 15–19/12: 176–267). | analysis, script tests | active |
 | 2026-12-19 | YouTube: Shorts posted at 09:00 or 21:00 (with the brand's TikTok) beat the 02:00/05:00 night slots. | video-106 1,067 at 64 h, video-104 813 at 76 h, video-107 474 at 52 h vs 135 and 43 for the 15/12 night Shorts at 100 h+. | YouTube scheduling | active |
 | 2026-12-17 | TikTok @welockin.study: since 15/12 every post stops at 160–230 views (was 600–730 in FR and EN); language alone does not explain it. | 15/12 08:00 223 at 53 h, 15/12 14:00 163 at 47 h; EN posts of 12/12 and 14/12 did 601 and 728; the client's announcement post (14/12) did 37,612. | TikTok | watch |
@@ -124,6 +125,7 @@ B2C, one persona: French-speaking university student (TikTok, Instagram, Faceboo
 
 ## Changelog
 *Newest first. One line per revision: what changed and why.*
+- v8 (2026-12-23, evening) — App now has paid plans (founder); personas and conversion chain updated; paid ads method in docs/meta-ads.md.
 - v7 (2026-12-23) — Daily analysis: rule "judge scripts away from @welockin.study" retired (its ~250-view cap ended on 20/12).
 - v6 (2026-12-20) — Daily analyses 19–20/12: YouTube day slots beat the 02:00/05:00 nights; judge scripts on YouTube and @study_lock.in, not on @welockin.study (capped ~250 views whatever the video).
 - v5 (2026-12-17) — Daily analysis: TikTok @welockin.study drop since 15/12 (watch).

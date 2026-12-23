@@ -642,8 +642,9 @@ Historique (20/11) : le pixel 2.5D écrase le motion design plat (48 vues contre
   dimanche 23:00 « T'as mis combien de réveils pour demain ? ») ; si elles battent la moyenne de la série au même âge,
   c'est une règle.
 - **Cadence (règle du client, 02/12)** : **au moins 3 h entre deux publications sur un même compte**, tous formats et
-  agents confondus. Le 02/12, 4 TikToks en 4 h 30 ont fait 0–63 vues contre 646–692 la veille. On garde 6 vidéos par
-  jour (08:00, 11:00, 14:00, 18:00, 21:00, 00:00) ; si les vues par vidéo baissent encore, proposer moins.
+  agents confondus. Le 02/12, 4 TikToks en 4 h 30 ont fait 0–63 vues contre 646–692 la veille. Le 08/12, à 6 vidéos par jour
+  sur un compte, TikTok et YouTube sont tombés à 0. Depuis le 23/12 : 3 par jour et par marque, toutes les 8 h (`docs/usine.md` §3) ; si
+  les vues par vidéo baissent, proposer moins.
 - **Mesurer chaque vidéo à 48 h** (Windsor) : TikTok `ret_1s`, `ret_2s`, `avg_watch_ratio` ; YouTube `avg_view_pct` et
   la courbe. Une règle ne change que si deux vidéos au moins vont dans le même sens.
 - **YouTube : créneaux de jour** (19/12) : les Shorts publiés à 09:00 ou 21:00 avec le TikTok de la marque font
@@ -657,7 +658,7 @@ Historique (20/11) : le pixel 2.5D écrase le motion design plat (48 vues contre
 
 ## Ce qu'il faudrait au client pour aller plus loin
 
-- **Relier Instagram (`mystudy.skills`) et la page Facebook (`Welockin`) à Windsor.ai** (liens donnés au client le
+- (25/11, fait depuis par Metricool pour les Instagram des marques 2 à 4) **Relier Instagram (`mystudy.skills`) et la page Facebook (`Welockin`) à Windsor.ai** (liens donnés au client le
   25/11 ; procédure dans `docs/stats/windsor.md`). Sans ça, on ne sait rien de ces deux plateformes.
 - L'essai Windsor ne garde que 30 jours : faire le relevé au moins une fois par mois, ou passer à un plan payant pour
   l'historique.

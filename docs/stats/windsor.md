@@ -3,6 +3,9 @@
 Connecteur claude.ai **Windsor.ai for Social Media** (outils `mcp__Windsor_ai_for_Social_Media__*`). C'est la source
 principale depuis le 25/11/2026 : il lit TikTok Studio et YouTube Studio, rétention comprise.
 
+> **23/12** : aussi reliés, par l'autre connecteur `mcp__Windsor_ai__*` : **Meta Ads** (`facebook`, 2 comptes, aucune campagne sur 29 jours :
+> `docs/meta-ads.md`), Search Console de welock.in, la page LinkedIn. Les comptes TikTok et Instagram des marques 2 à 4 se lisent dans Metricool.
+
 | Réseau | Connecteur | Compte | État (25/11) |
 |---|---|---|---|
 | TikTok | `tiktok_organic` | `welock.instudy` (id `_0001Czq5ayQwdQnzN0GoKxv1KktBsLnOvbY`) | relié |

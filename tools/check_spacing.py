@@ -3,12 +3,11 @@
 3 posts a day on TikTok, Facebook and Instagram (docs/strategie.md §0b, 09/12).
 
 Input: one or more JSON files saved from Metricool `getScheduledPosts` (blogId 8360223, Europe/Zurich),
-either the raw `{"data": [...]}` or a tool-result wrapper that contains it. Drafts are ignored.
+one brand per run (blogIds: docs/usine.md §4), either the raw `{"data": [...]}` or a tool-result wrapper that contains it. Drafts are ignored.
 
     python3 tools/check_spacing.py sched1.json sched2.json [--hours 3] [--per-day 3] [--per-day-weekend 4] [--from 2026-12-02T13:00]
 
-Since 20/12 the client wants twice as many posts on Saturdays and Sundays (docs/strategie.md §0h): check one brand per
-run with --per-day 2 --per-day-weekend 4.
+Since 23/12 each brand posts 3 times a day, 8 h apart (docs/usine.md §3): check one brand per run with --hours 8 --per-day 3.
 
 Prints every non-draft post per network and each pair closer than the limit. Exit 1 if a pair is too
 close and its later post is still to come (after --from, default now in Europe/Zurich): that one must
@@ -62,6 +61,9 @@ def main():
             when = datetime.fromisoformat(p["publicationDate"]["dateTime"]).replace(tzinfo=tz)
             label = (p.get("text") or "").split("\n")[0][:60]
             for prov in p.get("providers", []):
+                if prov.get("status") == "ERROR":
+                    print(f"not published (ERROR), not counted: {prov['network']} {when:%d/%m %H:%M} {p['id']}  {label}")
+                    continue
                 per_net.setdefault(prov["network"], []).append((when, p["id"], prov.get("status", "?"), label))
 
     bad_future = 0

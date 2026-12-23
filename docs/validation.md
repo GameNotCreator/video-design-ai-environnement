@@ -110,24 +110,24 @@ Règles :
 | 155 | v3 | An access problem (EN, UGC, nouveau personnage et nouvelle voix) | accepted | Welockin3 : Instagram + TikTok + YouTube 26/12 11:00 |  |
 | 155 | v4_es | An access problem (ES, voix et lèvres doublées) | pas faite | non | description prête, pas de MP4 : à lancer seulement avec l'accord du client |
 | 155 | v4_fr | An access problem (FR, voix et lèvres doublées) | accepted | Welockin4 : Instagram + TikTok 24/12 09:00 | acceptée le 23/12 ; la v5_fr a un rythme plus naturel |
-| 155 | v5_fr | An access problem (FR, doublée, rythme naturel) | pas accepté | non | envoyée le 23/12, en attente du client ; la v4_fr est déjà programmée |
+| 155 | v5_fr | An access problem (FR, doublée, rythme naturel) | pas accepté | non | envoyée le 23/12, en attente du client ; la v4_fr est déjà programmée ; l'image finale dit « gratuit », à refaire avant de programmer |
 | 156 | v1 | My study plan (EN, UGC) | remplacée | non | remplacée par la v2, ne pas programmer |
 | 156 | v2 | My study plan (EN, UGC) | accepted | Welockin2 : Instagram + TikTok + YouTube 22/12 21:00 |  |
 | 156 | v3 | My study plan (EN, UGC, nouveau personnage et nouvelle voix) | accepted | Welockin2 : Instagram + TikTok + YouTube 26/12 13:00 |  |
-| 156 | v4_fr | My study plan (FR, voix et lèvres doublées) | pas accepté | non | envoyée le 22 ou 23/12, en attente du client |
+| 156 | v4_fr | My study plan (FR, voix et lèvres doublées) | pas accepté | non | envoyée le 22 ou 23/12, en attente du client ; l'image finale dit « gratuit », à refaire avant de programmer |
 | 157 | v1 | Only my best friend has the code (EN, UGC) | remplacée | non | remplacée par la v2, ne pas programmer |
 | 157 | v2 | Only my best friend has the code (EN, UGC) | accepted | Welockin4 : Instagram + TikTok + YouTube 23/12 09:00 | sujet sensible (paris) |
 | 157 | v3 | Only my best friend has the code (EN, UGC, nouveau personnage et nouvelle voix) | accepted | Welockin3 : Instagram + TikTok + YouTube 25/12 19:00 | sujet sensible (paris) |
-| 157 | v4_fr | Only my best friend has the code (FR, voix et lèvres doublées) | pas accepté | non | envoyée le 22 ou 23/12, en attente du client ; sujet sensible (paris) |
+| 157 | v4_fr | Only my best friend has the code (FR, voix et lèvres doublées) | pas accepté | non | envoyée le 22 ou 23/12, en attente du client ; sujet sensible (paris) ; l'image finale dit « gratuit », à refaire avant de programmer |
 | 158 | v1 | Help your university win (EN, UGC) | remplacée | non | remplacée par la v2, ne pas programmer |
 | 158 | v2 | Help your university win (EN, UGC) | accepted | Welockin2 : Instagram + TikTok + YouTube 23/12 21:00 | « EPFL première » : confirmé par le client le 22/12, à revérifier avant toute réutilisation |
 | 158 | v3 | Help your university win (EN, UGC, nouveau personnage et nouvelle voix) | accepted | Welockin4 : Instagram + TikTok + YouTube 24/12 17:00 | « EPFL première » : confirmé par le client le 22/12, à revérifier avant toute réutilisation |
-| 158 | v4_fr | Help your university win (FR, voix et lèvres doublées) | pas accepté | non | envoyée le 22 ou 23/12, en attente du client |
+| 158 | v4_fr | Help your university win (FR, voix et lèvres doublées) | pas accepté | non | envoyée le 22 ou 23/12, en attente du client ; l'image finale dit « gratuit », à refaire avant de programmer |
 | 159 | v1 | Lock in together (EN, UGC) | remplacée | non | remplacée par la v2, ne pas programmer |
 | 159 | v2 | Lock in together (EN, UGC) | accepted | Welockin3 : Instagram + TikTok + YouTube 23/12 11:00 |  |
 | 159 | v3 | Lock in together (EN, UGC, nouveau personnage et nouvelle voix) | accepted | Welockin : TikTok + YouTube 25/12 01:00 |  |
 | 159 | v4_es | Lock in together (ES, voix et lèvres doublées) | pas faite | non | description prête, pas de MP4 : à lancer seulement avec l'accord du client |
-| 159 | v4_fr | Lock in together (FR, voix et lèvres doublées) | pas accepté | non | envoyée le 22 ou 23/12, en attente du client |
+| 159 | v4_fr | Lock in together (FR, voix et lèvres doublées) | pas accepté | non | envoyée le 22 ou 23/12, en attente du client ; l'image finale dit « gratuit », à refaire avant de programmer |
 | 160 | v1 | Someone wants your spot (EN, UGC) | accepted | Welockin : TikTok + YouTube 24/12 09:00 |  |
 | 161 | v1 | My phone is my toxic ex (EN, UGC) | accepted | Welockin2 : Instagram + TikTok + YouTube 23/12 13:00 |  |
 | 162 | v1 | Paying tuition to watch strangers dance (EN, UGC) | refusé | non | refusée le 23/12 |

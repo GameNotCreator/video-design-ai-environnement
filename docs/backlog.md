@@ -1,7 +1,11 @@
-# Backlog des vidéos (production quotidienne automatique)
+# Backlog des vidéos
 
-Chaque passage de la tâche (4 par jour) prend la **première ligne « à faire »**, la produit (FR + version EN, `tools/videotpl/`), la
-programme (`docs/posting.md`) et la coche ici. Série en cours : **« Deux trajectoires »** (écran partagé : le même
+**Au 23/12** : la production part des clips et des reels du client (`docs/usine.md` §5) ; la tâche automatique est arrêtée depuis le 09/12. Les lignes
+ci-dessous servent quand il n'y a rien de lui à monter, et chaque vidéo attend son oui. Avant de prendre une ligne : la section « Règles » de
+`docs/performance-notes.md` et les principes 2 à 5 d'`AGENTS.md` §10.
+
+Fonctionnement d'origine : chaque passage de la tâche (4 par jour) prend la **première ligne « à faire »**, la produit (FR + version EN, `tools/videotpl/`), la
+programme (`docs/posting.md`) et la coche ici. Série de l'époque : **« Deux trajectoires »** (écran partagé : le même
 étudiant en haut qui scrolle, en bas qui verrouille avec WeLockIn ; fin « Haut ou bas ? »). Modèle : video-34.
 
 **Quand il reste moins de 8 lignes « à faire »**, en écrire de nouvelles (même format : une ligne, une idée, une

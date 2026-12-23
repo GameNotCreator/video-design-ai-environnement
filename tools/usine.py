@@ -53,6 +53,7 @@ def vkey(v):
 
 
 FR = re.compile(r"\b(le|la|les|des|est|pas|ton|tes|une|dans|qui|sur|avec|pour|quand)\b", re.I)
+FREE = re.compile(r"\bfree\b(?! to (?:download|install))|\bgratuite?\b(?! à (?:télécharger|installer))", re.I)
 EN = re.compile(r"\b(the|your|you|and|is|not|with|that|when|who|his|my|it's|at)\b", re.I)
 
 
@@ -152,6 +153,8 @@ def inventory(reg):
                 errors.append(f"{folder} {v}: MP4 sans description TikTok")
             if v in made and n >= REGISTER_FROM and v not in known:
                 errors.append(f"{folder} {v}: MP4 livré mais absent de docs/validation.md")
+            if md and reg.get((n, v), ("", ""))[1] == "pas accepté" and FREE.search(read("video", folder, "output", md).split("## Settings")[0]):
+                notes.append(f"{folder} {v}: en attente du client, et sa légende dit « free » ou « gratuit » seul (interdit depuis le 23/12)")
             title, status, when, note = reg.get((n, v), (claim.get("title", ""), "avant le registre", "", ""))
             pub = ids.get(folder, {})
             rows.append([folder, v, claim.get("agent", ""), fmt(n), language(n, v, read("video", folder, "output", md) if md else ""),
@@ -177,12 +180,13 @@ def check_skills():
 
 def check_docs():
     """Every repository path quoted in the entry documents must exist."""
-    for doc in ("AGENTS.md", "CLAUDE.md", "README.md", "docs/usine.md", "docs/meta-ads.md", "docs/skills.md", "docs/posting.md"):
+    for doc in ("AGENTS.md", "CLAUDE.md", "README.md", "tools/README.md", "docs/usine.md", "docs/meta-ads.md", "docs/skills.md", "docs/posting.md",
+                "docs/pinterest.md", "docs/analyse.md"):
         if not os.path.exists(path(doc)):
             errors.append(f"{doc}: absent")
             continue
         for p in sorted(set(re.findall(r"`((?:docs|tools|brand|assets|video|\.claude|\.agents)/[\w./-]*\w/?)`", read(doc)))):
-            if not re.search(r"video-N|/out\b|/stills\b|\.env", p) and not os.path.exists(path(p)):
+            if not re.search(r"video-N|AAAA|/out\b|/stills\b|/public/work\b|\.env", p) and not os.path.exists(path(p)):
                 errors.append(f"{doc} cite `{p}`, qui n'existe pas")
 
 
