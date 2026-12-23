@@ -1,0 +1,15 @@
+video-195 — third-party material and licences
+
+Footage and voice
+- The client's own video (sent on 23/12/2026). assets/clean.mp4 = the finished cut and voice, without text. The raw file is not
+  in the repo: it shows contact names in the app switcher.
+
+Fonts (SIL Open Font License 1.1, licence texts in fonts/)
+- Figtree — Erik Kennedy. Inter — The Inter Project Authors. Source: https://github.com/google/fonts/tree/main/ofl
+
+Images
+- assets/logo-mascot.png: the WeLockIn logo, from welock.in (the client's own brand).
+- assets/app-store-badge.svg: Apple's official "Download on the App Store" badge, used unaltered.
+- Screen Time card: drawn in overlays.html in the look of iOS; its figures are an illustration, not a real capture.
+
+Music and effects: none. Tools: mux.sh from lemo-opuscar core (MIT).
