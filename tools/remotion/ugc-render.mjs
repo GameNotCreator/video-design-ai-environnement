@@ -1,6 +1,6 @@
 // UGC edits: stills (contact sheet frames) or full picture render, without audio (mix.py adds it).
 //   node ugc-render.mjs stills <id> <outDir> 0.5,2.1,…      (frames at scale 1/2)
-//   node ugc-render.mjs video  <id> <out.mp4> [concurrency]
+//   node ugc-render.mjs video  <id> <out.mp4> [concurrency]   (UGC_RANGE=408-470: only these frames, both included)
 import path from "node:path";
 import fs from "node:fs";
 import { bundle } from "@remotion/bundler";
@@ -18,11 +18,11 @@ const composition = await selectComposition({ serveUrl, id: `${process.env.UGC_C
 if (mode === "stills") {
   fs.mkdirSync(out, { recursive: true });
   const puppeteerInstance = await openBrowser("chrome", { browserExecutable, chromiumOptions });
-  for (const t of arg.split(",").map(Number)) await renderStill({ serveUrl, composition, inputProps, frame: Math.min(composition.durationInFrames - 1, Math.round(t * 30)), output: path.join(out, `${t.toFixed(2).padStart(6, "0")}.jpg`), imageFormat: "jpeg", jpegQuality: 88, scale: 0.4, puppeteerInstance });
+  for (const t of arg.split(",").map(Number)) await renderStill({ serveUrl, composition, inputProps, frame: Math.min(composition.durationInFrames - 1, Math.round(t * 30)), output: path.join(out, `${t.toFixed(2).padStart(6, "0")}.jpg`), imageFormat: "jpeg", jpegQuality: 88, scale: Number(process.env.UGC_SCALE ?? 0.4), puppeteerInstance });
   await puppeteerInstance.close({ silent: true });
 } else {
   const t0 = Date.now();
-  await renderMedia({ serveUrl, composition, inputProps, codec: "h264", muted: true, crf: 15, x264Preset: "veryfast", imageFormat: "jpeg", jpegQuality: 94, colorSpace: "bt709", outputLocation: out, concurrency: Number(arg ?? 3), browserExecutable, chromiumOptions });
+  await renderMedia({ serveUrl, composition, inputProps, codec: "h264", muted: true, ...(process.env.UGC_RANGE ? { frameRange: process.env.UGC_RANGE.split("-").map(Number) } : {}), crf: 15, x264Preset: "veryfast", imageFormat: "jpeg", jpegQuality: 94, colorSpace: "bt709", outputLocation: out, concurrency: Number(arg ?? 3), browserExecutable, chromiumOptions });
   console.log(`${id}: ${composition.durationInFrames} frames in ${((Date.now() - t0) / 1000).toFixed(0)} s → ${out}`);
 }
 process.exit(0);

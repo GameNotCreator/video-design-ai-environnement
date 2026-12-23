@@ -1,0 +1,17 @@
+video-188 "Did you check this new app?" : éléments tiers et licences
+
+- Clips : fournis par le client le 22/12 (personnes et voix générées par IA), images nettoyées et voix d'origine des dossiers video-155, video-156, video-159, video-161, video-164, video-165, video-166.
+- Musique : I'll Do It (Instrumental), lucii.. Fournie par le client, DROITS NON VÉRIFIÉS (enregistrement commercial : la plateforme peut couper le son ou réclamer la piste).
+- Écrans de l'app : https://welock.in (produit du client) ; minuteur, écran verrouillé et barre de sons redessinés d'après la vidéo de démo. Logo : brand/welockin/logo-mascot.png.
+- Badge « Download on the App Store » : Apple, brand/welockin/app-store-badge.svg, non modifié. App Store est une marque d'Apple Inc.
+- Icônes d'apps : Simple Icons (CC0 1.0) ; les marques appartiennent à leurs propriétaires, montrées comme apps bloquées.
+- Détourage : Robust Video Matting (Lin et al., code GPL-3.0, outil seulement) ; netteté des visages : Real-ESRGAN (BSD-3-Clause).
+- Polices (licences dans tools/remotion/public/fonts/, OFL 1.1 sauf mention) : Figtree.
+- Remotion (licence gratuite jusqu'à 3 personnes). Décors : tools/mix4/sets.py. Effets sonores : synthétisés dans tools/ugc_mix.py.
+
+Images (domaine public, jeu Spawning PD12M ; fichiers dans tools/remotion/public/ugc3/)
+- cat-stare : CC0 1.0, PD12M 140160a3a6dde81c4a1fe5e84102c0c6, https://pd12m.s3.us-west-2.amazonaws.com/images/654a230a-05e3-572a-89c0-8970f8b01083.jpeg
+- boilly : CC0 1.0, PD12M 3c748c110df160d2ba2e1d62f4252a4e, https://pd12m.s3.us-west-2.amazonaws.com/images/f3cff79f-2e5a-576e-aefe-4c99b784126d.jpeg
+- shih : CC0 1.0, PD12M 3229ed362378d08c6f74bad47f86297e, https://pd12m.s3.us-west-2.amazonaws.com/images/ee6a5a82-80da-5e9b-a6dc-842d3dc1ef55.jpeg
+- rain : CC0 1.0, PD12M dbaa69a32ee565a67bf9320e9d8de690, https://pd12m.s3.us-west-2.amazonaws.com/images/2dda56b4-6a0a-5040-81e2-aa1fc377717b.jpeg
+- sunrise : CC0 1.0, PD12M b90ff3bc78e569856627fccdd55229e5, https://pd12m.s3.us-west-2.amazonaws.com/images/4b80cc6a-1020-5518-8de1-d889ec639d97.jpeg

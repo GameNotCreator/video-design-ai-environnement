@@ -10,7 +10,12 @@ CUT = {
  '170': [('six', 159, 0, 3.8), ('toxic', 161, 0, 3.17), ('morning', 156, 4.03, 7.8), ('dopa', 164, 3.43, 6.6), ('repeat', 159, 4.03, 5.6), ('group', 159, 5.83, 8.2),
          ('same', 159, 9.47, 11.75), ('leo', 159, 11.93, 15.2), ('unbox', 164, 14.3, 15.65), ('hours', 159, 15.33, 17.85), ('best', 161, 16.73, 18.25), ('cta', 159, 17.98, 21.1)],
  '171': [('merde', 153, 0, 2.6), ('plains', 154, 0, 2.65), ('bouffe', 153, 2.6, 4.25), ('ecran', 154, 2.7, 6.4), ('seule', 153, 4.25, 7.95), ('gros', 154, 9.0, 13.2),
-         ('craques', 153, 9.8, 13.6), ('reflexe', 154, 15.7, 18.88), ('notif', 153, 13.82, 15.65), ('arrete', 154, 18.9, 20.55), ('aidee', 153, 15.82, 18.88)]}
+         ('craques', 153, 9.8, 13.6), ('reflexe', 154, 15.7, 18.88), ('notif', 153, 13.82, 15.65), ('arrete', 154, 18.9, 20.55), ('aidee', 153, 15.82, 18.88)],
+ '184': [('right', 160, 0, 5.73), ('lect', 162, 2.93, 7.03), ('break', 160, 5.78, 10.13), ('pers', 158, 4.93, 6.13), ('lock', 163, 9.03, 14.47), ('unbox', 164, 14.3, 15.65), ('climb', 158, 10.75, 15.52), ('back', 165, 16.83, 19.55), ('spot', 158, 15.73, 18.0), ('cta', 160, 17.38, 19.2)],
+ '185': [('pay', 162, 0, 2.93), ('mum', 163, 0, 6.97), ('finals', 156, 0, 3.97), ('exam', 164, 6.7, 9.3), ('sched', 156, 7.87, 12.77), ('cant', 155, 13.7, 16.17), ('future', 162, 16.07, 19.1), ('her', 163, 14.5, 19.57), ('cta', 155, 17.97, 19.73)],
+ '186': [('furious', 162, 10.6, 12.15), ('eating', 165, 2.06, 7.42), ('wakes', 161, 3.13, 5.42), ('nothing', 161, 7.09, 8.6), ('access', 155, 4.1, 6.95), ('cage', 162, 12.5, 14.62), ('until', 165, 10.36, 11.84), ('code', 157, 12.98, 15.86), ('unbox', 164, 14.3, 15.66), ('back', 165, 18.02, 19.55), ('cta', 157, 18.25, 21.32)],
+ '187': [('win', 158, 20.84, 22.15), ('comp', 166, 6.64, 8.86), ('sess', 158, 6.26, 8.54), ('push', 166, 11.45, 15.6), ('lock', 160, 11.93, 15.55), ('leo', 159, 11.92, 15.2), ('nego', 156, 13.1, 14.1), ('hours', 159, 15.32, 17.85), ('turn', 166, 19.62, 22.42)],
+ '188': [('did', 166, 5.47, 6.68), ('apps', 161, 12.53, 15.14), ('cant', 155, 13.7, 16.16), ('sched', 156, 10.28, 12.76), ('same', 159, 9.46, 11.76), ('code', 165, 11.83, 15.2), ('amb', 164, 15.78, 17.46), ('mine', 155, 16.2, 17.62), ('get', 161, 18.23, 20.12)]}
 def voice(n):
     d = f'{R}/video/video-{n}/assets/'; f = d + ('voice.wav' if os.path.exists(d + 'voice.wav') else 'voice.m4a')
     r = subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-af', 'loudnorm=I=-18:TP=-2:LRA=7', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout
@@ -45,6 +50,15 @@ SND = {
  c: dict(reveal=w(c, 'seule', 'welockin'), music=dict(id='client-trust-issues', drop=17.16, gain=1.1), sfx=[[s[2] / FPS - .05, 'whoosh', .45] for s in OUT[c]['segs'][1:]] + [[0, 'thud', .9], [.1, 'pop', .7], [w(c, 'merde', 'merde'), 'stamp', .9], [w(c, 'plains', 'temps'), 'tick', .8], [A(c, 'bouffe') + .1, 'chomp', .8], [w(c, 'ecran', 'regard'), 'click', .8], [w(c, 'ecran', 'largement'), 'boom', .9],
    [w(c, 'seule', 'hein'), 'pop', .7], [w(c, 'seule', 'welockin'), 'boom', .8], [w(c, 'seule', 'welockin'), 'ding', .5]] + [[A(c, 'gros') + .5 + i * .22, 'click', .8] for i in range(5)] + [[w(c, 'gros', 'mets'), 'ticks', .6], [w(c, 'craques', 'ben'), 'buzz', .5], [w(c, 'craques', 'rouvrir'), 'lock', 1.3]]
    + [[A(c, 'reflexe') + .35 + i * .42, 'pop', .6] for i in range(6)] + [[w(c, 'notif', 'notif') - .75, 'notif', 1.1], [w(c, 'arrete', 'arr'), 'switch', 1.0], [w(c, 'aidee', 'aid'), 'shine', .6], [w(c, 'aidee', 'checker'), 'pop', .8]])}
+d, h = '184', '185'; lk = next(q[1] for q in OUT[h]['words'] if q[0] == 'block')
+SND[d] = dict(reveal=w(d, 'lock', 'locked'), music=dict(id='client-cameras', drop=27.52, gain=1.05), sfx=sw(d) + [[0, 'thud', .9], [.05, 'pop', .7], [1.62, 'riser', .5]] + [[w(d, 'right', x) - .15, 'stamp', .7] for x in ('exam', 'grade', 'future')]
+  + [[w(d, 'lect', 'tiktok') - .4, 'ticks', .7], [w(d, 'lect', 'lectures'), 'leave', .7], [w(d, 'break', '14th'), 'pop', .8], [w(d, 'break', 'third'), 'ding', .5], [w(d, 'pers', 'personally') - .05, 'hit', .9], [w(d, 'lock', 'locked') - .85, 'riser', .7], [w(d, 'lock', 'locked'), 'boom', 1.1]]
+  + rip(w(d, 'lock', 'locked') + .05) + [[w(d, 'lock', 'welockin') - .1, 'ding', .6], [w(d, 'unbox', 'unboxing'), 'stamp', .9]] + [[A(d, 'climb') + .35 + i * .55, 'pop', .6] for i in range(7)] + [[w(d, 'back', 'focus') - .2, 'riser', .4], [w(d, 'back', 'back'), 'shine', .6], [w(d, 'spot', 'top'), 'crowd', .5], [w(d, 'spot', 'changes'), 'thud', 1.0], [w(d, 'cta', 'welockin'), 'pop', .8]])
+SND[h] = dict(reveal=lk, music=dict(id='client-marvins-room', drop=28.62, gain=1.15), sfx=sw(h) + [[0, 'thud', .9], [.05, 'pop', .7], [1.62, 'riser', .4], [w(h, 'pay', 'thousands.'), 'cash', .8], [w(h, 'mum', '12-hour'), 'tick12', .7], [w(h, 'mum', 'wasting') - .1, 'whoosh', .5], [w(h, 'mum', 'friday'), 'leave', .8],
+  [w(h, 'finals', 'finals'), 'stamp', .7], [w(h, 'finals', 'never'), 'error', .35], [w(h, 'exam', 'real'), 'pop', .8], [w(h, 'sched', 'scheduled'), 'click', .8], [w(h, 'sched', 'welockin') - .1, 'ding', .6], [lk - .85, 'riser', .6], [lk, 'boom', 1.0]]
+  + rip(lk + .05) + [[w(h, 'cant', 'open'), 'rip', .7], [w(h, 'cant', 'switch'), 'rip', .7], [w(h, 'cant', 'off'), 'lock', 1.2], [w(h, 'future', 'show'), 'thud', .9], [w(h, 'her', 'paying'), 'shine', .5], [w(h, 'her', 'waste'), 'heart', .9], [w(h, 'cta', 'welockin'), 'pop', .8]])
+import sys
+SND = {k: q for k, q in SND.items() if len(sys.argv) < 2 or k in sys.argv[1:]}
 for v, s in SND.items():
     e = OUT[v]['end']; s['sfx'] = [[round(max(0, q[0]), 3), q[1], q[2]] for q in s['sfx'] + [[e, 'pluck', .8], [e + .3, 'thud', .6]]]
     json.dump({'dur': round(e + TAIL, 4), 'end': e, 'reveal': s['reveal'], 'voice': 'assets/voice.wav', 'out': 'out/mix.wav', 'music': s['music'], 'sfx': s['sfx']}, open(f'{R}/video/video-{v}/sound.json', 'w'), indent=0)

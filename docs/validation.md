@@ -97,12 +97,17 @@ Règles :
 | 164 | 27 tabs open (EN, UGC, TDAH : pas d'allégation de santé) | video/video-164/output/video-164_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
 | 165 | The code (EN, UGC, addiction : sujet sensible) | video/video-165/output/video-165_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
 | 166 | The world ranking issue (EN, UGC) | video/video-166/output/video-166_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
-| 169 | Le même ex toxique (relais) (EN, mix des clips du 22/12) | video/video-169/output/video-169_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
+| 169 | Le même ex toxique (relais) (EN, mix des clips du 22/12) | video/video-169/output/video-169_v1.mp4 | pas accepté | « Jaime bien la premiere continue » (22/12) ; pas encore programmée (livrée le 22/12 au soir) |
 | 170 | Le groupe de révision (4 écrans) (EN, mix des clips du 22/12) | video/video-170/output/video-170_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
 | 171 | Partiels et temps d'écran (duo) (FR, mix des clips du 22/12) | video/video-171/output/video-171_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
 | 180 | Popcorn brain, le diaporama (EN, montage de la prise du 22/12) | video/video-180/output/video-180_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
 | 181 | Popcorn brain, montage mèmes (EN, montage de la prise du 22/12) | video/video-181/output/video-181_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
 | 182 | Popcorn brain, le fil qui refuse (EN, montage de la prise du 22/12) | video/video-182/output/video-182_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
+| 184 | Someone wants your spot (relais 2) (EN, mix des clips du 22/12) | video/video-184/output/video-184_v1.mp4 | pas accepté | « Parfaittt, Continueeee » (22/12) ; pas encore programmée (livrée le 22/12 au soir) |
+| 185 | Someone paid for these hours (relais 3) (EN, mix des clips du 22/12) | video/video-185/output/video-185_v1.mp4 | pas accepté | « Parfaittt, Continueeee » (22/12) ; pas encore programmée (livrée le 22/12 au soir) |
+| 186 | Who stole my semester? (l'enquête) (EN, montage des clips du 22/12) | video/video-186/output/video-186_v1.mp4 | pas accepté | en attente du client (livrée dans la nuit du 22 au 23/12) |
+| 187 | Focus League (le match) (EN, montage des clips du 22/12) | video/video-187/output/video-187_v1.mp4 | pas accepté | en attente du client (livrée dans la nuit du 22 au 23/12) |
+| 188 | Did you check this new app? (la fiche App Store) (EN, montage des clips du 22/12) | video/video-188/output/video-188_v1.mp4 | pas accepté | en attente du client (livrée dans la nuit du 22 au 23/12) |
 
 Réponse du client le 22/12 (vers 12:45) : « Accepter les 7 v2 ». Les v2 de 153 à 159 sont acceptées et programmées une fois chacune (section « 22/12 » de `docs/posting-log.md`) ; les v1 restent **pas acceptées**.
 

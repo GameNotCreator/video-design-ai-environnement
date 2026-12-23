@@ -84,6 +84,28 @@ def amb_rain(d):
     for h, q in zip(hits, g): y[h:h + 300] += q * 1.6 * np.sin(2 * np.pi * (1800 + 2600 * q) * t) * np.exp(-t / .0016)
     return y / (np.sqrt((y ** 2).mean()) + 1e-9)
 
+# fourth set (video-186 to 188): court and CCTV, night match, slides
+def _put(d, parts):
+    x = np.zeros(int(d * SR))
+    for q, g, y in parts: k = int(q * SR); y = y[:len(x) - k]; x[k:k + len(y)] += g * y
+    return n1(x)
+def s_swipe(): t = T(.26); return n1(sweep(.26, 900, 3400, .9)[:len(t)] * np.sin(np.pi * np.clip(t / .26, 0, 1)) ** 2)
+def s_static(): t = T(.15); return n1(flt(nz(.15), [600, 9000], 'band') * np.clip((.15 - t) / .02, 0, 1))
+def s_beep(): t = T(.09); return n1(np.sin(2 * np.pi * 1046 * t) * np.clip(t / .004, 0, 1) * np.clip((.09 - t) / .012, 0, 1))
+def _whis(d): t = T(d); w = np.sin(2 * np.pi * 34 * t); return (np.sin(2 * np.pi * np.cumsum(2750 + 90 * w) / SR) + .5 * np.sin(2 * np.pi * np.cumsum(3270 + 90 * w) / SR) + .3 * flt(nz(d), [2200, 5200], 'band')) * (.55 + .45 * w) * np.clip(t / .012, 0, 1) * np.clip((d - t) / .05, 0, 1)
+def s_whistle(): return n1(_whis(.42))
+def s_whistle3(): return _put(1.9, ((0, 1, _whis(.24)), (.36, 1, _whis(.24)), (.74, 1, _whis(.85))))
+def _wave(n, step, lo): g = np.arange(0, n / SR + 2 * step, step); return np.interp(np.arange(n) / SR, g, lo + (1 - lo) * R.random(len(g)))
+def s_roar(): t = T(3.2); y = flt(nz(3.2), [260, 900], 'band') + .8 * flt(nz(3.2), [900, 2600], 'band') * _wave(len(t), .11, .5); return n1(y * np.clip(t / .2, 0, 1) ** .7 * np.clip((3.2 - t) / 2, 0, 1) ** 1.3)
+def s_cell(): c = s_clank(); return _put(1.7, ((0, 1, c), (0, .9, s_boom()), (.075, .5, c), (.17, .28, c)))
+def s_gavel(): t = T(.16); k = np.sin(2 * np.pi * 310 * t) * np.exp(-t / .018) + .7 * np.sin(2 * np.pi * 720 * t) * np.exp(-t / .01) + .6 * flt(nz(.16), [400, 3500], 'band') * np.exp(-t / .005); return _put(.6, ((0, 1, k), (.2, .85, k)))
+def s_slap(): t = T(.2); return n1(flt(nz(.2), [300, 1500], 'band') * np.exp(-t / .02) + .7 * flt(nz(.2), [2500, 9000], 'band') * np.exp(-t / .009) + .8 * np.sin(2 * np.pi * 120 * t) * np.exp(-t / .03))
+def s_dundun():  # two low struck chords, the sting of a crime programme
+    t = T(1.2); h = lambda k: sum(g * np.sin(2 * np.pi * f * k * t) * np.exp(-t / d) for f, g, d in ((65.4, 1, .5), (98, .8, .4), (130.8, .5, .3), (155.6, .45, .28), (311, .2, .15))) + .5 * flt(nz(1.2), [150, 1400], 'band') * np.exp(-t / .02)
+    return _put(1.5, ((0, .85, h(1)), (.19, 1, h(.89))))
+def amb_crowd(d): n = int(d * SR); y = (flt(R.standard_normal(n), [220, 1100], 'band') + .3 * flt(R.standard_normal(n), [1100, 3200], 'band')) * _wave(n, .4, .55); return y / (np.sqrt((y ** 2).mean()) + 1e-9)
+def amb_hum(d): t = np.arange(int(d * SR)) / SR; y = np.sin(2 * np.pi * 50 * t) + .5 * np.sin(2 * np.pi * 100 * t) + .25 * np.sin(2 * np.pi * 150 * t) + .35 * flt(R.standard_normal(len(t)), [1500, 7000], 'band'); return y / (np.sqrt((y ** 2).mean()) + 1e-9)
+
 # voice: rumble out, a little presence, gentle compression, −17 LUFS before the final master
 v = load(os.path.join(HERE, J.get('voice', 'assets/voice.m4a')), ch=1, af='highpass=f=85,equalizer=f=280:t=q:w=1:g=-2,equalizer=f=3600:t=q:w=1.1:g=2.5,acompressor=threshold=-20dB:ratio=3:attack=6:release=90:makeup=2,loudnorm=I=-17:TP=-2:LRA=7')[:, 0]
 v = np.pad(v, (0, max(0, N - len(v))))[:N]
@@ -105,9 +127,11 @@ for i, (t, name, gain) in enumerate(J['sfx']):
     s = cache.setdefault(name, globals()['s_' + name]()); a = int(max(0, t) * SR); pan = (0, -.18, .18)[i % 3] if name in ('pop', 'whoosh', 'notif', 'tick') else 0
     fx[a:a + len(s), 0] += s * gain * (1 - pan) * .32; fx[a:a + len(s), 1] += s * gain * (1 + pan) * .32
 wet = np.stack([sosfilt(butter(2, 5000, fs=SR, output='sos'), np.convolve(fx[:, c], (nz(.5) * np.exp(-T(.5) / .11))[::1], 'full')[:len(fx)]) if False else fx[:, c] for c in range(2)], 1)
+wet[:N] *= (1 - J.get('fx_duck', 0) * np.clip(env / .05, 0, 1))[:, None]  # effects step back under the words
 out = v[:, None] + mus + wet[:N]; out = np.tanh(out * 1.02)
 os.makedirs(os.path.join(HERE, 'out'), exist_ok=True)
 import soundfile as sf
+if os.environ.get('STEMS'): [sf.write(os.path.join(HERE, 'out', n), y.astype(np.float32), SR, subtype='FLOAT') for n, y in (('voice.wav', v), ('bed.wav', mus + wet[:N]))]  # to measure how clear the voice stays
 sf.write(os.path.join(HERE, J.get('out', 'out/mix.wav')), out.astype(np.float32), SR, subtype='FLOAT')
 db = lambda y: 20 * np.log10(np.sqrt((y ** 2).mean()) + 1e-9)
 print(os.path.basename(HERE), f"voice {db(v[:int(e*SR)]):.1f} music pre {db(mus[:k]):.1f} post {db(mus[k:int(e*SR)]):.1f} end {db(mus[int(e*SR):]):.1f} fx {db(wet[:N]):.1f} dBFS, music from {ss:.2f}s")
