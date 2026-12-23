@@ -29,3 +29,7 @@ Exception au style hd-2d : montage de sa vidéo, rien d'autre n'est ajouté que 
   a « tag the friend who says "after Christmas" » (règle « Tag … » de docs/performance-notes.md ; à publier avant le 25/12) ;
   b « how long were you on your phone today? » (question sur la vie du spectateur ; la carte Screen Time répond) ;
   c « you're not lazy. your phone is unlocked. » (il déculpabilise, puis pique) ; d « my phone said no to Instagram » (humour).
+- v3a, v3b, v3c (24/12) : versions pour la **pub Meta au Royaume-Uni** (sélection du client du 23/12). « With Christmas and New Year's coming up » coupé (phrase
+  datée) ; écran d'accueil flouté image par image (applis de rencontres, santé, banque) sauf Facebook, Instagram, X et TikTok ; titre, sous-titres et carte
+  remontés dans la zone sûre des pubs (y de 269 à 1248) ; carte Screen Time marquée « example ». Un titre par version : a « how I stop scrolling before
+  finals », b « you're not lazy. your phone is unlocked. », c « I can't open Instagram until the timer ends ». Durée 20,4 s, −14,3 LUFS.

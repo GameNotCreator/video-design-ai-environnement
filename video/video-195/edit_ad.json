@@ -1,0 +1,31 @@
+{
+ "_": "v3 = Meta ad versions, built by ad.py from assets/clean.mp4 (frame numbers below are frames of clean.mp4 until 'subs').",
+ "fps": 30,
+ "_cut": "« With Christmas and New Year's coming up, » leaves [111, 158): dated line. The Screen Time shot is held over the 4 quiet frames 158-161.",
+ "audio": [[0,111],[158,589]],
+ "picture": [[0,111],["hold",110,4],[162,306],["hold",305,2],[309,310],[309,589]],
+ "_up": "picture moved up by px (bottom stretched, under the ad's own text) so the higher subtitles stay off the mouth",
+ "up": [[0,43,40],[162,200,50],[246,273,90],[563,589,100]],
+ "blur": [273,306],
+ "title": [0,115],
+ "titles": {"3a": "how I stop scrolling\nbefore finals", "3b": "you're not lazy.\nyour phone is unlocked.", "3c": "I can't open Instagram\nuntil the timer ends"},
+ "card": [43,115],
+ "end": [542,611],
+ "subs": [
+  {"text":"My finals are in January,","a":0,"b":43},
+  {"text":"but my screen time is higher","a":43,"b":83},
+  {"text":"than my study time.","a":83,"b":115},
+  {"text":"I knew I had to lock in,","a":115,"b":153},
+  {"text":"so I scheduled my study week","a":153,"b":199},
+  {"text":"with WeLockIn.","a":199,"b":226},
+  {"text":"It automatically blocks","a":226,"b":267},
+  {"text":"my distracting apps","a":267,"b":296},
+  {"text":"when it's time to study,","a":296,"b":331},
+  {"text":"and once I'm locked in,","a":331,"b":367},
+  {"text":"there's no way out","a":367,"b":396},
+  {"text":"until the timer ends.","a":396,"b":431},
+  {"text":"Honestly, it's made studying","a":431,"b":476},
+  {"text":"so much easier,","a":476,"b":516},
+  {"text":"so go check it out","a":516,"b":542}
+ ]
+}
