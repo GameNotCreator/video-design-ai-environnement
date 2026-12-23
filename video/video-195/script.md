@@ -1,0 +1,27 @@
+# video-195 « screen time > study time » (examens) — script
+
+Vidéo face caméra envoyée par le client le 23/12 (21,6 s, 1080×1920, 30 i/s, en anglais, déjà montée une première fois).
+Demande : « Ajoute seulement des sous-titre sobre, avec un gros titre au dessus hook., des bons cut, une image de screen
+time au debut, et un bouton apple downlaond a la fin avec le logo de welockin. Pas de background sound. »
+
+Exception au style hd-2d : montage de sa vidéo, rien d'autre n'est ajouté que ce qu'il a demandé.
+
+## Texte parlé (verbatim)
+
+> My finals are in January, but my screen time is higher than my study time. With Christmas and New Year's coming up, I
+> knew I had to lock in, so I scheduled my study week with WeLockIn. It automatically blocks my distracting apps when it's
+> time to study, and once I'm locked in, there's no way out until the timer ends. Honestly, it's made studying so much
+> easier, so go check it out on the App Store.
+
+## Journal des versions
+
+- v1a, v1b, v1c, v1d (23/12) : pendant le montage, le client demande « 4 differentes version avec a chaque fois un hook
+  title different ». Même montage, seul le gros titre change (et la description) :
+  a « my screen time > my study time » (l'aveu) ; b « finals in January and you're still scrolling? » (l'interpellation) ;
+  c « how I stop scrolling before finals » (le comment) ; d « I can't open Instagram until the timer ends » (la curiosité).
+- v1 (23/12), le montage commun : pauses retirées (21,6 s → 19,6 s de vidéo + 2,3 s de carte de fin) ; recadrages serrés en alternance ;
+  gros titre pendant le hook ; carte Screen Time sur « but my screen time is higher than my study time » ; sous-titres ;
+  carte de fin (logo, « Download now », badge App Store) sur « the App Store ». Voix seule, sans musique ni bruitage ;
+  le dernier mot (« Store »), presque inaudible, est remonté de 8 dB.
+  Retiré : le passage par le sélecteur d'apps (images 418 à 455 de la source), où l'on lit des noms de contacts WhatsApp.
+  Les chiffres de la carte Screen Time sont une illustration (6h 42m, dont 51m « Education »), pas une vraie capture.
