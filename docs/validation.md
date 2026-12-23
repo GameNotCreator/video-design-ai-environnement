@@ -79,8 +79,8 @@ Règles :
 | 155 v5 fr | An access problem (français, voix et lèvres doublées, nouveau personnage, rythme naturel) | video/video-155/output/video-155_v5_fr.mp4 | pas accepté (envoyée le 23/12, en attente du client) | non |
 | 156 v4 fr | My study plan (français, voix et lèvres doublées, nouveau personnage) | video/video-156/output/video-156_v4_fr.mp4 | pas accepté (envoyée le 22/12, en attente du client) | non |
 | 157 v4 fr | Only my best friend has the code (français, voix et lèvres doublées, nouveau personnage) | video/video-157/output/video-157_v4_fr.mp4 | pas accepté (envoyée le 23/12, en attente du client) | non |
-| 158 v4 fr | Help your university win (français, voix et lèvres doublées, nouveau personnage) | video/video-158/output/video-158_v4_fr.mp4 | pas accepté (rendu en cours le 22/12 au soir, pas encore envoyée) | non |
-| 159 v4 fr | Lock in together (français, voix et lèvres doublées, nouveau personnage) | video/video-159/output/video-159_v4_fr.mp4 | pas accepté (rendu en cours le 22/12 au soir, pas encore envoyée) | non |
+| 158 v4 fr | Help your university win (français, voix et lèvres doublées, nouveau personnage) | video/video-158/output/video-158_v4_fr.mp4 | pas accepté (envoyée le 23/12, en attente du client) | non |
+| 159 v4 fr | Lock in together (français, voix et lèvres doublées, nouveau personnage) | video/video-159/output/video-159_v4_fr.mp4 | pas accepté (envoyée le 23/12, en attente du client) | non |
 | 153 v4 es | Partiels de janvier (espagnol, voix et lèvres doublées, nouveau personnage) | video/video-153/output/video-153_v4_es.mp4 | pas faite (prête à lancer, seulement avec l'accord du client) | non |
 | 154 v4 es | Mon temps d'écran (espagnol, voix et lèvres doublées, nouveau personnage) | video/video-154/output/video-154_v4_es.mp4 | pas faite (prête à lancer, seulement avec l'accord du client) | non |
 | 155 v4 es | An access problem (espagnol, voix et lèvres doublées, nouveau personnage) | video/video-155/output/video-155_v4_es.mp4 | pas faite (prête à lancer, seulement avec l'accord du client) | non |

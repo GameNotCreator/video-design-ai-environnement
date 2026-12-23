@@ -8,7 +8,6 @@ from musetalk.utils.audio_processor import AudioProcessor
 from diffusers import UNet2DConditionModel,AutoencoderKL
 from transformers import WhisperModel
 import look as K
-if os.path.exists('/tmp/claude-0/s/316158959075/scratchpad/v3/hold') and not os.environ.get('GO'): sys.exit('held')
 S='/tmp/claude-0/s/316158959075/scratchpad/';n,lg=sys.argv[1:3];lim=int(sys.argv[3]) if len(sys.argv)>3 else 10**9
 D=S+f'v3/dub/{n}_{lg}';J=json.load(open(D+'.json'));mp=np.array(J['map'],np.float64)[:lim];TAG=os.environ.get('TAG','')
 torch.set_num_threads(int(os.environ.get('T','4')));G=lambda r,f:glob.glob(f'/root/.cache/huggingface/hub/models--{r}/snapshots/*/{f}')[0]
