@@ -157,3 +157,11 @@ sortie) ; 129 (« Locked in ») ni sur Welockin ni sur Welockin3 (104 « Locked 
 Après le 22/12 09:00, plus rien n'est programmé : les prochaines vidéos acceptées prennent la suite (Welockin, Welockin2 et
 Welockin4 à partir du 22/12 21:00, Welockin3 à partir du 22/12 11:00).
 
+
+## 22/12 : 183, copie du montage de la pub
+
+| N° | Titre | Fichier | Statut | Programmée |
+|---|---|---|---|---|
+| 183 | Popcorn brain (copie du montage de la pub) | video/video-183/output/video-183_v1.mp4 | pas accepté | non |
+
+Même prise que 168, 172 à 182 (autres sessions du 22/12) : n'en publier qu'une par marque, jamais la même vidéo sur deux marques.

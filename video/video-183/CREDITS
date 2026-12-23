@@ -1,0 +1,25 @@
+video-183 « Popcorn brain » : third-party material and licences
+
+Speaker: take supplied by the client (AI-generated presenter, the client's own prompt and script). Picture: assets/take.mp4 (720p
+version of the same take); voice: assets/voice.m4a (sound of the file sent for this video).
+Edit: timings, positions, transitions and sound cues follow the frame-by-frame study of a reference ad sent by the client. None
+of its pictures, sounds, screens, names or characters are used.
+
+Illustrations (assets/P*.jpg): generated for this video with RealVisXL V5.0 Lightning (SDXL, CreativeML OpenRAIL++-M,
+https://huggingface.co/SG161222/RealVisXL_V5.0_Lightning), run locally, prompts in tools/pictures.py. No real person is depicted.
+Animals in the feed (assets/f-*.webp): public-domain photographs (PD12M), taken from tools/remotion/public/ugc3 of the studio
+(see CREDITS of video-160 to 166).
+
+Mascot (assets/mascot.webp) and logo (assets/logo-mascot.png): WeLockIn, from welock.in (the client's own brand), not redrawn.
+App screens: redrawn in code from the real captures of the app.
+App icons (assets/icons): Simple Icons (CC0). Names and logos belong to their owners; shown only as apps that can be blocked.
+
+Cut-out: Robust Video Matting (tool, GPL-3.0). Picture restoration: Real-ESRGAN general-x4v3 (BSD-3), half blended.
+Word timings: wav2vec2-base-960h (Apache-2.0).
+Fonts: Albert Sans, Figtree, EB Garamond (SIL OFL 1.1, licence texts in fonts/).
+Music and the two click sounds: original, synthesised in mix.py.
+
+Facts on screen
+- Store card: name, subtitle « The student focus blocker », price Free, category Productivity: read on the App Store page
+  (apps.apple.com, id6796330736) on 22/12/2026.
+- « No way out until the timer ends », « Locked in. 1:59 left. Get back to it. »: the app's own texts.
