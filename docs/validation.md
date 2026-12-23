@@ -7,7 +7,7 @@ Règles :
 - Toute vidéo livrée entre ici en **pas accepté**. On l'envoie au client avec son numéro (« N° 127 »), il répond oui/non.
 - **oui** → `accepted`, et seulement alors on la programme. **non** → `refusé` : on ne la programme jamais (ou on la
   refait si le client dit quoi changer).
-- Programmation (Metricool, une vidéo toutes les 12 h par marque, chaque marque a sa propre liste de vidéos, jamais la même vidéo sur deux marques (anti-shadowban, demande du client du 18/12), ≥ 3 h entre deux posts
+- Programmation (Metricool, une vidéo toutes les 8 h par marque depuis le 23/12 (12 h avant), chaque marque a sa propre liste de vidéos, jamais la même vidéo sur deux marques (anti-shadowban, demande du client du 18/12), ≥ 3 h entre deux posts
   d'un même compte) :
 
 | Marque Metricool | blogId | Qui | Réseaux autorisés |
@@ -165,3 +165,57 @@ Welockin4 à partir du 22/12 21:00, Welockin3 à partir du 22/12 11:00).
 | 183 | Popcorn brain (copie du montage de la pub) | video/video-183/output/video-183_v1.mp4 | pas accepté | non |
 
 Même prise que 168, 172 à 182 (autres sessions du 22/12) : n'en publier qu'une par marque, jamais la même vidéo sur deux marques.
+## 23/12 : choix du client pour les vidéos des 21 et 22/12
+
+Le client a répondu avec un compte par vidéo (30 acceptées, 4 refusées ; puis 175, 186, 187 et 188 à 00:27, et 189 à 194 à 00:37). Fichiers sur les branches des sessions qui les ont faites ;
+ids Metricool : `docs/posting-log.md`, section du 23/12. Rythme : 3 par jour, une toutes les 8 h (`docs/strategie.md` §0i).
+
+| Vidéo | Statut | Programmée |
+|---|---|---|
+| 153 v3 | accepted | Welockin : TikTok 24/12 17:00 |
+| 154 v3 | accepted | Welockin4 : Instagram Reel + TikTok 25/12 09:00 |
+| 155 v3 | accepted | Welockin3 : Instagram Reel + TikTok + YouTube Short 26/12 11:00 |
+| 155 v4 fr | accepted | Welockin4 : Instagram Reel + TikTok 24/12 09:00 |
+| 156 v3 | accepted | Welockin2 : Instagram Reel + TikTok + YouTube Short 26/12 13:00 |
+| 157 v3 | accepted | Welockin3 : Instagram Reel + TikTok + YouTube Short 25/12 19:00 |
+| 158 v3 | accepted | Welockin4 : Instagram Reel + TikTok + YouTube Short 24/12 17:00 |
+| 159 v3 | accepted | Welockin : TikTok + YouTube Short 25/12 01:00 |
+| 160 v1 | accepted | Welockin : TikTok + YouTube Short 24/12 09:00 |
+| 161 v1 | accepted | Welockin2 : Instagram Reel + TikTok + YouTube Short 23/12 13:00 |
+| 163 v1 | accepted | Welockin3 : Instagram Reel + TikTok + YouTube Short 23/12 19:00 |
+| 165 v1 | accepted | Welockin : TikTok + YouTube Short 24/12 01:00 |
+| 166 v1 | accepted | Welockin2 : Instagram Reel + TikTok + YouTube Short 25/12 05:00 |
+| 167 v2 | accepted | Welockin : TikTok + YouTube Short 23/12 17:00 |
+| 169 v1 | accepted | Welockin2 : Instagram Reel + TikTok + YouTube Short 25/12 21:00 |
+| 170 v1 | accepted | Welockin3 : Instagram Reel + TikTok + YouTube Short 25/12 03:00 |
+| 171 v1 | accepted | Welockin4 : Instagram Reel + TikTok 23/12 17:00 |
+| 172 v1 | accepted | Welockin2 : Instagram Reel + TikTok + YouTube Short 24/12 05:00 |
+| 173 v1 | accepted | Welockin3 : Instagram Reel + TikTok + YouTube Short 24/12 03:00 |
+| 174 v1 | accepted | Welockin4 : Instagram Reel + TikTok + YouTube Short 24/12 01:00 |
+| 176 v1 | accepted | Welockin3 : Instagram Reel + TikTok + YouTube Short 24/12 19:00 |
+| 177 v1 | accepted | Welockin2 : Instagram Reel + TikTok + YouTube Short 24/12 21:00 |
+| 178 v1 | accepted | Welockin : TikTok + YouTube Short 25/12 09:00 |
+| 179 v1 | accepted | Welockin2 : Instagram Reel + TikTok + YouTube Short 25/12 13:00 |
+| 180 v1 | accepted | Welockin3 : Instagram Reel + TikTok + YouTube Short 25/12 11:00 |
+| 181 v1 | accepted | Welockin4 : Instagram Reel + TikTok + YouTube Short 25/12 01:00 |
+| 182 v1 | accepted | Welockin3 : Instagram Reel + TikTok + YouTube Short 26/12 03:00 |
+| 183 v1 | accepted | Welockin2 : Instagram Reel + TikTok + YouTube Short 26/12 05:00 |
+| 184 v1 | accepted | Welockin3 : Instagram Reel + TikTok + YouTube Short 24/12 11:00 |
+| 185 v1 | accepted | Welockin2 : Instagram Reel + TikTok + YouTube Short 24/12 13:00 |
+| 186 v1 | accepted | Welockin : TikTok + YouTube Short 25/12 17:00 |
+| 175 v1 | accepted | Welockin4 : Instagram Reel + TikTok + YouTube Short 25/12 17:00 |
+| 188 v1 | accepted | Welockin3 : Instagram Reel + TikTok + YouTube Short 26/12 19:00 |
+| 187 v1 | accepted | Welockin2 : Instagram Reel + TikTok + YouTube Short 26/12 21:00 |
+| 189 v1 (Codex) | accepted | Welockin : TikTok + YouTube Short 26/12 09:00 |
+| 190 v1 (Codex) | accepted | Welockin2 : Instagram Reel + TikTok + YouTube Short 27/12 13:00 |
+| 191 v1 (Codex) | accepted | Welockin3 : Instagram Reel + TikTok + YouTube Short 27/12 03:00 |
+| 192 v1 (Codex) | accepted | Welockin4 : Instagram Reel + TikTok 26/12 09:00 |
+| 193 v1 (Codex) | accepted | Welockin : TikTok + YouTube Short 26/12 01:00 |
+| 194 v1 (Codex) | accepted | Welockin2 : Instagram Reel + TikTok + YouTube Short 27/12 05:00 |
+| 152 v1 | refusé | non |
+| 162 v1 | refusé | non |
+| 164 v1 | refusé | non |
+| 168 v1 | refusé | non |
+
+Déjà acceptées le 22/12 : les v2 de 153 à 159 (153, 155, 156 publiées le 22/12 ; 154, 157, 159, 158 programmées le 23/12). Les v1 de 153 à 159 et
+de 167 sont remplacées, ne pas les programmer. Le client a choisi de mettre 153 v3, 155 v3 et 156 v3 sur la même marque que leur v2.

@@ -92,7 +92,21 @@ Le client, le 13/12 : « Passe en anglais sur la langue du insta pour voir si ç
 - Chaque vidéo livrée est « pas accepté » jusqu'au oui du client ; on ne programme que les « accepted ».
   Registre : `docs/validation.md`.
 
-## 0h. Demande du 20/12 (prioritaire) : deux fois plus de posts le week-end
+## 0i. Demande du 23/12 (prioritaire) : 3 vidéos par jour, une toutes les 8 h
+
+> « Je veux que tu passes a 3 videos par jour, une toute les 8h » (23/12, vers 00:15).
+
+- **3 vidéos par jour et par marque, à 8 h d'écart**, tous les jours. Remplace les 12 h du §0g et le doublement du week-end du §0h.
+- Créneaux (Europe/Zurich), décalés entre marques : Welockin et Welockin4 à **01:00, 09:00, 17:00** ; Welockin2 à **05:00, 13:00, 21:00** ;
+  Welockin3 à **03:00, 11:00, 19:00**. Les vidéos en français vont aux créneaux de jour (09:00, 17:00), jamais la nuit.
+- Le reste ne change pas : seulement des vidéos « accepted », jamais la même vidéo sur deux marques, rien sur l'Instagram ni le Facebook
+  officiels, jamais de français sur YouTube.
+- Il faut 12 vidéos acceptées par jour pour les 4 marques.
+- Contrôle, une marque par fichier : `python3 tools/check_spacing.py --hours 8 --per-day 3 <fichier>`.
+- **YouTube de Welockin2** (UCpZ6rMCtIjkvEBMBrAxe12A) : la chaîne s'appelle « Hedi Fourati ». Le client a répondu « Garder YouTube W2 »
+  (23/12) : on continue d'y publier les vidéos en anglais de Welockin2.
+
+## 0h. Demande du 20/12 : deux fois plus de posts le week-end (remplacée le 23/12 par le §0i)
 
 > « Programme 2 fois plus de posts aujourd'hui et les weekends en general » (dimanche 20/12, vers 14:00).
 
