@@ -22,10 +22,10 @@ Tout se lance depuis la racine du dépôt. `sh tools/setup.sh` une fois par sess
 |---|---|---|---|---|
 | un épisode pixel | `videotpl/` | – (Lemo-Opuscar) | 31 à 97 | `videotpl/README.md`, skill `welockin-video` |
 | redessiner un reel (format B) | `reeltpl/` | – (canvas 2D) | 98 à 150 ; `reeltpl` depuis la 128 | `reeltpl/mk.sh`, modèle video-133 |
-| monter un clip face caméra, simple | – | `ugc/` | 153 à 159 v1 | `remotion/README.md` |
-| le même clip, détouré dans un décor dessiné | `ugc2/` | `ugc2/` | 153 à 159 v2, v3 | `remotion/README.md` |
+| monter un clip face caméra, simple | – | `ugc/` | 153 à 159 v1 et v3 | `remotion/README.md` |
+| le même clip, détouré dans un décor dessiné | `ugc2/` | `ugc2/` | 153 à 159 v2 | `remotion/README.md` |
 | un clip brut, avec la vraie pièce derrière | `ugc3/` (`timeline.py`, `cut.sh`, `bake.py`, `cues.py`) | `ugc3/` | 160 à 166 | `remotion/README.md` |
-| changer le visage ou la voix d'un clip **généré par IA**, le doubler dans une autre langue | `ugc3/` (`look.py`, `vc3.py`, `tts.py`, `lips.py`, `lag.py`) | `ugc2/` | 153 à 159 v3 à v5 | `ugc3/README.md` |
+| changer le visage ou la voix d'un clip **généré par IA**, le doubler dans une autre langue | `ugc3/` (`look.py`, `vc3.py`, `tts.py`, `lips.py`, `lag.py`) | `ugc/` (v3), `ugc2/` (v4, v5) | 153 à 159 v3 à v5 | `ugc3/README.md` |
 | plusieurs montages d'une même prise | `ugc4/` · `pop176/` · `pop/` | `ugc4/` · `pop176/` · `pop/` | 172 à 175 · 176 à 179 · 180 à 182 | leur `README.md` ; pour `pop/`, l'en-tête de `build.sh` |
 | couper deux clips l'un contre l'autre | `mix167/` | `mix167/` | 167 | `mix167/README.md` |
 | faire se répondre plusieurs personnes | `mix3/` | `mix3/` | 169 à 171, 184, 185 | `mix3/README.md` |
@@ -37,7 +37,7 @@ Le son de tous les montages Remotion : `ugc_mix.py`, piloté par le `sound.json`
 
 ## Avant de réutiliser un kit
 
-- **« free »** est écrit en dur dans `ugc2/edits2*.tsx`, `ugc4/e172` à `e175` et `mix167/film.tsx` : le remplacer par « Free to download » (prix : `brand/welockin/facts.md`).
+- **« free »** est écrit en dur dans `ugc/edits.tsx`, `ugc2/edits2*.tsx`, `ugc4/e172` à `e175` et `mix167/film.tsx` : le remplacer par « Free to download » (prix : `brand/welockin/facts.md`).
 - **Un nouveau kit = un nouveau nom**, avec le numéro de sa première vidéo. `pop` et `pop176` sont deux kits différents nés le même soir.
 - **Un nouveau son = un nouveau nom** dans `ugc_mix.py` (`grep "def s_"`) : `s_swipe` (186 à 188) et `s_swipe4` (172 à 175) sont deux sons différents.
 - Une nouvelle composition s'ajoute dans `remotion/src/Root.tsx`, sans toucher aux autres ; contrôle : `cd tools/remotion && npx tsc --noEmit -p .`

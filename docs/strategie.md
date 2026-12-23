@@ -38,7 +38,7 @@ demande la plus récente l'emporte sur les plus anciennes.
 - **17 posts déjà programmés** du 24/12 01:00 au 27/12 disent encore « free » : 12 dans l'image finale (« Free on iPhone, Mac & Windows » : 153 v3, 154 v3,
   155 v3, 155 v4_fr, 156 v3, 157 v3, 158 v3, 159 v3, 172 à 175) et 5 dans la légende seulement (189 à 193). Question posée au client : **« Ne rien
   toucher »**. Ils partent tels quels.
-- Toute nouvelle version ou nouvelle vidéo suit la nouvelle règle. Les textes « free on iPhone… » restent dans `tools/remotion/src/ugc2/`, `ugc4/` et
+- Toute nouvelle version ou nouvelle vidéo suit la nouvelle règle. Les textes « free on iPhone… » restent dans `tools/remotion/src/ugc/`, `ugc2/`, `ugc4/` et
   `mix167/` : à changer avant de réutiliser ces kits.
 
 ## 0. Règle du 02/12 (prioritaire) : au moins 3 h entre deux publications

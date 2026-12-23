@@ -2,11 +2,14 @@
 
 Demande du client (23/12/2026) : « ajoute ça pour récupérer des images : github.com/terryso/mcp-pinterest ».
 
-- **Quoi** : un serveur MCP (licence MIT) qui ouvre une recherche Pinterest dans un Chrome sans fenêtre et rend les images en taille d'origine.
+- **Quoi** : un serveur MCP (licence MIT) qui ouvre une recherche Pinterest dans un Chrome sans fenêtre et télécharge les images (736 px de large le plus
+  souvent : Pinterest refuse la taille d'origine depuis l'extérieur).
 - **Où** : `tools/mcp-pinterest.sh` le construit depuis GitHub au premier usage (environ 10 s, version épinglée au commit `f9a0b71`) dans
   `.tools/mcp-pinterest`. `.mcp.json` le déclare : Claude Code le propose au démarrage d'une **nouvelle** session, sous le nom `pinterest`.
-- **Modifié ici** : le chemin de Chrome (l'original ne connaît que `/usr/bin/google-chrome` et rend une liste vide sans le dire) et la langue
-  (l'original demande des résultats en chinois).
+- **Modifié ici**, à l'installation : le chemin de Chrome (l'original ne connaît que `/usr/bin/google-chrome` et rend une liste vide sans le dire),
+  la langue (l'original demande des résultats en chinois), une version récente d'axios (sinon erreur 405 derrière le proxy du cloud), et un
+  second essai en 736 px quand la taille d'origine est refusée (403).
+- **Testé le 23/12** : recherche « exam season desk aesthetic », 4 images trouvées, 4 téléchargées. Ses messages sont en partie en chinois.
 - **Codex** : ajouter à sa configuration
   `[mcp_servers.pinterest]`, `command = "sh"`, `args = ["tools/mcp-pinterest.sh"]`.
 
@@ -21,7 +24,8 @@ Demande du client (23/12/2026) : « ajoute ça pour récupérer des images : git
 Une liste vide = le plus souvent un blocage (réseau, page de connexion), pas « aucun résultat » : le serveur ne remonte pas ses erreurs.
 Chercher en anglais, 3 à 5 mots concrets (« messy student desk night »), 10 à 20 images à la fois.
 
-**Réseau du cloud** : il faut `www.pinterest.com`, `i.pinimg.com` et `s.pinimg.com` dans les hôtes autorisés de l'environnement.
+**Réseau du cloud** : `www.pinterest.com`, `i.pinimg.com`, `s.pinimg.com` et `s1.pinimg.com` doivent être dans les hôtes autorisés de l'environnement
+(demandés au client le 23/12). Recherche vide : réessayer une fois, puis regarder quel hôte est refusé.
 
 ## À quoi elles servent, à quoi non
 
