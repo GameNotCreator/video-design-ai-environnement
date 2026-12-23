@@ -14,6 +14,11 @@ contredisent cette page, cette page gagne.
 - Deux comptes publicitaires Meta sont reliés au connecteur **Windsor.ai** (`facebook`) : agent en lecture, et en écriture avec accord.
 - Aucune campagne n'a diffusé dans les 29 derniers jours. Avant, on ne sait pas : l'essai Windsor s'arrête à 30 jours.
 - **Rien n'est lancé.** Le client doit d'abord donner ce qui manque : voir §12.
+- **Décidé par le client (23/12 au soir)** : première campagne au **Royaume-Uni**, en anglais, créée à la main dans le Gestionnaire de publicités.
+  Sélection : 195 v1c, 162 v1, 155 v1, 168 v2 (pour la pub seulement). Aucune n'est utilisable telle quelle, voir §10. Budget, textes et dates :
+  proposés, pas encore validés.
+- **Mesure (vérifié le 23/12)** : aucun pixel Meta sur welock.in, aucun SDK Meta dans l'appli iPhone. Le pixel est créé chez Meta, son installation
+  sur le site est en cours dans le dépôt de la landing page. Sans SDK, Meta ne voit pas les installations iPhone.
 
 ## 1. L'argent : règles absolues
 
@@ -277,9 +282,14 @@ Une pub est relue par Meta et engage la marque : plus strict qu'un post. **Cinq 
 | Vidéo | Son | Avant une pub |
 |---|---|---|
 | L'annonce du client « OUT and FREE » (son post TikTok) | à lui de confirmer | la preuve qu'une annonce simple marche, mais « FREE » n'est plus vrai depuis le 23/12 : en refaire une version juste (« Free to download ») |
-| **video-195** (8 titres) | voix seule | la plus propre, et 8 titres prêts pour le test du §4.6 ; attend le oui du client |
+| **video-195** (8 titres) | voix seule | à 9 s, l'écran d'accueil montre des applis personnelles (rencontres, santé, banque) : à masquer, dans les 8 versions. « With Christmas and New Year's coming up » : à couper. Accord écrit de la personne filmée |
+| video-168 v2 | musique originale | retirer « Doctors have a new name… » et le titre « do you have popcorn brain? » ; montage calqué sur la pub d'une autre marque |
+| video-155 v1, 162 v1 | instrumentales commerciales | mix sans musique ; 155 : fin « Free on iPhone… » à refaire ; 162 : gros mot à couper, euros à changer pour le Royaume-Uni ; une personne IA y raconte son expérience : à refilmer avec un vrai utilisateur (§10.5) |
 | video-183 | musique originale | retirer « Doctors have a new name… » ; montage calqué sur la pub d'une autre marque |
 | video-153 à 166 (UGC) | instrumentales commerciales | refaire le mix sans musique : `gain` à 0 et `pre_db` à −90 dans le `sound*.json` de la version, puis `tools/ugc_mix.py` |
+
+**Zone sûre des pubs Reels et Stories** : rien d'important au-dessus de y = 269 ni sous y = 1248 (14 % en haut, 35 % en bas), plus strict que
+TikTok (`AGENTS.md` §7). Les sous-titres de nos vidéos sont vers y = 1300 : à remonter dans toute version pub.
 
 ## 11. Quel skill pour quoi
 
