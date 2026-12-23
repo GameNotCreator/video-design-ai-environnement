@@ -45,6 +45,16 @@ use it as written (it is the founder's script) and add it here with "source: scr
 - Available now: **iOS (iPhone & iPad), macOS, Windows** (founder brief and site FAQ: "iOS, macOS and Windows are here today").
 - Android: "coming soon" on the site. Never show it as available.
 
+- Said in the client's clips of 22/12/2026, second batch (source: script video-N; same rule as above):
+  - world ranking of universities by focus hours, students across Europe and the US use it (video-166). The ranking exists on
+    https://welock.in/ranking (up to 100 institutions, combined credited focus hours); show no school name and no rank as real;
+  - ambient sounds during a session (video-164): seen in the site's demo video, the bar shows Rain, Lo-fi and Café;
+  - sites and apps blocked until a date, code kept by a friend (video-165). https://welock.in/protection lists adult sites,
+    gambling, dating apps and mature games as categories, "lock until a date" and an accountability partner.
+- Health: never say or show that WeLockIn replaces medication or treats ADHD or an addiction (line cut from video-164).
+- "Free": the App Store says free to download, but https://welock.in/help (read 22/12/2026) describes a subscription or a
+  lifetime licence after a free trial. Until the founder settles it, write "Free to download", not "free".
+
 ## Do not use (without the founder's explicit OK)
 
 - The live counter on the home page ("87 focus sessions active right now"): it changes every minute.

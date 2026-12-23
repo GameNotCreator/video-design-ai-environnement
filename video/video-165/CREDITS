@@ -1,0 +1,23 @@
+video-165 "The code": third-party material and licences
+
+Footage and voice
+- assets/footage.mp4, assets/voice.wav: clip supplied by the client (welockin-break-bad-habits-raw.mp4), cut and interpolated to 30 fps. AI-generated person and voice.
+
+Music
+- Trust Issues (Instrumental), Drake. File: assets/music/client-trust-issues__*.mp3 (supplied by the client). RIGHTS NOT VERIFIED: commercial recording, may be muted
+  or claimed when posted. Without music: set "gain" to 0 in sound.json and run build.sh again.
+
+Product
+- App screens: https://welock.in (client's own product): Select apps, Lock in panel; timer, locked screen and sound bar redrawn from the demo video.
+- Logo: brand/welockin/logo-mascot.png. "Download on the App Store" badge: Apple, brand/welockin/app-store-badge.svg, used unmodified.
+  App Store is a trademark of Apple Inc. App icons shown on screen belong to their owners; shown as the apps being blocked.
+
+Pictures (public domain, from the Spawning PD12M dataset; files in tools/remotion/public/ugc3/)
+- orang: CC0 1.0, PD12M id 8ab6d1dd953c29a60b2f89cd69cc11e9, https://pd12m.s3.us-west-2.amazonaws.com/images/ba734966-8319-50f9-9296-9f71530c8972.jpeg
+- golden: CC0 1.0, PD12M id e351ddb1cf7b5e60197fd04d2ca07c58, https://pd12m.s3.us-west-2.amazonaws.com/images/ef5d236f-295c-53fc-b35e-e99bca50f21b.jpeg
+
+Cut-out: MODNet portrait matting (ZHKKKe, Apache 2.0). Emoji: Noto Animated Emoji, Google, CC BY 4.0. Land outline of the globe: Natural Earth, public domain.
+Sound effects: synthesised in tools/ugc_mix.py.
+Fonts (SIL OFL 1.1 unless noted, licences in tools/remotion/public/fonts/): Figtree, Anton, EB Garamond, Archivo Black, Space Mono, Instrument Serif,
+Bricolage Grotesque, Bodoni Moda, Barlow Condensed.
+Code: tools/remotion/src/ugc3/ on Remotion (free licence up to 3 people).

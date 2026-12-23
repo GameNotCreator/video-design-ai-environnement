@@ -958,6 +958,7 @@ Welockin4, sans YouTube : le créneau du 26/12 01:00 reste libre sur cette marqu
 | 2026-12-27 13:00 | video-190 v1 | Welockin2 (8497660) | Instagram Reel + TikTok + YouTube Short | 481463602 | https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=5374469834799926725 |
 
 Fin de file après cet ajout : Welockin et Welockin4 le 26/12 09:00, Welockin3 le 27/12 03:00, Welockin2 le 27/12 13:00.
+
 ### 22/12 : les 7 v2 UGC acceptées (153 à 159)
 
 Le client : « Accepter les 7 v2 ». Créé le 22/12 vers 12:50 (Zurich), média = MP4 brut GitHub au commit a37344f (vérifié 200),
