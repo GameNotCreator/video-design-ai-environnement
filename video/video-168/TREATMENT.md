@@ -22,3 +22,5 @@ arrivée en filé vertical et flash, petite carte à droite, fiche App Store der
 **Cadre** : prise recadrée ×1,2 pour que la tête morde sur la carte comme dans la référence ; visage restauré (Real-ESRGAN, à moitié).
 **Musique** : nappe originale synthétisée (`mix.py`), 19 dB sous la voix, mineure puis majeure quand l'app est nommée. Pas de piste
 commerciale : la vidéo est une pub.
+
+**v2** : les temps du tableau sont ceux de la v1 ; à partir de 25,4 s tout glisse progressivement jusqu'à +0,57 s (`timeline.js` fait foi).

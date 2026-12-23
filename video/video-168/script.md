@@ -19,3 +19,6 @@ You get to keep all of your apps, but you quit rotting your brain. So go downloa
 ## Journal
 
 - v1 (22/12) : premier montage, calé sur la structure de la référence.
+- v2 (22/12) : « fais le même montage mais sur cette vidéo » (nouvel export du client, 43 s, 480×848). Même prise au même cadrage, voix
+  différente, passage « that's exactly why we designed this app, WeLockIn » ralenti de 17 images. Montage identique, recalé sur la nouvelle
+  voix ; image reprise de la première prise en 720p et recalée image par image (`tools/restore.py`), car l'export WhatsApp est en 480p.

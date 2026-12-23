@@ -1,7 +1,7 @@
 """voice (client's take, untouched timing) + original soft bed + effects on the picture events -> out/mix.wav (48 kHz)"""
 import numpy as np,soundfile as sf,subprocess,sys,re,json
 from scipy.signal import butter,sosfilt,fftconvolve
-SR=48000;SRC=sys.argv[1];D=42.4;N=int(D*SR)
+SR=48000;SRC=sys.argv[1];D=43.0;N=int(D*SR)
 subprocess.run(['ffmpeg','-v','error','-y','-i',SRC,'-ac','1','-ar',str(SR),'out/voice.wav'],check=True)
 v=sf.read('out/voice.wav')[0][:N];v=np.pad(v,(0,N-len(v)))
 f=lambda x,k,c:sosfilt(butter(2,c,k,fs=SR,output='sos'),x)
@@ -16,7 +16,7 @@ def key(m,d,vel):
     t=T(d);h=hz(m);y=np.sin(2*np.pi*h*t+.9*vel*np.sin(2*np.pi*h*2*t)*np.exp(-t*5))*np.exp(-t*1.5)+.22*np.sin(2*np.pi*h*4*t)*np.exp(-t*9)
     return y*np.minimum(1,t/.008)*np.minimum(1,(d-t)/.12)*vel
 dark=[[45,60,64,67,71],[41,60,64,67,69],[38,57,60,65,69],[40,59,62,67,71]];bright=[[41,60,64,67,72],[43,59,62,67,74],[45,60,64,67,72],[43,59,62,67,71]]
-SW=26.56;t=0.;b=0
+SW=26.93;t=0.;b=0
 start=SW%(4*bt)-4*bt
 t=start;b=0
 while t<D:
@@ -56,13 +56,13 @@ cards=[float(a) for a in re.findall(r"\{id:'\w+',a:([\d.]+)",js[js.index('CARDS=
 for a in cards[1:]:put(fx,whip(.2),a-.05,.05)
 for a in ins:put(fx,whip(),a-.06,.17)
 for k,a in enumerate([.0,.12,.31,.45,.7]):put(fx,pop(380+60*k),a+.02,.10,(-.4,.3,-.1,.5,0)[k])          # popcorn
-for a in(5.2,6.0,6.75,14.2,14.62,*L('swipes'),31.12,32.3):put(fx,whip(.16),a,.07)
+for a in(5.2,6.0,6.75,14.2,14.62,*L('swipes'),31.69,32.87):put(fx,whip(.16),a,.07)
 for k,a in enumerate(L('ticks')):put(fx,tap(1300+90*k),a,.16)
 for k in range(7):put(fx,tap(2100,.03),float(TT['minutes'])-.33+k*.055,.05)
 put(fx,tap(700),float(TT['del'])-.02,.16);put(fx,pop(300)[::-1],float(TT['del'])+.02,.10);put(fx,pop(520),float(TT['ring'])+.62,.13)
 for k in('lockPhone','lockLap','feedLock'):put(fx,lock(),float(TT[k]),.32)
-for k in range(6):put(fx,tap(1700,.03),37.55+k*.05,.06)
-put(fx,chime(),26.60,.055);put(fx,pop(480),float(TT['badge']),.12);put(fx,tap(1500),float(TT['open'])+.1,.15)
+for k in range(6):put(fx,tap(1700,.03),38.12+k*.05,.06)
+put(fx,chime(),26.96,.055);put(fx,pop(480),float(TT['badge']),.12);put(fx,tap(1500),float(TT['open'])+.1,.15)
 # --- levels: bed ~22 dB under the voice, ducked
 r=lambda x:np.sqrt((x**2).mean());V=np.stack([v,v],1);V*=.12/r(V);duck=1-.35*np.clip(f(np.abs(v),'low',3)/.06,0,1)
 bed*=(.12*10**(-19/20)/r(bed));m=V+bed*duck[:,None]+fx*.42
