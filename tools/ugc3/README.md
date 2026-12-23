@@ -12,6 +12,7 @@ Pour les clips face caméra **générés par IA** seulement (jamais une vraie pe
 | Lèvres redessinées sur la nouvelle voix | `lips.py` | MuseTalk 1.5 (code MIT ; voir CREDITS pour les poids) |
 | Lèvres en face de la voix (contrôle obligatoire, vidéo par vidéo) | `lag.py` (mesure : `mcurve.py`, `ridge.py`), `relip.py` (recale) | naturel = lèvres 33 ms avant la voix (clips d'origine) ; le 22/12, la 155 était juste, la 156 et la 157 avaient 130 à 165 ms d'avance |
 | Lumière des décors v2 | `bake3.py`, `track3.py` | tools/ugc2 |
+| Morceaux parasites du détourage (main flottante, bout de mur) | `clean.py`, lancé à la fin de `bake3.py` | écrit ici |
 | Textes à l'écran | `i18n.py` → `src/ugc2/edits2.fr.tsx`, `edits2.es.tsx` | |
 
 Les scripts lisent un dossier de travail (variable `S` en tête de fichier : à adapter). Rendu : v3 = `UGC_FOOTAGE=v3 node ugc-render.mjs video N …` ;

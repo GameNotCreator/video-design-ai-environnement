@@ -12,3 +12,5 @@ inv={}
 """,1)
 assert "S+f'cut" not in s
 exec(compile(s,'bake3','exec'))
+import subprocess  # stray pieces of the matte (a hand, a bit of wall) are taken out before the render
+print(subprocess.run([S+'v3/.mp/bin/python',S+'v3/clean.py',key],capture_output=True,text=True).stdout.strip(),flush=True)
