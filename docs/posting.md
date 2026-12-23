@@ -32,6 +32,7 @@ Les demandes du client qui ont mené là (26/11 au 23/12) sont dans `docs/strate
 
 ## Après : noter et vérifier
 
+- Relire `getScheduledPosts` de la marque, puis `python3 tools/metricool_save.py` : le calendrier du client suit (`docs/dashboard.md`).
 - Tout de suite : date, vidéo, marque, réseaux, id et `plannerUrl` dans `docs/posting-log.md` ; colonne « Programmée » du registre ; `python3 tools/usine.py`.
 - Modifier un post **change son id** (l'`uuid` reste) et remplace tout son contenu : renvoyer le post entier.
 - L'API ne supprime rien : `draft: true` retire un post de la file. Un post publié se supprime dans l'appli du réseau, par le client.

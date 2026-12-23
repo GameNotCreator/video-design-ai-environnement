@@ -103,7 +103,7 @@ Codex trouve les mêmes skills via les liens symboliques de `.agents/skills/`. S
 - Les fichiers partagés (`AGENTS.md`, `brand/`, `assets/`, `tools/`) : modifications petites et ciblées, pour limiter les
   conflits entre branches.
 - Un nouvel outil prend un **nom nouveau**, avec le numéro de sa première vidéo (`tools/pop176`) : deux sessions avaient créé deux kits `pop`.
-- Partir de la branche par défaut à jour et y **fusionner à la fin de la session** : une règle ou un statut resté sur une branche n'existe pas
+- Partir de **`main`** à jour (demande du client, 24/12) et y **fusionner à la fin de la session** : une règle ou un statut resté sur une branche n'existe pas
   pour les autres. Fusionner sans rien perdre : `docs/usine.md` §10.
 - Ne jamais tuer un processus qu'on n'a pas lancé (l'autre agent peut être en train de rendre).
 
@@ -356,7 +356,8 @@ Characters: <nombre> / 2200
   description, poster, contact sheet, srt). Ne pas committer `out/`, `stills/`, la bibliothèque `.lemo-opuscar/`, `.tools/`.
 - Messages de commit : `video-N: <ce qui a changé>`.
 - Ne jamais committer de secrets (`.env`, clés Publora/Apify, jetons Meta), de montants de pub ni d'images Pinterest : **le dépôt est public**.
-- Avant chaque push qui touche `docs/validation.md`, `video/` ou les skills : `python3 tools/usine.py` doit finir sur PASS.
+- Avant chaque push qui touche `docs/`, `video/` ou les skills : `python3 tools/usine.py` doit finir sur PASS. Il refait aussi le **tableau de bord public** du
+  client (`docs/dashboard.md`) : après une lecture de Metricool, lancer d'abord `python3 tools/metricool_save.py`.
 - Fusionner avec un vrai commit de fusion, jamais en écrasant l'historique : les posts programmés pointent vers des commits précis.
 
 ---

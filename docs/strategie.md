@@ -6,6 +6,7 @@ demande la plus récente l'emporte sur les plus anciennes.
 
 | § | Demande | État au 23/12/2026 |
 |---|---|---|
+| 0n | travailler dans `main` ; un tableau de bord public, mis à jour à chaque donnée neuve (24/12) | **en vigueur** |
 | 0m | plus aucun carrousel sans accord (23/12) | **en vigueur** |
 | 0l | instructions refaites, branches réunies, skills Meta Ads, Pinterest (23/12) | **en vigueur** |
 | 0j | appli payante, gratuite à installer (23/12) | **en vigueur** |
@@ -20,6 +21,17 @@ demande la plus récente l'emporte sur les plus anciennes.
 | 0b | 3 vidéos FR par jour au maximum, 08:00, 14:00, 21:00 (09/12) | remplacée par 0i |
 | 1, 1b, 2, 3 | demandes des 01 et 07/12, calendrier, comptes | historique, sauf « jamais les comptes perso » et « jamais nommer un concurrent » |
 | 4 à 7 | Metricool Starter, concurrents, mesure, LinkedIn | méthode toujours utile ; heures et comptes : `docs/usine.md` |
+
+## 0n. Demande du 24/12 (nuit) : travailler dans `main`, et un tableau de bord
+
+> « Je veux que tu travailles dans le main, je veux que tu fasses un dashboard, une page GitHub statique que tu mets à jour à chaque fois que tu récupères de
+> nouvelles données. Je veux que tu exposes plein de données sur les vidéos, mes décisions, les schedules et les planned, comme un calendrier, avec plusieurs
+> détails de ce qui a été fait, plus d'informations sur WeLockIn, sur l'usine. Je veux que t'exposes un max de données sur l'usine, pour que je voie
+> clairement comment elle va et comment elle marche. »
+
+- La page et sa mise à jour : `docs/dashboard.md`. Elle se refait à chaque `python3 tools/usine.py`.
+- `main` devient la branche commune : les tâches planifiées y travaillent.
+- Le client travaille dans une autre discussion : avancer sans l'attendre, ne lui écrire que ce qui compte.
 
 ## 0m. Demande du 23/12 (soir, prioritaire) : plus aucun carrousel sans accord
 
