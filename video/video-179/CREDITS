@@ -1,0 +1,27 @@
+video-179 "Deleting the apps": third-party material and licences
+
+Footage and voice
+- Take supplied by the client (popcorn-brain_v1_sans-sous-titres.mp4), AI-generated presenter and voice. Cut only; face, voice and speed untouched.
+
+Music
+- HYFR (Instrumental), Drake. File: assets/music/client-hyfr__*.mp3 (supplied by the client). RIGHTS NOT VERIFIED: commercial recording, may be
+  muted or claimed when posted. Without music: set "gain" to 0 in sound.json and run build.sh again.
+
+Product
+- App screens: https://welock.in (client's own product): Lock in panel, Select apps, Focus week; timer, locked screen and blocked page redrawn from the demo video.
+- Logo: brand/welockin/logo-mascot.png. "Download on the App Store" badge: Apple, unmodified. App Store is a trademark of Apple Inc.
+- App icons: Simple Icons (CC0) and the app's own capture; names and logos belong to their owners, shown only as apps the product can block or that stay on the phone.
+
+Pictures (public domain, Spawning PD12M dataset; files in tools/remotion/public/pop176/)
+- side-eye: CC0 1.0, Wikimedia Commons, https://pd12m.s3.us-west-2.amazonaws.com/images/37bf51d3-16dd-53f8-ae4b-c1dd7f19255c.jpeg
+- loaf: CC0 1.0, Wikimedia Commons, https://pd12m.s3.us-west-2.amazonaws.com/images/e09ce985-ce2e-5e91-af3f-62c8bf0718f5.jpeg
+- cat-laptop: CC0 1.0, Wikimedia Commons, https://pd12m.s3.us-west-2.amazonaws.com/images/a190ba36-22b2-5995-9873-60e0877ce47f.jpeg
+- bars: CC0 1.0, Wikimedia Commons, https://pd12m.s3.us-west-2.amazonaws.com/images/3b223504-9ada-5332-8c68-17448b71b5c3.jpeg
+- capybara: CC0 1.0, Wikimedia Commons, https://pd12m.s3.us-west-2.amazonaws.com/images/1705ac87-e1d1-587a-ad50-83d6d303f899.jpeg
+- raccoon, golden: same dataset, sources in CREDITS of video-153 to 166 (files in tools/remotion/public/ugc and ugc3)
+
+3D pictures (desk, phone, laptop, brain): rendered in Blender for video-168 by this studio; brain surface fsaverage5 (FreeSurfer, via nilearn, BSD-3).
+
+Cut-out: Robust Video Matting (GPL-3.0 tool). Sound effects: synthesised in tools/ugc_mix.py.
+Fonts (SIL OFL 1.1 or Apache 2.0, licences in tools/remotion/public/fonts/): Figtree, Anton, EB Garamond, Bricolage Grotesque, Instrument Serif, Permanent Marker.
+Code: tools/remotion/src/pop176/ on Remotion (free licence up to 3 people).
