@@ -8,7 +8,8 @@ Les demandes du client qui ont mené là (26/11 au 23/12) sont dans `docs/strate
 1. La version est `accepted` dans `docs/validation.md`, et sur **une seule marque**.
 2. `getBrandSettings` : la marque a bien les comptes du §4 (les noms TikTok changent).
 3. `getScheduledPosts` de la marque, publiés compris, par fenêtres de 2 à 3 jours, un fichier JSON par marque, puis
-   `python3 tools/check_spacing.py --hours 8 --per-day 3 <fichier>`. Un post `draft: true` ne compte pas ; un post du client compte, et on n'y touche pas.
+   `python3 tools/check_spacing.py --hours 8 --per-day 3 <fichier>`. Un post `draft: true` ne compte pas ; une vidéo ajoutée par le client compte, et on n'y touche pas.
+   Un **carrousel ou une photo** à venir n'est pas de lui : le passer en brouillon et le lui dire (`docs/strategie.md` §0m).
    Avec un post du client au milieu, la limite à ne jamais passer reste 3 h (`--hours 3`).
 4. Le créneau est le premier libre de la marque ; français : créneaux de jour seulement, jamais YouTube.
 5. Réseaux : tous ceux de la marque, sauf l'Instagram et le Facebook officiels de Welockin (interdits).

@@ -345,7 +345,8 @@ Characters: <nombre> / 2200
 - **Pas de « free » ni « gratuit » seul** : « Free to download », « Gratuit à télécharger » (`brand/welockin/facts.md`).
 - **Publier** : après le oui du client, sur une seule marque, au créneau libre de cette marque, à 3 h ou plus de tout autre post du compte. Marques,
   comptes, créneaux et cadence du jour : `docs/usine.md` §3 et §4. Procédure Metricool : `docs/posting.md`. Journal : `docs/posting-log.md`.
-  **Jamais** l'Instagram ni le Facebook officiels, jamais les comptes perso, jamais la même vidéo sur deux marques.
+  **Jamais** l'Instagram ni le Facebook officiels, jamais les comptes perso, jamais la même vidéo sur deux marques,
+  **jamais de carrousel ni de post photo** sans son oui pour ce carrousel précis (23/12).
 
 ---
 

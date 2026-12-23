@@ -52,6 +52,7 @@ Quand deux textes se contredisent, le premier de la liste gagne :
 | Créneaux (Zurich) | Welockin et Welockin4 : 01:00, 09:00, 17:00 · Welockin2 : 05:00, 13:00, 21:00 · Welockin3 : 03:00, 11:00, 19:00 | 23/12 | §0i |
 | Écart minimal | jamais moins de 3 h entre deux posts d'un même compte, posts du client compris | 02/12 | §0 |
 | Une vidéo, une marque | jamais la même vidéo sur deux marques ; une version différente, seulement si le client choisit | 18/12 | `docs/validation.md` |
+| Carrousels et photos | **aucun, sur aucune marque**, sans un oui du client pour ce carrousel précis. En voir un dans la file = le passer en brouillon tout de suite et le lui dire | 23/12 | `docs/strategie.md` §0m |
 | Instagram et Facebook officiels | **rien** : ni post, ni commentaire (compte `welock.in`, page Welockin) | 14/12 | §0f |
 | Langue | anglais par défaut. Français : seulement le TikTok de Welockin, et le TikTok et l'Instagram de Welockin4, aux créneaux de jour (09:00, 17:00) ; **jamais sur YouTube** | 23/12 | §0i |
 | Marque Welockin3 | tout en anglais | 17/12 | `docs/validation.md` |
@@ -161,6 +162,7 @@ fichier absent. **Le lancer avant chaque push** qui touche `docs/validation.md`,
 | Analyse quotidienne | chaque jour, 12:47 | active |
 | Bilan de la semaine | dimanche, 20:13 | active |
 | Widget « Posts WeLockIn » | chaque jour, 06:53 | active, lecture seule |
+| **Un outil inconnu** (pas le studio) | vers 08:33, pour 18:30 et 19:00 | crée des carrousels PNG dans Metricool sans l'accord du client (01, 22 et 23/12) : à trouver et à couper par lui |
 | Post WeLockIn (3 par jour) | 02:36, 08:36, 14:36 | **arrêtée** depuis le 09/12 : la production se fait à la demande |
 
 Leurs textes citent encore d'anciennes règles (3 vidéos FR par jour, YouTube la nuit). **Cette page gagne.** Elles partent de la branche par

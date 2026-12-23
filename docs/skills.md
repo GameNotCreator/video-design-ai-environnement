@@ -47,7 +47,7 @@ Licences MIT : `docs/skills-licenses/`. Pour mettre à jour : recloner le dépô
 | Cover | `remotion-*`, `remocn*` | `tools/remotion/render-cover.mjs` : cover 1080×1920 avec le hook sur une image propre du film (`tools/remotion/README.md`). |
 | Planning | `ig-plan`, `content-strategy`, `marketing-plan`, `social` | proposer des idées et une semaine ; **le calendrier reste celui de `docs/usine.md` §3**. |
 | LinkedIn | `social-media-skills:linkedin-post-writer`, `linkedin-company-pages` | légende de la page WeLockIn (vouvoiement, première ligne avant « voir plus », vraie question, lien en premier commentaire) : `docs/strategie.md` §7. |
-| Profil, carrousels, stories | `ig-profile`, `ig-carousel`, `ig-story` | sur demande du client seulement (les carrousels sont le terrain de Codex). |
+| Profil, carrousels, stories | `ig-profile`, `ig-carousel`, `ig-story` | sur demande du client seulement ; **aucun carrousel publié sans son oui** (23/12). |
 | Commentaires, DM | `ig-reply`, `ig-comment`, `ig-dm` | brouillons seulement : rien n'est publié ni envoyé sans l'accord du client. |
 | Contexte | `product-marketing` | `.agents/product-marketing.md` : produit, public, objections, voix, apprentissages. À tenir à jour avec `docs/performance-notes.md`. |
 

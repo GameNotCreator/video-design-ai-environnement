@@ -22,6 +22,7 @@ Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
 - **study_lock.in** (Welockin3) : video-149 442 à 26 h (70 à 2 h), video-140 498 à 38 h ; video-155 (autre session) 385 en 14 h.
 - **@welockin.korea** : video-129 382 (28 h), video-136 406 (40 h), video-117 402 (52 h) ; video-156 (autre session) 164 en 16 h.
   **@mystudyskills.ita** : toujours 0 (video-150 compris).
+- (Correction du 23/12 au soir : le carrousel cité ici n'était pas du client, `docs/strategie.md` §0m.)
 - **Planning** : depuis le 23/12, 3 vidéos par jour et par marque, une toutes les 8 h (demande du client du 23/12 à 00:15,
   dans une autre session ; 30 vidéos programmées jusqu'au 25/12). Contrôle `--per-day 3` : un seul écart, sur le TikTok de
   Welockin le 23/12 : video-167 à 17:00 puis le carrousel photo du client à 19:00 (2 h). Proposé au client : décaler le

@@ -6,6 +6,7 @@ demande la plus récente l'emporte sur les plus anciennes.
 
 | § | Demande | État au 23/12/2026 |
 |---|---|---|
+| 0m | plus aucun carrousel sans accord (23/12) | **en vigueur** |
 | 0l | instructions refaites, branches réunies, skills Meta Ads, Pinterest (23/12) | **en vigueur** |
 | 0j | appli payante, gratuite à installer (23/12) | **en vigueur** |
 | 0i | 3 vidéos par jour et par marque, une toutes les 8 h (23/12) | **en vigueur** |
@@ -19,6 +20,21 @@ demande la plus récente l'emporte sur les plus anciennes.
 | 0b | 3 vidéos FR par jour au maximum, 08:00, 14:00, 21:00 (09/12) | remplacée par 0i |
 | 1, 1b, 2, 3 | demandes des 01 et 07/12, calendrier, comptes | historique, sauf « jamais les comptes perso » et « jamais nommer un concurrent » |
 | 4 à 7 | Metricool Starter, concurrents, mesure, LinkedIn | méthode toujours utile ; heures et comptes : `docs/usine.md` |
+
+## 0m. Demande du 23/12 (soir, prioritaire) : plus aucun carrousel sans accord
+
+> « Arrête la publication de carrousel aussi, c'est sans mon accord » (23/12, vers 23:40).
+
+- Aucun carrousel ni post photo, sur aucune des 4 marques, sans un oui du client pour ce carrousel précis.
+- **Correction** : les carrousels des 22 et 23/12 n'étaient pas de lui, contrairement à ce que disaient `docs/posting-log.md` et
+  `docs/performance-notes.md`. Un autre outil, connecté au même compte Metricool, les crée : 01/12 à 13:55, 22/12 à 08:34, 23/12 à 08:33 ; 5 ou 6 images PNG,
+  Instagram et Facebook officiels à 18:30, TikTok à 19:00 (toujours en erreur : PNG refusé). Ce ne sont ni les tâches planifiées du studio, ni les
+  carrousels de Codex du début décembre (JPEG, 09:30, 15:30, 21:30).
+- Le 23/12 à 23:45, aucun carrousel à venir sur les 4 marques jusqu'à fin février. L'outil peut en recréer un : chaque passage qui lit la file lance
+  `tools/check_spacing.py`, qui refuse tout post photo à venir ; le passer en brouillon (`draft: true`, rien n'est supprimé) et le dire au client.
+- Déjà publiés sans son accord, à supprimer par lui dans les applis s'il le veut : https://www.instagram.com/p/DhQmO8niIZQ/ ,
+  https://facebook.com/122110966431549635/posts/122122527543549635 (22/12), https://www.instagram.com/p/DhTK7JiDne5/ ,
+  https://facebook.com/122110966431549635/posts/122122916775549635 (23/12).
 
 ## 0l. Demandes du 23/12 (soir) : l'usine, Meta Ads, Pinterest
 

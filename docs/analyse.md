@@ -23,6 +23,8 @@ vidéo de chaque plateforme, ce qu'elle a de différent, et le choix de la proch
 - **Windsor** (YouTube, rétention seconde par seconde ; ancien TikTok @welockin.study) : `docs/stats/windsor.md`,
   `date_preset: "last_29dT"`, puis `python3 tools/windsor_merge.py`.
 - **Public** : `. tools/env.sh && python3 tools/stats.py`.
+- **Carrousels** : `tools/check_spacing.py` sur la file de chaque marque. Tout carrousel ou post photo à venir sans le oui du client passe en brouillon
+  (`updateScheduledPost`, `draft: true`, post entier renvoyé) **au même passage**, et on le lui dit (demande du 23/12, `docs/strategie.md` §0m).
 - Un outil en panne : le dire dans le message au client, analyser avec ce qu'on a, ne rien inventer.
 
 ## 2. Évolution (chaque jour) → `docs/stats/evolution.md`

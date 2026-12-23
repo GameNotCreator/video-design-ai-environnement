@@ -13,7 +13,8 @@ Prints every non-draft post per network and each pair closer than the limit. Exi
 close and its later post is still to come (after --from, default now in Europe/Zurich): that one must
 be moved or drafted before it goes out. Pairs where both posts are already published only get listed.
 Also exit 1 if a day (Europe/Zurich, 00:00-23:59) still to come has more than --per-day posts on TikTok, Facebook or
-Instagram (published posts of that day count).
+Instagram (published posts of that day count), and if a photo or carousel post is still to come: the client allows none
+without his yes (23/12, docs/usine.md §3); --photo-ok <id> for one he accepted.
 """
 import argparse
 import json
@@ -46,13 +47,14 @@ def main():
     ap.add_argument("--per-day", type=int, default=3, help="max posts a day on tiktok, facebook, instagram (09/12)")
     ap.add_argument("--per-day-weekend", type=int, help="max posts on Saturday and Sunday (20/12); default: --per-day")
     ap.add_argument("--from", dest="start", help="ISO local time (Europe/Zurich); default: now")
+    ap.add_argument("--photo-ok", nargs="*", default=[], help="ids of photo or carousel posts the client said yes to")
     a = ap.parse_args()
     weekend_cap = a.per_day if a.per_day_weekend is None else a.per_day_weekend
     tz = ZoneInfo("Europe/Zurich")
     now = datetime.fromisoformat(a.start).replace(tzinfo=tz) if a.start else datetime.now(tz)
     limit = timedelta(hours=a.hours)
 
-    seen, per_net = set(), {}
+    seen, per_net, photos = set(), {}, []
     for f in a.files:
         for p in load_posts(f):
             if p.get("draft") or p["id"] in seen:
@@ -60,6 +62,9 @@ def main():
             seen.add(p["id"])
             when = datetime.fromisoformat(p["publicationDate"]["dateTime"]).replace(tzinfo=tz)
             label = (p.get("text") or "").split("\n")[0][:60]
+            is_photo = any(re.search(r"\.(png|jpe?g|webp|gif)(\?|$)", m or "", re.I) for m in p.get("media") or [])
+            if is_photo and when > now and str(p["id"]) not in a.photo_ok:
+                photos.append(f"{when:%d/%m %H:%M} {'+'.join(x['network'] for x in p.get('providers', []))} {p['id']}  {label}")
             for prov in p.get("providers", []):
                 if prov.get("status") == "ERROR":
                     print(f"not published (ERROR), not counted: {prov['network']} {when:%d/%m %H:%M} {p['id']}  {label}")
@@ -90,7 +95,10 @@ def main():
                 bad_days += 1
                 print(f"  {net} {day:%d/%m}: {len(whens)} posts ({', '.join(f'{w:%H:%M}' for w in sorted(whens))})  <-- MORE THAN {cap} A DAY (to fix)")
     print(f"{bad_days} upcoming day(s) over {a.per_day} posts ({weekend_cap} on Saturday and Sunday) on TikTok, Facebook or Instagram.")
-    return 1 if bad_future or bad_days else 0
+    for line in photos:
+        print(f"  {line}  <-- PHOTO OR CAROUSEL (to draft: the client allows none without his yes, 23/12)")
+    print(f"{len(photos)} upcoming photo or carousel post(s) without the client's yes.")
+    return 1 if bad_future or bad_days or photos else 0
 
 
 if __name__ == "__main__":

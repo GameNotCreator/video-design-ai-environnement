@@ -1008,3 +1008,9 @@ Liens publics des posts des 22 et 23/12 :
 | video-163 v1 | Welockin3 | 481441384 | https://www.instagram.com/reel/DhTOnBkpMTq/ , https://www.tiktok.com/@study_lock.in/video/7722561693187984647 , https://www.youtube.com/shorts/LtPYxGr5QTM |
 | video-167 v2 | Welockin | 481439582 | https://www.tiktok.com/@welockin.study/video/7722532749378145575 , https://www.youtube.com/shorts/HKkxXMAdy-c |
 | video-171 v1 | Welockin4 | 481440124 | https://www.instagram.com/reel/DhTA_HUhGC7/ , https://www.tiktok.com/@mystudyskills.ita/video/7722531180821728534 |
+
+### 23/12 (23:45) : les carrousels ne viennent pas du client
+
+Le client : « Arrête la publication de carrousel aussi, c'est sans mon accord ». Les posts 479941982 (22/12), 481888533 et 481888619 (23/12), notés plus haut
+comme les siens, viennent d'un autre outil connecté à son Metricool (`docs/strategie.md` §0m). File relue sur les 4 marques jusqu'au 28/02 : aucun
+carrousel à venir, rien à mettre en brouillon. Le 481888619 est en erreur et ne partira pas.
