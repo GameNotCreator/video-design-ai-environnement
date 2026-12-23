@@ -12,6 +12,7 @@ import { F186, len186 } from "./mix4/crime";
 import { F187, len187 } from "./mix4/league";
 import { F188, len188 } from "./mix4/store";
 import { EDITS3, duration3 } from "./ugc3";
+import { EDITS4, duration4 } from "./ugc4";
 import { DEFS, UgcEdit, durationOf } from "./ugc/edits";
 import { FILMS_POP, durPop } from "./pop";
 
@@ -40,6 +41,9 @@ export const RemotionRoot: React.FC = () => (
   <Composition id="mix-167" component={Mix167} width={1080} height={1920} fps={30} durationInFrames={MIX.frames + Math.round(TAIL * 30)} />
   {Object.entries(EDITS3).map(([id, c]) => (
     <Composition key={id} id={`ugc3-${id}`} component={c} width={1080} height={1920} fps={30} durationInFrames={duration3(id)} />
+  ))}
+  {Object.entries(EDITS4).map(([id, c]) => (
+    <Composition key={id} id={`ugc4-${id}`} component={c} width={1080} height={1920} fps={30} durationInFrames={duration4(id)} />
   ))}
   <Composition
     id="HookCard"

@@ -1,0 +1,24 @@
+video-174 "The lecture": third-party material and licences
+
+Footage and voice
+- video/video-172/assets/take.mp4 (shared by 172 to 175), assets/voice.wav: clip supplied by the client. AI-generated person and voice.
+
+Music
+- Do Not Disturb (Instrumental), Drake. File: assets/music/client-do-not-disturb__*.mp3 (supplied by the client). RIGHTS NOT VERIFIED: commercial recording, may be muted or claimed when
+  posted. Without music: set "gain" to 0 and "pre_db" to -90 in sound.json, then run ugc_mix.py and mux.sh again.
+
+Pictures (public domain, from the Spawning PD12M dataset; crops in tools/remotion/public/ugc4/)
+- carlin : CC0 1.0, PD12M id 02939bf06813857fbdc9bdf119596a22, https://pd12m.s3.us-west-2.amazonaws.com/images/a02ebf76-2318-58c9-b57e-bd0a031d3ecb.jpeg (Wikimedia Commons)
+- école de chiens : Public Domain Mark 1.0, PD12M id 804ac0be2a850bd27fa09fa264347503, https://pd12m.s3.us-west-2.amazonaws.com/images/16780be9-4b6b-555d-a8d3-1e5678e2f36e.jpeg (Wikimedia Commons)
+- école de chats : Public Domain Mark 1.0, PD12M id 7e67f6f8a9bd0ed67a455bc6c24f59fb, https://pd12m.s3.us-west-2.amazonaws.com/images/1ea1fc41-750d-572c-a721-fb35c2278870.jpeg (Wikimedia Commons)
+- singes à la paille : Public Domain Mark 1.0, PD12M id 0f907561be1630d828300953dd2eb04d, https://pd12m.s3.us-west-2.amazonaws.com/images/603c8319-aa71-5a1d-aec9-1fc64ae3529a.jpeg (Wikimedia Commons)
+- panda roux : CC0 1.0, PD12M id 3882401f36e8ba20484656f259cfe1f2, https://pd12m.s3.us-west-2.amazonaws.com/images/d3ae80bb-a9f0-5845-abd5-d9f12ff87db5.jpeg (Wikimedia Commons)
+
+Product
+- App screens redrawn from https://welock.in (client's own product). Logo: brand/welockin/logo-mascot.png.
+- "Download on the App Store" badge: Apple, brand/welockin/app-store-badge.svg, unmodified. App Store is a trademark of Apple Inc.
+- App icons: glyphs from Simple Icons (CC0). Names and logos belong to their owners, shown as apps on the phone or apps being blocked.
+
+Tools: Robust Video Matting (GPL-3.0 tool), Real-ESRGAN general-x4v3 (BSD-3), pymunk (MIT). Remotion (free licence up to 3 people).
+Sound effects: synthesised in tools/ugc_mix.py.
+Fonts (SIL OFL 1.1, licences in tools/remotion/public/fonts/): Figtree, EB Garamond, Lilita One, Inter, Cabin Sketch, Caveat Brush, Bodoni Moda, Instrument Serif.

@@ -1,0 +1,30 @@
+video-175 "The museum": third-party material and licences
+
+Footage and voice
+- video/video-172/assets/take.mp4 (shared by 172 to 175), assets/voice.wav: clip supplied by the client. AI-generated person and voice.
+
+Music
+- Cameras (Instrumental), Drake. File: assets/music/client-cameras__*.mp3 (supplied by the client). RIGHTS NOT VERIFIED: commercial recording, may be muted or claimed when
+  posted. Without music: set "gain" to 0 and "pre_db" to -90 in sound.json, then run ugc_mix.py and mux.sh again.
+
+Pictures (public domain, from the Spawning PD12M dataset; crops in tools/remotion/public/ugc4/)
+- mer calme (Gustave Courbet) : CC0 1.0, PD12M id e749b347d8847da69f42a67e1f98d2c8, https://pd12m.s3.us-west-2.amazonaws.com/images/5703b2de-62ff-5159-9b01-831974f5cf27.jpeg (National Gallery of Art)
+- femme mélancolique : Public Domain Mark 1.0, PD12M id 6913c9ceb266f1e5d7a15d0a119e694c, https://pd12m.s3.us-west-2.amazonaws.com/images/2b3eff8d-c6b2-5d76-894e-842f90823643.jpeg (Wikimedia Commons)
+- rieur à la chandelle : Public Domain Mark 1.0, PD12M id 2579c2081415196d633544c187762d18, https://pd12m.s3.us-west-2.amazonaws.com/images/3f6a95fe-4284-5e5e-a79e-b5f6e35f4926.jpeg (Wikimedia Commons)
+- crâne, vanité : Public Domain Mark 1.0, PD12M id 6adfdb602a4883480b166f6a467f05a9, https://pd12m.s3.us-west-2.amazonaws.com/images/4d40b18a-e988-5103-97e3-eda04aec26ca.jpeg (Wikimedia Commons)
+- école de chats : Public Domain Mark 1.0, PD12M id 7e67f6f8a9bd0ed67a455bc6c24f59fb, https://pd12m.s3.us-west-2.amazonaws.com/images/1ea1fc41-750d-572c-a721-fb35c2278870.jpeg (Wikimedia Commons)
+- dormeuse sur son livre : Public Domain Mark 1.0, PD12M id c072aab92f37a8457f124908ae9d4e7c, https://pd12m.s3.us-west-2.amazonaws.com/images/0f27aa29-ee1d-5600-859d-40458fa010d3.jpeg (Wikimedia Commons)
+- Samson et le lion : Public Domain Mark 1.0, PD12M id 2676ce62c23d771c8536d691541fae7f, https://pd12m.s3.us-west-2.amazonaws.com/images/7cd27418-0336-5b45-b6c3-9b4721cf16a2.jpeg (Wikimedia Commons)
+- singe savant ; le cadre doré vient aussi de cette photo : Public Domain Mark 1.0, PD12M id 3e916940c805af345d0550f25435ff3f, https://pd12m.s3.us-west-2.amazonaws.com/images/3ce40206-43d4-5fee-833e-0bd4ba4e85a4.jpeg (Wikimedia Commons)
+- panda roux : CC0 1.0, PD12M id 3882401f36e8ba20484656f259cfe1f2, https://pd12m.s3.us-west-2.amazonaws.com/images/d3ae80bb-a9f0-5845-abd5-d9f12ff87db5.jpeg (Wikimedia Commons)
+- chien viverrin : CC0 1.0, PD12M id f18b176495f2fb5855493514eb53e955, https://pd12m.s3.us-west-2.amazonaws.com/images/1e1a0654-43ec-5768-b1b1-1de39c1a27b8.jpeg (Upplands Museum)
+- pop-corn : CC0 1.0, PD12M id a13c0c6bf99cbed190ae3e9111d9a77a, https://pd12m.s3.us-west-2.amazonaws.com/images/ca986002-a857-5d70-bcdf-2012327af2ec.jpeg (Wikimedia Commons)
+
+Product
+- App screens redrawn from https://welock.in (client's own product). Logo: brand/welockin/logo-mascot.png.
+- "Download on the App Store" badge: Apple, brand/welockin/app-store-badge.svg, unmodified. App Store is a trademark of Apple Inc.
+- App icons: glyphs from Simple Icons (CC0). Names and logos belong to their owners, shown as apps on the phone or apps being blocked.
+
+Tools: Robust Video Matting (GPL-3.0 tool), Real-ESRGAN general-x4v3 (BSD-3), pymunk (MIT). Remotion (free licence up to 3 people).
+Sound effects: synthesised in tools/ugc_mix.py.
+Fonts (SIL OFL 1.1, licences in tools/remotion/public/fonts/): Figtree, EB Garamond, Lilita One, Inter, Cabin Sketch, Caveat Brush, Bodoni Moda, Instrument Serif.

@@ -108,6 +108,10 @@ Règles :
 | 186 | Who stole my semester? (l'enquête) (EN, montage des clips du 22/12) | video/video-186/output/video-186_v1.mp4 | pas accepté | en attente du client (livrée dans la nuit du 22 au 23/12) |
 | 187 | Focus League (le match) (EN, montage des clips du 22/12) | video/video-187/output/video-187_v1.mp4 | pas accepté | en attente du client (livrée dans la nuit du 22 au 23/12) |
 | 188 | Did you check this new app? (la fiche App Store) (EN, montage des clips du 22/12) | video/video-188/output/video-188_v1.mp4 | pas accepté | en attente du client (livrée dans la nuit du 22 au 23/12) |
+| 172 | Buried in popcorn (EN, UGC, même prise que la 168) | video/video-172/output/video-172_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
+| 173 | The call (EN, UGC, même prise que la 168) | video/video-173/output/video-173_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
+| 174 | The lecture (EN, UGC, même prise que la 168) | video/video-174/output/video-174_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
+| 175 | The museum (EN, UGC, même prise que la 168) | video/video-175/output/video-175_v1.mp4 | pas accepté | en attente du client (livrée le 22/12 au soir) |
 
 Réponse du client le 22/12 (vers 12:45) : « Accepter les 7 v2 ». Les v2 de 153 à 159 sont acceptées et programmées une fois chacune (section « 22/12 » de `docs/posting-log.md`) ; les v1 restent **pas acceptées**.
 
