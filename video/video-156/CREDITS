@@ -1,0 +1,37 @@
+video-156 « My study plan » — third-party material and licences
+
+Footage and voice
+- assets/footage.mp4, assets/voice.m4a: clip supplied by the client (welockin-plan-your-week-en.mp4), cut and upscaled. AI-generated person.
+
+Music
+- Cameras / Good Ones Go (instrumental), Drake. File: assets/music/client-cameras__*.mp3 (supplied by the client). RIGHTS NOT VERIFIED: commercial recording, may be muted or
+  claimed when posted. Without music: set "gain" to 0 in sound.json and run build.sh again.
+
+Product
+- App video and screens: https://welock.in (client's own product). Logo: brand/welockin/logo-mascot.png.
+- "Download on the App Store" badge: Apple, brand/welockin/app-store-badge.svg, used unmodified. App Store is a trademark of Apple Inc.
+
+Pictures
+- Animated emoji: Noto Animated Emoji, Google, CC BY 4.0 (https://googlefonts.github.io/noto-emoji-animation/).
+- App icons shown in slides belong to their owners; shown as the apps being blocked.
+
+Sound effects: synthesised in tools/ugc_mix.py.
+Fonts (SIL OFL 1.1, licences in tools/remotion/public/fonts/): Figtree (Erik Kennedy), Anton (Vernon Adams), EB Garamond (Georg Duffner, Octavio Pardo).
+Code: tools/remotion/src/ugc/ on Remotion (free licence up to 3 people).
+
+v2 additions
+- Music: Can You Hear The Music, assets/music/4JZ-o3iAJv4__*.mp3 (supplied by the client). RIGHTS NOT VERIFIED.
+- Voice: timbre converted with Chatterbox VC (Resemble AI, MIT; inaudible Perth watermark kept). Reference voices are synthetic
+  (Kokoro-82M, Apache 2.0): no real person's voice is copied.
+- Cut-out: MODNet portrait matting (ZHKKKe, Apache 2.0). Light, sets and drawings: tools/ugc2, tools/remotion/src/ugc2.
+- Raccoon photo: scipy.datasets "face", Judy Weggelaar, public domain.
+- Fonts (licences in tools/remotion/public/fonts/): Permanent Marker (Apache 2.0), Archivo Black, Space Mono, Bebas Neue, Instrument Serif,
+  Bricolage Grotesque (SIL OFL 1.1).
+
+v3 / v4 additions
+- Source clips made by the client with Muse (C2PA: AI-generated). No real person is modified.
+- Segmentation and face landmarks: MediaPipe Selfie Multiclass and Face Landmarker (Google, Apache 2.0). Cut-out: MODNet (Apache 2.0).
+- v3 voices: Chatterbox VC; v4 voices: Chatterbox Multilingual (Resemble AI, MIT, inaudible watermark kept), synthetic Kokoro references.
+- v4 lips: MuseTalk 1.5 (Tencent Music, MIT code; weights "available for any purpose, even commercially", trained partly on the HDTF dataset:
+  its NOTICE asks to contact the HDTF owner about commercial use). VAE: sd-vae-ft-mse (MIT). Whisper tiny (OpenAI).
+- Same music, pictures, fonts and product screens as v1 (v3) and v2 (v4).

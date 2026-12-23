@@ -1,8 +1,28 @@
 import { Composition } from "remotion";
 import { HookCard, hookCardSchema } from "./HookCard";
+import { DEFS2, DubEdit, Edit2, duration2, durationDub } from "./ugc2/edits2";
+import { DEFS2 as FR } from "./ugc2/edits2.fr";
+import { DEFS2 as ES } from "./ugc2/edits2.es";
+import DUBS from "./ugc2/dubs.json";
+
+const dubbed = (p: { id: string; lang: string }) => <DubEdit {...p} def={(p.lang === "es" ? ES : FR)[p.id]} />;
+import { D as MIX, Mix167, TAIL } from "./mix167/film";
+import { DEFS, UgcEdit, durationOf } from "./ugc/edits";
 
 // 1080x1920 at 30 fps (TikTok). Every remocn length is counted at 30 fps, so no doubling here.
 export const RemotionRoot: React.FC = () => (
+  <>
+  {Object.keys(DEFS).map((id) => (
+    <Composition key={id} id={`ugc-${id}`} component={UgcEdit} width={1080} height={1920} fps={30} durationInFrames={durationOf(id)} defaultProps={{ id }} />
+  ))}
+  {Object.keys(DEFS2).map((id) => (
+    <Composition key={id} id={`ugc2-${id}`} component={Edit2} width={1080} height={1920} fps={30} durationInFrames={duration2(id)} defaultProps={{ id }} />
+  ))}
+  {Object.keys(DUBS).map((k) => {
+    const [id, lang] = k.split("_");
+    return <Composition key={k} id={`dub-${id}-${lang}`} component={dubbed} width={1080} height={1920} fps={30} durationInFrames={durationDub(id, lang, 3.2)} defaultProps={{ id, lang }} />;
+  })}
+  <Composition id="mix-167" component={Mix167} width={1080} height={1920} fps={30} durationInFrames={MIX.frames + Math.round(TAIL * 30)} />
   <Composition
     id="HookCard"
     component={HookCard}
@@ -18,4 +38,5 @@ export const RemotionRoot: React.FC = () => (
       footer: "welock.in",
     }}
   />
+  </>
 );

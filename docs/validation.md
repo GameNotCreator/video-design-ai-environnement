@@ -63,6 +63,34 @@ Règles :
 | 150 | I deleted the app | video/video-150/output/video-150_v2.mp4 (v2 : la vidéo du reel, raccourcie, demande du 19/12) | accepted | Welockin4 : Instagram + TikTok + YouTube 22/12 21:00 |
 | 152 | Insta, TikTok et la date | video/video-152/output/video-152_v1.mp4 | pas accepté | non |
 | 195 | Screen time > study time (vidéo du client, 8 titres) | video/video-195/output/video-195_v1a.mp4 à v1d, v2a à v2d (même montage, titre de hook différent) | pas accepté | à choisir par le client : une seule version, ou une par une ; Screen Time = chiffres d'illustration |
+| 153 | Partiels de janvier (FR, UGC) | video/video-153/output/video-153_v2.mp4 (v2 ; la v1 n'est pas acceptée, ne pas la programmer) | accepted | Welockin : TikTok 22/12 21:00 |
+| 154 | Mon temps d'écran (FR, UGC) | video/video-154/output/video-154_v2.mp4 (v2 ; la v1 n'est pas acceptée, ne pas la programmer) | accepted | Welockin : TikTok 23/12 09:00 |
+| 155 | An access problem (EN, UGC) | video/video-155/output/video-155_v2.mp4 (v2 ; la v1 n'est pas acceptée, ne pas la programmer) | accepted | Welockin3 : Instagram + TikTok + YouTube 22/12 23:00 |
+| 156 | My study plan (EN, UGC) | video/video-156/output/video-156_v2.mp4 (v2 ; la v1 n'est pas acceptée, ne pas la programmer) | accepted | Welockin2 : Instagram + TikTok + YouTube 22/12 21:00 |
+| 157 | Only my best friend has the code (EN, UGC, paris : sujet sensible) | video/video-157/output/video-157_v2.mp4 (v2 ; la v1 n'est pas acceptée, ne pas la programmer) | accepted | Welockin4 : Instagram + TikTok + YouTube 23/12 09:00 |
+| 158 | Help your university win (EN, UGC ; EPFL première : confirmé par le client le 22/12) | video/video-158/output/video-158_v2.mp4 (v2 ; la v1 n'est pas acceptée, ne pas la programmer) | accepted | Welockin2 : Instagram + TikTok + YouTube 23/12 21:00 |
+| 159 | Lock in together (EN, UGC) | video/video-159/output/video-159_v2.mp4 (v2 ; la v1 n'est pas acceptée, ne pas la programmer) | accepted | Welockin3 : Instagram + TikTok + YouTube 23/12 11:00 |
+| 153 v3 | Partiels de janvier (FR, nouveau personnage et nouvelle voix) | video/video-153/output/video-153_v3.mp4 | pas accepté (envoyée le 22/12, en attente du client) | non |
+| 154 v3 | Mon temps d'écran (FR, nouveau personnage et nouvelle voix) | video/video-154/output/video-154_v3.mp4 | pas accepté (envoyée le 22/12, en attente du client) | non |
+| 155 v3 | An access problem (EN, nouveau personnage et nouvelle voix) | video/video-155/output/video-155_v3.mp4 | pas accepté (envoyée le 22/12, en attente du client) | non |
+| 156 v3 | My study plan (EN, nouveau personnage et nouvelle voix) | video/video-156/output/video-156_v3.mp4 | pas accepté (envoyée le 22/12, en attente du client) | non |
+| 157 v3 | Only my best friend has the code (EN, nouveau personnage et nouvelle voix) | video/video-157/output/video-157_v3.mp4 | pas accepté (envoyée le 22/12, en attente du client) | non |
+| 158 v3 | Help your university win (EN, nouveau personnage et nouvelle voix) | video/video-158/output/video-158_v3.mp4 | pas accepté (envoyée le 22/12, en attente du client) | non |
+| 159 v3 | Lock in together (EN, nouveau personnage et nouvelle voix) | video/video-159/output/video-159_v3.mp4 | pas accepté (envoyée le 22/12, en attente du client) | non |
+| 155 v4 fr | An access problem (français, voix et lèvres doublées, nouveau personnage) | video/video-155/output/video-155_v4_fr.mp4 | pas accepté (envoyée le 22/12 ; remplacée par la v5 fr, rythme naturel) | non |
+| 155 v5 fr | An access problem (français, voix et lèvres doublées, nouveau personnage, rythme naturel) | video/video-155/output/video-155_v5_fr.mp4 | pas accepté (envoyée le 23/12, en attente du client) | non |
+| 156 v4 fr | My study plan (français, voix et lèvres doublées, nouveau personnage) | video/video-156/output/video-156_v4_fr.mp4 | pas accepté (envoyée le 22/12, en attente du client) | non |
+| 157 v4 fr | Only my best friend has the code (français, voix et lèvres doublées, nouveau personnage) | video/video-157/output/video-157_v4_fr.mp4 | pas accepté (envoyée le 23/12, en attente du client) | non |
+| 158 v4 fr | Help your university win (français, voix et lèvres doublées, nouveau personnage) | video/video-158/output/video-158_v4_fr.mp4 | pas accepté (envoyée le 23/12, en attente du client) | non |
+| 159 v4 fr | Lock in together (français, voix et lèvres doublées, nouveau personnage) | video/video-159/output/video-159_v4_fr.mp4 | pas accepté (envoyée le 23/12, en attente du client) | non |
+| 153 v4 es | Partiels de janvier (espagnol, voix et lèvres doublées, nouveau personnage) | video/video-153/output/video-153_v4_es.mp4 | pas faite (prête à lancer, seulement avec l'accord du client) | non |
+| 154 v4 es | Mon temps d'écran (espagnol, voix et lèvres doublées, nouveau personnage) | video/video-154/output/video-154_v4_es.mp4 | pas faite (prête à lancer, seulement avec l'accord du client) | non |
+| 155 v4 es | An access problem (espagnol, voix et lèvres doublées, nouveau personnage) | video/video-155/output/video-155_v4_es.mp4 | pas faite (prête à lancer, seulement avec l'accord du client) | non |
+| 159 v4 es | Lock in together (espagnol, voix et lèvres doublées, nouveau personnage) | video/video-159/output/video-159_v4_es.mp4 | pas faite (prête à lancer, seulement avec l'accord du client) | non |
+| 167 v1 | Popcorn brain, podcast x vraie vie (EN) | video/video-167/output/video-167_v1.mp4 | remplacée par la v2 (trop rapide, personnage modifié) | non |
+| 167 v2 | Popcorn brain, mix normal, vitesse naturelle (EN) | video/video-167/output/video-167_v2.mp4 | **accepté** (« Accepter le mix v2 », 22/12) | non (date et compte à donner par le client) |
+
+Réponse du client le 22/12 (vers 12:45) : « Accepter les 7 v2 ». Les v2 de 153 à 159 sont acceptées et programmées une fois chacune (section « 22/12 » de `docs/posting-log.md`) ; les v1 restent **pas acceptées**.
 
 Réponse du client le 15/12 à 23:39 : oui pour 112, 114, 115, 116, 117, 119, 121, 122, 123, 125, 127 ; les autres refusées.
 Puis « Oui fais tourner » (annulé le 18/12, voir plus bas) : chaque vidéo acceptée passe aussi dans les autres marques (une toutes les 12 h par marque, jamais la même vidéo à la même heure dans deux marques). File : Welockin2 et Welockin4 jusqu'au 21/12 09:00, Welockin jusqu'au 24/12 09:00 (TikTok + YouTube) ; détail dans `docs/posting-log.md`.
