@@ -51,6 +51,9 @@ fi
 
 # AutoClip (github.com/zhouxiaoka/autoclip, client 19/12) installs itself on first use: sh tools/autoclip.sh (docs/autoclip.md)
 
+# Pinterest MCP server (client 23/12, docs/pinterest.md): built once here so that .mcp.json starts at once in the next session
+sh "$ROOT/tools/mcp-pinterest.sh" --install 2>&1 | tail -1 || echo "! mcp-pinterest could not be built"
+
 # Instagram agent skills (ig-*) read ~/.claude/instagram/voice.md: point it at the brand's voice file
 mkdir -p "$HOME/.claude/instagram"
 [ -L "$HOME/.claude/instagram/voice.md" ] || [ ! -e "$HOME/.claude/instagram/voice.md" ] && ln -sfn "$ROOT/brand/welockin/ig-voice.md" "$HOME/.claude/instagram/voice.md"

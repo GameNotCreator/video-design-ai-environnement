@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pinterest": {
+      "command": "sh",
+      "args": ["tools/mcp-pinterest.sh"]
+    }
+  }
+}
