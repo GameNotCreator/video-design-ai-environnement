@@ -170,8 +170,9 @@ fichier absent. **Le lancer avant chaque push** qui touche `docs/validation.md`,
 | **Un outil inconnu** (pas le studio) | vers 08:33, pour 18:30 et 19:00 | crée des carrousels PNG dans Metricool sans l'accord du client (01, 22 et 23/12) : à trouver et à couper par lui |
 | Post WeLockIn (3 par jour) | 02:36, 08:36, 14:36 | **arrêtée** depuis le 09/12 : la production se fait à la demande |
 
-Leurs textes citent encore d'anciennes règles (3 vidéos FR par jour, YouTube la nuit). **Cette page gagne.** Elles partent de `main` depuis le 24/12 : une règle
-qui n'y est pas fusionnée n'existe pas pour elles. L'analyse quotidienne met aussi à jour le tableau de bord.
+Leurs textes citent encore d'anciennes règles (3 vidéos FR par jour, YouTube la nuit). **Cette page gagne.** Leur texte nomme
+aussi l'ancienne branche `claude/elegant-wright-siahu5` ; il ne se change que dans leur propre conversation, ou par le client dans l'appli. **La tâche travaille quand même
+dans `main`** : partir de `origin/main`, pousser sur `main`, et mettre à jour le tableau de bord (`docs/dashboard.md`).
 
 ## 10. Travailler à plusieurs sans rien perdre
 

@@ -30,7 +30,7 @@ demande la plus récente l'emporte sur les plus anciennes.
 > clairement comment elle va et comment elle marche. »
 
 - La page et sa mise à jour : `docs/dashboard.md`. Elle se refait à chaque `python3 tools/usine.py`.
-- `main` devient la branche commune : les tâches planifiées y travaillent.
+- `main` devient la branche commune, aussi pour les tâches planifiées, dont le texte nomme encore l'ancienne (`docs/usine.md` §9).
 - Le client travaille dans une autre discussion : avancer sans l'attendre, ne lui écrire que ce qui compte.
 
 ## 0m. Demande du 23/12 (soir, prioritaire) : plus aucun carrousel sans accord
