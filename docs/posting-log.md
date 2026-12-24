@@ -1020,7 +1020,8 @@ carrousel à venir, rien à mettre en brouillon. Le 481888619 est en erreur et n
 | Date (Zurich) | Post | Marque | Réseaux | Id | Lien |
 |---|---|---|---|---|---|
 | 2026-12-24 12:20 | video-195 v3a | Welockin (8360223) | Instagram Reel + Facebook Reel + TikTok + YouTube Short | 484021835 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-7430908136381462685 |
-| 2026-12-24 21:10 | carrousel UK 01 (JPEG) | Welockin (8360223) | Instagram + Facebook + TikTok photo | 484024332 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=3500376445622241820 |
+| 2026-12-24 21:10 | carrousel UK 01 (JPEG) | Welockin (8360223) | Facebook + TikTok photo | 484154041 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=3500376445622241820 |
+| 2026-12-25 09:00 | carrousel UK 01 (JPEG) | Welockin (8360223) | Instagram | 484154158 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8139544462109029319 |
 | 2026-12-25 13:05 | video-162 v3 | Welockin (8360223) | Instagram Reel + Facebook Reel + TikTok + YouTube Short | 484024419 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-151564713614490047 |
 | 2026-12-25 21:00 | carrousel UK 02 (JPEG) | Welockin (8360223) | Instagram + Facebook + TikTok photo | 484024489 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=5694616264314867504 |
 | 2026-12-26 13:15 | video-168 v2 | Welockin (8360223) | Instagram Reel + Facebook Reel + TikTok + YouTube Short | 484024595 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-4636822534910754661 |
@@ -1029,3 +1030,5 @@ carrousel à venir, rien à mettre en brouillon. Le 481888619 est en erreur et n
 - Vu en relisant la file : video du 24/12 01:00 (481439646) publiée sur TikTok, en erreur sur YouTube (« Quota exceeded […] Video Uploads per day », quota de Metricool).
 - **Vérifié le 24/12 à 12:36** : video-195 v3a (484021835) publiée sur les 4 réseaux : https://www.instagram.com/reel/DhVFTBcimTk/ ,
   https://facebook.com/reel/4760980244188379 , https://www.tiktok.com/@welockin.study/video/7722829095779749153 , https://www.youtube.com/shorts/6nUc1wjaGgk
+- **24/12 à 13:48, demande du client** : sur l'Instagram officiel, la 195 reste seule aujourd'hui (ses amis la repostent). Le carrousel UK 01 y passe
+  au 25/12 à 09:00 ; Facebook et TikTok gardent 21:10. Rien d'autre n'a bougé.

@@ -30,6 +30,7 @@ demande la plus récente l'emporte sur les plus anciennes.
 - Cinq posts sur la marque Welockin, Instagram et Facebook officiels compris : 195 v3a, carrousel UK 01, 162 v3, carrousel UK 02, 168 v2. C'est son oui pour ces
   deux carrousels précis. Rien d'autre ne s'ouvre sur l'Instagram et le Facebook officiels.
 - Glissés entre les posts déjà prévus sur TikTok et YouTube, 4 h d'écart, pas la nuit.
+- 24/12 (13:45) : « Sur l'Insta officiel seulement. Aucun autre post à part celui qui a déjà été fait aujourd'hui. » Pas un seul autre post Instagram le 24/12.
 
 ## 0m. Demande du 23/12 (soir, prioritaire) : plus aucun carrousel sans accord
 
