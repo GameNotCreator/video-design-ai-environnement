@@ -1,5 +1,5 @@
 // Meta ad versions of video-155 and video-162 (24/12): same edits as ../ugc and ../ugc3, texts lifted above Meta's buttons (y <= 1248),
-// "AI-generated actor" on screen, « Free to download », no euro notes (UK). The cuts and the sound are made after the render: tools/ad24/finish.py.
+// « Free to download », no euro notes (UK). The cuts and the sound are made after the render: tools/ad24/finish.py.
 import React from "react";
 import { AbsoluteFill, Img, staticFile } from "remotion";
 import WORDS from "../ugc/words.json";
@@ -11,7 +11,8 @@ import { duration3 } from "../ugc3/index";
 
 const CAP = 1184;                                             // caption centre in full-frame shots
 const Fit: React.FC<{ k: number; y: number; children: React.ReactNode }> = ({ k, y, children }) => <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1920, transformOrigin: "540px 0", transform: `translateY(${y}px) scale(${k})` }}>{children}</div>;
-const AiLabel: React.FC<{ b: number }> = ({ b }) => { const t = useT(); return t >= b ? null : <div style={{ position: "absolute", left: 0, width: 1080, top: 200, textAlign: "center" }}><span style={{ display: "inline-block", font: `600 32px/1 ${SANS}`, color: "#fff", background: "rgba(15,12,10,.72)", borderRadius: 30, padding: "9px 22px 12px" }}>AI-generated actor</span></div>; };
+const AI_LABEL = false;                                      // off since 24/12: the client declares the AI content in Meta, not on the picture
+const AiLabel: React.FC<{ b: number }> = ({ b }) => { const t = useT(); return !AI_LABEL || t >= b ? null : <div style={{ position: "absolute", left: 0, width: 1080, top: 200, textAlign: "center" }}><span style={{ display: "inline-block", font: `600 32px/1 ${SANS}`, color: "#fff", background: "rgba(15,12,10,.72)", borderRadius: 30, padding: "9px 22px 12px" }}>AI-generated actor</span></div>; };
 const EndAd: React.FC<{ a: number; bg: string; glow: string; font?: string }> = ({ a, bg, glow, font = `900 96px ${SANS}` }) => {
   const t = useT(); if (t < a - 1e-4) return null; const p = 0.6 + 0.4 * pop(t, a - 0.03, 0.26), q = ease(t, a + 0.06, 0.24), r = pop(t, a + 0.18, 0.28);
   return (

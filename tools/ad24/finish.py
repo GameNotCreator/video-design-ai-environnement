@@ -7,9 +7,9 @@ import cv2, numpy as np, soundfile as sf
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 R = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../..")); ID, SRC = sys.argv[1], sys.argv[2]; V = f"{R}/video/video-{ID}"; SR, S, W, H = 48000, 1600, 1080, 1920
 SW = 26.93                                                             # where the bed turns from minor to major: lands on the product
-CFG = {"155": dict(keep=[[0, 487], [537, 688]], reveal=237, out="v6"),  # « My evenings are mine again » leaves: a result nobody real had
-       "162": dict(keep=[[0, 319], [347, 682]], reveal=374, out="v2"),  # « That sh*t made me » leaves
-       "168": dict(keep=[[136, 301], [396, 1290]], reveal=808, out="v3")}[ID]  # « Doctors have a new name… » and « depressing » leave
+CFG = {"155": dict(keep=[[0, 487], [537, 688]], reveal=237, out="v7"),  # « My evenings are mine again » leaves: a result nobody real had
+       "162": dict(keep=[[0, 319], [347, 682]], reveal=374, out="v3"),  # « That sh*t made me » leaves
+       "168": dict(keep=[[136, 301], [396, 1290]], reveal=808, out="v4")}[ID]  # « Doctors have a new name… » and « depressing » leave
 keep = CFG["keep"]; seq = [n for a, b in keep for n in range(a, b)]; N = len(seq); new = lambda f: sum(min(b, f) - a for a, b in keep if f > a) / 30
 
 def cut(x):
@@ -51,7 +51,6 @@ enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_f
 want = set(seq); held = []
 if ID == "168":
     UP = 90; LEX, FIG = f"{V}/fonts/lexend-latin-500-normal.woff2", f"{V}/fonts/Figtree.ttf"
-    lab = text(["AI-generated actor"], font(FIG, 32, 600), 138, 34, (15, 12, 10, 184), (22, 8), 26, False)
     hook = text(["this is why studying", "feels so boring now"], font(FIG, 84, 800), 330, 92, (18, 15, 13, 216)); c0 = text(["your brain gets"], font(LEX, 59), 1289, 66); C0 = (136, 156)
 def lift(f): T = 260; return np.vstack([f[UP:H - T], cv2.resize(f[H - T:], (W, T + UP), interpolation=cv2.INTER_CUBIC)])
 def flush():
@@ -63,7 +62,7 @@ k = 0
 def emit(f):
     global k
     if ID == "168":
-        f = put(lift(f), lab)
+        f = lift(f)
         if k < 90: f = put(f, hook)
     enc.stdin.write(f.tobytes()); k += 1
 for n in range(max(seq) + 1):
