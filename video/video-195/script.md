@@ -36,3 +36,5 @@ Exception au style hd-2d : montage de sa vidéo, rien d'autre n'est ajouté que 
   `output/meta_4x5/` : les mêmes en 4:5 (1080×1350, bande y 232 à 1582 du 9:16) pour les fils Instagram et Facebook.
 - v4a, v4b, v4c (24/12) : dans l'aperçu, Meta mettait le fichier 4:5 dans les Reels (« c'est trop monté »). Un seul fichier 9:16 pour tous les emplacements : titre
   descendu (centre y 420) et carte Screen Time réduite, pour que le recadrage 4:5 des fils (y 285 à 1635) garde tout. Rien d'autre ne change.
+- Correction (24/12) : la v3a n'avait pas de défaut. Le petit aperçu à côté du formulaire de Meta est faux ; celui du lien de partage montre la bonne vidéo partout
+  (vu par le client). La campagne garde la v3a ; les v4 restent en réserve.

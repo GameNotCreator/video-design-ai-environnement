@@ -13,3 +13,4 @@ Utilise les instrumental de drake mise dans le repo »
 - v1 (22/12) : premier montage. Voix d'origine. « Down, down, WeLockIn » et le premier « WeLockIn » isolé retirés ; le gros mot est bipé et écrit sh*t.
 - v2 (24/12) : version **pub Meta, Royaume-Uni** de la v1 (sélection du client du 23/12). Musique de Drake retirée, remplacée par la musique originale de la video-168 ;
   « That sh*t made me » coupé (reste « furious ») ; billets en euros remplacés par des billets dessinés avec « £ » ; « AI-generated actor » affiché ; textes au-dessus de y = 1248.
+- v3 (24/12) : comme la v2, sans l'étiquette « AI-generated actor » (« pas besoin de l'écrire sur les vidéos, on le configurera sur meta ads »).

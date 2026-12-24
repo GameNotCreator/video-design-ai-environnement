@@ -276,6 +276,7 @@ Une pub est relue par Meta et engage la marque : plus strict qu'un post. **Cinq 
 4. **Santé** : pas de promesse (TDAH, addiction, « docteurs »). « Doctors have a new name for… » (série « popcorn brain », 167 à 183) est
    inexact : à couper pour une pub.
 5. **IA** : visage ou voix générés → étiquette IA activée, jamais présentés comme un vrai utilisateur (« ça a marché pour moi »).
+   Le client (24/12) : pas de mention sur l'image, « on le configurera sur meta ads » : cocher la case de contenu IA sur chaque pub concernée.
 
 État au 23/12, d'après les `CREDITS` :
 
@@ -291,6 +292,8 @@ Une pub est relue par Meta et engage la marque : plus strict qu'un post. **Cinq 
 **Zone sûre des pubs Reels et Stories** : rien d'important au-dessus de y = 269 ni sous y = 1248 (14 % en haut, 35 % en bas), plus strict que
 TikTok (`AGENTS.md` §7). Les fils recadrent un 9:16 au centre en 4:5 (y 285 à 1635) : garder titre et sous-titres entre y = 330 et 1248, et un seul
 fichier sert partout. Les sous-titres de nos vidéos sont vers y = 1300 : à remonter dans toute version pub.
+
+**L'aperçu à côté du formulaire de Meta est faux** quand une pub a un fichier par emplacement (24/12) : juger sur l'aperçu du lien de partage ou sur un téléphone.
 
 ## 11. Quel skill pour quoi
 
