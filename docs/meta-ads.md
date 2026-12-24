@@ -22,6 +22,11 @@ contredisent cette page, cette page gagne.
   aucune vidéo de la 195 restée dans la 162 ou la 168. Pas de jugement avant le 28 ; aucun réglage d'ici au 31. Compte non relié à Windsor.
 - **Mesure (vérifié le 24/12)** : pixel Meta en ligne sur welock.in, après accord du visiteur seulement ; `PageView` par page et `Lead` au clic sur un
   téléchargement (`content_name` : ios, macos, windows), reçus par Meta. Aucun SDK Meta dans l'appli iPhone : Meta ne voit pas les installations.
+- **Depuis le 24/12 à 23:53 (Zurich), les pubs vont droit sur l'App Store** (demande du client : « C'est pas grave on redirect directement sur l'appstore »).
+  Une visite avec `utm_source=meta&utm_medium=paid` est redirigée par welock.in (`lib/adRedirect.ts`, dépôt landing-page, commit `4e7cf9d`) ; le reste du site ne
+  change pas. **Toute pub Meta doit garder ces deux paramètres**, sinon elle ouvre le site. Pour ces visites le pixel n'envoie plus ni `PageView` ni `Lead` :
+  « 0 prospect » n'est plus un signe d'échec. Objectif de performance conseillé : clics sur un lien ; téléchargements : App Store Connect, par pays et par jour
+  (Apple efface `pt` et `ct` quand un iPhone arrive par une redirection, testé le 24/12). À faire par le client dans Meta : cet objectif, et Instagram seul, sans Facebook.
 
 ## 1. L'argent : règles absolues
 
