@@ -16,7 +16,8 @@ contredisent cette page, cette page gagne.
 - **Rien n'est lancé.** Le client doit d'abord donner ce qui manque : voir §12.
 - **Décidé par le client (23/12 au soir)** : première campagne au **Royaume-Uni**, en anglais, créée à la main dans le Gestionnaire de publicités.
   Sélection : 195 v1c, 162 v1, 155 v1, 168 v2 (pour la pub seulement). Aucune n'est utilisable telle quelle, voir §10. Budget, textes et dates :
-  fixés avec le client le 24/12, hors dépôt. Départ avec les 3 versions pub de la 195 (v4a, v4b, v4c) ; la 168 est à corriger, la 155 et la 162 à refilmer.
+  fixés avec le client le 24/12, hors dépôt. Départ avec 5 pubs (client, 24/12) : 195 v3a, 162 v3, 168 v4 et les carrousels UK 01 et 02
+  (images générées par IA, `carousels/2027-01/UK/`). La 155 v7 est prête mais mise de côté ; la 168 attend une page de crédits photo (CC BY).
 - **Mesure (vérifié le 24/12)** : pixel Meta en ligne sur welock.in, après accord du visiteur seulement ; `PageView` par page et `Lead` au clic sur un
   téléchargement (`content_name` : ios, macos, windows), reçus par Meta. Aucun SDK Meta dans l'appli iPhone : Meta ne voit pas les installations.
 
