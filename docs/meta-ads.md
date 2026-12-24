@@ -16,7 +16,7 @@ contredisent cette page, cette page gagne.
 - **Rien n'est lancé.** Le client doit d'abord donner ce qui manque : voir §12.
 - **Décidé par le client (23/12 au soir)** : première campagne au **Royaume-Uni**, en anglais, créée à la main dans le Gestionnaire de publicités.
   Sélection : 195 v1c, 162 v1, 155 v1, 168 v2 (pour la pub seulement). Aucune n'est utilisable telle quelle, voir §10. Budget, textes et dates :
-  fixés avec le client le 24/12, hors dépôt. Départ avec les 3 versions pub de la 195 (v3a, v3b, v3c) ; la 168 est à corriger, la 155 et la 162 à refilmer.
+  fixés avec le client le 24/12, hors dépôt. Départ avec les 3 versions pub de la 195 (v4a, v4b, v4c) ; la 168 est à corriger, la 155 et la 162 à refilmer.
 - **Mesure (vérifié le 24/12)** : pixel Meta en ligne sur welock.in, après accord du visiteur seulement ; `PageView` par page et `Lead` au clic sur un
   téléchargement (`content_name` : ios, macos, windows), reçus par Meta. Aucun SDK Meta dans l'appli iPhone : Meta ne voit pas les installations.
 
@@ -282,14 +282,15 @@ Une pub est relue par Meta et engage la marque : plus strict qu'un post. **Cinq 
 | Vidéo | Son | Avant une pub |
 |---|---|---|
 | L'annonce du client « OUT and FREE » (son post TikTok) | à lui de confirmer | la preuve qu'une annonce simple marche, mais « FREE » n'est plus vrai depuis le 23/12 : en refaire une version juste (« Free to download ») |
-| **video-195** (8 titres) | voix seule | à 9 s, l'écran d'accueil montre des applis personnelles (rencontres, santé, banque) : à masquer, dans les 8 versions. « With Christmas and New Year's coming up » : à couper. **Fait dans les v3a, v3b, v3c.** Accord signé de la personne, gardé par le client |
+| **video-195** (8 titres) | voix seule | à 9 s, l'écran d'accueil montre des applis personnelles (rencontres, santé, banque) : à masquer, dans les 8 versions. « With Christmas and New Year's coming up » : à couper. **Fait dans les v4a, v4b, v4c.** Accord signé de la personne, gardé par le client |
 | video-168 v2 | musique originale | retirer « Doctors have a new name… » et le titre « do you have popcorn brain? » ; montage calqué sur la pub d'une autre marque |
 | video-155 v1, 162 v1 | instrumentales commerciales | mix sans musique ; 155 : fin « Free on iPhone… » à refaire ; 162 : gros mot à couper, euros à changer pour le Royaume-Uni ; une personne IA y raconte son expérience : à refilmer avec un vrai utilisateur (§10.5) |
 | video-183 | musique originale | retirer « Doctors have a new name… » ; montage calqué sur la pub d'une autre marque |
 | video-153 à 166 (UGC) | instrumentales commerciales | refaire le mix sans musique : `gain` à 0 et `pre_db` à −90 dans le `sound*.json` de la version, puis `tools/ugc_mix.py` |
 
 **Zone sûre des pubs Reels et Stories** : rien d'important au-dessus de y = 269 ni sous y = 1248 (14 % en haut, 35 % en bas), plus strict que
-TikTok (`AGENTS.md` §7). Les sous-titres de nos vidéos sont vers y = 1300 : à remonter dans toute version pub.
+TikTok (`AGENTS.md` §7). Les fils recadrent un 9:16 au centre en 4:5 (y 285 à 1635) : garder titre et sous-titres entre y = 330 et 1248, et un seul
+fichier sert partout. Les sous-titres de nos vidéos sont vers y = 1300 : à remonter dans toute version pub.
 
 ## 11. Quel skill pour quoi
 

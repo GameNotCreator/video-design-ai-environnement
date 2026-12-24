@@ -173,9 +173,12 @@ Règles :
 | 195 | v2b | Screen time > study time (EN, vidéo du client) : « how long were you on your phone today? » | pas accepté | non | même montage, seul le titre change ; à choisir par le client |
 | 195 | v2c | Screen time > study time (EN, vidéo du client) : « you're not lazy. your phone is unlocked. » | pas accepté | non | même montage, seul le titre change ; à choisir par le client |
 | 195 | v2d | Screen time > study time (EN, vidéo du client) : « my phone said no to Instagram » | pas accepté | non | même montage, seul le titre change ; à choisir par le client |
-| 195 | v3a | Screen time > study time (EN, version pub Meta, Royaume-Uni) : « how I stop scrolling before finals » | pas accepté | non | même montage que v1c, applis privées floutées, phrase de Noël coupée, textes remontés ; pour la pub seulement |
-| 195 | v3b | Screen time > study time (EN, version pub Meta, Royaume-Uni) : « you're not lazy. your phone is unlocked. » | pas accepté | non | même montage que v2c, applis privées floutées, phrase de Noël coupée, textes remontés ; pour la pub seulement |
-| 195 | v3c | Screen time > study time (EN, version pub Meta, Royaume-Uni) : « I can't open Instagram until the timer ends » | pas accepté | non | même montage que v1d, applis privées floutées, phrase de Noël coupée, textes remontés ; pour la pub seulement |
+| 195 | v3a | Screen time > study time (EN, version pub Meta, Royaume-Uni) : « how I stop scrolling before finals » | remplacée | non | même montage que v1c, applis privées floutées, phrase de Noël coupée, textes remontés ; remplacée par la v4 |
+| 195 | v3b | Screen time > study time (EN, version pub Meta, Royaume-Uni) : « you're not lazy. your phone is unlocked. » | remplacée | non | même montage que v2c, applis privées floutées, phrase de Noël coupée, textes remontés ; remplacée par la v4 |
+| 195 | v3c | Screen time > study time (EN, version pub Meta, Royaume-Uni) : « I can't open Instagram until the timer ends » | remplacée | non | même montage que v1d, applis privées floutées, phrase de Noël coupée, textes remontés ; remplacée par la v4 |
+| 195 | v4a | Screen time > study time (EN, version pub Meta, Royaume-Uni) : « how I stop scrolling before finals » | pas accepté | non | comme la v3a, titre plus bas : un seul fichier pour fils, Stories et Reels ; pour la pub seulement |
+| 195 | v4b | Screen time > study time (EN, version pub Meta, Royaume-Uni) : « you're not lazy. your phone is unlocked. » | pas accepté | non | comme la v3b, titre plus bas : un seul fichier pour fils, Stories et Reels ; pour la pub seulement |
+| 195 | v4c | Screen time > study time (EN, version pub Meta, Royaume-Uni) : « I can't open Instagram until the timer ends » | pas accepté | non | comme la v3c, titre plus bas : un seul fichier pour fils, Stories et Reels ; pour la pub seulement |
 
 Refait le 23/12 à la fusion de toutes les branches : une seule ligne par version, d'après le choix du client du 23/12 et la
 file Metricool relue le même jour. Pour 104 à 127, la colonne « Programmée » dit ce qui est vraiment sorti ; les autres

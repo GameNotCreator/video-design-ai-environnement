@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""v3, Meta ads: assets/clean.mp4 + edit_ad.json + out/ov_ad → output/video-195_v3a|b|c.mp4 (one per hook title).
+"""v4, Meta ads: assets/clean.mp4 + edit_ad.json + out/ov_ad → output/video-195_v4a|b|c.mp4 (one per hook title).
    Needs opencv-python-headless and numpy.  python ad.py [--stills]
    The home screen (dating, health, bank apps) is tracked frame by frame and blurred; Facebook, Instagram, X, TikTok stay readable."""
 import json, os, subprocess, sys
@@ -76,7 +76,7 @@ if "--audio" not in sys.argv and "--stills" in sys.argv:
     for i, n in enumerate(pick):
         f = frame(n)
         if n < E["title"][1]: put(f, f"title_{k0[i % 3]}")
-        f[:269] = f[:269] // 2 + np.array([0, 0, 90], np.uint8); f[1248:] = f[1248:] // 2 + np.array([0, 0, 90], np.uint8); t.append(cv2.resize(f, (360, 640), interpolation=cv2.INTER_AREA))
+        f[:285] = f[:285] // 2 + np.array([0, 0, 90], np.uint8); f[1248:] = f[1248:] // 2 + np.array([0, 0, 90], np.uint8); t.append(cv2.resize(f, (360, 640), interpolation=cv2.INTER_AREA))
     cv2.imwrite(f"{O}/ad_stills.jpg", np.vstack([np.hstack(t[i:i + 8]) for i in range(0, 16, 8)])); sys.exit()
 
 # ---- voice: kept ranges, 8 ms fades at the cut, then mastered to -14 LUFS / -1.5 dBTP
@@ -104,5 +104,5 @@ for p in enc.values(): p.stdin.close()
 assert all(p.wait() == 0 for p in enc.values())
 ts = lambda n: "00:00:%02d,%03d" % (n // FPS, round(n % FPS * 1000 / FPS))
 subs = E["subs"] + [{"text": "on the App Store.", "a": E["end"][0], "b": E["end"][0] + 22}]
-open(f"{H}/output/subtitles_en_v3.srt", "w").write("\n".join(f"{i}\n{ts(s['a'])} --> {ts(s['b'])}\n{s['text']}\n" for i, s in enumerate(subs, 1)))
+open(f"{H}/output/subtitles_en_v4.srt", "w").write("\n".join(f"{i}\n{ts(s['a'])} --> {ts(s['b'])}\n{s['text']}\n" for i, s in enumerate(subs, 1)))
 print("ok", N, "frames", N / FPS, "s")

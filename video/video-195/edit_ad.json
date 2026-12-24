@@ -1,5 +1,5 @@
 {
- "_": "v3 = Meta ad versions, built by ad.py from assets/clean.mp4 (frame numbers below are frames of clean.mp4 until 'subs').",
+ "_": "v4 = one file for every placement: the title sits low enough to survive the 4:5 centre crop (y 285-1635) that the feeds make out of a 9:16. v3 (title 364, card 444 at .93) is in git. Meta ad versions, built by ad.py from assets/clean.mp4 (frame numbers below are frames of clean.mp4 until 'subs').",
  "fps": 30,
  "_cut": "« With Christmas and New Year's coming up, » leaves [111, 158): dated line. The Screen Time shot is held over the 4 quiet frames 158-161.",
  "audio": [[0,111],[158,589]],
@@ -8,7 +8,8 @@
  "up": [[0,43,40],[162,200,50],[246,273,90],[563,589,100]],
  "blur": [273,306],
  "title": [0,115],
- "titles": {"3a": "how I stop scrolling\nbefore finals", "3b": "you're not lazy.\nyour phone is unlocked.", "3c": "I can't open Instagram\nuntil the timer ends"},
+ "layout": {"title": 420, "card": 480, "scale": 0.86, "sub": 1194},
+ "titles": {"4a": "how I stop scrolling\nbefore finals", "4b": "you're not lazy.\nyour phone is unlocked.", "4c": "I can't open Instagram\nuntil the timer ends"},
  "card": [43,115],
  "end": [542,611],
  "subs": [
