@@ -1,0 +1,50 @@
+{
+  "slug": "units-check",
+  "hook": [
+    "RIGHT FORMULA.",
+    "RIGHT NUMBERS.",
+    "ANSWER |1,000|",
+    "|TIMES TOO BIG?|"
+  ],
+  "guide": "CHECK THE |UNITS|",
+  "steps": [
+    [
+      "Circle each prefix",
+      "A force of 5 kN is 5,000 N. Look",
+      "for a conversion you made twice."
+    ],
+    [
+      "Check the length",
+      "A lever arm of 200 mm is 0.2 m.",
+      "Which number did you use?"
+    ],
+    [
+      "Try the moment again",
+      "For a perpendicular force, multiply",
+      "5,000 N by 0.2 m to get 1,000 N·m."
+    ]
+  ],
+  "end": [
+    "|TEN MINUTES.|",
+    "CHECK THE UNITS."
+  ],
+  "body": [
+    "Schedule a ten-minute check in WeLockIn.",
+    "Your chosen apps stay blocked throughout."
+  ],
+  "art": [
+    "10:00",
+    "UNIT CHECK",
+    "Prefixes",
+    "Lengths",
+    "Moment"
+  ],
+  "style": "timer",
+  "detail": 0.49,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ]
+}

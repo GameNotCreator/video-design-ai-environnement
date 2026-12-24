@@ -1,7 +1,7 @@
 # L'usine : la carte du studio
 
 **À lire en premier, par tout agent** (Claude Code, Codex, tâche planifiée). Cette page dit où on en est, quelles règles s'appliquent
-aujourd'hui et où vit chaque donnée. État vérifié le **23/12/2026** à 23 h (Zurich).
+aujourd'hui et où vit chaque donnée. État vérifié le **23/12/2026** à 23 h (Zurich). Règles des carrousels actualisées le **24/12/2026**.
 
 > L'usine prend une idée, un reel ou un clip du client ; elle en fait une vidéo ; le client dit oui ou non ; elle la publie sur la bonne
 > marque ; elle mesure ; ce qu'elle apprend choisit l'idée suivante. Demain, ce qui a marché devient une pub Meta.
@@ -15,14 +15,17 @@ règles et backlog ← mesure à 24 h, 48 h, 7 j ← publiée ← programmée su
 
 ## 1. Commencer (5 minutes)
 
-1. Partir de la **branche par défaut du dépôt**, à jour. Elle contient tout ; aucune autre branche n'est à consulter pour travailler.
+1. Partir de **`main`**, à jour (`git fetch origin main && git checkout -B <ta-branche> origin/main`), et y revenir à la fin : demande du client du 24/12. Elle contient
+   tout ; aucune autre branche n'est à consulter. `claude/elegant-wright-siahu5`, l'ancienne branche commune, n'est plus mise à jour.
 2. Lire cette page, puis `AGENTS.md` (comment on fait), puis le document de sa tâche :
 
 | Ta tâche | Lis | Skill |
 |---|---|---|
+| Préparer les carrousels UK | §3, `tools/carousel-studio/README.md`, `docs/dashboard.md` | – |
 | Faire une vidéo | `AGENTS.md` §5 à §8, `brand/welockin/facts.md`, `docs/performance-notes.md` (section « Règles ») | `welockin-video`, `lemo-opuscar` |
 | Monter un clip face caméra du client | §5 ci-dessous, `tools/README.md` | `autoclip` |
 | Programmer | §3, §4, `docs/posting.md` | – |
+| Mettre à jour le tableau de bord du client | `docs/dashboard.md` | – |
 | Analyser | `docs/analyse.md`, `docs/stats/windsor.md`, `docs/stats/metricool.md` | `ig-audit` |
 | Préparer des pubs | `docs/meta-ads.md` | `meta-ads-creative-engine`, `facebook-ads` |
 | Chercher des images | `docs/pinterest.md` | serveur MCP `pinterest` |
@@ -47,13 +50,18 @@ Quand deux textes se contredisent, le premier de la liste gagne :
 
 | Sujet | Règle | Depuis | Source |
 |---|---|---|---|
+| Tableau de bord | toute donnée neuve (Metricool, stats, réponse du client, post programmé) y est mise le jour même, sur `main` | 24/12 | `docs/dashboard.md` |
 | Accord | aucune vidéo programmée sans le oui du client, version par version | 15/12 | `docs/validation.md` |
 | Cadence | **3 vidéos par jour et par marque, une toutes les 8 h**, tous les jours, week-end compris | 23/12 | `docs/strategie.md` §0i |
 | Créneaux (Zurich) | Welockin et Welockin4 : 01:00, 09:00, 17:00 · Welockin2 : 05:00, 13:00, 21:00 · Welockin3 : 03:00, 11:00, 19:00 | 23/12 | §0i |
 | Écart minimal | jamais moins de 3 h entre deux posts d'un même compte, posts du client compris | 02/12 | §0 |
 | Une vidéo, une marque | jamais la même vidéo sur deux marques ; une version différente, seulement si le client choisit | 18/12 | `docs/validation.md` |
-| Carrousels et photos | **aucun, sur aucune marque**, sans un oui du client pour ce carrousel précis. En voir un dans la file = le passer en brouillon tout de suite et le lui dire | 23/12 | `docs/strategie.md` §0m |
-| Instagram et Facebook officiels | **rien** : ni post, ni commentaire (compte `welock.in`, page Welockin) | 14/12 | §0f |
+| Création de carrousels UK | Chaque matin, préparer **20 nouveautés**, 5 par marque, 3 images chacune. Choisir des sujets et des textes propres à chaque marque. Déposer le lot sur `main`. Les 40 hors-série du 24/12 (C024 à C063, 10 par marque) s’ajoutent à ce quota. | 24/12 | `docs/strategie.md` §0o |
+| Horaire des carrousels | **Un seul diaporama par marque et par jour, strictement à 18 h dans le fuseau Europe/Zurich**, été comme hiver. Aucun rattrapage à une autre heure. Garder au moins 3 h avec les publications voisines sur chaque compte, viser 4 h. Si une vidéo bloque 18 h, la signaler au responsable des vidéos et attendre sa reprogrammation. Ne pas décaler le diaporama. | 24/12 | §0o |
+| Carrousels Welockin | Diffuser le même diaporama sur Instagram, Facebook et TikTok officiels après accord explicite pour cet identifiant et cette version. Sans accord, passer le créneau. | 24/12 | §0o |
+| Carrousels Welockin2, Welockin3 et Welockin4 | Diffuser le même diaporama sur Instagram et TikTok de la marque, en plus des vidéos. Seules les nouvelles versions marquées `"distribution": "automatic"` sont dispensées de validation individuelle. Elles restent `pending` sans décision du client. | 24/12 | §0o |
+| Diffusion des carrousels | Exclure tout refus. Vérifier Metricool et `docs/posting-log.md`. Toute autre photo nécessite un accord précis. | 24/12 | §0m et §0o |
+| Instagram et Facebook officiels | Seuls les carrousels UK de la marque Welockin validés pour cette version sont autorisés. Les autres posts et les commentaires restent interdits. | 24/12 | §0f et §0o |
 | Langue | anglais par défaut. Français : seulement le TikTok de Welockin, et le TikTok et l'Instagram de Welockin4, aux créneaux de jour (09:00, 17:00) ; **jamais sur YouTube** | 23/12 | §0i |
 | Marque Welockin3 | tout en anglais | 17/12 | `docs/validation.md` |
 | Style | le client envoie un reel ou un clip : on suit sa demande. Sinon 2.5D pixel art (`hd-2d`) | 12/12, 22/12 | §5 |
@@ -74,8 +82,8 @@ Lu dans Metricool (`getBrandSettings`) le 23/12/2026. Fuseau : Europe/Zurich. Le
 
 | Marque Metricool | blogId | TikTok | YouTube | Instagram | Autres |
 |---|---|---|---|---|---|
-| **Welockin** | 8360223 | @welockin.study | @welockin-students (`UCESYUmes8WTPj_a0-2hPmYw`) | welock.in : **interdit** | Facebook 1426570190546010 : **interdit** · LinkedIn, page WeLockIn (`urn:li:organization:146995699`) : permis, rien publié depuis le 15/12 |
-| **Welockin2** | 8497660 | @welockin.korea | `UCpZ6rMCtIjkvEBMBrAxe12A` (« Hedi Fourati », gardée à la demande du client) | thestudystack1 | – |
+| **Welockin** | 8360223 | @welockin.study | @welockin-students (`UCESYUmes8WTPj_a0-2hPmYw`) | welock.in (carrousels UK approuvés uniquement) | Facebook 1426570190546010 (même restriction) · LinkedIn, page WeLockIn (`urn:li:organization:146995699`) : permis, rien publié depuis le 15/12 |
+| **Welockin2** | 8497660 | @welockin.korea | `UCpZ6rMCtIjkvEBMBrAxe12A` (« Hedi Fourati », gardée à la demande du client ; **1 à 6 vues par Short depuis le 07/12**, sauf un à 1 311 le 15/12 : à vérifier dans YouTube Studio) | thestudystack1 | – |
 | **Welockin3** | 8650494 | @study_lock.in | `UCTfh9F_XTrBTDltXp8s69-g` | mystudy.skills | – |
 | **Welockin4** | 8942506 | @mystudyskills.ita (**0 à 2 vues par post depuis le 16/12** : compte non distribué) | `UC7Qol6CoI6gJ0HwY0-FkRxQ` | game_notcreator | – |
 
@@ -122,11 +130,14 @@ Une version ne change jamais après livraison : une correction = la version suiv
 | Règles et comptes du jour | `docs/usine.md` §3 et §4 | l'agent qui reçoit la demande |
 | Demandes du client, mot pour mot | `docs/strategie.md` | idem |
 | Ce qu'on a le droit de dire du produit | `brand/welockin/facts.md` | idem, avec la source |
+| Carrousels UK et décisions | `carousels/**/proposal.json` et `docs/dashboard/carousel-data.js` | `python3 tools/carousel-studio/register.py` |
 | Statut de chaque version | `docs/validation.md` | l'agent qui livre ou qui reçoit la réponse |
 | Catalogue de toutes les vidéos | `docs/registre.csv` (**généré**, ne pas éditer) | `python3 tools/usine.py` |
 | Posts, ids Metricool, liens publics | `docs/posting-log.md` | celui qui programme ou relit |
 | Ids publics par vidéo | `docs/stats/videos.csv` | l'analyse quotidienne |
 | Chiffres bruts du jour | `docs/stats/AAAA-MM-JJ/` | l'analyse quotidienne |
+| Planning Metricool, abonnés | `docs/stats/planning.json`, `docs/stats/followers.csv` (**générés**) | `python3 tools/metricool_save.py` |
+| La page que le client regarde | `docs/dashboard/data.js` (**généré**) | `python3 tools/usine.py`, qui lance `tools/dashboard.py` |
 | Courbe de chaque vidéo | `docs/stats/evolution.md` (on ajoute, on n'efface pas) | l'analyse quotidienne |
 | Ce qui marche, règles de script | `docs/performance-notes.md` | l'analyse quotidienne |
 | Idées à produire | `docs/backlog.md` | l'analyse et le bilan |
@@ -139,14 +150,14 @@ Une version ne change jamais après livraison : une correction = la version suiv
 
 Archives, à lire seulement pour l'historique :
 - `welockin2/`, `welockin3/` : production et relevés de Codex pour ces deux marques (allemand, coréen, portugais, anglais), du 02 au 17/12 ;
-- `carousels/` : carrousels de Codex des 01 et 02/12 ;
+- anciens carrousels de Codex des 01 et 02/12 uniquement dans `carousels/` ;
 - `docs/scripts/` : 20 scripts de novembre, sans voix ;
 - `docs/alternatives-metricool.md`, `docs/prompts/` ;
 - `widget-posts/` : le widget iPhone qui suit les posts (vivant, mis à jour chaque matin par sa tâche).
 
 ## 8. Le registre et son contrôle
 
-`python3 tools/usine.py` relit tout, refait `docs/registre.csv` et finit sur PASS ou sur la liste des erreurs. `--check` ne modifie rien.
+`python3 tools/usine.py` relit tout, refait `docs/registre.csv` et le tableau de bord, et finit sur PASS ou sur la liste des erreurs. `--check` ne modifie rien.
 
 Colonnes : `video`, `version`, `agent`, `format`, `langue`, `titre`, `statut`, `programmation`, `mp4`, `description`, `reserve_le`,
 `youtube_id`, `tiktok_id`, `note`. Une ligne par version. « avant le registre » = vidéos 1 à 110 sans décision notée une par une.
@@ -157,20 +168,22 @@ fichier absent. **Le lancer avant chaque push** qui touche `docs/validation.md`,
 
 ## 9. Les automatismes
 
-| Tâche | Quand (Zurich) | État au 23/12 |
+| Tâche | Quand (Zurich) | État au 24/12 |
 |---|---|---|
+| Carrousels UK | chaque matin vers 8 h dès le 25/12 | active, lots sur `main` et diffusion selon la marque (§3) |
 | Analyse quotidienne | chaque jour, 12:47 | active |
 | Bilan de la semaine | dimanche, 20:13 | active |
 | Widget « Posts WeLockIn » | chaque jour, 06:53 | active, lecture seule |
 | **Un outil inconnu** (pas le studio) | vers 08:33, pour 18:30 et 19:00 | crée des carrousels PNG dans Metricool sans l'accord du client (01, 22 et 23/12) : à trouver et à couper par lui |
 | Post WeLockIn (3 par jour) | 02:36, 08:36, 14:36 | **arrêtée** depuis le 09/12 : la production se fait à la demande |
 
-Leurs textes citent encore d'anciennes règles (3 vidéos FR par jour, YouTube la nuit). **Cette page gagne.** Elles partent de la branche par
-défaut : une règle qui n'y est pas fusionnée n'existe pas pour elles.
+Leurs textes citent encore d'anciennes règles (3 vidéos FR par jour, YouTube la nuit). **Cette page gagne.** Leur texte nomme
+aussi l'ancienne branche `claude/elegant-wright-siahu5` ; il ne se change que dans leur propre conversation, ou par le client dans l'appli. **La tâche travaille quand même
+dans `main`** : partir de `origin/main`, pousser sur `main`, et mettre à jour le tableau de bord (`docs/dashboard.md`).
 
 ## 10. Travailler à plusieurs sans rien perdre
 
-- **Une session = une branche courte, fusionnée dans la branche par défaut à la fin.** Le 23/12, il a fallu réunir 18 branches : règles,
+- **Une session = une branche courte, fusionnée dans `main` à la fin.** Le 23/12, il a fallu réunir 18 branches : règles,
   statuts et musiques étaient éparpillés. Ne pas recommencer.
 - Réserver le numéro et pousser le `CLAIM` avant de produire : `tools/new-video.sh` lit toutes les branches. La 168 a été réservée deux fois à
   une minute d'écart.
@@ -180,6 +193,7 @@ défaut : une règle qui n'y est pas fusionnée n'existe pas pour elles.
   Dans `assets/music/README.md` : réunir les listes « Utilisée dans ». Dans `tools/remotion/src/Root.tsx` : garder les deux blocs.
 - **Fusionner avec un vrai commit de fusion, jamais en écrasant (squash)** : les posts Metricool pointent vers des fichiers épinglés sur les
   commits d'origine.
+- Conflit dans `docs/dashboard/data.js`, `docs/registre.csv` ou `docs/stats/planning.json` : garder n'importe quel côté, puis `python3 tools/usine.py`.
 - Avant de supprimer une branche : `git merge-base --is-ancestor <branche> HEAD` doit réussir.
 
 ## 11. Les mots de l'usine

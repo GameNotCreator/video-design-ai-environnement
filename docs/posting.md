@@ -1,15 +1,22 @@
 # Publier avec Metricool : la procédure
 
 **Marques, comptes, créneaux, cadence et langues du jour : `docs/usine.md` §3 et §4.** Cette page dit seulement comment faire.
-Les demandes du client qui ont mené là (26/11 au 23/12) sont dans `docs/strategie.md`.
+Les demandes du client qui ont mené là (26/11 au 24/12) sont dans `docs/strategie.md`.
 
-## Avant de programmer : 6 contrôles
+## Carrousels UK
+
+1. Lire `carousels/**/proposal.json` et écarter toute version `rejected`. Sur Welockin, vérifier l’accord explicite `accepted` pour cette marque, cet identifiant et cette version. Sur Welockin2, Welockin3 et Welockin4, seuls les nouveaux carrousels marqués `"distribution": "automatic"` peuvent partir sans décision individuelle. Laisser leur statut à `pending` en l’absence de réponse.
+2. Vérifier les comptes dans `getBrandSettings`, puis comparer `getScheduledPosts` et `docs/posting-log.md` par marque, réseau, identifiant et version. Vérifier les diaporamas déjà diffusés ou programmés pour le jour de Zurich afin d’éviter tout doublon.
+3. Programmer un seul diaporama par marque et par jour à **18 h précises** avec le fuseau `Europe/Zurich` toute l’année. Utiliser le même diaporama sur les réseaux de la marque indiqués dans `docs/usine.md` §3. En cas d’incertitude ou de créneau manqué, signaler le problème et passer le créneau. Aucun rattrapage à une autre heure.
+4. Envoyer les trois images dans l’ordre et la légende de la version. Confirmer la programmation dans Metricool avant d’inscrire la date, la marque, le réseau, l’identifiant et la version du carrousel, l’identifiant Metricool et le lien du planning dans `docs/posting-log.md`. Reprendre réseau par réseau pour éviter les doublons.
+
+## Avant de programmer une vidéo : 6 contrôles
 
 1. La version est `accepted` dans `docs/validation.md`, et sur **une seule marque**.
 2. `getBrandSettings` : la marque a bien les comptes du §4 (les noms TikTok changent).
 3. `getScheduledPosts` de la marque, publiés compris, par fenêtres de 2 à 3 jours, un fichier JSON par marque, puis
    `python3 tools/check_spacing.py --hours 8 --per-day 3 <fichier>`. Un post `draft: true` ne compte pas ; une vidéo ajoutée par le client compte, et on n'y touche pas.
-   Un **carrousel ou une photo** à venir n'est pas de lui : le passer en brouillon et le lui dire (`docs/strategie.md` §0m).
+   Appliquer le contrôle de cadence vidéo aux vidéos seules. Pour les carrousels, appliquer le §3 de `docs/usine.md`. Indiquer à `--photo-ok` les seuls identifiants Metricool vérifiés dans le journal et autorisés selon la règle ci-dessus. Ne pas déplacer un carrousel autorisé.
    Avec un post du client au milieu, la limite à ne jamais passer reste 3 h (`--hours 3`).
 4. Le créneau est le premier libre de la marque ; français : créneaux de jour seulement, jamais YouTube.
 5. Réseaux : tous ceux de la marque, sauf l'Instagram et le Facebook officiels de Welockin (interdits).
@@ -23,7 +30,7 @@ Les demandes du client qui ont mené là (26/11 au 23/12) sont dans `docs/strate
 - TikTok : `tiktokData` avec **`title` obligatoire** (la première ligne de la légende), `privacyOption`
   PUBLIC_TO_EVERYONE, `disableDuet`/`disableStitch` true, `commercialContentOwnBrand` true, `isAigc` true dès qu'un visage ou une voix est généré,
   `videoCoverMilliseconds` = instant de la couverture. Carrousel photo : images en **JPEG ou WebP**, TikTok refuse le PNG (erreur du 23/12).
-- Facebook : interdit sur Welockin (14/12), aucune autre page reliée.
+- Facebook et Instagram officiels de Welockin restent interdits pour les vidéos. La seule exception concerne les carrousels UK approuvés.
 - Instagram : `instagramData: {"type": "REEL", "showReelOnFeed": true, "isAiGenerated": true dès qu'un visage ou une voix est généré}` ; même texte que TikTok.
 - YouTube : `youtubeData: {"title", "type": "short", "privacy": "public", "madeForKids": false, "tags": [...],
   "isAiGeneratedContent": comme Instagram}`, texte, titre et vidéo **en anglais**.
@@ -32,6 +39,7 @@ Les demandes du client qui ont mené là (26/11 au 23/12) sont dans `docs/strate
 
 ## Après : noter et vérifier
 
+- Relire `getScheduledPosts` de la marque, puis `python3 tools/metricool_save.py` : le calendrier du client suit (`docs/dashboard.md`).
 - Tout de suite : date, vidéo, marque, réseaux, id et `plannerUrl` dans `docs/posting-log.md` ; colonne « Programmée » du registre ; `python3 tools/usine.py`.
 - Modifier un post **change son id** (l'`uuid` reste) et remplace tout son contenu : renvoyer le post entier.
 - L'API ne supprime rien : `draft: true` retire un post de la file. Un post publié se supprime dans l'appli du réseau, par le client.

@@ -1,0 +1,51 @@
+{
+  "slug": "burette-readings",
+  "hook": [
+    "THE BURETTE",
+    "READS 24.80.",
+    "|IS THAT YOUR|",
+    "|TITRE?|"
+  ],
+  "guide": "CHECK |BOTH READINGS|",
+  "steps": [
+    [
+      "Find the first reading",
+      "Your results table starts at 1.20 cm³.",
+      "Circle it before you do the maths."
+    ],
+    [
+      "Read the final value",
+      "The scale runs down the burette.",
+      "Your last reading is 24.80 cm³."
+    ],
+    [
+      "Take the difference",
+      "24.80 minus 1.20 gives 23.60 cm³.",
+      "Keep both decimal places."
+    ]
+  ],
+  "end": [
+    "ONE ROW.",
+    "|TWO READINGS.|"
+  ],
+  "body": [
+    "Use WeLockIn to block your social apps",
+    "while you check the rest of the table."
+  ],
+  "art": [
+    "list",
+    "LAB WRITE-UP",
+    "Instagram",
+    "TikTok",
+    "Reddit"
+  ],
+  "style": "list",
+  "detail": 0.43,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "planche-05.png"
+}

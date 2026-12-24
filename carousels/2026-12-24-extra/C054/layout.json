@@ -1,0 +1,50 @@
+{
+  "slug": "thumb-phalanges",
+  "hook": [
+    "WHICH BONE",
+    "DOES YOUR",
+    "|THUMB LACK?|"
+  ],
+  "guide": "COUNT THE |PHALANGES|",
+  "steps": [
+    [
+      "Start at the fingertip",
+      "On a hand diagram, trace the index",
+      "finger back to the knuckle."
+    ],
+    [
+      "Name the bones in order",
+      "Distal, middle, proximal. Stop there.",
+      "The next bone is a metacarpal."
+    ],
+    [
+      "Now try the thumb",
+      "You go straight from distal to",
+      "proximal. No middle phalanx."
+    ]
+  ],
+  "end": [
+    "|BONES FIRST.|",
+    "CHATS LATER."
+  ],
+  "body": [
+    "Save a blocklist in WeLockIn for the",
+    "apps you check between flashcards."
+  ],
+  "art": [
+    "list",
+    "Hand anatomy",
+    "WhatsApp",
+    "Instagram",
+    "Snapchat"
+  ],
+  "style": "list",
+  "detail": 0.3,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "planche-08.png"
+}

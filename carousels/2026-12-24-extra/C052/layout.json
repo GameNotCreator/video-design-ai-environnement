@@ -1,0 +1,50 @@
+{
+  "slug": "flow-rate",
+  "hook": [
+    "SAME TAP.",
+    "WIDER BEAKER.",
+    "|SLOWER RISE?|"
+  ],
+  "guide": "TRACK |THE WATER|",
+  "steps": [
+    [
+      "Keep the flow steady",
+      "Run the numbers for a tap supplying",
+      "20 cm³ of water each second."
+    ],
+    [
+      "Try a straight-sided beaker",
+      "Divide 20 cm³ by a base area of 10 cm².",
+      "The level rises 2 cm in one second."
+    ],
+    [
+      "Double the base area",
+      "Try 20 cm² instead. The same volume",
+      "now raises the level by 1 cm."
+    ]
+  ],
+  "end": [
+    "TWICE THE AREA.",
+    "|HALF THE SPEED.|"
+  ],
+  "body": [
+    "Use WeLockIn to block your feeds while",
+    "you check what happens to the area."
+  ],
+  "art": [
+    "list",
+    "FLUIDS REVISION",
+    "Short videos",
+    "Social feeds",
+    "Group chats"
+  ],
+  "style": "list",
+  "detail": 0.57,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "planche-08.png"
+}

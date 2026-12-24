@@ -1,0 +1,51 @@
+{
+  "slug": "dice-seven",
+  "hook": [
+    "TWO DICE.",
+    "|7 OR 8?|",
+    "WHICH IS",
+    "MORE LIKELY?"
+  ],
+  "guide": "COUNT |THE PAIRS|",
+  "steps": [
+    [
+      "Make a six by six grid",
+      "Use two fair six-sided dice. Label",
+      "each axis from 1 to 6."
+    ],
+    [
+      "Shade every seven",
+      "From (1, 6) through to (6, 1), each",
+      "row has one match. That makes six."
+    ],
+    [
+      "Circle every eight",
+      "The pairs run from (2, 6) to (6, 2).",
+      "Only five. Seven wins by one square."
+    ]
+  ],
+  "end": [
+    "WHAT ABOUT",
+    "|A TOTAL OF 9?|"
+  ],
+  "body": [
+    "Set a timer in WeLockIn and block your",
+    "socials while you finish the grid."
+  ],
+  "art": [
+    "03:00",
+    "DICE CHALLENGE",
+    "Roll",
+    "Shade",
+    "Count"
+  ],
+  "style": "timer",
+  "detail": 0.19,
+  "tile": [
+    1,
+    1,
+    0,
+    0
+  ],
+  "sourceSheet": "dice.png"
+}

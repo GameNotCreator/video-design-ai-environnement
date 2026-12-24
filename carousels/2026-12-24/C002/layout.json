@@ -1,0 +1,50 @@
+{
+  "slug": "library-seat",
+  "hook": [
+    "YOU GOT THE",
+    "|LAST SEAT| IN",
+    "THE LIBRARY.",
+    "|NOW WHAT?|"
+  ],
+  "guide": "YOUR |FIRST 10 MINUTES|",
+  "steps": [
+    [
+      "Minute 1",
+      "Write the topic you came to revise",
+      "at the top of a blank page."
+    ],
+    [
+      "Minutes 2 to 7",
+      "Write everything you can remember.",
+      "Leave gaps where you get stuck."
+    ],
+    [
+      "Minutes 8 to 10",
+      "Open your notes. Fill the gaps in",
+      "another colour. Start with those."
+    ]
+  ],
+  "end": [
+    "|TEN MINUTES.|",
+    "ONE BLANK PAGE."
+  ],
+  "body": [
+    "Block social apps on your iPhone and",
+    "their websites on your laptop in WeLockIn."
+  ],
+  "art": [
+    "10:00",
+    "IN THE LIBRARY",
+    "1 min",
+    "6 mins",
+    "3 mins"
+  ],
+  "style": "timer",
+  "detail": 0.48,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ]
+}

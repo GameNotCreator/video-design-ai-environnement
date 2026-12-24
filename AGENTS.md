@@ -22,7 +22,7 @@ Ordre de priorité quand deux règles se contredisent :
 | Règle | Détail |
 |---|---|
 | **Un dossier par vidéo** | Chaque demande de nouvelle vidéo crée `video/video-N/` (N = numéro suivant libre, §3). |
-| **Accord avant publication** | Toute version livrée est « pas accepté » jusqu'au oui du client ; rien n'est programmé avant (`docs/validation.md`). |
+| **Accord avant publication** | Chaque vidéo exige un accord par version (`docs/validation.md`). Pour les carrousels, suivre `docs/usine.md` §3 selon la marque et le mode de diffusion. |
 | **Style** | **Ce que le client envoie décide.** Un reel : sa structure redessinée (format B). Un clip face caméra : un montage UGC. Sans modèle : 2.5D Pixel Art (`hd-2d`), https://lemomo-ai.github.io/lemo-opuscar/styles/hd-2d/. Les formats, leurs outils et leurs vidéos modèles : `docs/usine.md` §5. |
 | **Produit** | WeLockIn, bloqueur d'apps cross-platform fait par des étudiants pour des étudiants. iOS, Windows, macOS. Mode *hard lock-in* : impossible à désactiver avant la fin du timer. **Gratuit à installer, offres payantes dans l'appli** : écrire « Free to download » / « Gratuit à télécharger », jamais « free » seul (23/12). Faits autorisés : `brand/welockin/facts.md`. |
 | **Langue** | Chaque marque a sa langue (`docs/usine.md` §3) : **anglais par défaut**, français seulement là où cette page le permet, **jamais de français sur YouTube**. Voix, sous-titres, textes à l'écran et description suivent la langue de la version. On parle au client en français. |
@@ -103,7 +103,7 @@ Codex trouve les mêmes skills via les liens symboliques de `.agents/skills/`. S
 - Les fichiers partagés (`AGENTS.md`, `brand/`, `assets/`, `tools/`) : modifications petites et ciblées, pour limiter les
   conflits entre branches.
 - Un nouvel outil prend un **nom nouveau**, avec le numéro de sa première vidéo (`tools/pop176`) : deux sessions avaient créé deux kits `pop`.
-- Partir de la branche par défaut à jour et y **fusionner à la fin de la session** : une règle ou un statut resté sur une branche n'existe pas
+- Partir de **`main`** à jour (demande du client, 24/12) et y **fusionner à la fin de la session** : une règle ou un statut resté sur une branche n'existe pas
   pour les autres. Fusionner sans rien perdre : `docs/usine.md` §10.
 - Ne jamais tuer un processus qu'on n'a pas lancé (l'autre agent peut être en train de rendre).
 
@@ -345,18 +345,20 @@ Characters: <nombre> / 2200
 - **Pas de « free » ni « gratuit » seul** : « Free to download », « Gratuit à télécharger » (`brand/welockin/facts.md`).
 - **Publier** : après le oui du client, sur une seule marque, au créneau libre de cette marque, à 3 h ou plus de tout autre post du compte. Marques,
   comptes, créneaux et cadence du jour : `docs/usine.md` §3 et §4. Procédure Metricool : `docs/posting.md`. Journal : `docs/posting-log.md`.
-  **Jamais** l'Instagram ni le Facebook officiels, jamais les comptes perso, jamais la même vidéo sur deux marques,
-  **jamais de carrousel ni de post photo** sans son oui pour ce carrousel précis (23/12).
+  **Jamais** de vidéo sur l'Instagram ou le Facebook officiels, jamais les comptes perso, jamais la même vidéo sur deux marques.
 
 ---
 
 ## 9. Git
 
+Pour chaque carrousel, suivre `tools/carousel-studio/README.md`. Ajouter les trois images et la légende au registre du tableau de bord sur **main**. Prévoir un seul diaporama par marque et par jour à 18 h précises (`Europe/Zurich`), sans rattrapage. Welockin exige un accord par identifiant et version. Seuls les nouveaux carrousels Welockin2, Welockin3 et Welockin4 marqués `"distribution": "automatic"` peuvent partir sur Instagram et TikTok sans validation individuelle. Un refus exclut toujours la version. Les autres photos restent soumises à accord.
+
 - Committer : sources de la vidéo, `TREATMENT.md`, `CREDITS`, `build.sh`, `script.md`, `output/` (MP4 compressé,
   description, poster, contact sheet, srt). Ne pas committer `out/`, `stills/`, la bibliothèque `.lemo-opuscar/`, `.tools/`.
 - Messages de commit : `video-N: <ce qui a changé>`.
 - Ne jamais committer de secrets (`.env`, clés Publora/Apify, jetons Meta), de montants de pub ni d'images Pinterest : **le dépôt est public**.
-- Avant chaque push qui touche `docs/validation.md`, `video/` ou les skills : `python3 tools/usine.py` doit finir sur PASS.
+- Avant chaque push qui touche `docs/`, `video/` ou les skills : `python3 tools/usine.py` doit finir sur PASS. Il refait aussi le **tableau de bord public** du
+  client (`docs/dashboard.md`) : après une lecture de Metricool, lancer d'abord `python3 tools/metricool_save.py`.
 - Fusionner avec un vrai commit de fusion, jamais en écrasant l'historique : les posts programmés pointent vers des commits précis.
 
 ---

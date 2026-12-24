@@ -1,0 +1,44 @@
+{
+  "slug": "python-slice",
+  "hook": [
+    "PYTHON QUIZ.",
+    "|WHAT DOES|",
+    "|[1:4] KEEP?|"
+  ],
+  "guide": "SLICE |A STRING|",
+  "steps": [
+    [
+      "Write down the string",
+      "Use the word STUDY. Number the",
+      "letters 0 to 4, starting at S."
+    ],
+    [
+      "Start at index 1",
+      "In Python, the first index in a slice",
+      "is included. Start with T."
+    ],
+    [
+      "Stop before index 4",
+      "Keep T, U and D. Leave Y out.",
+      "The result is the string \"TUD\"."
+    ]
+  ],
+  "end": [
+    "TRY [2:5]",
+    "|ON YOUR OWN.|"
+  ],
+  "body": [
+    "Leave your editor open and use WeLockIn",
+    "to block the sites you keep checking."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.52,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "planche-08.png"
+}

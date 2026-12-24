@@ -1,0 +1,51 @@
+{
+  "slug": "group-essay",
+  "hook": [
+    "|4 WRITERS.|",
+    "1 REPORT.",
+    "WHY ARE THERE",
+    "|4 INTROS?|"
+  ],
+  "guide": "THE |HANDOVER|",
+  "steps": [
+    [
+      "Name each section",
+      "Give every heading an owner and a",
+      "single question to answer."
+    ],
+    [
+      "Read across the join",
+      "Read the end of one section and the",
+      "start of the next. Spot the repeat."
+    ],
+    [
+      "Choose one editor",
+      "Let one person check the transitions",
+      "and tidy up the references."
+    ]
+  ],
+  "end": [
+    "|ONE TEAM.|",
+    "ONE TIMER."
+  ],
+  "body": [
+    "Start a group session in WeLockIn.",
+    "Each person picks their distracting apps."
+  ],
+  "art": [
+    "20:00",
+    "GROUP EDIT",
+    "Assign",
+    "Read",
+    "Edit"
+  ],
+  "style": "timer",
+  "detail": 0.53,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "campus.png"
+}

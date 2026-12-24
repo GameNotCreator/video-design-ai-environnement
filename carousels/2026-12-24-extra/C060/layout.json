@@ -1,0 +1,51 @@
+{
+  "slug": "inner-ear-rotation",
+  "hook": [
+    "WHICH PART",
+    "OF YOUR EAR",
+    "SENSES A",
+    "|HEAD TURN?|"
+  ],
+  "guide": "LOOPS OR |SPIRAL?|",
+  "steps": [
+    [
+      "Find the spiral",
+      "That’s the cochlea. Write ‘hearing’",
+      "next to it on an ear diagram."
+    ],
+    [
+      "Look for three loops",
+      "The semicircular canals help detect",
+      "changes in head rotation."
+    ],
+    [
+      "Cover the labels",
+      "Which part helps you hear a voice?",
+      "Which senses the start of a turn?"
+    ]
+  ],
+  "end": [
+    "|QUIZ TIME.|",
+    "FEEDS CAN WAIT."
+  ],
+  "body": [
+    "Use WeLockIn to block your social apps",
+    "while you test yourself on the diagram."
+  ],
+  "art": [
+    "list",
+    "Inner ear quiz",
+    "TikTok",
+    "Instagram",
+    "Facebook"
+  ],
+  "style": "list",
+  "detail": 0.64,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "planche-10.png"
+}

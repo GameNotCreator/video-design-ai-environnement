@@ -1,0 +1,51 @@
+{
+  "slug": "distance-displacement",
+  "hook": [
+    "YOU WALK",
+    "8 METRES.",
+    "|ONLY 2 METRES|",
+    "|FROM THE START?|"
+  ],
+  "guide": "DRAW |BOTH ARROWS|",
+  "steps": [
+    [
+      "Walk five metres east",
+      "On squared paper, mark the start.",
+      "Draw an arrow five squares right."
+    ],
+    [
+      "Come three metres back",
+      "Start at the tip. Go three squares",
+      "left. You’ve walked eight metres."
+    ],
+    [
+      "Join the start to the end",
+      "Your final point is two squares east",
+      "of the start. That’s your displacement."
+    ]
+  ],
+  "end": [
+    "NOW WALK",
+    "|BACK TO ZERO.|"
+  ],
+  "body": [
+    "Set aside five minutes in WeLockIn.",
+    "Block your feeds for a second sketch."
+  ],
+  "art": [
+    "05:00",
+    "VECTOR PRACTICE",
+    "Start",
+    "Turn",
+    "Finish"
+  ],
+  "style": "timer",
+  "detail": 0.71,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "planche-07.png"
+}

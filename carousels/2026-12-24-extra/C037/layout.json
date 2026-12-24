@@ -1,0 +1,51 @@
+{
+  "slug": "library-mates",
+  "hook": [
+    "YOU BOTH CAME",
+    "TO |REVISE.|",
+    "WHO OPENED",
+    "|REELS?|"
+  ],
+  "guide": "A |TWO-PERSON| QUIZ",
+  "steps": [
+    [
+      "Swap topics",
+      "Tell your mate which bit of the",
+      "module you’re least sure about."
+    ],
+    [
+      "Write a quiz each",
+      "Take ten minutes to write three",
+      "questions on each other’s topic."
+    ],
+    [
+      "Swap sheets",
+      "Answer from memory in silence.",
+      "Compare notes outside the library."
+    ]
+  ],
+  "end": [
+    "|TWO MATES.|",
+    "ONE TIMER."
+  ],
+  "body": [
+    "Share a WeLockIn session code. Each",
+    "of you picks what to block on iPhone."
+  ],
+  "art": [
+    "10:00",
+    "WRITE THE QUIZ",
+    "Pick",
+    "Write",
+    "Swap"
+  ],
+  "style": "timer",
+  "detail": 0.42,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "planche-04.png"
+}

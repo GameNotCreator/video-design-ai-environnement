@@ -1,0 +1,50 @@
+{
+  "slug": "start-in-middle",
+  "hook": [
+    "STILL ON",
+    "THE |FIRST LINE|",
+    "OF YOUR ESSAY?"
+  ],
+  "guide": "SKIP THE |INTRO|",
+  "steps": [
+    [
+      "Find your best example",
+      "Start with the bit you’d happily",
+      "talk about in a seminar."
+    ],
+    [
+      "Give it a job",
+      "Write ‘This matters because…’ and",
+      "finish the sentence in plain English."
+    ],
+    [
+      "Go back to the question",
+      "Underline the words your example",
+      "answers. Build the opening from there."
+    ]
+  ],
+  "end": [
+    "|15 MINUTES.|",
+    "ONE EXAMPLE."
+  ],
+  "body": [
+    "Block your social apps in WeLockIn",
+    "while you draft the middle paragraph."
+  ],
+  "art": [
+    "15:00",
+    "FIRST DRAFT",
+    "Example",
+    "Point",
+    "Link"
+  ],
+  "style": "timer",
+  "detail": 0.51,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "planche-01.png"
+}

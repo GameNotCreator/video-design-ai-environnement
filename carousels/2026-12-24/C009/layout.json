@@ -1,0 +1,37 @@
+{
+  "slug": "browser-tabs",
+  "hook": [
+    "|37 TABS OPEN.|",
+    "WHICH ONE’S THE",
+    "|DISSERTATION?|"
+  ],
+  "guide": "THE |TWO-TAB| RULE",
+  "steps": [
+    [
+      "Save the pile",
+      "Bookmark the tabs you might need",
+      "later in a folder for this chapter."
+    ],
+    [
+      "Keep two tabs open",
+      "One for your draft. One for the",
+      "article you’re actually reading."
+    ],
+    [
+      "Use the source",
+      "Explain one finding in your own",
+      "words and add the reference."
+    ]
+  ],
+  "end": [
+    "|ONE SOURCE.|",
+    "ONE PARAGRAPH."
+  ],
+  "body": [
+    "Block distracting sites in WeLockIn",
+    "while you work on your draft."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.55
+}

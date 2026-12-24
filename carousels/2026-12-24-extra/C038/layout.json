@@ -1,0 +1,44 @@
+{
+  "slug": "shopping-basket",
+  "hook": [
+    "DOES YOUR",
+    "|ESSAY| NEED",
+    "A NEW |JUMPER?|"
+  ],
+  "guide": "PARK THE |BASKET|",
+  "steps": [
+    [
+      "Save the link",
+      "Put it in a note called ‘Later’.",
+      "Close the shop without checking out."
+    ],
+    [
+      "Find the loose thread",
+      "Read your last two sentences aloud.",
+      "How does the second follow on?"
+    ],
+    [
+      "Mend the gap",
+      "Write the missing link in plain",
+      "English. Then read both lines again."
+    ]
+  ],
+  "end": [
+    "|SHOPS CLOSED.|",
+    "DRAFT OPEN."
+  ],
+  "body": [
+    "Block shopping sites on your laptop",
+    "and their apps on iPhone with WeLockIn."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.39,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "planche-04.png"
+}

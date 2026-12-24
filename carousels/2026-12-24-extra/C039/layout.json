@@ -1,0 +1,50 @@
+{
+  "slug": "phone-reach",
+  "hook": [
+    "COFFEE DOWN.",
+    "|PHONE UP.|",
+    "EVERY TIME?"
+  ],
+  "guide": "|CATCH| THE REACH",
+  "steps": [
+    [
+      "Change the layout",
+      "Put a pencil where your phone was.",
+      "Tuck your phone inside your bag."
+    ],
+    [
+      "Make a tally",
+      "Whenever you reach for the phone,",
+      "put a tick in the margin instead."
+    ],
+    [
+      "Spot the trigger",
+      "Look at the lines beside the ticks.",
+      "Which words made you want to stop?"
+    ]
+  ],
+  "end": [
+    "|TEN MINUTES.|",
+    "HOW MANY TICKS?"
+  ],
+  "body": [
+    "Block your usual feeds in WeLockIn",
+    "and tally each urge to check them."
+  ],
+  "art": [
+    "10:00",
+    "THE CAFÉ TEST",
+    "Notice",
+    "Tick",
+    "Review"
+  ],
+  "style": "timer",
+  "detail": 0.64,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "planche-04.png"
+}

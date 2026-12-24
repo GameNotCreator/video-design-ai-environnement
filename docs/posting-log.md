@@ -1014,3 +1014,19 @@ Liens publics des posts des 22 et 23/12 :
 Le client : « Arrête la publication de carrousel aussi, c'est sans mon accord ». Les posts 479941982 (22/12), 481888533 et 481888619 (23/12), notés plus haut
 comme les siens, viennent d'un autre outil connecté à son Metricool (`docs/strategie.md` §0m). File relue sur les 4 marques jusqu'au 28/02 : aucun
 carrousel à venir, rien à mettre en brouillon. Le 481888619 est en erreur et ne partira pas.
+
+### 24/12 (09:05) : contrôle des carrousels, et 4 Shorts refusés par YouTube dans la nuit
+
+- **Carrousels** : file des 4 marques relue du 23 au 31/12. Aucun carrousel ni post photo à venir, rien de créé dans Metricool depuis le 23/12 08:33. Rien à mettre en
+  brouillon.
+- **YouTube** : les Shorts de 01:00 (Welockin et Welockin4), 03:00 (Welockin3) et 05:00 (Welockin2) sont en `ERROR` : « Quota exceeded… Video Uploads per day », le quota
+  de l'application de Metricool chez Google, pas celui des chaînes. TikTok et Instagram des mêmes posts sont sortis. Rien reprogrammé sans le client.
+
+| Date (Zurich) | Vidéo | Marque | Id Metricool | Liens |
+|---|---|---|---|---|
+| 2026-12-24 01:00 | video-165 v1 | Welockin | 481439646 | https://www.tiktok.com/@welockin.study/video/7722654830292077863 ; **YouTube en erreur** (quota) |
+| 2026-12-24 01:00 | video-174 v1 | Welockin4 | 481440187 | https://www.instagram.com/reel/DhT340QtTPs/ , https://www.tiktok.com/@mystudyskills.ita/video/7722654902178024726 ; **YouTube en erreur** (quota) |
+| 2026-12-24 03:00 | video-173 v1 | Welockin3 | 481441447 | https://www.instagram.com/reel/DhUFaJ6KHsS/ , https://www.tiktok.com/@study_lock.in/video/7722685195647864082 ; **YouTube en erreur** (quota) |
+| 2026-12-24 05:00 | video-172 v1 | Welockin2 | 481440595 | https://www.instagram.com/reel/DhUTGayCG5x/ , https://www.tiktok.com/@welockin.korea/video/7722716106988801301 ; **YouTube en erreur** (quota) |
+| 2026-12-24 09:00 | video-160 v1 | Welockin | 481439794 | https://www.tiktok.com/@welockin.study/video/7722777980581252391 , https://www.youtube.com/shorts/p3R6AR0sZhg |
+| 2026-12-24 09:00 | video-155 v4 | Welockin4 | 481440239 | https://www.instagram.com/reel/DhUuk2thKFE/ , https://www.tiktok.com/@mystudyskills.ita/video/7722778176572640534 |

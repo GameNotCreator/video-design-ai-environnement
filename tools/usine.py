@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The factory's inventory and data check (docs/usine.md §8).
 
-    python3 tools/usine.py            check everything, then rewrite docs/registre.csv
+    python3 tools/usine.py            check everything, then rewrite docs/registre.csv and the dashboard (docs/dashboard.md)
     python3 tools/usine.py --check    check only (also fails when docs/registre.csv is out of date)
 
 Reads what is really in the repository: video/video-N/ (CLAIM, output/), docs/validation.md (status of each version),
@@ -14,6 +14,7 @@ import csv
 import io
 import os
 import re
+import subprocess
 import sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
@@ -216,6 +217,11 @@ def main():
     for r in rows:
         count[r[6]] = count.get(r[6], 0) + 1
     print(f"{len({r[0] for r in rows})} vidéos, {len(rows)} versions : " + ", ".join(f"{v} {k}" for k, v in sorted(count.items(), key=lambda x: -x[1])))
+    if not errors and not check_only:          # the public page follows every change of data (docs/dashboard.md)
+        done = subprocess.run([sys.executable, path("tools", "dashboard.py")], capture_output=True, text=True)
+        print(done.stdout.strip() or done.stderr.strip()[-600:])
+        if done.returncode:
+            errors.append("tools/dashboard.py a échoué : le tableau de bord n'est pas à jour")
     print("PASS" if not errors else f"{len(errors)} erreur(s)")
     return 1 if errors else 0
 

@@ -1,0 +1,44 @@
+{
+  "slug": "truss-triangles",
+  "hook": [
+    "WHY SO MANY",
+    "|TRIANGLES|",
+    "IN A BRIDGE?"
+  ],
+  "guide": "TRY |FOUR STRAWS|",
+  "steps": [
+    [
+      "Make a square",
+      "Join four straws at their ends with",
+      "pins that let the corners turn."
+    ],
+    [
+      "Nudge one corner",
+      "The square leans into a diamond.",
+      "All four sides stay the same length."
+    ],
+    [
+      "Brace the frame",
+      "Add a rigid diagonal. It makes two",
+      "triangles and stops that sideways lean."
+    ]
+  ],
+  "end": [
+    "|ONE BRACE.|",
+    "TWO TRIANGLES."
+  ],
+  "body": [
+    "Start a WeLockIn session with a mate.",
+    "Try the model before you open the notes."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.59,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "planche-07.png"
+}

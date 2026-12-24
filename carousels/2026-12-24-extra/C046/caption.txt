@@ -1,0 +1,7 @@
+That first column in your titration table is doing quite a bit of work.
+
+If the burette started at 1.20 cm³ and finished at 24.80 cm³, you delivered 23.60 cm³. Copying the last reading straight into the titre column would add 1.20 cm³ to your answer.
+
+Set up a lab write-up blocklist in WeLockIn at welock.in
+
+#ChemistryStudent #Titration #RevisionTips

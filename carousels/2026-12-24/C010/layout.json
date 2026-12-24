@@ -1,0 +1,50 @@
+{
+  "slug": "lecture-playback",
+  "hook": [
+    "|2× SPEED.|",
+    "THIRD REWIND.",
+    "WHAT DID THE",
+    "LECTURER SAY?"
+  ],
+  "guide": "|REPLAY| WITH A PLAN",
+  "steps": [
+    [
+      "Find the tricky bit",
+      "Note the time where you lost track.",
+      "Go back to the start of that point."
+    ],
+    [
+      "Watch at normal speed",
+      "Keep the recording open and put",
+      "the second screen away."
+    ],
+    [
+      "Pause and explain",
+      "Say it back in one sentence. Replay",
+      "only the bit you couldn’t explain."
+    ]
+  ],
+  "end": [
+    "|PRESS PLAY.|",
+    "BLOCK THE FEED."
+  ],
+  "body": [
+    "Schedule WeLockIn to block social apps",
+    "while you watch your recorded lecture."
+  ],
+  "art": [
+    "list",
+    "Lecture time",
+    "Instagram",
+    "WhatsApp",
+    "TikTok"
+  ],
+  "style": "list",
+  "detail": 0.57,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ]
+}

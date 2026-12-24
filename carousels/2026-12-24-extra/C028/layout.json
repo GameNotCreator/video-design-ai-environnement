@@ -1,0 +1,50 @@
+{
+  "slug": "flashcard-cue",
+  "hook": [
+    "DO YOU KNOW",
+    "THE |ANSWER|",
+    "OR THE |CARD?|"
+  ],
+  "guide": "CHANGE THE |CUE|",
+  "steps": [
+    [
+      "Hide the colour",
+      "Copy the question onto plain paper.",
+      "Leave the familiar pink card face down."
+    ],
+    [
+      "Ask it backwards",
+      "If the front says ‘opportunity cost’,",
+      "start with an example instead."
+    ],
+    [
+      "Try a fresh example",
+      "You work a shift instead of going out.",
+      "What did you give up to take the shift?"
+    ]
+  ],
+  "end": [
+    "|NEW PROMPT.|",
+    "SAME TOPIC."
+  ],
+  "body": [
+    "Block social apps in WeLockIn while",
+    "you shuffle and test the next five cards."
+  ],
+  "art": [
+    "05:00",
+    "FLASHCARDS",
+    "Hide",
+    "Flip",
+    "Test"
+  ],
+  "style": "timer",
+  "detail": 0.37,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "planche-02.png"
+}

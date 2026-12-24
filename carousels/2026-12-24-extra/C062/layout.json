@@ -1,0 +1,51 @@
+{
+  "slug": "rotator-cuff-sits",
+  "hook": [
+    "IS THE",
+    "|DELTOID|",
+    "IN THE",
+    "|ROTATOR CUFF?|"
+  ],
+  "guide": "SPELL OUT |SITS|",
+  "steps": [
+    [
+      "Start with the odd one out",
+      "The deltoid gives the shoulder its",
+      "rounded shape. It’s outside the cuff."
+    ],
+    [
+      "Unpack the first two letters",
+      "S is for supraspinatus. I stands",
+      "for infraspinatus."
+    ],
+    [
+      "Finish the set",
+      "T is teres minor. The last S is",
+      "subscapularis. Now hide the names."
+    ]
+  ],
+  "end": [
+    "|FOUR MUSCLES.|",
+    "ONE TIMER."
+  ],
+  "body": [
+    "Set five minutes in WeLockIn to block",
+    "social apps while you label a shoulder."
+  ],
+  "art": [
+    "05:00",
+    "ROTATOR CUFF",
+    "Recall",
+    "Label",
+    "Check"
+  ],
+  "style": "timer",
+  "detail": 0.35,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "planche-10.png"
+}

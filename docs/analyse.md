@@ -55,7 +55,8 @@ Une règle ne change que si **deux vidéos au moins** de plus de 48 h vont dans 
 
 ## 5. Rendre compte
 
-- **Chaque jour** : `python3 tools/usine.py` (PASS), commit + push (`docs/stats/`, `docs/performance-notes.md`, `docs/backlog.md`) ; au client, en
+- **Tableau de bord** : `python3 tools/metricool_save.py` après les appels Metricool (liste exacte : `docs/dashboard.md`), puis `usine.py`, qui refait la page.
+- **Chaque jour** : `python3 tools/usine.py` (PASS), commit + push **sur `main`** (`docs/stats/`, `docs/dashboard/`, `docs/performance-notes.md`, `docs/backlog.md`) ; au client, en
   français, 5 lignes max : les chiffres du jour (meilleure vidéo, total par plateforme), ce qui marche, ce qui change
   pour les prochains scripts.
 - **Dimanche** : rapport `docs/reports/<date>-semaine.md` (évolution sur la semaine, meilleure et pire vidéo et pourquoi,

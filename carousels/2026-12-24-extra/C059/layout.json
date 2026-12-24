@@ -1,0 +1,45 @@
+{
+  "slug": "ureter-urethra",
+  "hook": [
+    "|URETER| OR",
+    "|URETHRA?|",
+    "FOLLOW THE",
+    "TUBE."
+  ],
+  "guide": "USE THE |BLADDER|",
+  "steps": [
+    [
+      "Draw the bladder first",
+      "Add a kidney on each side above it.",
+      "Leave room for a tube underneath."
+    ],
+    [
+      "Trace the way in",
+      "Each ureter carries urine from a",
+      "kidney to the bladder. Draw both."
+    ],
+    [
+      "Label the way out",
+      "The urethra carries urine from the",
+      "bladder out of the body."
+    ]
+  ],
+  "end": [
+    "|TWO IN.|",
+    "ONE OUT."
+  ],
+  "body": [
+    "Keep your atlas open. WeLockIn blocks",
+    "social feeds on your iPhone and laptop."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.54,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "planche-09.png"
+}

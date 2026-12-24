@@ -1,0 +1,50 @@
+{
+  "slug": "histology-vessel-walls",
+  "hook": [
+    "ROUND LUMEN.",
+    "|DEFINITELY|",
+    "AN ARTERY?"
+  ],
+  "guide": "READ THE |VESSEL WALL|",
+  "steps": [
+    [
+      "Find a pair of vessels",
+      "Choose a slide with a muscular",
+      "artery and its companion vein."
+    ],
+    [
+      "Compare the middle layers",
+      "Look for the thicker band of smooth",
+      "muscle. That’s a clue to the artery."
+    ],
+    [
+      "Make your case",
+      "A vein can look round too. Which",
+      "wall has the thicker tunica media?"
+    ]
+  ],
+  "end": [
+    "|NEXT SLIDE.|",
+    "SAME FOCUS."
+  ],
+  "body": [
+    "Block social apps with WeLockIn for",
+    "your next histology practice session."
+  ],
+  "art": [
+    "list",
+    "Histology",
+    "Instagram",
+    "TikTok",
+    "Reddit"
+  ],
+  "style": "list",
+  "detail": 0.4,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "planche-09.png"
+}

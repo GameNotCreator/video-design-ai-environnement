@@ -1,0 +1,38 @@
+{
+  "slug": "beam-diagram",
+  "hook": [
+    "|BEAM QUESTION?|",
+    "3 THINGS TO DRAW",
+    "BEFORE YOUR",
+    "FIRST EQUATION."
+  ],
+  "guide": "SKETCH THE |FORCES|",
+  "steps": [
+    [
+      "Draw the beam on its own",
+      "Take a beam with a pin at one end",
+      "and a roller on level ground."
+    ],
+    [
+      "Add the support forces",
+      "At the pin, draw an arrow up and one",
+      "across. At the roller, draw one up."
+    ],
+    [
+      "Mark loads and distances",
+      "Draw each load where it acts. Label",
+      "its distance from your chosen pivot."
+    ]
+  ],
+  "end": [
+    "|FIRST THE BEAM.|",
+    "THEN THE MATHS."
+  ],
+  "body": [
+    "Save a revision list in WeLockIn. Tap",
+    "once to block those apps and websites."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.62
+}

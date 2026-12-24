@@ -1,0 +1,7 @@
+Can you turn a square into a diamond without changing the length of any side?
+
+With hinged corners, you can. Now add one rigid diagonal and give it another go. Each triangle has three fixed side lengths, so the corners can’t swing in the same way. Look for those diagonals on a railway bridge.
+
+Try the model with a coursemate using a shared WeLockIn timer at welock.in
+
+#CivilEngineering #Structures #EngineeringStudent

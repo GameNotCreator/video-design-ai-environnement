@@ -1,0 +1,43 @@
+{
+  "slug": "train-ride",
+  "hook": [
+    "|3 STOPS LEFT.|",
+    "CAN YOU RECALL",
+    "|3 KEY IDEAS?|"
+  ],
+  "guide": "TRY THE |TRAIN TEST|",
+  "steps": [
+    [
+      "One stop to remember",
+      "Choose a lecture. Name three ideas",
+      "without checking the slides."
+    ],
+    [
+      "One stop to explain",
+      "Give each idea a one-line example",
+      "in the notes app on your phone."
+    ],
+    [
+      "One stop to check",
+      "Compare with your lecture notes.",
+      "Star the one to try again tomorrow."
+    ]
+  ],
+  "end": [
+    "NOTES OPEN.",
+    "|FEEDS CLOSED.|"
+  ],
+  "body": [
+    "Choose the apps WeLockIn blocks.",
+    "Leave your notes and train tickets handy."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.42,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ]
+}

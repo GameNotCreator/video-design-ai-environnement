@@ -1,0 +1,7 @@
+No error message. Just a number you know is wrong.
+
+Before you run the whole data set again, try three values you can check on paper. Print each running total and find the first one that looks odd. That’s the place to start looking for the bug.
+
+Keep your editor and course notes open. Block Reddit on both screens with WeLockIn at https://welock.in
+
+#EngineeringStudent #UniLife #Revision
