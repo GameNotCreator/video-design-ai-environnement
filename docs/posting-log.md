@@ -1047,3 +1047,25 @@ Gardés : les vidéos de Welockin2 à 21:00 (3 h pile), les posts Meta du client
 diaporamas de Codex (Welockin2 le 25/12 à 18:00 : 484697159 et 484697312). Tâches planifiées de Claude : aucune ne programme de vidéo
 (le widget ne fait que lire ; l'analyse quotidienne et le bilan du dimanche ne font que contrôler ; « Post WeLockIn » est désactivée depuis le
 09/12) ; leur contrôle sait maintenant que le diaporama de 18:00 ne se touche pas et qu'une vidéo trop proche attend le oui du client.
+
+### 24/12 (20:40) : nouveau rythme demandé, 9 posts retenus en brouillon
+
+Le client (24/12, vers 20:35) : une vidéo par jour à 10:00 sur Welockin2, 3 et 4, en reprenant les vidéos déjà programmées dans leur ordre ;
+sur le compte principal (Welockin), la prochaine vidéo le 27/12 à 10:00, puis le 31/12 à 10:00, puis 3 jours plus tard ; les diaporamas restent à
+18:00 ; les TikTok « Germany » et « Italy » ne servent plus (0 vue). Puis : « on va pas mettre le carrousel de 21h10 Welockin, et pour Welockin2 on
+va annuler aussi ». Passés en brouillon (`draft: true`, rien de supprimé ; l'id change, l'uuid reste) en attendant qu'il valide le résumé :
+
+| Marque | Était prévu | Réseaux | Ancien id | Nouvel id (brouillon) |
+|---|---|---|---|---|
+| Welockin2 | 24/12 21:00 (annulé par le client) | Instagram + TikTok + YouTube | 481440813 | 484709083 |
+| Welockin | 24/12 21:10, carrousel UK 01 (annulé par le client) | Facebook + TikTok | 484154041 | 484709138 |
+| Welockin | 25/12 01:00 | TikTok + YouTube | 481439993 | 484711027 |
+| Welockin | 25/12 09:00 | TikTok + YouTube | 481440056 | 484711101 |
+| Welockin | 25/12 09:00, carrousel UK 01 | Instagram | 484154158 | 484711164 |
+| Welockin4 | 25/12 01:00 | Instagram + TikTok + YouTube | 481440363 | 484711344 |
+| Welockin4 | 25/12 09:00 (FR) | Instagram + TikTok | 481440446 | 484711403 |
+| Welockin3 | 25/12 03:00 | Instagram + TikTok + YouTube | 481441577 | 484711438 |
+| Welockin2 | 25/12 05:00 | Instagram + TikTok + YouTube | 481440913 | 484711479 |
+
+Publié le 24/12, toutes marques : 12 vidéos, aucun diaporama ni carrousel (Welockin 01:00, 09:00, 12:20, 17:00 ; Welockin2 05:00, 13:00 ;
+Welockin3 03:00, 11:00, 19:00 ; Welockin4 01:00, 09:00, 17:00 ; les 4 YouTube de la nuit en erreur de quota).
