@@ -1,0 +1,50 @@
+{
+  "slug": "last-game",
+  "hook": [
+    "DID YOU SAY",
+    "|‘LAST GAME’|",
+    "AN HOUR AGO?"
+  ],
+  "guide": "LEAVE THE |LOBBY|",
+  "steps": [
+    [
+      "Call it before the round",
+      "Tell your team when you’ll be back",
+      "before anyone queues up again."
+    ],
+    [
+      "Pack up the controller",
+      "When the match ends, leave the lobby.",
+      "Put the controller in a drawer."
+    ],
+    [
+      "Give the desk a new job",
+      "Put your notebook in its place. Draw",
+      "a lecture diagram from memory."
+    ]
+  ],
+  "end": [
+    "|LOBBY LEFT.|",
+    "PEN OUT."
+  ],
+  "body": [
+    "Block gaming streams on your laptop",
+    "with WeLockIn while you draw."
+  ],
+  "art": [
+    "list",
+    "After the game",
+    "Twitch",
+    "Discord",
+    "YouTube"
+  ],
+  "style": "list",
+  "detail": 0.53,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "planche-06.png"
+}

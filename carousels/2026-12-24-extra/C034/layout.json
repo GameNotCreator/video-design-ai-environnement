@@ -1,0 +1,50 @@
+{
+  "slug": "playlist-hunt",
+  "hook": [
+    "STILL PICKING",
+    "A |STUDY|",
+    "|PLAYLIST?|"
+  ],
+  "guide": "|PRESS PLAY| ONCE",
+  "steps": [
+    [
+      "Pick a sound you know",
+      "Try rain if you keep singing along",
+      "instead of reading the chapter."
+    ],
+    [
+      "Put the phone away",
+      "Leave your headphones on. Zip your",
+      "phone into your bag."
+    ],
+    [
+      "Give it one section",
+      "Read to the next heading before",
+      "you decide to change the sound."
+    ]
+  ],
+  "end": [
+    "|RAIN ON.|",
+    "BOOK OPEN."
+  ],
+  "body": [
+    "Try the rain sound in WeLockIn while",
+    "you block the apps you keep checking."
+  ],
+  "art": [
+    "15:00",
+    "READING TIME",
+    "Listen",
+    "Read",
+    "Recap"
+  ],
+  "style": "timer",
+  "detail": 0.52,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "planche-03.png"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "tracheal-bifurcation",
+  "hook": [
+    "YOUR |WINDPIPE|",
+    "SPLITS IN TWO.",
+    "|WHAT’S NEXT?|"
+  ],
+  "guide": "DRAW THE |AIRWAYS|",
+  "steps": [
+    [
+      "Start with an upside-down Y",
+      "Label the stem ‘trachea’. Draw one",
+      "lung at the end of each branch."
+    ],
+    [
+      "Name both branches",
+      "The right and left main bronchi",
+      "each lead to the matching lung."
+    ],
+    [
+      "Add a dot at the fork",
+      "What’s the ridge inside the trachea",
+      "at the split? Label it ‘carina’."
+    ]
+  ],
+  "end": [
+    "|FIVE MINUTES.|",
+    "ONE SKETCH."
+  ],
+  "body": [
+    "Set a five-minute timer in WeLockIn",
+    "to block notifications as you draw."
+  ],
+  "art": [
+    "05:00",
+    "AIRWAY SKETCH",
+    "Draw",
+    "Label",
+    "Check"
+  ],
+  "style": "timer",
+  "detail": 0.52,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "planche-08.png"
+}

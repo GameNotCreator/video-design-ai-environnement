@@ -1,0 +1,7 @@
+The walk to the kettle and back counts towards your step count. Your displacement when you sit back in the same chair? Zero.
+
+On a straight path, go five metres east and three west. That’s eight metres of walking and a displacement of two metres east. How far have you walked once you get back to the start?
+
+Try it on squared paper with WeLockIn at welock.in
+
+#Mechanics #PhysicsStudent #Vectors

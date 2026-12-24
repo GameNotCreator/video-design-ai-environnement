@@ -56,8 +56,10 @@ de recherche de ne pas l'indexer, mais qui a le lien la voit. Jamais de montant 
 horizontal. `python3 tools/dashboard.py --single page.html` met tout dans un seul fichier, à envoyer au client. Couleurs : bleu, orange, vert d'eau et jaune = les
 4 marques, dans cet ordre, et rien d'autre ; le rouge du fez sert à la page, vert, ambre et rouge foncé aux états, toujours avec un mot.
 
-## Carrousels à examiner
+## Carrousels et diffusion
 
 Depuis le 24 décembre, déposer **chaque nouveau carrousel sur main** avec son identifiant, sa version, sa marque, ses trois images et sa légende. Les sources sont dans `carousels/`. La [rubrique Carrousels](https://gamenotcreator.github.io/video-design-ai-environnement/#carrousels) lit l’index créé par `python3 tools/carousel-studio/register.py`. Suivre le [guide du studio](../tools/carousel-studio/README.md). Les décisions de cet onglet sont indépendantes des validations de vidéos.
 
-« Approuver » et « Refuser » enregistrent un choix sur l’appareil. Utiliser ensuite « Copier pour le chat » ou « Préparer sur GitHub », puis confirmer la création du ticket. Le ticket est public et ne contient que les identifiants, versions et décisions. Le choix est inscrit dans le registre après vérification de sa provenance. Ne jamais diffuser une proposition en attente ni une version refusée.
+« Approuver » et « Refuser » enregistrent un choix sur l’appareil. Utiliser ensuite « Copier pour le chat » ou « Préparer sur GitHub », puis confirmer la création du ticket. Le ticket est public et ne contient que les identifiants, versions et décisions. Le choix est inscrit dans le registre après vérification de sa provenance. Un refus exclut toujours la version.
+
+Le registre distingue la diffusion automatique de la décision du client. Pour les nouvelles séries de Welockin2, Welockin3 et Welockin4, afficher `"distribution": "automatic"` séparément du statut `pending`. Seules ces versions peuvent partir sans validation individuelle. Welockin exige toujours une décision explicite par identifiant et version. Compter un seul diaporama par marque et par jour à 18 h (`Europe/Zurich`), même s’il apparaît sur plusieurs réseaux. Vérifier la programmation effective dans Metricool et `docs/posting-log.md` avant de l’afficher.

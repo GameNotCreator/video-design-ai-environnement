@@ -1,0 +1,7 @@
+Your first calculation is spot on. You drag it down the spreadsheet and every other row throws an error.
+
+Click the first broken cell. Did the reference to your divisor move when you copied the formula? Try $B$1 to hold both the column and the row in place.
+
+Use WeLockIn at welock.in to keep your feeds out of the way while you check the sheet.
+
+#ExcelTips #DataAnalysis #UniLife

@@ -1,0 +1,7 @@
+You and your flatmate get one guess each at the total. They’ve already called eight. What would you pick?
+
+For two independent rolls of fair six-sided dice, each of the 36 ordered pairs is equally likely. Seven has six ways to land. Eight has five. Give each die a different colour and you’ll see why a red 3 with a blue 4 counts separately from a red 4 with a blue 3.
+
+Try a total of nine next. Give it three minutes with WeLockIn at welock.in
+
+#Probability #MathsStudent #Revision

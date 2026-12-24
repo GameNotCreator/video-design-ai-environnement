@@ -1,11 +1,14 @@
 # Publier avec Metricool : la procédure
 
 **Marques, comptes, créneaux, cadence et langues du jour : `docs/usine.md` §3 et §4.** Cette page dit seulement comment faire.
-Les demandes du client qui ont mené là (26/11 au 23/12) sont dans `docs/strategie.md`.
+Les demandes du client qui ont mené là (26/11 au 24/12) sont dans `docs/strategie.md`.
 
 ## Carrousels UK
 
-Vérifier la décision explicite `accepted` de la marque, de l’identifiant et de la version dans `carousels/**/proposal.json`. Consulter les comptes et le calendrier en direct avant de programmer les trois images dans leur ordre et la légende validée. Respecter les réseaux et l’écart définis dans `docs/usine.md` §3. En cas de doute ou d’accès manquant, garder la version approuvée en attente. Après confirmation dans Metricool, consigner l’identifiant du post par réseau avec la référence du carrousel dans `docs/posting-log.md`. Vérifier les doublons à chaque reprise.
+1. Lire `carousels/**/proposal.json` et écarter toute version `rejected`. Sur Welockin, vérifier l’accord explicite `accepted` pour cette marque, cet identifiant et cette version. Sur Welockin2, Welockin3 et Welockin4, seuls les nouveaux carrousels marqués `"distribution": "automatic"` peuvent partir sans décision individuelle. Laisser leur statut à `pending` en l’absence de réponse.
+2. Vérifier les comptes dans `getBrandSettings`, puis comparer `getScheduledPosts` et `docs/posting-log.md` par marque, réseau, identifiant et version. Vérifier les diaporamas déjà diffusés ou programmés pour le jour de Zurich afin d’éviter tout doublon.
+3. Programmer un seul diaporama par marque et par jour à **18 h précises** avec le fuseau `Europe/Zurich` toute l’année. Utiliser le même diaporama sur les réseaux de la marque indiqués dans `docs/usine.md` §3. En cas d’incertitude ou de créneau manqué, signaler le problème et passer le créneau. Aucun rattrapage à une autre heure.
+4. Envoyer les trois images dans l’ordre et la légende de la version. Confirmer la programmation dans Metricool avant d’inscrire la date, la marque, le réseau, l’identifiant et la version du carrousel, l’identifiant Metricool et le lien du planning dans `docs/posting-log.md`. Reprendre réseau par réseau pour éviter les doublons.
 
 ## Avant de programmer une vidéo : 6 contrôles
 
@@ -13,7 +16,7 @@ Vérifier la décision explicite `accepted` de la marque, de l’identifiant et 
 2. `getBrandSettings` : la marque a bien les comptes du §4 (les noms TikTok changent).
 3. `getScheduledPosts` de la marque, publiés compris, par fenêtres de 2 à 3 jours, un fichier JSON par marque, puis
    `python3 tools/check_spacing.py --hours 8 --per-day 3 <fichier>`. Un post `draft: true` ne compte pas ; une vidéo ajoutée par le client compte, et on n'y touche pas.
-   Vérifier chaque carrousel à venir avec les décisions et les références du journal. Indiquer à `--photo-ok` les seuls identifiants Metricool confirmés pour les versions approuvées. Ne pas déplacer un carrousel approuvé.
+   Appliquer le contrôle de cadence vidéo aux vidéos seules. Pour les carrousels, appliquer le §3 de `docs/usine.md`. Indiquer à `--photo-ok` les seuls identifiants Metricool vérifiés dans le journal et autorisés selon la règle ci-dessus. Ne pas déplacer un carrousel autorisé.
    Avec un post du client au milieu, la limite à ne jamais passer reste 3 h (`--hours 3`).
 4. Le créneau est le premier libre de la marque ; français : créneaux de jour seulement, jamais YouTube.
 5. Réseaux : tous ceux de la marque, sauf l'Instagram et le Facebook officiels de Welockin (interdits).

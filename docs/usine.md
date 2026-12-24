@@ -1,7 +1,7 @@
 # L'usine : la carte du studio
 
 **À lire en premier, par tout agent** (Claude Code, Codex, tâche planifiée). Cette page dit où on en est, quelles règles s'appliquent
-aujourd'hui et où vit chaque donnée. État vérifié le **23/12/2026** à 23 h (Zurich).
+aujourd'hui et où vit chaque donnée. État vérifié le **23/12/2026** à 23 h (Zurich). Règles des carrousels actualisées le **24/12/2026**.
 
 > L'usine prend une idée, un reel ou un clip du client ; elle en fait une vidéo ; le client dit oui ou non ; elle la publie sur la bonne
 > marque ; elle mesure ; ce qu'elle apprend choisit l'idée suivante. Demain, ce qui a marché devient une pub Meta.
@@ -56,8 +56,11 @@ Quand deux textes se contredisent, le premier de la liste gagne :
 | Créneaux (Zurich) | Welockin et Welockin4 : 01:00, 09:00, 17:00 · Welockin2 : 05:00, 13:00, 21:00 · Welockin3 : 03:00, 11:00, 19:00 | 23/12 | §0i |
 | Écart minimal | jamais moins de 3 h entre deux posts d'un même compte, posts du client compris | 02/12 | §0 |
 | Une vidéo, une marque | jamais la même vidéo sur deux marques ; une version différente, seulement si le client choisit | 18/12 | `docs/validation.md` |
-| Création de carrousels UK | Chaque matin, préparer **20 nouveaux carrousels**, 5 par marque, 3 images chacun. Déposer les propositions sur `main` en attente de validation dans la galerie. | 24/12 | `docs/strategie.md` §0o |
-| Carrousels et photos | Accord explicite par identifiant et version avant toute programmation. Utiliser la marque approuvée, Instagram et Facebook connectés, et le TikTok principal de Welockin pour ses propres diaporamas. Viser 4 h d’écart avec les autres publications et respecter le minimum de 3 h sur chaque compte. Ne pas déplacer les versions approuvées. Pour les photos non autorisées, voir §0m. | 24/12 | §0m et §0o |
+| Création de carrousels UK | Chaque matin, préparer **20 nouveautés**, 5 par marque, 3 images chacune. Choisir des sujets et des textes propres à chaque marque. Déposer le lot sur `main`. Les 40 hors-série du 24/12 (C024 à C063, 10 par marque) s’ajoutent à ce quota. | 24/12 | `docs/strategie.md` §0o |
+| Horaire des carrousels | **Un seul diaporama par marque et par jour, strictement à 18 h dans le fuseau Europe/Zurich**, été comme hiver. Aucun rattrapage à une autre heure. Garder au moins 3 h avec les publications voisines sur chaque compte, viser 4 h. Si une vidéo bloque 18 h, la signaler au responsable des vidéos et attendre sa reprogrammation. Ne pas décaler le diaporama. | 24/12 | §0o |
+| Carrousels Welockin | Diffuser le même diaporama sur Instagram, Facebook et TikTok officiels après accord explicite pour cet identifiant et cette version. Sans accord, passer le créneau. | 24/12 | §0o |
+| Carrousels Welockin2, Welockin3 et Welockin4 | Diffuser le même diaporama sur Instagram et TikTok de la marque, en plus des vidéos. Seules les nouvelles versions marquées `"distribution": "automatic"` sont dispensées de validation individuelle. Elles restent `pending` sans décision du client. | 24/12 | §0o |
+| Diffusion des carrousels | Exclure tout refus. Vérifier Metricool et `docs/posting-log.md`. Toute autre photo nécessite un accord précis. | 24/12 | §0m et §0o |
 | Instagram et Facebook officiels | Seuls les carrousels UK de la marque Welockin validés pour cette version sont autorisés. Les autres posts et les commentaires restent interdits. | 24/12 | §0f et §0o |
 | Langue | anglais par défaut. Français : seulement le TikTok de Welockin, et le TikTok et l'Instagram de Welockin4, aux créneaux de jour (09:00, 17:00) ; **jamais sur YouTube** | 23/12 | §0i |
 | Marque Welockin3 | tout en anglais | 17/12 | `docs/validation.md` |
@@ -167,7 +170,7 @@ fichier absent. **Le lancer avant chaque push** qui touche `docs/validation.md`,
 
 | Tâche | Quand (Zurich) | État au 24/12 |
 |---|---|---|
-| Carrousels UK | chaque matin vers 8 h dès le 25/12 | active, validation dans la galerie avant diffusion |
+| Carrousels UK | chaque matin vers 8 h dès le 25/12 | active, lots sur `main` et diffusion selon la marque (§3) |
 | Analyse quotidienne | chaque jour, 12:47 | active |
 | Bilan de la semaine | dimanche, 20:13 | active |
 | Widget « Posts WeLockIn » | chaque jour, 06:53 | active, lecture seule |

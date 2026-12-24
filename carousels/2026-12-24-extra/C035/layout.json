@@ -1,0 +1,50 @@
+{
+  "slug": "wrist-buzz",
+  "hook": [
+    "WATCH BUZZED.",
+    "WHICH |LINE|",
+    "WERE YOU ON?"
+  ],
+  "guide": "|KEEP| YOUR PLACE",
+  "steps": [
+    [
+      "Quiet the watch",
+      "Switch on Do Not Disturb on your",
+      "watch before you open the book."
+    ],
+    [
+      "Mark the line",
+      "Slide a blank card down the page",
+      "as you read. Lost? Start at the card."
+    ],
+    [
+      "Pause at the full stop",
+      "If you need to reply, finish the",
+      "sentence and mark the next one."
+    ]
+  ],
+  "end": [
+    "|QUIET WRIST.|",
+    "QUIET PHONE."
+  ],
+  "body": [
+    "Silence your watch separately. Use",
+    "WeLockIn to block apps on your iPhone."
+  ],
+  "art": [
+    "list",
+    "Reading time",
+    "WhatsApp",
+    "Instagram",
+    "Snapchat"
+  ],
+  "style": "list",
+  "detail": 0.56,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "planche-03.png"
+}

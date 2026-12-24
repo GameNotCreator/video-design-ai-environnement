@@ -6,9 +6,9 @@ demande la plus récente l'emporte sur les plus anciennes.
 
 | § | Demande | État au 24/12/2026 |
 |---|---|---|
-| 0o | carrousels UK du matin sur `main`, validation avant diffusion (24/12) | **en vigueur** |
+| 0o | carrousels UK sur `main`, validation officielle et diffusion automatique des séries secondaires (24/12) | **en vigueur** |
 | 0n | travailler dans `main` ; un tableau de bord public, mis à jour à chaque donnée neuve (24/12) | **en vigueur** |
-| 0m | plus aucun carrousel sans accord (23/12) | **en vigueur** |
+| 0m | plus aucun carrousel sans accord (23/12) | en vigueur sauf exception du §0o |
 | 0l | instructions refaites, branches réunies, skills Meta Ads, Pinterest (23/12) | **en vigueur** |
 | 0j | appli payante, gratuite à installer (23/12) | **en vigueur** |
 | 0i | 3 vidéos par jour et par marque, une toutes les 8 h (23/12) | **en vigueur** |
@@ -31,7 +31,11 @@ demande la plus récente l'emporte sur les plus anciennes.
 
 > « Je veux que chaque matin tu prépares des posts de ce style et que tu les mettes dans Instagram, Facebook. Aussi tu fais des slides sur TikTok dans le compte principal. »
 
-Le volume demandé concerne la création. La publication reste soumise à un accord explicite par identifiant et version pour chaque carrousel. La décision est enregistrée sur `main`. Voir `docs/usine.md` §3 et `tools/carousel-studio/README.md`.
+**Complément du 24/12/2026.** Les 20 créations du matin (5 par marque) restent la règle. Les 40 carrousels supplémentaires C024 à C063 (10 par marque) constituent un hors-série dans `carousels/2026-12-24-extra/`.
+
+- Chaque marque diffuse **un seul diaporama par jour à 18 h précises**, heure de Zurich (`Europe/Zurich`, été et hiver). Un créneau manqué ne se rattrape à aucune autre heure. Les horaires des vidéos restent inchangés.
+- Welockin exige la validation de l’identifiant et de la version avant diffusion sur Instagram, Facebook et TikTok. Chaque marque secondaire adresse son diaporama à ses comptes Instagram et TikTok. Les sujets, les accroches et les textes sont propres à chaque marque.
+- La dispense de validation individuelle concerne uniquement les nouveaux carrousels secondaires marqués `"distribution": "automatic"`. Un refus reste prioritaire. Les règles de créneau et de vérification figurent dans `docs/usine.md` §3 et `docs/posting.md`.
 
 ## 0n. Demande du 24/12 (nuit) : travailler dans `main`, et un tableau de bord
 
@@ -48,13 +52,13 @@ Le volume demandé concerne la création. La publication reste soumise à un acc
 
 > « Arrête la publication de carrousel aussi, c'est sans mon accord » (23/12, vers 23:40).
 
-- Aucun carrousel ni post photo, sur aucune des 4 marques, sans un oui du client pour ce carrousel précis.
+- ~~Aucun carrousel ni post photo, sur aucune des 4 marques, sans un oui du client pour ce carrousel précis.~~ Depuis le 24/12, cette règle admet uniquement l’exception des carrousels secondaires automatiques du §0o.
 - **Correction** : les carrousels des 22 et 23/12 n'étaient pas de lui, contrairement à ce que disaient `docs/posting-log.md` et
   `docs/performance-notes.md`. Un autre outil, connecté au même compte Metricool, les crée : 01/12 à 13:55, 22/12 à 08:34, 23/12 à 08:33 ; 5 ou 6 images PNG,
   Instagram et Facebook officiels à 18:30, TikTok à 19:00 (toujours en erreur : PNG refusé). Ce ne sont ni les tâches planifiées du studio, ni les
   carrousels de Codex du début décembre (JPEG, 09:30, 15:30, 21:30).
 - Le 23/12 à 23:45, aucun carrousel à venir sur les 4 marques jusqu'à fin février. L'outil peut en recréer un : chaque passage qui lit la file lance
-  `tools/check_spacing.py`, qui signale les posts photo à venir. Depuis le 24/12, vérifier la correspondance avec les versions approuvées et les identifiants Metricool consignés (§0o) avant de conclure à un envoi sans accord. Pour les publications effectivement non autorisées, conserver la règle du 23/12 de les passer en brouillon et de prévenir le client.
+  `tools/check_spacing.py`, qui signale les posts photo à venir. Depuis le 24/12, vérifier la marque, la version, son autorisation individuelle ou automatique et les identifiants Metricool consignés (§0o) avant de conclure à un envoi sans accord. Pour les publications effectivement non autorisées, conserver la règle du 23/12 de les passer en brouillon et de prévenir le client.
 - Déjà publiés sans son accord, à supprimer par lui dans les applis s'il le veut : https://www.instagram.com/p/DhQmO8niIZQ/ ,
   https://facebook.com/122110966431549635/posts/122122527543549635 (22/12), https://www.instagram.com/p/DhTK7JiDne5/ ,
   https://facebook.com/122110966431549635/posts/122122916775549635 (23/12).

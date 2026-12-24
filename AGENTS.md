@@ -22,7 +22,7 @@ Ordre de priorité quand deux règles se contredisent :
 | Règle | Détail |
 |---|---|
 | **Un dossier par vidéo** | Chaque demande de nouvelle vidéo crée `video/video-N/` (N = numéro suivant libre, §3). |
-| **Accord avant publication** | Toute version livrée est « pas accepté » jusqu'au oui du client ; rien n'est programmé avant (`docs/validation.md`). |
+| **Accord avant publication** | Chaque vidéo exige un accord par version (`docs/validation.md`). Pour les carrousels, suivre `docs/usine.md` §3 selon la marque et le mode de diffusion. |
 | **Style** | **Ce que le client envoie décide.** Un reel : sa structure redessinée (format B). Un clip face caméra : un montage UGC. Sans modèle : 2.5D Pixel Art (`hd-2d`), https://lemomo-ai.github.io/lemo-opuscar/styles/hd-2d/. Les formats, leurs outils et leurs vidéos modèles : `docs/usine.md` §5. |
 | **Produit** | WeLockIn, bloqueur d'apps cross-platform fait par des étudiants pour des étudiants. iOS, Windows, macOS. Mode *hard lock-in* : impossible à désactiver avant la fin du timer. **Gratuit à installer, offres payantes dans l'appli** : écrire « Free to download » / « Gratuit à télécharger », jamais « free » seul (23/12). Faits autorisés : `brand/welockin/facts.md`. |
 | **Langue** | Chaque marque a sa langue (`docs/usine.md` §3) : **anglais par défaut**, français seulement là où cette page le permet, **jamais de français sur YouTube**. Voix, sous-titres, textes à l'écran et description suivent la langue de la version. On parle au client en français. |
@@ -345,14 +345,13 @@ Characters: <nombre> / 2200
 - **Pas de « free » ni « gratuit » seul** : « Free to download », « Gratuit à télécharger » (`brand/welockin/facts.md`).
 - **Publier** : après le oui du client, sur une seule marque, au créneau libre de cette marque, à 3 h ou plus de tout autre post du compte. Marques,
   comptes, créneaux et cadence du jour : `docs/usine.md` §3 et §4. Procédure Metricool : `docs/posting.md`. Journal : `docs/posting-log.md`.
-  **Jamais** l'Instagram ni le Facebook officiels, jamais les comptes perso, jamais la même vidéo sur deux marques,
-  **jamais de carrousel ni de post photo** sans son oui pour ce carrousel précis (23/12).
+  **Jamais** de vidéo sur l'Instagram ou le Facebook officiels, jamais les comptes perso, jamais la même vidéo sur deux marques.
 
 ---
 
 ## 9. Git
 
-Pour chaque carrousel, suivre `tools/carousel-studio/README.md`. Ajouter les trois images et la légende au registre du tableau de bord sur **main**. Attendre l’accord explicite du client pour cette version avant toute programmation sur les réseaux.
+Pour chaque carrousel, suivre `tools/carousel-studio/README.md`. Ajouter les trois images et la légende au registre du tableau de bord sur **main**. Prévoir un seul diaporama par marque et par jour à 18 h précises (`Europe/Zurich`), sans rattrapage. Welockin exige un accord par identifiant et version. Seuls les nouveaux carrousels Welockin2, Welockin3 et Welockin4 marqués `"distribution": "automatic"` peuvent partir sur Instagram et TikTok sans validation individuelle. Un refus exclut toujours la version. Les autres photos restent soumises à accord.
 
 - Committer : sources de la vidéo, `TREATMENT.md`, `CREDITS`, `build.sh`, `script.md`, `output/` (MP4 compressé,
   description, poster, contact sheet, srt). Ne pas committer `out/`, `stills/`, la bibliothèque `.lemo-opuscar/`, `.tools/`.

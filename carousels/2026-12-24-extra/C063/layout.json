@@ -1,0 +1,50 @@
+{
+  "slug": "optic-disc-blind-spot",
+  "hook": [
+    "WHY DOES",
+    "EACH EYE HAVE",
+    "A |BLIND SPOT?|"
+  ],
+  "guide": "FIND THE |OPTIC DISC|",
+  "steps": [
+    [
+      "Start behind the eye",
+      "On a cross-section, find the optic",
+      "nerve at the back of the eyeball."
+    ],
+    [
+      "Trace it to the retina",
+      "The point where nerve fibres leave",
+      "the eye is called the optic disc."
+    ],
+    [
+      "Explain the gap",
+      "The disc has no rods or cones. That’s",
+      "why it can’t detect light."
+    ]
+  ],
+  "end": [
+    "|EXPLAIN IT|",
+    "OUT LOUD."
+  ],
+  "body": [
+    "Block notifications in WeLockIn while",
+    "you explain the blind spot out loud."
+  ],
+  "art": [
+    "list",
+    "Eye anatomy",
+    "WhatsApp",
+    "Discord",
+    "Snapchat"
+  ],
+  "style": "list",
+  "detail": 0.24,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "planche-10.png"
+}

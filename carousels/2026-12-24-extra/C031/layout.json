@@ -1,0 +1,50 @@
+{
+  "slug": "tabbed-book",
+  "hook": [
+    "|12 STICKY TABS.|",
+    "WHICH ONE",
+    "WAS THE |POINT?|"
+  ],
+  "guide": "GIVE EACH TAB |A JOB|",
+  "steps": [
+    [
+      "Name the argument",
+      "Find the page where the author takes",
+      "a position. Label that tab ‘claim’."
+    ],
+    [
+      "Find the support",
+      "Mark the best example or piece of",
+      "data with a tab that says ‘evidence’."
+    ],
+    [
+      "Look for the catch",
+      "Where might the argument fall short?",
+      "Write your objection on the last tab."
+    ]
+  ],
+  "end": [
+    "|THREE TABS.|",
+    "ONE ARGUMENT."
+  ],
+  "body": [
+    "Block social apps in WeLockIn while",
+    "you turn those tabs into an essay plan."
+  ],
+  "art": [
+    "list",
+    "Reading time",
+    "Instagram",
+    "Reddit",
+    "TikTok"
+  ],
+  "style": "list",
+  "detail": 0.53,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "planche-02.png"
+}

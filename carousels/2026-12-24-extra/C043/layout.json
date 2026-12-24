@@ -1,0 +1,50 @@
+{
+  "slug": "marks-refresh",
+  "hook": [
+    "REFRESHING",
+    "YOUR |MARKS|",
+    "AGAIN?"
+  ],
+  "guide": "|WHILE| YOU WAIT",
+  "steps": [
+    [
+      "Check the release time",
+      "Read the module announcement once.",
+      "Pick a time to check again."
+    ],
+    [
+      "Open your last assignment",
+      "Find one comment you can apply to",
+      "the piece you’re working on now."
+    ],
+    [
+      "Make one edit",
+      "If the comment says ‘too vague’,",
+      "replace a broad claim with a fact."
+    ]
+  ],
+  "end": [
+    "|MARKS LATER.|",
+    "ONE EDIT NOW."
+  ],
+  "body": [
+    "Use WeLockIn to block webmail while",
+    "you work. Keep your draft accessible."
+  ],
+  "art": [
+    "20:00",
+    "FEEDBACK CHECK",
+    "Read",
+    "Edit",
+    "Review"
+  ],
+  "style": "timer",
+  "detail": 0.5,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "planche-06.png"
+}

@@ -488,7 +488,7 @@ function render(keep = true) {
   drawings.length = 0; hideTip();
   main.replaceChildren(...[entry[1](arg)].flat(9).filter(x => x != null && x !== false && x !== ""));
   document.title = `${entry[0]} · L'usine WeLockIn`;
-  const pending = { videos: sum(PENDING.map(x => x.wait.length)), carrousels: window.WLI_CAROUSELS?.filter(c => c.status === "pending").length };
+  const pending = { videos: sum(PENDING.map(x => x.wait.length)), carrousels: window.WLI_CAROUSELS?.filter(c => c.status === "pending" && c.distribution !== "automatic").length };
   document.getElementById("nav").replaceChildren(...Object.entries(PAGES).map(([k, [t]]) => h("a", { href: "#" + k, "aria-current": k === name ? "page" : null }, t, pending[k] ? h("b", { title: "versions qui attendent ta réponse" }, fmt(pending[k])) : "")));
   document.querySelector("nav [aria-current]")?.scrollIntoView({ block: "nearest", inline: "center" });
   scrollTo(0, keep ? y : 0);

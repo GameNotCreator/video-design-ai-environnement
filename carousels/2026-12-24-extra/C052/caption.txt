@@ -1,0 +1,7 @@
+Why does the water level rise so much faster in a narrow measuring cylinder than in a wide beaker under the same tap?
+
+For the same rise in height, twice the base area takes twice as much water. Here’s the twist for round beakers. Double the diameter and the area grows by a factor of four. The level rises at a quarter of the original speed.
+
+Try the sketch with WeLockIn at welock.in
+
+#FluidMechanics #Engineering #PhysicsRevision

@@ -1,0 +1,50 @@
+{
+  "slug": "straight-line-test",
+  "hook": [
+    "STRAIGHT LINE.",
+    "|ALWAYS|",
+    "|PROPORTIONAL?|"
+  ],
+  "guide": "TRY |TWO POINTS|",
+  "steps": [
+    [
+      "Plot a straight line",
+      "Try y = 3x + 2. At x = 1 you get 5.",
+      "At x = 2 you get 8."
+    ],
+    [
+      "Double the input",
+      "If y were proportional to x, doubling",
+      "x would take y from 5 to 10."
+    ],
+    [
+      "Check the intercept",
+      "At x = 0, y is 2. A line showing",
+      "direct proportion goes through (0, 0)."
+    ]
+  ],
+  "end": [
+    "NOW TRY",
+    "|Y = 3X.|"
+  ],
+  "body": [
+    "Block social apps in WeLockIn while you",
+    "sketch both lines on the same axes."
+  ],
+  "art": [
+    "05:00",
+    "TWO GRAPHS",
+    "Plot",
+    "Double",
+    "Check"
+  ],
+  "style": "timer",
+  "detail": 0.66,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "planche-05.png"
+}

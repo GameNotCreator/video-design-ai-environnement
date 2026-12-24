@@ -1,0 +1,50 @@
+{
+  "slug": "slide-42",
+  "hook": [
+    "|42 SLIDES.|",
+    "WHAT DID THE",
+    "LECTURER |ADD?|"
+  ],
+  "guide": "THE |MARGIN| TEST",
+  "steps": [
+    [
+      "Find a busy slide",
+      "Pick one you copied word for word.",
+      "Cover it with a sheet of paper."
+    ],
+    [
+      "Recall the example",
+      "What story did the lecturer tell?",
+      "Write it in the margin from memory."
+    ],
+    [
+      "Explain the link",
+      "Finish ‘They used this example to",
+      "show…’ and check your notes."
+    ]
+  ],
+  "end": [
+    "|SLIDES OPEN.|",
+    "FEEDS CLOSED."
+  ],
+  "body": [
+    "Use WeLockIn to block distracting sites",
+    "on your laptop and apps on your phone."
+  ],
+  "art": [
+    "devices",
+    "Lecture",
+    "Recall",
+    "Link",
+    "Check"
+  ],
+  "style": "devices",
+  "detail": 0.55,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "campus.png"
+}

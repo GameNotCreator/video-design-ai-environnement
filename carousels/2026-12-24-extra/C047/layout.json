@@ -1,0 +1,45 @@
+{
+  "slug": "fixed-reference",
+  "hook": [
+    "ROW 2 WORKS.",
+    "ROW 3 SAYS",
+    "|#DIV/0!|",
+    "WHAT MOVED?"
+  ],
+  "guide": "FIX |ONE CELL|",
+  "steps": [
+    [
+      "Find the divisor",
+      "Put 10 in B1. Divide A2 by B1 with",
+      "the formula =A2/B1. Leave B2 blank."
+    ],
+    [
+      "Drag it down one row",
+      "The formula becomes =A3/B2. That",
+      "blank B2 causes the division error."
+    ],
+    [
+      "Pin the reference",
+      "Change the first formula to =A2/$B$1.",
+      "Fill down. The divisor stays at 10."
+    ]
+  ],
+  "end": [
+    "FILL DOWN.",
+    "|CHECK ROW 3.|"
+  ],
+  "body": [
+    "Block distracting sites in WeLockIn.",
+    "Keep the spreadsheet and notes open."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.58,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "planche-05.png"
+}

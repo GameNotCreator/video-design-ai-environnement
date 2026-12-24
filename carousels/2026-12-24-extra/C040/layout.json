@@ -1,0 +1,50 @@
+{
+  "slug": "before-kick-off",
+  "hook": [
+    "CAN YOU REVISE",
+    "AND WATCH",
+    "|THE MATCH?|"
+  ],
+  "guide": "BEFORE |KICK-OFF|",
+  "steps": [
+    [
+      "Draw a pitch on paper",
+      "Put a key term from this week’s",
+      "lecture in each half."
+    ],
+    [
+      "Link the two halves",
+      "Draw an arrow across the halfway",
+      "line. Label it with the connection."
+    ],
+    [
+      "Check your link",
+      "Look it up in your lecture notes.",
+      "Shut the laptop before kick-off."
+    ]
+  ],
+  "end": [
+    "|TWO TERMS.|",
+    "ONE PITCH."
+  ],
+  "body": [
+    "Keep live scores off your screens",
+    "with a WeLockIn block until kick-off."
+  ],
+  "art": [
+    "10:00",
+    "BEFORE KICK-OFF",
+    "Draw",
+    "Link",
+    "Check"
+  ],
+  "style": "timer",
+  "detail": 0.54,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "planche-06.png"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "first-swipe",
+  "hook": [
+    "JUST WOKE UP.",
+    "ALREADY ON",
+    "|TIKTOK?|"
+  ],
+  "guide": "BEAT THE |FIRST SWIPE|",
+  "steps": [
+    [
+      "Tonight, move the charger",
+      "Pick a socket you can’t reach",
+      "from under the duvet."
+    ],
+    [
+      "Leave a card by the kettle",
+      "Write a question on the front",
+      "and the answer on the back."
+    ],
+    [
+      "In the morning",
+      "Try answering while the water boils.",
+      "Turn the card over to check."
+    ]
+  ],
+  "end": [
+    "|WAKE UP.|",
+    "FEED LATER."
+  ],
+  "body": [
+    "Schedule WeLockIn to block TikTok",
+    "from your usual wake-up time."
+  ],
+  "art": [
+    "list",
+    "First thing",
+    "TikTok",
+    "Instagram",
+    "Reddit"
+  ],
+  "style": "list",
+  "detail": 0.55,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "planche-04.png"
+}

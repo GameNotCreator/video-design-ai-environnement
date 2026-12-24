@@ -4,17 +4,20 @@
 window.pageCarousels = function pageCarousels() {
   const items = window.WLI_CAROUSELS;
   if (!items?.length) return head("Carrousels", items ? "Aucun carrousel pour le moment." : "Le registre des carrousels est indisponible. Recharge la page.");
-  const status = { pending: "À examiner", accepted: "Approuvé", rejected: "Refusé" };
+  const status = { pending: "À examiner", accepted: "Approuvé", rejected: "Refusé", automatic: "Diffusion automatique" };
+  const automatic = item => item.status === "pending" && item.distribution === "automatic" &&
+    ["Welockin2", "Welockin3", "Welockin4"].includes(item.brand);
+  const reviewable = item => item.status === "pending" && !automatic(item);
   const ref = item => item.id + " v" + item.version;
   const storageKey = item => "welockin.carrousels." + ref(item);
   const local = new Map(), slides = new Map(), cards = new Map();
   const notice = h("p", { class: "car-note small", role: "status", hidden: true },
     "Le stockage local est indisponible. Copie tes choix avant de quitter la page.");
-  const level = item => item.status === "pending" ? local.get(item) || "pending" : item.status;
+  const level = item => automatic(item) ? "automatic" : local.get(item) || item.status;
   for (const item of items) {
     try {
       const draft = localStorage.getItem(storageKey(item));
-      if (draft && item.status !== "pending") localStorage.removeItem(storageKey(item));
+      if (draft && !reviewable(item)) localStorage.removeItem(storageKey(item));
       else if (draft === "accepted" || draft === "rejected") local.set(item, draft);
     } catch { notice.hidden = false; }
   }
@@ -26,7 +29,7 @@ window.pageCarousels = function pageCarousels() {
   const filters = h("div", { class: "filters car-filters" },
     select("Compte", account, [["", "Tous les comptes"], ...[...new Set(items.map(c => c.brand))].sort().map(b => [b, b])],
       value => { account = value; refresh(); }),
-    select("Décision", filter, [["", "Toutes"], ["pending", "À examiner"], ["local", "Choix locaux"],
+    select("Statut", filter, [["", "Tous les statuts"], ["pending", status.pending], ["automatic", status.automatic], ["local", "Choix locaux"],
       ["accepted", "Approuvés"], ["rejected", "Refusés"]], value => { filter = value; refresh(); }), tally);
 
   const viewer = h("dialog", { class: "car-viewer", "aria-label": "Carrousel agrandi",
@@ -65,7 +68,7 @@ window.pageCarousels = function pageCarousels() {
     }
     tally.textContent = plural(count, "carrousel") + " sur " + items.length;
     empty.hidden = count !== 0;
-    const decisions = items.filter(c => c.status === "pending" && local.has(c));
+    const decisions = items.filter(c => reviewable(c) && local.has(c));
     tray.hidden = !decisions.length;
     report.textContent = "";
     total.textContent = plural(decisions.length, "choix local", "choix locaux");
@@ -78,6 +81,11 @@ window.pageCarousels = function pageCarousels() {
   }
 
   function decisions(item) {
+    if (automatic(item)) {
+      const badge = h("span", { class: "car-badge" }, tag("", "", status.automatic));
+      const box = h("div", { class: "car-actions small soft" }, "Instagram et TikTok · ", h("a", { href: "#calendrier" }, "Consulter le calendrier"));
+      return { box, badge, updateChoice() {} };
+    }
     const box = h("div", { class: "car-actions", role: "group", "aria-label": "Décision pour " + ref(item) });
     const badge = h("span", { class: "car-badge", "aria-live": "polite" });
     const action = (label, value) => h("button", { class: "btn car-" + value, onclick: () => {
@@ -177,6 +185,6 @@ window.pageCarousels = function pageCarousels() {
     list.append(card);
   }
   refresh();
-  return [head("Carrousels", "Sélectionne les carrousels à approuver ou à refuser. Transmets ensuite tes choix dans le chat ou sur GitHub. Rien ne sera publié sur les réseaux avant ta validation."),
+  return [head("Carrousels", "Un diaporama par jour et par marque à 18 h, heure de Zurich. Pour Welockin, valide chaque version dans le chat ou sur GitHub. Les comptes secondaires passent en diffusion automatique. Consulte le calendrier pour vérifier les programmations."),
     h("section", { class: "car-page" }, notice, filters, list, empty, tray, viewer)];
 };

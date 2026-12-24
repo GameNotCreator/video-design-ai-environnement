@@ -1,0 +1,44 @@
+{
+  "slug": "cerebellum-landmarks",
+  "hook": [
+    "CAN YOU SPOT",
+    "THE |CEREBELLUM|",
+    "|FROM BEHIND?|"
+  ],
+  "guide": "FIND THE |CEREBELLUM|",
+  "steps": [
+    [
+      "Get a side view",
+      "On a brain diagram, follow the",
+      "spinal cord up to the brainstem."
+    ],
+    [
+      "Look behind the brainstem",
+      "The cerebellum sits here, below",
+      "the back of the cerebrum."
+    ],
+    [
+      "Try a different angle",
+      "Switch to a view from behind. Find",
+      "the fine folds of the cerebellum."
+    ]
+  ],
+  "end": [
+    "|CHANGE VIEWS.|",
+    "STAY ON TASK."
+  ],
+  "body": [
+    "WeLockIn can block social sites on your",
+    "laptop and social apps on your iPhone."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.54,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "planche-09.png"
+}

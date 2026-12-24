@@ -1,0 +1,51 @@
+{
+  "slug": "campus-gap",
+  "hook": [
+    "|40 MINUTES|",
+    "BETWEEN",
+    "LECTURES.",
+    "|WORTH IT?|"
+  ],
+  "guide": "THE |CAMPUS GAP|",
+  "steps": [
+    [
+      "Allow for the walk",
+      "If it takes ten minutes to get there,",
+      "you have half an hour to play with."
+    ],
+    [
+      "Spend 20 on one task",
+      "Write up the example from your last",
+      "lecture while it’s still fresh."
+    ],
+    [
+      "Keep ten in hand",
+      "Fill your bottle, find your room and",
+      "leave yourself time to get a seat."
+    ]
+  ],
+  "end": [
+    "|20 MINUTES.|",
+    "THEN HEAD OUT."
+  ],
+  "body": [
+    "Schedule WeLockIn for the gap between",
+    "lectures. Leave your map available."
+  ],
+  "art": [
+    "20:00",
+    "BETWEEN LECTURES",
+    "Pick",
+    "Write",
+    "Pack"
+  ],
+  "style": "timer",
+  "detail": 0.48,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "campus.png"
+}
