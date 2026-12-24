@@ -71,7 +71,7 @@ function thumb(n, cls = "thumb") {
   return h("span", { class: cls }, img);
 }
 function postTitle(p) {
-  if (p.kind === "photo") return "Carrousel : " + cut(p.title, 90);
+  if (p.kind === "photo") return (p.carousel || "Carrousel") + " · " + cut(p.title, 90);
   return p.video ? p.video.title : cut(p.title, 100) || "Vidéo non reliée au catalogue";
 }
 function nets(p) {
@@ -217,7 +217,15 @@ function inHours(t) {
   return m < 60 ? `dans ${Math.max(1, m)} min` : m < 48 * 60 ? `dans ${Math.floor(m / 60)} h${m % 60 && m < 600 ? " " + String(m % 60).padStart(2, "0") : ""}` : `dans ${Math.round(m / 1440)} jours`;
 }
 function agenda(d, posts, slots = []) {
-  const items = [...posts.map(p => [p.t, postRow(p)]), ...slots.map(s => [s.t, h("li", { class: "post free" }, h("time", {}, hm(s.t)), h("span", { class: "thumb" }), h("div", {}, h("div", { class: "t" }, "Créneau libre"), h("div", { class: "nets" }, brand(s.b), "rien de programmé")), "")])];
+  // Keep separate network receipts in the source, but show one scheduled slideshow.
+  const rows = new Map();
+  posts.forEach((p, index) => {
+    const key = p.carousel && p.state === "next" ? [p.b, p.t, p.carousel].join("|") : index;
+    const existing = rows.get(key);
+    if (existing && !existing.nets.some(a => p.nets.some(b => a.n === b.n))) existing.nets.push(...p.nets);
+    else rows.set(existing ? index : key, { ...p, nets: [...p.nets] });
+  });
+  const items = [...[...rows.values()].map(p => [p.t, postRow(p)]), ...slots.map(s => [s.t, h("li", { class: "post free" }, h("time", {}, hm(s.t)), h("span", { class: "thumb" }), h("div", {}, h("div", { class: "t" }, "Créneau libre"), h("div", { class: "nets" }, brand(s.b), "rien de programmé")), "")])];
   items.sort((a, b) => a[0] < b[0] ? -1 : 1);
   return items.length ? h("ul", { class: "posts" }, items.map(i => i[1])) : h("p", { class: "soft" }, "Rien ce jour-là.");
 }
@@ -226,8 +234,13 @@ function alerts() {
   const out = [], add = (kind, icon, word, ...body) => out.push(h("li", {}, tag(kind, icon, word), h("div", {}, ...body)));
   const reads = Object.values(D.read_at).sort(), age = reads.length ? hours(reads[0], NOW) : 999;
   if (age > 30) add("warn", "!", "données", `Le planning Metricool a été lu il y a ${Math.round(age)} h. Ce que tu vois peut avoir changé depuis.`);
-  const photos = D.posts.filter(p => p.kind === "photo" && p.state === "next");
-  if (photos.length) add("warn", "!", "carrousel", `${plural(photos.length, "carrousel")} à venir. Vérifier les validations pour `, photos.map(p => `${p.b} le ${day(p.t)} à ${hm(p.t)}`).join(", "), ".");
+  const photos = D.posts.filter(p => {
+    if (p.kind !== "photo" || p.state !== "next") return false;
+    const item = window.WLI_CAROUSELS?.find(c => c.brand === p.b && c.id + " v" + c.version === p.carousel);
+    return !item || !p.t.endsWith("T18:00") || !(item.status === "accepted" ||
+      (item.status === "pending" && item.brand !== "Welockin" && item.distribution === "automatic"));
+  });
+  if (photos.length) add("warn", "!", "carrousel", `${plural(photos.length, "programmation")} à vérifier sur `, photos.map(p => `${p.b} le ${day(p.t)} à ${hm(p.t)}`).join(", "), ".");
   const errors = D.posts.filter(p => ["error", "part"].includes(p.state) && hours(p.t, NOW) < 24 * 7);
   for (const p of errors) add("bad", "✕", "erreur", h("strong", {}, `${p.b}, ${day(p.t)} à ${hm(p.t)}`), ` : ${postTitle(p)}. `, h("span", { class: "soft" }, cut([...new Set(p.nets.filter(n => n.e).map(n => `${NET[n.n]} : ${n.e}`))].join(" · "), 170)));
   for (const { b, n } of ACCOUNTS) {

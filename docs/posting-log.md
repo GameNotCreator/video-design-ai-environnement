@@ -1031,6 +1031,17 @@ carrousel à venir, rien à mettre en brouillon. Le 481888619 est en erreur et n
 | 2026-12-24 09:00 | video-160 v1 | Welockin | 481439794 | https://www.tiktok.com/@welockin.study/video/7722777980581252391 , https://www.youtube.com/shorts/p3R6AR0sZhg |
 | 2026-12-24 09:00 | video-155 v4 | Welockin4 | 481440239 | https://www.instagram.com/reel/DhUuk2thKFE/ , https://www.tiktok.com/@mystudyskills.ita/video/7722778176572640534 |
 
+### 24/12/2026 · Diaporamas de 18 h, heure de Zurich
+
+Programmations confirmées dans Metricool pour la même création sur les deux réseaux de Welockin2. Le mode automatique des marques secondaires s’applique à C034 v1. Les trois JPEG sont issus du commit `839ccf2de862b5118af7d083eda81d32bd7950c9`. Les vidéos voisines sont à 13 h et 21 h.
+
+| Date à Zurich | Marque | Carrousel | Réseau | Identifiant Metricool | État lors du contrôle |
+|---|---|---|---|---|---|
+| 25/12/2026 18:00 | Welockin2 | C034 v1 | Instagram | [484697159](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=2456543750829787396) | Programmé |
+| 25/12/2026 18:00 | Welockin2 | C034 v1 | TikTok | [484697312](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-8861215774278335916) | Programmé |
+
+Au contrôle du 24/12 au soir, les vidéos de Welockin3 à 19 h et de Welockin4 à 17 h bloquent le 25/12 à 18 h. Relire le calendrier avant toute programmation. Sur Welockin, les entrées photo 484154041, 484154158 et 484024489 ont des titres ou médias associés aux sujets de C021 et C022 v1. Ces versions restent refusées au registre. Ne pas déduire une validation de ces entrées.
+
 ### 24/12 (soir) : 18:00 réservé au diaporama, déplacements proposés (en attente de l'accord du client)
 
 Demande du client (`docs/strategie.md` §0p) : plus aucune vidéo à moins de 3 h de 18:00, viser 4 h. File relue le 24/12 à 20:40 (Metricool,
@@ -1075,7 +1086,8 @@ Welockin3 03:00, 11:00, 19:00 ; Welockin4 01:00, 09:00, 17:00 ; les 4 YouTube de
 Toutes les vidéos à 10:00 (Zurich). Welockin2, 3 et 4 : une par jour, dans l'ordre de leur file. Welockin : une tous les 3 jours, désormais
 aussi sur l'Instagram et le Facebook officiels. Welockin4 : son TikTok (@mystudyskills.ita) est retiré. Règle : `docs/strategie.md` §0q.
 `tools/check_spacing.py` : 0 alerte sur les 4 marques (Welockin `--per-day 1 --hours 60`, les autres `--per-day 1`). Le diaporama de
-Welockin2 du 25/12 à 18:00 (Codex : 484697159, 484697312) n'a pas été touché. * = retenu en brouillon à 20:40 (section précédente).
+Welockin2 du 25/12 à 18:00 (Codex : 484697159, 484697312) n'a pas été touché. Les vidéos de Welockin3 (19:00) et de
+Welockin4 (17:00) qui bloquaient le 25/12 à 18:00 (note de Codex ci-dessus) passent à 10:00 : 18:00 est libre sur les 4 marques. * = retenu en brouillon à 20:40 (section précédente).
 
 | Marque | Vidéo (titre YouTube) | Avant | Après | Réseaux | Ancien id → nouvel id |
 |---|---|---|---|---|---|
