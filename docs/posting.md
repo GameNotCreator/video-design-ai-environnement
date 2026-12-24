@@ -3,13 +3,17 @@
 **Marques, comptes, créneaux, cadence et langues du jour : `docs/usine.md` §3 et §4.** Cette page dit seulement comment faire.
 Les demandes du client qui ont mené là (26/11 au 23/12) sont dans `docs/strategie.md`.
 
-## Avant de programmer : 6 contrôles
+## Carrousels UK
+
+Vérifier la décision explicite `accepted` de la marque, de l’identifiant et de la version dans `carousels/**/proposal.json`. Consulter les comptes et le calendrier en direct avant de programmer les trois images dans leur ordre et la légende validée. Respecter les réseaux et l’écart définis dans `docs/usine.md` §3. En cas de doute ou d’accès manquant, garder la version approuvée en attente. Après confirmation dans Metricool, consigner l’identifiant du post par réseau avec la référence du carrousel dans `docs/posting-log.md`. Vérifier les doublons à chaque reprise.
+
+## Avant de programmer une vidéo : 6 contrôles
 
 1. La version est `accepted` dans `docs/validation.md`, et sur **une seule marque**.
 2. `getBrandSettings` : la marque a bien les comptes du §4 (les noms TikTok changent).
 3. `getScheduledPosts` de la marque, publiés compris, par fenêtres de 2 à 3 jours, un fichier JSON par marque, puis
    `python3 tools/check_spacing.py --hours 8 --per-day 3 <fichier>`. Un post `draft: true` ne compte pas ; une vidéo ajoutée par le client compte, et on n'y touche pas.
-   Un **carrousel ou une photo** à venir n'est pas de lui : le passer en brouillon et le lui dire (`docs/strategie.md` §0m).
+   Vérifier chaque carrousel à venir avec les décisions et les références du journal. Indiquer à `--photo-ok` les seuls identifiants Metricool confirmés pour les versions approuvées. Ne pas déplacer un carrousel approuvé.
    Avec un post du client au milieu, la limite à ne jamais passer reste 3 h (`--hours 3`).
 4. Le créneau est le premier libre de la marque ; français : créneaux de jour seulement, jamais YouTube.
 5. Réseaux : tous ceux de la marque, sauf l'Instagram et le Facebook officiels de Welockin (interdits).
@@ -23,7 +27,7 @@ Les demandes du client qui ont mené là (26/11 au 23/12) sont dans `docs/strate
 - TikTok : `tiktokData` avec **`title` obligatoire** (la première ligne de la légende), `privacyOption`
   PUBLIC_TO_EVERYONE, `disableDuet`/`disableStitch` true, `commercialContentOwnBrand` true, `isAigc` true dès qu'un visage ou une voix est généré,
   `videoCoverMilliseconds` = instant de la couverture. Carrousel photo : images en **JPEG ou WebP**, TikTok refuse le PNG (erreur du 23/12).
-- Facebook : interdit sur Welockin (14/12), aucune autre page reliée.
+- Facebook et Instagram officiels de Welockin restent interdits pour les vidéos. La seule exception concerne les carrousels UK approuvés.
 - Instagram : `instagramData: {"type": "REEL", "showReelOnFeed": true, "isAiGenerated": true dès qu'un visage ou une voix est généré}` ; même texte que TikTok.
 - YouTube : `youtubeData: {"title", "type": "short", "privacy": "public", "madeForKids": false, "tags": [...],
   "isAiGeneratedContent": comme Instagram}`, texte, titre et vidéo **en anglais**.

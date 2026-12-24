@@ -227,7 +227,7 @@ function alerts() {
   const reads = Object.values(D.read_at).sort(), age = reads.length ? hours(reads[0], NOW) : 999;
   if (age > 30) add("warn", "!", "données", `Le planning Metricool a été lu il y a ${Math.round(age)} h. Ce que tu vois peut avoir changé depuis.`);
   const photos = D.posts.filter(p => p.kind === "photo" && p.state === "next");
-  if (photos.length) add("bad", "✕", "carrousel", `${plural(photos.length, "carrousel")} à venir sans ton accord : `, photos.map(p => `${p.b} le ${day(p.t)} à ${hm(p.t)}`).join(", "), ".");
+  if (photos.length) add("warn", "!", "carrousel", `${plural(photos.length, "carrousel")} à venir. Vérifier les validations pour `, photos.map(p => `${p.b} le ${day(p.t)} à ${hm(p.t)}`).join(", "), ".");
   const errors = D.posts.filter(p => ["error", "part"].includes(p.state) && hours(p.t, NOW) < 24 * 7);
   for (const p of errors) add("bad", "✕", "erreur", h("strong", {}, `${p.b}, ${day(p.t)} à ${hm(p.t)}`), ` : ${postTitle(p)}. `, h("span", { class: "soft" }, cut([...new Set(p.nets.filter(n => n.e).map(n => `${NET[n.n]} : ${n.e}`))].join(" · "), 170)));
   for (const { b, n } of ACCOUNTS) {

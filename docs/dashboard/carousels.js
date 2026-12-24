@@ -54,7 +54,7 @@ window.pageCarousels = function pageCarousels() {
   const tray = h("section", { class: "card car-tray", "aria-label": "Transmettre les choix", hidden: true },
     h("div", { class: "car-summary" }, details,
       h("div", { class: "car-links" }, copy, send)),
-    h("div", { class: "small soft" }, "Choix enregistrés sur cet appareil. Envoie le texte dans le chat ou confirme le ticket public sur GitHub avec « Create ». ", report));
+    h("div", { class: "small soft" }, "Tous tes choix locaux sont inclus, même ceux masqués par les filtres. Envoie le texte dans le chat ou confirme le ticket public sur GitHub avec « Create ». ", report));
 
   function refresh() {
     let count = 0;

@@ -4,14 +4,15 @@ Ce fichier garde **les demandes du client avec leur date et leur citation**, y c
 s'appliquent aujourd'hui (cadence, créneaux, comptes, langues) sont dans `docs/usine.md` §3 et §4** : lire cette page d'abord. Ici, la
 demande la plus récente l'emporte sur les plus anciennes.
 
-| § | Demande | État au 23/12/2026 |
+| § | Demande | État au 24/12/2026 |
 |---|---|---|
+| 0o | carrousels UK du matin sur `main`, validation avant diffusion (24/12) | **en vigueur** |
 | 0n | travailler dans `main` ; un tableau de bord public, mis à jour à chaque donnée neuve (24/12) | **en vigueur** |
 | 0m | plus aucun carrousel sans accord (23/12) | **en vigueur** |
 | 0l | instructions refaites, branches réunies, skills Meta Ads, Pinterest (23/12) | **en vigueur** |
 | 0j | appli payante, gratuite à installer (23/12) | **en vigueur** |
 | 0i | 3 vidéos par jour et par marque, une toutes les 8 h (23/12) | **en vigueur** |
-| 0f | plus rien sur l'Instagram et le Facebook officiels (14/12) | **en vigueur** |
+| 0f | restriction sur Instagram et Facebook officiels (14/12) | en vigueur sauf pour les carrousels UK approuvés (§0o) |
 | 0g | 4 marques, une vidéo par marque, accord avant de programmer (15 et 18/12) | en vigueur, sauf la cadence de 12 h (0i) |
 | 0 | au moins 3 h entre deux posts d'un compte (02/12) | en vigueur ; ses créneaux sont remplacés (0i) |
 | 0d | montrer la vidéo avant de la programmer (12/12) | en vigueur, précisé par 0g |
@@ -21,6 +22,16 @@ demande la plus récente l'emporte sur les plus anciennes.
 | 0b | 3 vidéos FR par jour au maximum, 08:00, 14:00, 21:00 (09/12) | remplacée par 0i |
 | 1, 1b, 2, 3 | demandes des 01 et 07/12, calendrier, comptes | historique, sauf « jamais les comptes perso » et « jamais nommer un concurrent » |
 | 4 à 7 | Metricool Starter, concurrents, mesure, LinkedIn | méthode toujours utile ; heures et comptes : `docs/usine.md` |
+
+## 0o. Carrousels UK du matin et validation du 24/12
+
+> « Chaque matin, je veux que tu m'en génères vingt nouveaux. »
+
+> « Assure-toi de toujours mettre dans le main les carrousels que tu fais, comme ça elles s'affichent dans la page statique, je peux les voir et tout ça, je peux, je peux valider, je peux ne pas les valider, etc. »
+
+> « Je veux que chaque matin tu prépares des posts de ce style et que tu les mettes dans Instagram, Facebook. Aussi tu fais des slides sur TikTok dans le compte principal. »
+
+Le volume demandé concerne la création. La publication reste soumise à un accord explicite par identifiant et version pour chaque carrousel. La décision est enregistrée sur `main`. Voir `docs/usine.md` §3 et `tools/carousel-studio/README.md`.
 
 ## 0n. Demande du 24/12 (nuit) : travailler dans `main`, et un tableau de bord
 
@@ -43,7 +54,7 @@ demande la plus récente l'emporte sur les plus anciennes.
   Instagram et Facebook officiels à 18:30, TikTok à 19:00 (toujours en erreur : PNG refusé). Ce ne sont ni les tâches planifiées du studio, ni les
   carrousels de Codex du début décembre (JPEG, 09:30, 15:30, 21:30).
 - Le 23/12 à 23:45, aucun carrousel à venir sur les 4 marques jusqu'à fin février. L'outil peut en recréer un : chaque passage qui lit la file lance
-  `tools/check_spacing.py`, qui refuse tout post photo à venir ; le passer en brouillon (`draft: true`, rien n'est supprimé) et le dire au client.
+  `tools/check_spacing.py`, qui signale les posts photo à venir. Depuis le 24/12, vérifier la correspondance avec les versions approuvées et les identifiants Metricool consignés (§0o) avant de conclure à un envoi sans accord. Pour les publications effectivement non autorisées, conserver la règle du 23/12 de les passer en brouillon et de prévenir le client.
 - Déjà publiés sans son accord, à supprimer par lui dans les applis s'il le veut : https://www.instagram.com/p/DhQmO8niIZQ/ ,
   https://facebook.com/122110966431549635/posts/122122527543549635 (22/12), https://www.instagram.com/p/DhTK7JiDne5/ ,
   https://facebook.com/122110966431549635/posts/122122916775549635 (23/12).
@@ -192,7 +203,7 @@ Le client, le 13/12 : « Passe en anglais sur la langue du insta pour voir si ç
 > « Je veux que tu arrêtes de poster sur le compte Insta officiel WeLockIn et le compte Facebook officiel WeLockIn. Sur
 > tout le reste, tu peux reprendre tes publications comme d'hab. »
 
-- Aucun post, aucun commentaire, aucune action sur l'Instagram et le Facebook de la marque Metricool 8360223, quel que
+- Exception du 24/12 pour les seuls carrousels approuvés (§0o). Pour le reste, aucun post, aucun commentaire, aucune action sur l'Instagram et le Facebook de la marque Metricool 8360223, quel que
   soit l'outil (Metricool, Windsor). Le test Instagram en anglais (§0e) s'arrête là.
 - TikTok, YouTube et la page LinkedIn continuent comme avant. Les posts du jour sont en TikTok seul (pas de premier
   commentaire : il ne servait qu'à Instagram et Facebook).

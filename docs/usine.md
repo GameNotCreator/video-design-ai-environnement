@@ -21,6 +21,7 @@ règles et backlog ← mesure à 24 h, 48 h, 7 j ← publiée ← programmée su
 
 | Ta tâche | Lis | Skill |
 |---|---|---|
+| Préparer les carrousels UK | §3, `tools/carousel-studio/README.md`, `docs/dashboard.md` | – |
 | Faire une vidéo | `AGENTS.md` §5 à §8, `brand/welockin/facts.md`, `docs/performance-notes.md` (section « Règles ») | `welockin-video`, `lemo-opuscar` |
 | Monter un clip face caméra du client | §5 ci-dessous, `tools/README.md` | `autoclip` |
 | Programmer | §3, §4, `docs/posting.md` | – |
@@ -55,8 +56,9 @@ Quand deux textes se contredisent, le premier de la liste gagne :
 | Créneaux (Zurich) | Welockin et Welockin4 : 01:00, 09:00, 17:00 · Welockin2 : 05:00, 13:00, 21:00 · Welockin3 : 03:00, 11:00, 19:00 | 23/12 | §0i |
 | Écart minimal | jamais moins de 3 h entre deux posts d'un même compte, posts du client compris | 02/12 | §0 |
 | Une vidéo, une marque | jamais la même vidéo sur deux marques ; une version différente, seulement si le client choisit | 18/12 | `docs/validation.md` |
-| Carrousels et photos | **aucun, sur aucune marque**, sans un oui du client pour ce carrousel précis. En voir un dans la file = le passer en brouillon tout de suite et le lui dire | 23/12 | `docs/strategie.md` §0m |
-| Instagram et Facebook officiels | **rien** : ni post, ni commentaire (compte `welock.in`, page Welockin) | 14/12 | §0f |
+| Création de carrousels UK | Chaque matin, préparer **20 nouveaux carrousels**, 5 par marque, 3 images chacun. Déposer les propositions sur `main` en attente de validation dans la galerie. | 24/12 | `docs/strategie.md` §0o |
+| Carrousels et photos | Accord explicite par identifiant et version avant toute programmation. Utiliser la marque approuvée, Instagram et Facebook connectés, et le TikTok principal de Welockin pour ses propres diaporamas. Viser 4 h d’écart avec les autres publications et respecter le minimum de 3 h sur chaque compte. Ne pas déplacer les versions approuvées. Pour les photos non autorisées, voir §0m. | 24/12 | §0m et §0o |
+| Instagram et Facebook officiels | Seuls les carrousels UK de la marque Welockin validés pour cette version sont autorisés. Les autres posts et les commentaires restent interdits. | 24/12 | §0f et §0o |
 | Langue | anglais par défaut. Français : seulement le TikTok de Welockin, et le TikTok et l'Instagram de Welockin4, aux créneaux de jour (09:00, 17:00) ; **jamais sur YouTube** | 23/12 | §0i |
 | Marque Welockin3 | tout en anglais | 17/12 | `docs/validation.md` |
 | Style | le client envoie un reel ou un clip : on suit sa demande. Sinon 2.5D pixel art (`hd-2d`) | 12/12, 22/12 | §5 |
@@ -77,7 +79,7 @@ Lu dans Metricool (`getBrandSettings`) le 23/12/2026. Fuseau : Europe/Zurich. Le
 
 | Marque Metricool | blogId | TikTok | YouTube | Instagram | Autres |
 |---|---|---|---|---|---|
-| **Welockin** | 8360223 | @welockin.study | @welockin-students (`UCESYUmes8WTPj_a0-2hPmYw`) | welock.in : **interdit** | Facebook 1426570190546010 : **interdit** · LinkedIn, page WeLockIn (`urn:li:organization:146995699`) : permis, rien publié depuis le 15/12 |
+| **Welockin** | 8360223 | @welockin.study | @welockin-students (`UCESYUmes8WTPj_a0-2hPmYw`) | welock.in (carrousels UK approuvés uniquement) | Facebook 1426570190546010 (même restriction) · LinkedIn, page WeLockIn (`urn:li:organization:146995699`) : permis, rien publié depuis le 15/12 |
 | **Welockin2** | 8497660 | @welockin.korea | `UCpZ6rMCtIjkvEBMBrAxe12A` (« Hedi Fourati », gardée à la demande du client ; **1 à 6 vues par Short depuis le 07/12**, sauf un à 1 311 le 15/12 : à vérifier dans YouTube Studio) | thestudystack1 | – |
 | **Welockin3** | 8650494 | @study_lock.in | `UCTfh9F_XTrBTDltXp8s69-g` | mystudy.skills | – |
 | **Welockin4** | 8942506 | @mystudyskills.ita (**0 à 2 vues par post depuis le 16/12** : compte non distribué) | `UC7Qol6CoI6gJ0HwY0-FkRxQ` | game_notcreator | – |
@@ -125,6 +127,7 @@ Une version ne change jamais après livraison : une correction = la version suiv
 | Règles et comptes du jour | `docs/usine.md` §3 et §4 | l'agent qui reçoit la demande |
 | Demandes du client, mot pour mot | `docs/strategie.md` | idem |
 | Ce qu'on a le droit de dire du produit | `brand/welockin/facts.md` | idem, avec la source |
+| Carrousels UK et décisions | `carousels/**/proposal.json` et `docs/dashboard/carousel-data.js` | `python3 tools/carousel-studio/register.py` |
 | Statut de chaque version | `docs/validation.md` | l'agent qui livre ou qui reçoit la réponse |
 | Catalogue de toutes les vidéos | `docs/registre.csv` (**généré**, ne pas éditer) | `python3 tools/usine.py` |
 | Posts, ids Metricool, liens publics | `docs/posting-log.md` | celui qui programme ou relit |
@@ -144,7 +147,7 @@ Une version ne change jamais après livraison : une correction = la version suiv
 
 Archives, à lire seulement pour l'historique :
 - `welockin2/`, `welockin3/` : production et relevés de Codex pour ces deux marques (allemand, coréen, portugais, anglais), du 02 au 17/12 ;
-- `carousels/` : carrousels de Codex des 01 et 02/12 ;
+- anciens carrousels de Codex des 01 et 02/12 uniquement dans `carousels/` ;
 - `docs/scripts/` : 20 scripts de novembre, sans voix ;
 - `docs/alternatives-metricool.md`, `docs/prompts/` ;
 - `widget-posts/` : le widget iPhone qui suit les posts (vivant, mis à jour chaque matin par sa tâche).
@@ -162,8 +165,9 @@ fichier absent. **Le lancer avant chaque push** qui touche `docs/validation.md`,
 
 ## 9. Les automatismes
 
-| Tâche | Quand (Zurich) | État au 23/12 |
+| Tâche | Quand (Zurich) | État au 24/12 |
 |---|---|---|
+| Carrousels UK | chaque matin vers 8 h dès le 25/12 | active, validation dans la galerie avant diffusion |
 | Analyse quotidienne | chaque jour, 12:47 | active |
 | Bilan de la semaine | dimanche, 20:13 | active |
 | Widget « Posts WeLockIn » | chaque jour, 06:53 | active, lecture seule |

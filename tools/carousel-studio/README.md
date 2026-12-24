@@ -4,6 +4,12 @@ Travailler sur la dernière révision de `main`. La page publique est dans `docs
 Chaque nouvelle proposition porte un identifiant unique sur toutes les marques et reste en attente du choix du propriétaire.
 Aucun script de ce dossier ne publie sur un réseau social.
 
+## Lot du matin
+
+Préparer les nouveautés du jour selon [la cadence du studio](../../docs/usine.md#3-les-règles-en-vigueur). Consulter d’abord les dossiers du jour en heure de Zurich et les titres des lots précédents sur `main`. Compléter les places manquantes en cas de reprise. Les refus et validations du jour restent comptés et les révisions sont exclues.
+
+Répartir les angles entre vie étudiante et révisions (Welockin), distractions numériques (Welockin2), sciences et ingénierie (Welockin3), médecine et stages (Welockin4). Pour chaque idée, créer une accroche et une légende distinctes en anglais britannique. Conserver la composition et les couleurs du modèle. Vérifier les références visuelles avec le [serveur Pinterest](../../docs/pinterest.md).
+
 ## Production
 
 1. Depuis la racine, installer les dépendances avec `npm ci --prefix tools/carousel-studio --ignore-scripts`. Il faut Node 20 ou supérieur, ImageMagick 7 et Python 3.
@@ -13,11 +19,15 @@ Aucun script de ce dossier ne publie sur un réseau social.
 
 ```sh
 node tools/carousel-studio/render.cjs "$DIR/layout.json" "$PHOTO" "$DIR"
+# Une fois tous les rendus du jour prêts, vérifier le lot avant de régénérer la page.
+python3 -B tools/carousel-studio/check_batch.py
 python3 tools/carousel-studio/register.py
 python3 tools/usine.py
 ```
 
 Le style reste en Figtree, blanc et rouge sur une photo chaude avec dégradé sombre. Utiliser des barres verticales par paires autour des mots rouges. Trois ou quatre lignes de couverture, trois étapes, deux lignes de titre final et deux de texte. Les styles de la dernière carte sont `timer`, `list` et `devices`. La première valeur de `art` est le grand nombre ou « list », suivie du titre et des trois libellés. Les appareils et la mascotte viennent de la marque. Les minuteries et listes sont des illustrations.
+
+Le contrôle du lot accepte une date facultative au format AAAA-MM-JJ. Il vérifie la répartition des nouveautés, les dimensions et les doublons de titres, légendes et couvertures dans le lot. Il compare aussi les titres aux accroches précédentes. Examiner les idées proches et les visuels manuellement. Lors d’une simple mise à jour des décisions, seuls le registre et le tableau de bord sont à reconstruire.
 
 Vérifier chaque rendu 1080 × 1350, le tableau de bord, puis pousser les nouveaux dossiers et le registre généré sur `main` sans écraser les changements concurrents. Vérifier ensuite le déploiement Pages. Le registre est généré à partir des fichiers `proposal.json` et des légendes. Les images restent accessibles par leur chemin GitHub Raw. Pour programmer une publication validée, épingler les trois URL sur le commit qui contient cette version.
 
