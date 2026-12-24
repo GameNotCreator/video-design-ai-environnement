@@ -1,9 +1,9 @@
 {
  "read_at": {
-  "Welockin": "2026-12-23T23:40",
-  "Welockin4": "2026-12-23T23:40",
-  "Welockin2": "2026-12-23T23:40",
-  "Welockin3": "2026-12-23T23:40"
+  "Welockin": "2026-12-24T09:06",
+  "Welockin4": "2026-12-24T09:06",
+  "Welockin2": "2026-12-24T09:06",
+  "Welockin3": "2026-12-24T09:06"
  },
  "posts": [
   {
@@ -2511,11 +2511,13 @@
    "networks": [
     {
      "network": "tiktok",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.tiktok.com/@welockin.study/video/7722654830292077863"
     },
     {
      "network": "youtube",
-     "status": "PENDING"
+     "status": "ERROR",
+     "error": "Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:352613795929'."
     }
    ],
    "title": "I gave the code to my best friend",
@@ -2531,15 +2533,18 @@
    "networks": [
     {
      "network": "instagram",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/reel/DhT340QtTPs/"
     },
     {
      "network": "tiktok",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.tiktok.com/@mystudyskills.ita/video/7722654902178024726"
     },
     {
      "network": "youtube",
-     "status": "PENDING"
+     "status": "ERROR",
+     "error": "Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:352613795929'."
     }
    ],
    "title": "Popcorn brain, explained in 40 seconds",
@@ -2571,15 +2576,18 @@
    "networks": [
     {
      "network": "instagram",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/reel/DhUFaJ6KHsS/"
     },
     {
      "network": "tiktok",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.tiktok.com/@study_lock.in/video/7722685195647864082"
     },
     {
      "network": "youtube",
-     "status": "PENDING"
+     "status": "ERROR",
+     "error": "Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:352613795929'."
     }
    ],
    "title": "Your future self calls you at 1:47 a.m.",
@@ -2611,15 +2619,18 @@
    "networks": [
     {
      "network": "instagram",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/reel/DhUTGayCG5x/"
     },
     {
      "network": "tiktok",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.tiktok.com/@welockin.korea/video/7722716106988801301"
     },
     {
      "network": "youtube",
-     "status": "PENDING"
+     "status": "ERROR",
+     "error": "Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:352613795929'."
     }
    ],
    "title": "What “5 more minutes” does to your brain",
@@ -2655,11 +2666,13 @@
    "networks": [
     {
      "network": "tiktok",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.tiktok.com/@welockin.study/video/7722777980581252391"
     },
     {
      "network": "youtube",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.youtube.com/shorts/p3R6AR0sZhg"
     }
    ],
    "title": "They are on hour 3. You are on break 14.",
@@ -2675,11 +2688,13 @@
    "networks": [
     {
      "network": "instagram",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/reel/DhUuk2thKFE/"
     },
     {
      "network": "tiktok",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.tiktok.com/@mystudyskills.ita/video/7722778176572640534"
     }
    ],
    "title": "",
