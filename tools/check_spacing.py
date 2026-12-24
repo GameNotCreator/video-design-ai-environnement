@@ -7,7 +7,9 @@ one brand per run (blogIds: docs/usine.md §4), either the raw `{"data": [...]}`
 
     python3 tools/check_spacing.py sched1.json sched2.json [--hours 3] [--per-day 3] [--per-day-weekend 4] [--from 2026-12-02T13:00]
 
-Since 23/12 each brand posts 3 times a day, 8 h apart (docs/usine.md §3): check one brand per run with --hours 8 --per-day 3.
+Since 24/12 (evening, docs/usine.md §3), one brand per run: Welockin2, 3 and 4 post one video a day at 10:00 (--per-day 1);
+Welockin posts one video every 3 days at 10:00 (--per-day 1 --hours 60: 60 h leaves room for the first gap, 24/12 17:00 to
+27/12 10:00, which the client chose). --hours measures the gap between videos only: the 18:00 slideshow has its own check below.
 
 Prints every non-draft post per network and each pair closer than the limit. Exit 1 if a pair is too
 close and its later post is still to come (after --from, default now in Europe/Zurich): that one must
@@ -94,15 +96,18 @@ def main():
     for net, posts in sorted(per_net.items()):
         posts.sort()
         print(f"== {net}: {len(posts)} posts")
-        for i, (when, pid, status, label, _slide) in enumerate(posts):
-            gap = "" if i == 0 else f"+{(when - posts[i - 1][0]).total_seconds() / 3600:.1f} h"
-            flag = ""
-            if i and when - posts[i - 1][0] < limit:
+        prev = None  # the last video: the 18:00 slideshow is checked against --slideshow-gap, not --hours (24/12)
+        for when, pid, status, label, slide in posts:
+            gap = "" if prev is None or slide else f"+{(when - prev).total_seconds() / 3600:.1f} h"
+            flag = "  (slideshow)" if slide else ""
+            if not slide and prev is not None and when - prev < limit:
                 future = when > now
                 bad_future += future
                 flag = "  <-- TOO CLOSE" + (" (to fix)" if future else " (already out)")
+            if not slide:
+                prev = when
             print(f"  {when:%d/%m %H:%M}  {gap:>8}  {status:<9} {pid}  {label}{flag}")
-    print(f"\n{bad_future} upcoming post(s) closer than {a.hours:g} h to the previous one on the same network.")
+    print(f"\n{bad_future} upcoming video(s) closer than {a.hours:g} h to the previous video on the same network.")
     bad_days = 0
     for net in ("tiktok", "facebook", "instagram"):
         days = {}

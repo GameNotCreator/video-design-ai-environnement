@@ -39,8 +39,8 @@ Lire à **24 h, 48 h et 7 j** (une vidéo de moins de 48 h n'est pas jugée) et 
 - les formats (`docs/usine.md` §5) : UGC, mix UGC, format B, pixel ;
 - les 4 marques entre elles, et chaque réseau ; les langues (français contre anglais) ;
 - les créneaux de chaque marque, nuit contre jour ;
-- la cadence : à 3 vidéos par jour et par marque depuis le 23/12, les vues par vidéo baissent-elles ? (le 08/12, à 6 par jour sur un seul compte,
-  TikTok et YouTube étaient tombés à 0) ;
+- la cadence : 3 vidéos par jour et par marque les 23 et 24/12, puis une par jour (Welockin2 à 4) et une tous les 3 jours (Welockin) à partir
+  du 25/12 : les vues par vidéo remontent-elles ? (le 08/12, à 6 par jour sur un seul compte, TikTok et YouTube étaient tombés à 0) ;
 - les pubs, quand il y en aura : `docs/meta-ads.md` §13. La meilleure vidéo organique de la semaine devient candidate à une pub.
 
 ## 3. Impact et règles (chaque jour)
