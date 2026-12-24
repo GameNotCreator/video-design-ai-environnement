@@ -1027,4 +1027,5 @@ carrousel à venir, rien à mettre en brouillon. Le 481888619 est en erreur et n
 
 - Contenu IA déclaré sur 162, 168 et les deux carrousels ; pas sur la 195 (personne réelle). La 168 cite ses photographes (CC BY 2.0) dans sa légende.
 - Vu en relisant la file : video du 24/12 01:00 (481439646) publiée sur TikTok, en erreur sur YouTube (« Quota exceeded […] Video Uploads per day », quota de Metricool).
-
+- **Vérifié le 24/12 à 12:36** : video-195 v3a (484021835) publiée sur les 4 réseaux : https://www.instagram.com/reel/DhVFTBcimTk/ ,
+  https://facebook.com/reel/4760980244188379 , https://www.tiktok.com/@welockin.study/video/7722829095779749153 , https://www.youtube.com/shorts/6nUc1wjaGgk
