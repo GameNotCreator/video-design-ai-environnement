@@ -33,3 +33,4 @@ Exception au style hd-2d : montage de sa vidéo, rien d'autre n'est ajouté que 
   datée) ; écran d'accueil flouté image par image (applis de rencontres, santé, banque) sauf Facebook, Instagram, X et TikTok ; titre, sous-titres et carte
   remontés dans la zone sûre des pubs (y de 269 à 1248) ; carte Screen Time marquée « example ». Un titre par version : a « how I stop scrolling before
   finals », b « you're not lazy. your phone is unlocked. », c « I can't open Instagram until the timer ends ». Durée 20,4 s, −14,3 LUFS.
+  `output/meta_4x5/` : les mêmes en 4:5 (1080×1350, bande y 232 à 1582 du 9:16) pour les fils Instagram et Facebook.
