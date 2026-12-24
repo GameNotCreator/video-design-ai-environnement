@@ -297,6 +297,15 @@ def build_posts():
     stats, curves, captions = latest_stats()
     planning = json.loads(read("docs", "stats", "planning.json")) if os.path.exists(path("docs", "stats", "planning.json")) else {"read_at": {}, "posts": []}
     posts, seen = [], set()
+    # An explicit per-network receipt ties a Metricool post to one carousel version.
+    receipts = {}
+    for row in read("docs", "posting-log.md").splitlines():
+        fields = [c.strip() for c in row.strip().strip("|").split("|")]
+        if len(fields) != 6 or not re.fullmatch(r"C[0-9]{3,} v[1-9][0-9]*", fields[2]):
+            continue
+        mid = re.match(r"^\[([0-9]+)\]", fields[4])
+        if mid:
+            receipts[(int(mid[1]), fields[1], fields[3].lower())] = fields[2]
     for p in planning["posts"]:
         ids, nets = [], []
         for x in p["networks"]:
@@ -307,6 +316,10 @@ def build_posts():
         seen |= {i for i in ids if i[1]}
         posts.append({"t": p["time"], "b": p["brand"], "mid": p["id"], "created": p["created"], "kind": p["kind"], "nets": nets,
                       "title": p["title"] or p["text"].split("\n")[0], "text": p["text"], "_ids": ids, "draft": p["draft"]})
+        if p["kind"] == "photo" and nets:
+            refs = {receipts.get((p["id"], p["brand"], n["n"])) for n in nets}
+            if len(refs) == 1 and None not in refs:
+                posts[-1]["carousel"] = refs.pop()
     # published posts that only the statistics know: one post = the networks that went out within 25 minutes of each other
     loose = collections.defaultdict(list)
     for (net, pid), r in stats.items():

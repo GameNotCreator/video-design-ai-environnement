@@ -1,9 +1,9 @@
 {
  "read_at": {
-  "Welockin": "2026-12-24T09:06",
-  "Welockin4": "2026-12-24T09:06",
-  "Welockin2": "2026-12-24T09:06",
-  "Welockin3": "2026-12-24T09:06"
+  "Welockin": "2026-12-24T20:28",
+  "Welockin4": "2026-12-24T20:28",
+  "Welockin2": "2026-12-24T20:28",
+  "Welockin3": "2026-12-24T20:28"
  },
  "posts": [
   {
@@ -2734,19 +2734,54 @@
    "networks": [
     {
      "network": "instagram",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/reel/DhU8rZnhGu_/"
     },
     {
      "network": "tiktok",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.tiktok.com/@study_lock.in/video/7722809653511949575"
     },
     {
      "network": "youtube",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.youtube.com/shorts/c4Rsej37UcY"
     }
    ],
    "title": "Someone wants your spot. Same exam, same grade",
    "text": "Same exam. Same grade. One spot.\nWhich break are you on right now? (welock.in)\n\n#studytok #examseason #focus #studymotivation"
+  },
+  {
+   "id": 484021835,
+   "brand": "Welockin",
+   "time": "2026-12-24T12:20",
+   "created": "2026-12-24T12:03",
+   "draft": false,
+   "kind": "video",
+   "networks": [
+    {
+     "network": "facebook",
+     "status": "PUBLISHED",
+     "url": "https://facebook.com/reel/4760980244188379"
+    },
+    {
+     "network": "instagram",
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/reel/DhVFTBcimTk/"
+    },
+    {
+     "network": "tiktok",
+     "status": "PUBLISHED",
+     "url": "https://www.tiktok.com/@welockin.study/video/7722829095779749153"
+    },
+    {
+     "network": "youtube",
+     "status": "PUBLISHED",
+     "url": "https://www.youtube.com/shorts/6nUc1wjaGgk"
+    }
+   ],
+   "title": "How I stop scrolling before finals",
+   "text": "Tag the friend whose screen time beats their study time.\n\nExams in January? Lock your apps before you start revising. With hard lock-in on, there's no way out until the timer ends. Free to download: welock.in\n\n#studytok #exams #screentime #lockin #focus"
   },
   {
    "id": 481440737,
@@ -2758,15 +2793,18 @@
    "networks": [
     {
      "network": "instagram",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/reel/DhVKWZxM746/"
     },
     {
      "network": "tiktok",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.tiktok.com/@welockin.korea/video/7722840466051386645"
     },
     {
      "network": "youtube",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.youtube.com/shorts/4qqTWX0QUg0"
     }
    ],
    "title": "Someone paid for these hours",
@@ -2782,7 +2820,8 @@
    "networks": [
     {
      "network": "tiktok",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.tiktok.com/@welockin.study/video/7722903152831384871"
     }
    ],
    "title": "",
@@ -2798,15 +2837,18 @@
    "networks": [
     {
      "network": "instagram",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/reel/DhVmOJwipYF/"
     },
     {
      "network": "tiktok",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.tiktok.com/@mystudyskills.ita/video/7722903131985579286"
     },
     {
      "network": "youtube",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.youtube.com/shorts/6oWcJ91xqMM"
     }
    ],
    "title": "EPFL has the top spot. For now",
@@ -2822,15 +2864,17 @@
    "networks": [
     {
      "network": "instagram",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/reel/DhVzmiQhBLt/"
     },
     {
      "network": "tiktok",
-     "status": "PENDING"
+     "status": "AWAITING_CONFIRMATION"
     },
     {
      "network": "youtube",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.youtube.com/shorts/FjXHRja_1Hw"
     }
    ],
    "title": "Keep your apps. Lose the scrolling.",
@@ -2859,6 +2903,26 @@
    ],
    "title": "What doomscrolling does to your brain, in 14 slides",
    "text": "attempt 3 at the same sentence and I still couldn't tell you what Dickens wants from me.\nwhich slide are you? I'm the \"I deleted it\" week. Tuesday, specifically. welock.in\n\n#studytok #popcornbrain #studytips #focus #doomscrolling"
+  },
+  {
+   "id": 484154041,
+   "brand": "Welockin",
+   "time": "2026-12-24T21:10",
+   "created": "2026-12-24T13:48",
+   "draft": false,
+   "kind": "photo",
+   "networks": [
+    {
+     "network": "facebook",
+     "status": "PENDING"
+    },
+    {
+     "network": "tiktok",
+     "status": "PENDING"
+    }
+   ],
+   "title": "",
+   "text": "Save this for your first exam in January.\n\nOne past paper, one question, 25 minutes. WeLockIn blocks the apps you pick while you work on it. Free to download: welock.in\n\n#studytok #exams #revision #studytips #lockin"
   },
   {
    "id": 475269645,
@@ -3029,6 +3093,22 @@
    "text": "what number are you on right now?\nI said \"last one\" 46 videos ago, it was 2:47 am and I had a 9 am lecture. so yeah. welock.in\n\n#studytok #doomscrolling #popcornbrain #screentime #focus"
   },
   {
+   "id": 484154158,
+   "brand": "Welockin",
+   "time": "2026-12-25T09:00",
+   "created": "2026-12-24T13:48",
+   "draft": false,
+   "kind": "photo",
+   "networks": [
+    {
+     "network": "instagram",
+     "status": "PENDING"
+    }
+   ],
+   "title": "",
+   "text": "Save this for your first exam in January.\n\nOne past paper, one question, 25 minutes. WeLockIn blocks the apps you pick while you work on it. Free to download: welock.in\n\n#studytok #exams #revision #studytips #lockin"
+  },
+  {
    "id": 481440446,
    "brand": "Welockin4",
    "time": "2026-12-25T09:00",
@@ -3121,6 +3201,34 @@
    "text": "day 1: deleted. day 2: downloaded again. sound familiar?\nyour apps can stay. they just stay locked until the timer ends. welock.in\n\n#studytok #doomscrolling #studymemes #popcornbrain #focus"
   },
   {
+   "id": 484024419,
+   "brand": "Welockin",
+   "time": "2026-12-25T13:05",
+   "created": "2026-12-24T12:05",
+   "draft": false,
+   "kind": "video",
+   "networks": [
+    {
+     "network": "facebook",
+     "status": "PENDING"
+    },
+    {
+     "network": "instagram",
+     "status": "PENDING"
+    },
+    {
+     "network": "tiktok",
+     "status": "PENDING"
+    },
+    {
+     "network": "youtube",
+     "status": "PENDING"
+    }
+   ],
+   "title": "I pay thousands to watch TikTok",
+   "text": "Tag the friend paying thousands to watch TikTok.\n\nBlock the apps, start the timer, show up for what you paid for. Free to download: welock.in\n\n#unilife #studytok #tuition #doomscrolling #lockin"
+  },
+  {
    "id": 481451981,
    "brand": "Welockin",
    "time": "2026-12-25T17:00",
@@ -3165,6 +3273,38 @@
    "text": "A short tour of my attention span. The lion is winning.\nWhich painting are you at 11 p.m.? WeLockIn locks your apps until the timer ends, free: welock.in\n\n#studytok #doomscrolling #focus #studentlife"
   },
   {
+   "id": 484697159,
+   "brand": "Welockin2",
+   "time": "2026-12-25T18:00",
+   "created": "2026-12-24T20:28",
+   "draft": false,
+   "kind": "photo",
+   "networks": [
+    {
+     "network": "instagram",
+     "status": "PENDING"
+    }
+   ],
+   "title": "",
+   "text": "You’ve sampled piano, jazz and a thunderstorm in a tent. Still on the first line?\n\nChoose one sound and put your phone in your bag. Get to the next heading before you touch the music again.\n\nTry the rain sound in WeLockIn for your next reading session at welock.in\n\n#StudyPlaylist #RevisionTips #UniLife"
+  },
+  {
+   "id": 484697312,
+   "brand": "Welockin2",
+   "time": "2026-12-25T18:00",
+   "created": "2026-12-24T20:28",
+   "draft": false,
+   "kind": "photo",
+   "networks": [
+    {
+     "network": "tiktok",
+     "status": "PENDING"
+    }
+   ],
+   "title": "",
+   "text": "You’ve sampled piano, jazz and a thunderstorm in a tent. Still on the first line?\n\nChoose one sound and put your phone in your bag. Get to the next heading before you touch the music again.\n\nTry the rain sound in WeLockIn for your next reading session at welock.in\n\n#StudyPlaylist #RevisionTips #UniLife"
+  },
+  {
    "id": 481441675,
    "brand": "Welockin3",
    "time": "2026-12-25T19:00",
@@ -3187,6 +3327,30 @@
    ],
    "title": "A lock I can't open myself",
    "text": "Some apps need a lock you can't open yourself.\nGive the code to the friend who will say no. If gambling is hurting you, talk to someone you trust as well. welock.in\n\n#selfcontrol #accountability #habits #exams"
+  },
+  {
+   "id": 484024489,
+   "brand": "Welockin",
+   "time": "2026-12-25T21:00",
+   "created": "2026-12-24T12:05",
+   "draft": false,
+   "kind": "photo",
+   "networks": [
+    {
+     "network": "facebook",
+     "status": "PENDING"
+    },
+    {
+     "network": "instagram",
+     "status": "PENDING"
+    },
+    {
+     "network": "tiktok",
+     "status": "PENDING"
+    }
+   ],
+   "title": "",
+   "text": "Save this for tonight: 50 minutes, one past paper.\n\n25 to have a go, 5 off, 20 to mark it. Your apps stay blocked until the break, then again when it ends. Free to download: welock.in\n\n#studytok #exams #pastpapers #studytips #lockin"
   },
   {
    "id": 481441148,
@@ -3415,6 +3579,34 @@
    ],
    "title": "My study plan lasted one day",
    "text": "Day 1 of the study plan looks great. Day 2 is where mine goes to die.\nWhat day do you usually quit? Free on iPhone, Mac and Windows: welock.in\n\n#studyplan #finals #studywithme #procrastination"
+  },
+  {
+   "id": 484024595,
+   "brand": "Welockin",
+   "time": "2026-12-26T13:15",
+   "created": "2026-12-24T12:05",
+   "draft": false,
+   "kind": "video",
+   "networks": [
+    {
+     "network": "facebook",
+     "status": "PENDING"
+    },
+    {
+     "network": "instagram",
+     "status": "PENDING"
+    },
+    {
+     "network": "tiktok",
+     "status": "PENDING"
+    },
+    {
+     "network": "youtube",
+     "status": "PENDING"
+    }
+   ],
+   "title": "Do you have popcorn brain?",
+   "text": "Tag the friend who can't finish a page without checking their phone.\n\nYour apps stay. The scrolling stops when the timer starts. Free to download: welock.in\n\n#studytok #popcornbrain #doomscrolling #focus #screentime\n\nPhotos via Flickr, CC BY 2.0, cropped and regraded: Leszek Kozlowski, Charles D P Miller, jaido2012, esyckr, Emmanuel Zensz, martingreffe, Simon Li, El Garro, Mark Zastrow, Region Västerbotten, Anthony Crider, Frugan."
   },
   {
    "id": 481452123,

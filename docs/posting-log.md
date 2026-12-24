@@ -1030,3 +1030,14 @@ carrousel à venir, rien à mettre en brouillon. Le 481888619 est en erreur et n
 | 2026-12-24 05:00 | video-172 v1 | Welockin2 | 481440595 | https://www.instagram.com/reel/DhUTGayCG5x/ , https://www.tiktok.com/@welockin.korea/video/7722716106988801301 ; **YouTube en erreur** (quota) |
 | 2026-12-24 09:00 | video-160 v1 | Welockin | 481439794 | https://www.tiktok.com/@welockin.study/video/7722777980581252391 , https://www.youtube.com/shorts/p3R6AR0sZhg |
 | 2026-12-24 09:00 | video-155 v4 | Welockin4 | 481440239 | https://www.instagram.com/reel/DhUuk2thKFE/ , https://www.tiktok.com/@mystudyskills.ita/video/7722778176572640534 |
+
+### 24/12/2026 · Diaporamas de 18 h, heure de Zurich
+
+Programmations confirmées dans Metricool pour la même création sur les deux réseaux de Welockin2. Le mode automatique des marques secondaires s’applique à C034 v1. Les trois JPEG sont issus du commit `839ccf2de862b5118af7d083eda81d32bd7950c9`. Les vidéos voisines sont à 13 h et 21 h.
+
+| Date à Zurich | Marque | Carrousel | Réseau | Identifiant Metricool | État lors du contrôle |
+|---|---|---|---|---|---|
+| 25/12/2026 18:00 | Welockin2 | C034 v1 | Instagram | [484697159](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=2456543750829787396) | Programmé |
+| 25/12/2026 18:00 | Welockin2 | C034 v1 | TikTok | [484697312](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-8861215774278335916) | Programmé |
+
+Au contrôle du 24/12 au soir, les vidéos de Welockin3 à 19 h et de Welockin4 à 17 h bloquent le 25/12 à 18 h. Relire le calendrier avant toute programmation. Sur Welockin, les entrées photo 484154041, 484154158 et 484024489 ont des titres ou médias associés aux sujets de C021 et C022 v1. Ces versions restent refusées au registre. Ne pas déduire une validation de ces entrées.
