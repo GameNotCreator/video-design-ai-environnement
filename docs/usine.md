@@ -53,7 +53,8 @@ Quand deux textes se contredisent, le premier de la liste gagne :
 | Écart minimal | jamais moins de 3 h entre deux posts d'un même compte, posts du client compris | 02/12 | §0 |
 | Une vidéo, une marque | jamais la même vidéo sur deux marques ; une version différente, seulement si le client choisit | 18/12 | `docs/validation.md` |
 | Carrousels et photos | **aucun, sur aucune marque**, sans un oui du client pour ce carrousel précis. En voir un dans la file = le passer en brouillon tout de suite et le lui dire | 23/12 | `docs/strategie.md` §0m |
-| Instagram et Facebook officiels | **rien** : ni post, ni commentaire (compte `welock.in`, page Welockin) | 14/12 | §0f |
+| Instagram et Facebook officiels | **fermés, sauf les posts que le client nomme.** Ouverts le 24/12 pour les 5 posts de la campagne Meta ; pour tout autre, demander | 14/12, 24/12 | §0f, §0n |
+| Posts nommés par le client « maintenant » | on les glisse entre ceux de la file, 4 h d'écart, jamais plusieurs d'un coup (« ça peut nous shadowban ») | 24/12 | §0n |
 | Langue | anglais par défaut. Français : seulement le TikTok de Welockin, et le TikTok et l'Instagram de Welockin4, aux créneaux de jour (09:00, 17:00) ; **jamais sur YouTube** | 23/12 | §0i |
 | Marque Welockin3 | tout en anglais | 17/12 | `docs/validation.md` |
 | Style | le client envoie un reel ou un clip : on suit sa demande. Sinon 2.5D pixel art (`hd-2d`) | 12/12, 22/12 | §5 |

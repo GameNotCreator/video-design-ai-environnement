@@ -16,6 +16,9 @@ import os
 import re
 import sys
 
+# Instagram and Facebook of the main brand stay closed (14/12) except for the versions the client named: docs/strategie.md §0n
+OFFICIAL_OK = {"video-195 v3a", "video-162 v3", "video-168 v2"}
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 STATUSES = ("pas accepté", "accepted", "refusé", "remplacée", "pas faite")
 BRANDS = ("Welockin4", "Welockin3", "Welockin2", "Welockin")
@@ -119,7 +122,7 @@ def check_register(reg):
         if n >= ONE_BRAND_FROM and len(brands) > 1:
             errors.append(f"{who}: programmée sur {len(brands)} marques ({', '.join(brands)}), une seule est permise (18/12)")
         for part in when.split(";"):
-            if brands_of(part) == ["Welockin"] and re.search(r"Instagram|Facebook", part):
+            if brands_of(part) == ["Welockin"] and re.search(r"Instagram|Facebook", part) and who not in OFFICIAL_OK:
                 errors.append(f"{who}: Instagram ou Facebook officiels interdits (14/12) : {part.strip()}")
             if n >= REGISTER_FROM and re.search(r"\(FR\b|, FR\b", title) and "YouTube" in part:
                 errors.append(f"{who}: vidéo en français programmée sur YouTube : {part.strip()}")

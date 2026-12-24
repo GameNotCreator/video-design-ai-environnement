@@ -1014,3 +1014,17 @@ Liens publics des posts des 22 et 23/12 :
 Le client : « Arrête la publication de carrousel aussi, c'est sans mon accord ». Les posts 479941982 (22/12), 481888533 et 481888619 (23/12), notés plus haut
 comme les siens, viennent d'un autre outil connecté à son Metricool (`docs/strategie.md` §0m). File relue sur les 4 marques jusqu'au 28/02 : aucun
 carrousel à venir, rien à mettre en brouillon. Le 481888619 est en erreur et ne partira pas.
+
+### 24/12 (12:05) : les 5 posts de la campagne Meta, en organique (demande du client, `docs/strategie.md` §0n)
+
+| Date (Zurich) | Post | Marque | Réseaux | Id | Lien |
+|---|---|---|---|---|---|
+| 2026-12-24 12:20 | video-195 v3a | Welockin (8360223) | Instagram Reel + Facebook Reel + TikTok + YouTube Short | 484021835 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-7430908136381462685 |
+| 2026-12-24 21:10 | carrousel UK 01 (JPEG) | Welockin (8360223) | Instagram + Facebook + TikTok photo | 484024332 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=3500376445622241820 |
+| 2026-12-25 13:05 | video-162 v3 | Welockin (8360223) | Instagram Reel + Facebook Reel + TikTok + YouTube Short | 484024419 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-151564713614490047 |
+| 2026-12-25 21:00 | carrousel UK 02 (JPEG) | Welockin (8360223) | Instagram + Facebook + TikTok photo | 484024489 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=5694616264314867504 |
+| 2026-12-26 13:15 | video-168 v2 | Welockin (8360223) | Instagram Reel + Facebook Reel + TikTok + YouTube Short | 484024595 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-4636822534910754661 |
+
+- Contenu IA déclaré sur 162, 168 et les deux carrousels ; pas sur la 195 (personne réelle). La 168 cite ses photographes (CC BY 2.0) dans sa légende.
+- Vu en relisant la file : video du 24/12 01:00 (481439646) publiée sur TikTok, en erreur sur YouTube (« Quota exceeded […] Video Uploads per day », quota de Metricool).
+

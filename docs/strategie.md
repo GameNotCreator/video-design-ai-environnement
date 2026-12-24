@@ -6,11 +6,12 @@ demande la plus récente l'emporte sur les plus anciennes.
 
 | § | Demande | État au 23/12/2026 |
 |---|---|---|
+| 0n | les pubs Meta aussi en organique sur les comptes principaux, espacées (24/12) | **en vigueur**, pour ces 5 posts |
 | 0m | plus aucun carrousel sans accord (23/12) | **en vigueur** |
 | 0l | instructions refaites, branches réunies, skills Meta Ads, Pinterest (23/12) | **en vigueur** |
 | 0j | appli payante, gratuite à installer (23/12) | **en vigueur** |
 | 0i | 3 vidéos par jour et par marque, une toutes les 8 h (23/12) | **en vigueur** |
-| 0f | plus rien sur l'Instagram et le Facebook officiels (14/12) | **en vigueur** |
+| 0f | plus rien sur l'Instagram et le Facebook officiels (14/12) | en vigueur, sauf les posts que le client nomme (0n) |
 | 0g | 4 marques, une vidéo par marque, accord avant de programmer (15 et 18/12) | en vigueur, sauf la cadence de 12 h (0i) |
 | 0 | au moins 3 h entre deux posts d'un compte (02/12) | en vigueur ; ses créneaux sont remplacés (0i) |
 | 0d | montrer la vidéo avant de la programmer (12/12) | en vigueur, précisé par 0g |
@@ -20,6 +21,15 @@ demande la plus récente l'emporte sur les plus anciennes.
 | 0b | 3 vidéos FR par jour au maximum, 08:00, 14:00, 21:00 (09/12) | remplacée par 0i |
 | 1, 1b, 2, 3 | demandes des 01 et 07/12, calendrier, comptes | historique, sauf « jamais les comptes perso » et « jamais nommer un concurrent » |
 | 4 à 7 | Metricool Starter, concurrents, mesure, LinkedIn | méthode toujours utile ; heures et comptes : `docs/usine.md` |
+
+## 0n. Demande du 24/12 (midi) : les pubs Meta aussi en organique
+
+> « Sur le compte principal, TikTok, Facebook, YouTube, Instagram, est-ce qu'on peut poster les posts qu'on a mis en ads ? […] Et si oui, planifier leur poste. »
+> « les poste pas tous d'un coup parce que sinon ça peut nous shadowban […] tu les postes par exemple un maintenant, un dans 4 heures, un dans 5 heures »
+
+- Cinq posts sur la marque Welockin, Instagram et Facebook officiels compris : 195 v3a, carrousel UK 01, 162 v3, carrousel UK 02, 168 v2. C'est son oui pour ces
+  deux carrousels précis. Rien d'autre ne s'ouvre sur l'Instagram et le Facebook officiels.
+- Glissés entre les posts déjà prévus sur TikTok et YouTube, 4 h d'écart, pas la nuit.
 
 ## 0m. Demande du 23/12 (soir, prioritaire) : plus aucun carrousel sans accord
 
