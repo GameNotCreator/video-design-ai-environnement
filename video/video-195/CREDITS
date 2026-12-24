@@ -4,6 +4,9 @@ Footage and voice
 - The client's own video (sent on 23/12/2026). assets/clean.mp4 = the finished cut and voice, without text. The raw file is not
   in the repo: it shows contact names in the app switcher.
 
+- Person on camera: a real person hired by the client, signed agreement to publish kept by the client, who confirms that this person really uses
+  WeLockIn (24/12/2026). For paid ads the client still checks that the agreement covers paid use, and for how long.
+
 Fonts (SIL Open Font License 1.1, licence texts in fonts/)
 - Figtree — Erik Kennedy. Inter — The Inter Project Authors. Source: https://github.com/google/fonts/tree/main/ofl
 

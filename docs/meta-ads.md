@@ -16,9 +16,9 @@ contredisent cette page, cette page gagne.
 - **Rien n'est lancé.** Le client doit d'abord donner ce qui manque : voir §12.
 - **Décidé par le client (23/12 au soir)** : première campagne au **Royaume-Uni**, en anglais, créée à la main dans le Gestionnaire de publicités.
   Sélection : 195 v1c, 162 v1, 155 v1, 168 v2 (pour la pub seulement). Aucune n'est utilisable telle quelle, voir §10. Budget, textes et dates :
-  proposés, pas encore validés.
-- **Mesure (vérifié le 23/12)** : aucun pixel Meta sur welock.in, aucun SDK Meta dans l'appli iPhone. Le pixel est créé chez Meta, son installation
-  sur le site est en cours dans le dépôt de la landing page. Sans SDK, Meta ne voit pas les installations iPhone.
+  fixés avec le client le 24/12, hors dépôt. Départ avec les 3 versions pub de la 195 (v3a, v3b, v3c) ; la 168 est à corriger, la 155 et la 162 à refilmer.
+- **Mesure (vérifié le 24/12)** : pixel Meta en ligne sur welock.in, après accord du visiteur seulement ; `PageView` par page et `Lead` au clic sur un
+  téléchargement (`content_name` : ios, macos, windows), reçus par Meta. Aucun SDK Meta dans l'appli iPhone : Meta ne voit pas les installations.
 
 ## 1. L'argent : règles absolues
 
@@ -282,7 +282,7 @@ Une pub est relue par Meta et engage la marque : plus strict qu'un post. **Cinq 
 | Vidéo | Son | Avant une pub |
 |---|---|---|
 | L'annonce du client « OUT and FREE » (son post TikTok) | à lui de confirmer | la preuve qu'une annonce simple marche, mais « FREE » n'est plus vrai depuis le 23/12 : en refaire une version juste (« Free to download ») |
-| **video-195** (8 titres) | voix seule | à 9 s, l'écran d'accueil montre des applis personnelles (rencontres, santé, banque) : à masquer, dans les 8 versions. « With Christmas and New Year's coming up » : à couper. Accord écrit de la personne filmée |
+| **video-195** (8 titres) | voix seule | à 9 s, l'écran d'accueil montre des applis personnelles (rencontres, santé, banque) : à masquer, dans les 8 versions. « With Christmas and New Year's coming up » : à couper. **Fait dans les v3a, v3b, v3c.** Accord signé de la personne, gardé par le client |
 | video-168 v2 | musique originale | retirer « Doctors have a new name… » et le titre « do you have popcorn brain? » ; montage calqué sur la pub d'une autre marque |
 | video-155 v1, 162 v1 | instrumentales commerciales | mix sans musique ; 155 : fin « Free on iPhone… » à refaire ; 162 : gros mot à couper, euros à changer pour le Royaume-Uni ; une personne IA y raconte son expérience : à refilmer avec un vrai utilisateur (§10.5) |
 | video-183 | musique originale | retirer « Doctors have a new name… » ; montage calqué sur la pub d'une autre marque |
