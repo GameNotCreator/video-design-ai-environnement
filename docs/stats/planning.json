@@ -1,9 +1,9 @@
 {
  "read_at": {
-  "Welockin": "2026-12-24T20:28",
-  "Welockin4": "2026-12-24T20:28",
-  "Welockin2": "2026-12-24T20:28",
-  "Welockin3": "2026-12-24T20:28"
+  "Welockin": "2026-12-24T21:09",
+  "Welockin4": "2026-12-24T21:09",
+  "Welockin2": "2026-12-24T21:09",
+  "Welockin3": "2026-12-24T21:09"
  },
  "posts": [
   {
@@ -2538,8 +2538,7 @@
     },
     {
      "network": "tiktok",
-     "status": "PUBLISHED",
-     "url": "https://www.tiktok.com/@mystudyskills.ita/video/7722654902178024726"
+     "status": "PUBLISHED"
     },
     {
      "network": "youtube",
@@ -2693,8 +2692,7 @@
     },
     {
      "network": "tiktok",
-     "status": "PUBLISHED",
-     "url": "https://www.tiktok.com/@mystudyskills.ita/video/7722778176572640534"
+     "status": "PUBLISHED"
     }
    ],
    "title": "",
@@ -2842,8 +2840,7 @@
     },
     {
      "network": "tiktok",
-     "status": "PUBLISHED",
-     "url": "https://www.tiktok.com/@mystudyskills.ita/video/7722903131985579286"
+     "status": "PUBLISHED"
     },
     {
      "network": "youtube",
@@ -2869,7 +2866,8 @@
     },
     {
      "network": "tiktok",
-     "status": "AWAITING_CONFIRMATION"
+     "status": "PUBLISHED",
+     "url": "https://www.tiktok.com/@study_lock.in/video/7722933555604606214"
     },
     {
      "network": "youtube",
@@ -2881,11 +2879,11 @@
    "text": "be honest. how many times have you deleted TikTok on a Sunday night and had it back by Monday lunch?\nyou can keep it. you can keep all 10 of them! they just stay locked until your timer hits zero. welock.in\n\n#studytok #popcornbrain #doomscrolling #focus #screentime"
   },
   {
-   "id": 481440813,
+   "id": 484709083,
    "brand": "Welockin2",
    "time": "2026-12-24T21:00",
-   "created": "2026-12-23T00:16",
-   "draft": false,
+   "created": "2026-12-24T20:38",
+   "draft": true,
    "kind": "video",
    "networks": [
     {
@@ -2905,11 +2903,11 @@
    "text": "attempt 3 at the same sentence and I still couldn't tell you what Dickens wants from me.\nwhich slide are you? I'm the \"I deleted it\" week. Tuesday, specifically. welock.in\n\n#studytok #popcornbrain #studytips #focus #doomscrolling"
   },
   {
-   "id": 484154041,
+   "id": 484709138,
    "brand": "Welockin",
    "time": "2026-12-24T21:10",
-   "created": "2026-12-24T13:48",
-   "draft": false,
+   "created": "2026-12-24T20:38",
+   "draft": true,
    "kind": "photo",
    "networks": [
     {
@@ -2949,50 +2947,6 @@
    "text": "Be honest: how many Mondays have you said \"this week I leave my comfort zone\"?\n\nIt's not the hot pan that hurts. It's staying exactly where you are at 2 AM because the feed feels safe. Lock your phone for 60 minutes and go do the hard thing: WeLockIn locks the apps that pull you away, and nothing turns it off before the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in\n\n#studytok #discipline #comfortzone #lockin #selfimprovement"
   },
   {
-   "id": 481439993,
-   "brand": "Welockin",
-   "time": "2026-12-25T01:00",
-   "created": "2026-12-23T00:16",
-   "draft": false,
-   "kind": "video",
-   "networks": [
-    {
-     "network": "tiktok",
-     "status": "PENDING"
-    },
-    {
-     "network": "youtube",
-     "status": "PENDING"
-    }
-   ],
-   "title": "Nobody covers for Leo",
-   "text": "Rule number one of the study group: nobody covers for Leo.\nSame timer for everyone, and the group knows who tried to leave. Free: welock.in\n\n#studygroup #studywithme #finals #library"
-  },
-  {
-   "id": 481440363,
-   "brand": "Welockin4",
-   "time": "2026-12-25T01:00",
-   "created": "2026-12-23T00:16",
-   "draft": false,
-   "kind": "video",
-   "networks": [
-    {
-     "network": "instagram",
-     "status": "PENDING"
-    },
-    {
-     "network": "tiktok",
-     "status": "PENDING"
-    },
-    {
-     "network": "youtube",
-     "status": "PENDING"
-    }
-   ],
-   "title": "POV: you open a book after 4 hours of TikTok",
-   "text": "Which one are you at 11 pm? I'm the red panda.\nYou keep the apps, they just stay locked until the timer ends. Free to download: welock.in\n\n#doomscrolling #studymemes #studytok #focus"
-  },
-  {
    "id": 470308317,
    "brand": "Welockin",
    "time": "2026-12-25T02:00",
@@ -3007,30 +2961,6 @@
    ],
    "title": "Same chessboard, two Sundays. Top or bottom?",
    "text": "Top or bottom? Tag the one who taught you chess.\n\nEvery Sunday, his grandpa sets up the chessboard and asks for a game. Upstairs, he scrolls and Grandpa ends up putting the board away. Downstairs, he locked his phone, they played every Sunday and a month later he wins by checkmate. WeLockIn blocks the apps that distract you, and nothing turns it off before the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in\n\n#studytok #college #chess #grandpa #lockin"
-  },
-  {
-   "id": 481441577,
-   "brand": "Welockin3",
-   "time": "2026-12-25T03:00",
-   "created": "2026-12-23T00:17",
-   "draft": false,
-   "kind": "video",
-   "networks": [
-    {
-     "network": "instagram",
-     "status": "PENDING"
-    },
-    {
-     "network": "tiktok",
-     "status": "PENDING"
-    },
-    {
-     "network": "youtube",
-     "status": "PENDING"
-    }
-   ],
-   "title": "Every study group has a Leo",
-   "text": "Every study group has a Leo.\nWho's yours? (The app: welock.in)\n\n#studytok #studygroup #focus #finals"
   },
   {
    "id": 470308369,
@@ -3049,10 +2979,26 @@
    "text": "Top or bottom? Tag the one who was in the stands for you.\n\nHis dad, a goalkeeper for 25 years, plays his last game and asks him to come. Upstairs, he scrolls on the bench and misses all three saves. Downstairs, he locked his phone, cheered every save and his dad gave him his gloves. WeLockIn blocks the apps that distract you, and nothing turns it off before the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in\n\n#studytok #college #soccer #dad #lockin"
   },
   {
-   "id": 481440913,
+   "id": 484711164,
+   "brand": "Welockin",
+   "time": "2026-12-25T09:00",
+   "created": "2026-12-24T20:40",
+   "draft": true,
+   "kind": "photo",
+   "networks": [
+    {
+     "network": "instagram",
+     "status": "PENDING"
+    }
+   ],
+   "title": "",
+   "text": "Save this for your first exam in January.\n\nOne past paper, one question, 25 minutes. WeLockIn blocks the apps you pick while you work on it. Free to download: welock.in\n\n#studytok #exams #revision #studytips #lockin"
+  },
+  {
+   "id": 484724595,
    "brand": "Welockin2",
-   "time": "2026-12-25T05:00",
-   "created": "2026-12-23T00:17",
+   "time": "2026-12-25T10:00",
+   "created": "2026-12-24T20:52",
    "draft": false,
    "kind": "video",
    "networks": [
@@ -3073,13 +3019,17 @@
    "text": "Tag the friend who checks the ranking before their grades.\nEvery hour you lock in counts for your school. Free to download: welock.in\n\n#university #studentlife #studytok #ranking"
   },
   {
-   "id": 481440056,
-   "brand": "Welockin",
-   "time": "2026-12-25T09:00",
-   "created": "2026-12-23T00:16",
+   "id": 484725060,
+   "brand": "Welockin3",
+   "time": "2026-12-25T10:00",
+   "created": "2026-12-24T20:52",
    "draft": false,
    "kind": "video",
    "networks": [
+    {
+     "network": "instagram",
+     "status": "PENDING"
+    },
     {
      "network": "tiktok",
      "status": "PENDING"
@@ -3089,30 +3039,14 @@
      "status": "PENDING"
     }
    ],
-   "title": "47 videos since \"last one\"",
-   "text": "what number are you on right now?\nI said \"last one\" 46 videos ago, it was 2:47 am and I had a 9 am lecture. so yeah. welock.in\n\n#studytok #doomscrolling #popcornbrain #screentime #focus"
+   "title": "Every study group has a Leo",
+   "text": "Every study group has a Leo.\nWho's yours? (The app: welock.in)\n\n#studytok #studygroup #focus #finals"
   },
   {
-   "id": 484154158,
-   "brand": "Welockin",
-   "time": "2026-12-25T09:00",
-   "created": "2026-12-24T13:48",
-   "draft": false,
-   "kind": "photo",
-   "networks": [
-    {
-     "network": "instagram",
-     "status": "PENDING"
-    }
-   ],
-   "title": "",
-   "text": "Save this for your first exam in January.\n\nOne past paper, one question, 25 minutes. WeLockIn blocks the apps you pick while you work on it. Free to download: welock.in\n\n#studytok #exams #revision #studytips #lockin"
-  },
-  {
-   "id": 481440446,
+   "id": 484725519,
    "brand": "Welockin4",
-   "time": "2026-12-25T09:00",
-   "created": "2026-12-23T00:16",
+   "time": "2026-12-25T10:00",
+   "created": "2026-12-24T20:52",
    "draft": false,
    "kind": "video",
    "networks": [
@@ -3121,12 +3055,12 @@
      "status": "PENDING"
     },
     {
-     "network": "tiktok",
+     "network": "youtube",
      "status": "PENDING"
     }
    ],
-   "title": "",
-   "text": "« J'ai pas le temps » : la phrase que ton temps d'écran ne confirme pas.\nRegarde le chiffre de ce soir et écris-le en commentaire. Gratuit : welock.in\n\n#tempsdecran #procrastination #etudiante #organisation"
+   "title": "POV: you open a book after 4 hours of TikTok",
+   "text": "Which one are you at 11 pm? I'm the red panda.\nYou keep the apps, they just stay locked until the timer ends. Free to download: welock.in\n\n#doomscrolling #studymemes #studytok #focus"
   },
   {
    "id": 475269775,
@@ -3151,126 +3085,6 @@
    ],
    "title": "Who starts at 11:09?",
    "text": "Be honest: what time did you tell yourself you'd start tonight? 11:15? 12?\nWe've all moved it 4 times. 11:15, 11:30, 11:45, then 12. And you wake up 10 minutes before the exam. So next time you look at that clock, lock your phone for 60 minutes and lock in: WeLockIn can't be turned off until the timer ends, on iPhone, Mac or Windows. welock.in\n\n#studytok #lockin #procrastination #studentlife #productivity"
-  },
-  {
-   "id": 481441629,
-   "brand": "Welockin3",
-   "time": "2026-12-25T11:00",
-   "created": "2026-12-23T00:17",
-   "draft": false,
-   "kind": "video",
-   "networks": [
-    {
-     "network": "instagram",
-     "status": "PENDING"
-    },
-    {
-     "network": "tiktok",
-     "status": "PENDING"
-    },
-    {
-     "network": "youtube",
-     "status": "PENDING"
-    }
-   ],
-   "title": "Doomscrolling is cooking your brain",
-   "text": "How many reels deep are you right now? Be honest.\nTimer on, apps locked, phone and laptop too. Free to download: welock.in\n\n#popcornbrain #doomscrolling #studytok #focus"
-  },
-  {
-   "id": 481441029,
-   "brand": "Welockin2",
-   "time": "2026-12-25T13:00",
-   "created": "2026-12-23T00:17",
-   "draft": false,
-   "kind": "video",
-   "networks": [
-    {
-     "network": "instagram",
-     "status": "PENDING"
-    },
-    {
-     "network": "tiktok",
-     "status": "PENDING"
-    },
-    {
-     "network": "youtube",
-     "status": "PENDING"
-    }
-   ],
-   "title": "Deleting the apps won't save you",
-   "text": "day 1: deleted. day 2: downloaded again. sound familiar?\nyour apps can stay. they just stay locked until the timer ends. welock.in\n\n#studytok #doomscrolling #studymemes #popcornbrain #focus"
-  },
-  {
-   "id": 484024419,
-   "brand": "Welockin",
-   "time": "2026-12-25T13:05",
-   "created": "2026-12-24T12:05",
-   "draft": false,
-   "kind": "video",
-   "networks": [
-    {
-     "network": "facebook",
-     "status": "PENDING"
-    },
-    {
-     "network": "instagram",
-     "status": "PENDING"
-    },
-    {
-     "network": "tiktok",
-     "status": "PENDING"
-    },
-    {
-     "network": "youtube",
-     "status": "PENDING"
-    }
-   ],
-   "title": "I pay thousands to watch TikTok",
-   "text": "Tag the friend paying thousands to watch TikTok.\n\nBlock the apps, start the timer, show up for what you paid for. Free to download: welock.in\n\n#unilife #studytok #tuition #doomscrolling #lockin"
-  },
-  {
-   "id": 481451981,
-   "brand": "Welockin",
-   "time": "2026-12-25T17:00",
-   "created": "2026-12-23T00:27",
-   "draft": false,
-   "kind": "video",
-   "networks": [
-    {
-     "network": "tiktok",
-     "status": "PENDING"
-    },
-    {
-     "network": "youtube",
-     "status": "PENDING"
-    }
-   ],
-   "title": "Who stole my semester?",
-   "text": "Last seen at 2:13 am, still scrolling. What did your phone take first: your time, your sleep or your focus?\nMine stays in a cage until my exams are over. (welock.in)\n\n#studytok #screentime #finals #focus"
-  },
-  {
-   "id": 481452045,
-   "brand": "Welockin4",
-   "time": "2026-12-25T17:00",
-   "created": "2026-12-23T00:27",
-   "draft": false,
-   "kind": "video",
-   "networks": [
-    {
-     "network": "instagram",
-     "status": "PENDING"
-    },
-    {
-     "network": "tiktok",
-     "status": "PENDING"
-    },
-    {
-     "network": "youtube",
-     "status": "PENDING"
-    }
-   ],
-   "title": "The museum of doomscrolling",
-   "text": "A short tour of my attention span. The lion is winning.\nWhich painting are you at 11 p.m.? WeLockIn locks your apps until the timer ends, free: welock.in\n\n#studytok #doomscrolling #focus #studentlife"
   },
   {
    "id": 484697159,
@@ -3305,35 +3119,11 @@
    "text": "You’ve sampled piano, jazz and a thunderstorm in a tent. Still on the first line?\n\nChoose one sound and put your phone in your bag. Get to the next heading before you touch the music again.\n\nTry the rain sound in WeLockIn for your next reading session at welock.in\n\n#StudyPlaylist #RevisionTips #UniLife"
   },
   {
-   "id": 481441675,
-   "brand": "Welockin3",
-   "time": "2026-12-25T19:00",
-   "created": "2026-12-23T00:17",
-   "draft": false,
-   "kind": "video",
-   "networks": [
-    {
-     "network": "instagram",
-     "status": "PENDING"
-    },
-    {
-     "network": "tiktok",
-     "status": "PENDING"
-    },
-    {
-     "network": "youtube",
-     "status": "PENDING"
-    }
-   ],
-   "title": "A lock I can't open myself",
-   "text": "Some apps need a lock you can't open yourself.\nGive the code to the friend who will say no. If gambling is hurting you, talk to someone you trust as well. welock.in\n\n#selfcontrol #accountability #habits #exams"
-  },
-  {
-   "id": 484024489,
+   "id": 484726707,
    "brand": "Welockin",
    "time": "2026-12-25T21:00",
-   "created": "2026-12-24T12:05",
-   "draft": false,
+   "created": "2026-12-24T20:53",
+   "draft": true,
    "kind": "photo",
    "networks": [
     {
@@ -3351,50 +3141,6 @@
    ],
    "title": "",
    "text": "Save this for tonight: 50 minutes, one past paper.\n\n25 to have a go, 5 off, 20 to mark it. Your apps stay blocked until the break, then again when it ends. Free to download: welock.in\n\n#studytok #exams #pastpapers #studytips #lockin"
-  },
-  {
-   "id": 481441148,
-   "brand": "Welockin2",
-   "time": "2026-12-25T21:00",
-   "created": "2026-12-23T00:17",
-   "draft": false,
-   "kind": "video",
-   "networks": [
-    {
-     "network": "instagram",
-     "status": "PENDING"
-    },
-    {
-     "network": "tiktok",
-     "status": "PENDING"
-    },
-    {
-     "network": "youtube",
-     "status": "PENDING"
-    }
-   ],
-   "title": "We're all dating the same toxic ex",
-   "text": "Who else needs to break up with their phone?\nTag the friend who said \"5 minutes\" two hours ago. (welock.in)\n\n#studytok #screentime #focus #finals"
-  },
-  {
-   "id": 481463107,
-   "brand": "Welockin",
-   "time": "2026-12-26T01:00",
-   "created": "2026-12-23T00:37",
-   "draft": false,
-   "kind": "video",
-   "networks": [
-    {
-     "network": "tiktok",
-     "status": "PENDING"
-    },
-    {
-     "network": "youtube",
-     "status": "PENDING"
-    }
-   ],
-   "title": "“Just 5 minutes” turned into 2 hours",
-   "text": "5 minutes in TikTok time = 2 hours in real time.\nWhat's your worst conversion rate? Lock it until the timer ends, free: welock.in\n\n#doomscrolling #screentime #studytok #focus"
   },
   {
    "id": 464969923,
@@ -3429,30 +3175,6 @@
    "text": "Tag the friend who's one swing away and still scrolling.\n\n18 things were right behind that wall: discipline, health, family, a dream life. He was 2 meters from all of it, thumb on the screen. WeLockIn locks the apps that pull you away, and nothing turns it off before the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in\n\n#studytok #discipline #focus #selfimprovement #lockin"
   },
   {
-   "id": 481441799,
-   "brand": "Welockin3",
-   "time": "2026-12-26T03:00",
-   "created": "2026-12-23T00:17",
-   "draft": false,
-   "kind": "video",
-   "networks": [
-    {
-     "network": "instagram",
-     "status": "PENDING"
-    },
-    {
-     "network": "tiktok",
-     "status": "PENDING"
-    },
-    {
-     "network": "youtube",
-     "status": "PENDING"
-    }
-   ],
-   "title": "This app won't let you doomscroll",
-   "text": "Replying to me, every single Sunday night.\nThe apps stay on your phone, the scrolling waits until the timer ends. Free to download: welock.in\n\n#doomscrolling #screentime #studytok #focus"
-  },
-  {
    "id": 470308413,
    "brand": "Welockin",
    "time": "2026-12-26T05:00",
@@ -3469,10 +3191,10 @@
    "text": "Be honest: what's the spot you've been standing on for months? One word below.\n\nIt's not a risk if you're risking the life you didn't want. WeLockIn locks the apps that keep you scrolling, and nothing turns it off before the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in\n\n#studytok #motivation #discipline #productivity #lockin"
   },
   {
-   "id": 481441232,
+   "id": 484724668,
    "brand": "Welockin2",
-   "time": "2026-12-26T05:00",
-   "created": "2026-12-23T00:17",
+   "time": "2026-12-26T10:00",
+   "created": "2026-12-24T20:52",
    "draft": false,
    "kind": "video",
    "networks": [
@@ -3489,17 +3211,21 @@
      "status": "PENDING"
     }
    ],
-   "title": "Do you have popcorn brain?",
-   "text": "popcorn brain check: when did you last read 10 pages without touching your phone?\nset a 2 hour timer in WeLockIn, pick TikTok and Instagram, and they stay shut until it hits zero. your phone and your laptop. welock.in\n\n#popcornbrain #studytok #doomscrolling #screentime #focus"
+   "title": "Deleting the apps won't save you",
+   "text": "day 1: deleted. day 2: downloaded again. sound familiar?\nyour apps can stay. they just stay locked until the timer ends. welock.in\n\n#studytok #doomscrolling #studymemes #popcornbrain #focus"
   },
   {
-   "id": 481463139,
-   "brand": "Welockin",
-   "time": "2026-12-26T09:00",
-   "created": "2026-12-23T00:37",
+   "id": 484725113,
+   "brand": "Welockin3",
+   "time": "2026-12-26T10:00",
+   "created": "2026-12-24T20:52",
    "draft": false,
    "kind": "video",
    "networks": [
+    {
+     "network": "instagram",
+     "status": "PENDING"
+    },
     {
      "network": "tiktok",
      "status": "PENDING"
@@ -3509,82 +3235,62 @@
      "status": "PENDING"
     }
    ],
-   "title": "I took the leaderboard personally",
-   "text": "It's 11 pm and I'm checking which uni has more focus hours. Normal behaviour.\nWhich school are you adding hours for tonight? Free: welock.in\n\n#university #studytok #studymotivation #focus"
+   "title": "Doomscrolling is cooking your brain",
+   "text": "How many reels deep are you right now? Be honest.\nTimer on, apps locked, phone and laptop too. Free to download: welock.in\n\n#popcornbrain #doomscrolling #studytok #focus"
   },
   {
-   "id": 481463255,
+   "id": 484725604,
    "brand": "Welockin4",
-   "time": "2026-12-26T09:00",
-   "created": "2026-12-23T00:37",
+   "time": "2026-12-26T10:00",
+   "created": "2026-12-24T20:52",
    "draft": false,
    "kind": "video",
    "networks": [
     {
      "network": "instagram",
-     "status": "PENDING"
-    },
-    {
-     "network": "tiktok",
      "status": "PENDING"
     }
    ],
    "title": "",
-   "text": "J'avais le temps. Il était sur TikTok.\nTon record de temps d'écran cette semaine ? L'app est gratuite : welock.in\n\n#tempsdecran #revisions #etudiant #studytok"
+   "text": "« J'ai pas le temps » : la phrase que ton temps d'écran ne confirme pas.\nRegarde le chiffre de ce soir et écris-le en commentaire. Gratuit : welock.in\n\n#tempsdecran #procrastination #etudiante #organisation"
   },
   {
-   "id": 481441849,
-   "brand": "Welockin3",
-   "time": "2026-12-26T11:00",
-   "created": "2026-12-23T00:17",
-   "draft": false,
-   "kind": "video",
-   "networks": [
-    {
-     "network": "instagram",
-     "status": "PENDING"
-    },
-    {
-     "network": "tiktok",
-     "status": "PENDING"
-    },
-    {
-     "network": "youtube",
-     "status": "PENDING"
-    }
-   ],
-   "title": "Discipline is overrated",
-   "text": "Discipline is overrated when the app is one tap away.\nTake the tap away for an hour and see what happens. Free: welock.in\n\n#screentime #digitaldetox #studylife #focus"
-  },
-  {
-   "id": 481441310,
-   "brand": "Welockin2",
-   "time": "2026-12-26T13:00",
-   "created": "2026-12-23T00:17",
-   "draft": false,
-   "kind": "video",
-   "networks": [
-    {
-     "network": "instagram",
-     "status": "PENDING"
-    },
-    {
-     "network": "tiktok",
-     "status": "PENDING"
-    },
-    {
-     "network": "youtube",
-     "status": "PENDING"
-    }
-   ],
-   "title": "My study plan lasted one day",
-   "text": "Day 1 of the study plan looks great. Day 2 is where mine goes to die.\nWhat day do you usually quit? Free on iPhone, Mac and Windows: welock.in\n\n#studyplan #finals #studywithme #procrastination"
-  },
-  {
-   "id": 484024595,
+   "id": 470308456,
    "brand": "Welockin",
-   "time": "2026-12-26T13:15",
-   "created": "2026-12-24T12:05",
+   "time": "2026-12-27T02:00",
+   "created": "2026-12-15T23:59",
+   "draft": true,
+   "kind": "video",
+   "networks": [
+    {
+     "network": "youtube",
+     "status": "PENDING"
+    }
+   ],
+   "title": "A picture of your life, right now",
+   "text": "If someone took a picture of your day right now, what would be in your hands?\n\nOne photo is one moment, not the whole story. WeLockIn locks the apps that keep you on that box, and nothing turns it off before the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in\n\n#studytok #motivation #discipline #selfimprovement #lockin"
+  },
+  {
+   "id": 470308482,
+   "brand": "Welockin",
+   "time": "2026-12-27T05:00",
+   "created": "2026-12-15T23:59",
+   "draft": true,
+   "kind": "video",
+   "networks": [
+    {
+     "network": "youtube",
+     "status": "PENDING"
+    }
+   ],
+   "title": "Who are you calling first?",
+   "text": "Who's the first person you'd call? Drop one name.\n\nYou already had the whole conversation in your head. Then the sun comes up and the work is still there. WeLockIn locks the apps that pull you away, and nothing turns it off before the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in\n\n#studytok #motivation #discipline #studentlife #lockin"
+  },
+  {
+   "id": 484725963,
+   "brand": "Welockin",
+   "time": "2026-12-27T10:00",
+   "created": "2026-12-24T20:53",
    "draft": false,
    "kind": "video",
    "networks": [
@@ -3605,14 +3311,38 @@
      "status": "PENDING"
     }
    ],
-   "title": "Do you have popcorn brain?",
-   "text": "Tag the friend who can't finish a page without checking their phone.\n\nYour apps stay. The scrolling stops when the timer starts. Free to download: welock.in\n\n#studytok #popcornbrain #doomscrolling #focus #screentime\n\nPhotos via Flickr, CC BY 2.0, cropped and regraded: Leszek Kozlowski, Charles D P Miller, jaido2012, esyckr, Emmanuel Zensz, martingreffe, Simon Li, El Garro, Mark Zastrow, Region Västerbotten, Anthony Crider, Frugan."
+   "title": "Nobody covers for Leo",
+   "text": "Rule number one of the study group: nobody covers for Leo.\nSame timer for everyone, and the group knows who tried to leave. Free: welock.in\n\n#studygroup #studywithme #finals #library"
   },
   {
-   "id": 481452123,
+   "id": 484724738,
+   "brand": "Welockin2",
+   "time": "2026-12-27T10:00",
+   "created": "2026-12-24T20:52",
+   "draft": false,
+   "kind": "video",
+   "networks": [
+    {
+     "network": "instagram",
+     "status": "PENDING"
+    },
+    {
+     "network": "tiktok",
+     "status": "PENDING"
+    },
+    {
+     "network": "youtube",
+     "status": "PENDING"
+    }
+   ],
+   "title": "We're all dating the same toxic ex",
+   "text": "Who else needs to break up with their phone?\nTag the friend who said \"5 minutes\" two hours ago. (welock.in)\n\n#studytok #screentime #focus #finals"
+  },
+  {
+   "id": 484725159,
    "brand": "Welockin3",
-   "time": "2026-12-26T19:00",
-   "created": "2026-12-23T00:27",
+   "time": "2026-12-27T10:00",
+   "created": "2026-12-24T20:52",
    "draft": false,
    "kind": "video",
    "networks": [
@@ -3629,14 +3359,14 @@
      "status": "PENDING"
     }
    ],
-   "title": "Did you check this new app?",
-   "text": "Who would you trust with the code that unlocks TikTok: your best friend or your mum?\nMe: it's an emergency. My best friend: it's TikTok. (welock.in)\n\n#studytok #studyapp #screentime #focus"
+   "title": "A lock I can't open myself",
+   "text": "Some apps need a lock you can't open yourself.\nGive the code to the friend who will say no. If gambling is hurting you, talk to someone you trust as well. welock.in\n\n#selfcontrol #accountability #habits #exams"
   },
   {
-   "id": 481452186,
-   "brand": "Welockin2",
-   "time": "2026-12-26T21:00",
-   "created": "2026-12-23T00:27",
+   "id": 484725680,
+   "brand": "Welockin4",
+   "time": "2026-12-27T10:00",
+   "created": "2026-12-24T20:52",
    "draft": false,
    "kind": "video",
    "networks": [
@@ -3645,120 +3375,12 @@
      "status": "PENDING"
     },
     {
-     "network": "tiktok",
-     "status": "PENDING"
-    },
-    {
      "network": "youtube",
      "status": "PENDING"
     }
    ],
-   "title": "Your uni is losing",
-   "text": "Would your uni win a 2-hour focus match, or get a red card in minute 1?\nTag the friend who quits at half-time. (welock.in)\n\n#studytok #university #studygroup #focus"
-  },
-  {
-   "id": 470308456,
-   "brand": "Welockin",
-   "time": "2026-12-27T02:00",
-   "created": "2026-12-15T23:59",
-   "draft": true,
-   "kind": "video",
-   "networks": [
-    {
-     "network": "youtube",
-     "status": "PENDING"
-    }
-   ],
-   "title": "A picture of your life, right now",
-   "text": "If someone took a picture of your day right now, what would be in your hands?\n\nOne photo is one moment, not the whole story. WeLockIn locks the apps that keep you on that box, and nothing turns it off before the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in\n\n#studytok #motivation #discipline #selfimprovement #lockin"
-  },
-  {
-   "id": 481463467,
-   "brand": "Welockin3",
-   "time": "2026-12-27T03:00",
-   "created": "2026-12-23T00:37",
-   "draft": false,
-   "kind": "video",
-   "networks": [
-    {
-     "network": "instagram",
-     "status": "PENDING"
-    },
-    {
-     "network": "tiktok",
-     "status": "PENDING"
-    },
-    {
-     "network": "youtube",
-     "status": "PENDING"
-    }
-   ],
-   "title": "Finals in 2 weeks, study plan untouched",
-   "text": "I colour-coded 14 days of revision and opened it once.\nWhen's your first final? Schedule the blocks and let them start without you. Free: welock.in\n\n#finals #studyplan #studytok #procrastination"
-  },
-  {
-   "id": 470308482,
-   "brand": "Welockin",
-   "time": "2026-12-27T05:00",
-   "created": "2026-12-15T23:59",
-   "draft": true,
-   "kind": "video",
-   "networks": [
-    {
-     "network": "youtube",
-     "status": "PENDING"
-    }
-   ],
-   "title": "Who are you calling first?",
-   "text": "Who's the first person you'd call? Drop one name.\n\nYou already had the whole conversation in your head. Then the sun comes up and the work is still there. WeLockIn locks the apps that pull you away, and nothing turns it off before the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in\n\n#studytok #motivation #discipline #studentlife #lockin"
-  },
-  {
-   "id": 481463546,
-   "brand": "Welockin2",
-   "time": "2026-12-27T05:00",
-   "created": "2026-12-23T00:37",
-   "draft": false,
-   "kind": "video",
-   "networks": [
-    {
-     "network": "instagram",
-     "status": "PENDING"
-    },
-    {
-     "network": "tiktok",
-     "status": "PENDING"
-    },
-    {
-     "network": "youtube",
-     "status": "PENDING"
-    }
-   ],
-   "title": "My best friend has the code",
-   "text": "10 minutes. That's how long “I'll stop tonight” lasted.\nNow my best friend has the code and I can't cheat it. If gambling is hurting you, talk to someone you trust too. welock.in\n\n#selfcontrol #habits #accountability #focus"
-  },
-  {
-   "id": 481463602,
-   "brand": "Welockin2",
-   "time": "2026-12-27T13:00",
-   "created": "2026-12-23T00:37",
-   "draft": false,
-   "kind": "video",
-   "networks": [
-    {
-     "network": "instagram",
-     "status": "PENDING"
-    },
-    {
-     "network": "tiktok",
-     "status": "PENDING"
-    },
-    {
-     "network": "youtube",
-     "status": "PENDING"
-    }
-   ],
-   "title": "Library at 6, TikTok at 6:02",
-   "text": "Library at 6. TikTok at 6:02. Leo packing his bag at 6:40.\nWho quits first in your study group? One timer for everyone, free: welock.in\n\n#studygroup #studywithme #finals #studentlife"
+   "title": "The museum of doomscrolling",
+   "text": "A short tour of my attention span. The lion is winning.\nWhich painting are you at 11 p.m.? WeLockIn locks your apps until the timer ends, free: welock.in\n\n#studytok #doomscrolling #focus #studentlife"
   },
   {
    "id": 470308503,

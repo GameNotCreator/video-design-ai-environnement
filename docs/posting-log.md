@@ -1041,3 +1041,9 @@ Programmations confirmées dans Metricool pour la même création sur les deux r
 | 25/12/2026 18:00 | Welockin2 | C034 v1 | TikTok | [484697312](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-8861215774278335916) | Programmé |
 
 Au contrôle du 24/12 au soir, les vidéos de Welockin3 à 19 h et de Welockin4 à 17 h bloquent le 25/12 à 18 h. Relire le calendrier avant toute programmation. Sur Welockin, les entrées photo 484154041, 484154158 et 484024489 ont des titres ou médias associés aux sujets de C021 et C022 v1. Ces versions restent refusées au registre. Ne pas déduire une validation de ces entrées.
+
+### 24/12/2026 · Vérification à 21 h 09 (Zurich)
+
+Le calendrier Metricool relu du 24 au 27 décembre confirme C034 v1 le 25 à 18 h sur les deux réseaux de Welockin2. Les deux identifiants du tableau ci-dessus sont inchangés. Les diaporamas officiels aux sujets refusés sont maintenant en brouillon.
+
+Les lectures du 25 décembre indiquent une vidéo à 10 h pour Welockin3 (484725060) et une à 10 h pour Welockin4 (484725519). Les vidéos auparavant prévues à 19 h et 17 h ne figurent plus dans la file du 25 au moment du relevé. Le contrôle de programmation a bloqué les envois Instagram de C044 et C054 à 18 h en raison du conflit avec les horaires antérieurs. Aucun des deux diaporamas ne figure dans le calendrier lors de la relecture. Ne pas les compter comme programmés. Vérifier à nouveau les créneaux, la cadence et les comptes avant tout nouvel envoi. Metricool ne liste plus de compte TikTok connecté à Welockin4 au moment du relevé.
