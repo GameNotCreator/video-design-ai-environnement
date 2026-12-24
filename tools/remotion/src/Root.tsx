@@ -16,6 +16,7 @@ import { EDITS4, duration4 } from "./ugc4";
 import { POP, popFrames } from "./pop176";
 import { DEFS, UgcEdit, durationOf } from "./ugc/edits";
 import { FILMS_POP, durPop } from "./pop";
+import { ADS24 } from "./ad24";
 
 // 1080x1920 at 30 fps (TikTok). Every remocn length is counted at 30 fps, so no doubling here.
 export const RemotionRoot: React.FC = () => (
@@ -45,6 +46,9 @@ export const RemotionRoot: React.FC = () => (
   ))}
   {Object.entries(EDITS4).map(([id, c]) => (
     <Composition key={id} id={`ugc4-${id}`} component={c} width={1080} height={1920} fps={30} durationInFrames={duration4(id)} />
+  ))}
+  {Object.entries(ADS24).map(([id, [c, n]]) => (
+    <Composition key={id} id={`ad24-${id}`} component={c} width={1080} height={1920} fps={30} durationInFrames={n} />
   ))}
   {Object.entries(POP).map(([id, c]) => (
     <Composition key={id} id={`pop-${id}`} component={c} width={1080} height={1920} fps={30} durationInFrames={popFrames(id)} />

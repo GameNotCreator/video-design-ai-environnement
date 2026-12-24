@@ -22,3 +22,5 @@ You get to keep all of your apps, but you quit rotting your brain. So go downloa
 - v2 (22/12) : « fais le même montage mais sur cette vidéo » (nouvel export du client, 43 s, 480×848). Même prise au même cadrage, voix
   différente, passage « that's exactly why we designed this app, WeLockIn » ralenti de 17 images. Montage identique, recalé sur la nouvelle
   voix ; image reprise de la première prise en 720p et recalée image par image (`tools/restore.py`), car l'export WhatsApp est en 480p.
+- v3 (24/12) : version **pub Meta, Royaume-Uni** de la v2 (sélection du client du 23/12). « Doctors have a new name for… popcorn brain » (inexact) et « Everyday life becomes
+  depressing and unstimulating » (santé) coupés ; titre « this is why studying feels so boring now » ; « AI-generated actor » affiché ; image remontée de 90 px. 43 s → 35 s.

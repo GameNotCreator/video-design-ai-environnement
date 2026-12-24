@@ -35,3 +35,7 @@ v3 / v4 additions
 - v4 lips: MuseTalk 1.5 (Tencent Music, MIT code; weights "available for any purpose, even commercially", trained partly on the HDTF dataset:
   its NOTICE asks to contact the HDTF owner about commercial use). VAE: sd-vae-ft-mse (MIT). Whisper tiny (OpenAI).
 - Same music, pictures, fonts and product screens as v1 (v3) and v2 (v4).
+
+v6 (Meta ads)
+- Music: original bed of video-168 (synthesised in its mix.py); no commercial recording. Cuts, sound and encoding: tools/ad24/finish.py.
+- « AI-generated actor » is written on screen: the person and the voice are generated, nobody's experience is claimed as real.

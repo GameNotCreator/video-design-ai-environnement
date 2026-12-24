@@ -22,3 +22,7 @@ Sound effects: synthesised in tools/ugc_mix.py.
 Fonts (SIL OFL 1.1 unless noted, licences in tools/remotion/public/fonts/): Figtree, Anton, EB Garamond, Archivo Black, Space Mono, Instrument Serif,
 Bricolage Grotesque, Bodoni Moda, Barlow Condensed.
 Code: tools/remotion/src/ugc3/ on Remotion (free licence up to 3 people).
+
+v2 (Meta ads)
+- Music: original bed of video-168 (synthesised in its mix.py); no commercial recording. Cuts, sound and encoding: tools/ad24/finish.py.
+- « AI-generated actor » is written on screen: the person and the voice are generated, nobody's experience is claimed as real.

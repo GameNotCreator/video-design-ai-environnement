@@ -111,6 +111,7 @@ Règles :
 | 155 | v4_es | An access problem (ES, voix et lèvres doublées) | pas faite | non | description prête, pas de MP4 : à lancer seulement avec l'accord du client |
 | 155 | v4_fr | An access problem (FR, voix et lèvres doublées) | accepted | Welockin4 : Instagram + TikTok 24/12 09:00 | acceptée le 23/12 ; la v5_fr a un rythme plus naturel |
 | 155 | v5_fr | An access problem (FR, doublée, rythme naturel) | pas accepté | non | envoyée le 23/12, en attente du client ; la v4_fr est déjà programmée ; l'image finale dit « gratuit », à refaire avant de programmer |
+| 155 | v6 | An access problem (EN, version pub Meta, Royaume-Uni) | pas accepté | non | reprise de la v1 choisie par le client : sans Drake, « My evenings are mine again » coupé, « Free to download », mention « AI-generated actor », textes remontés ; pour la pub seulement |
 | 156 | v1 | My study plan (EN, UGC) | remplacée | non | remplacée par la v2, ne pas programmer |
 | 156 | v2 | My study plan (EN, UGC) | accepted | Welockin2 : Instagram + TikTok + YouTube 22/12 21:00 |  |
 | 156 | v3 | My study plan (EN, UGC, nouveau personnage et nouvelle voix) | accepted | Welockin2 : Instagram + TikTok + YouTube 26/12 13:00 |  |
@@ -131,6 +132,7 @@ Règles :
 | 160 | v1 | Someone wants your spot (EN, UGC) | accepted | Welockin : TikTok + YouTube 24/12 09:00 |  |
 | 161 | v1 | My phone is my toxic ex (EN, UGC) | accepted | Welockin2 : Instagram + TikTok + YouTube 23/12 13:00 |  |
 | 162 | v1 | Paying tuition to watch strangers dance (EN, UGC) | refusé | non | refusée le 23/12 |
+| 162 | v2 | Paying tuition to watch strangers dance (EN, version pub Meta, Royaume-Uni) | pas accepté | non | reprise de la v1 choisie par le client : sans Drake, gros mot coupé, euros remplacés par des livres dessinées, mention « AI-generated actor », textes remontés ; pour la pub seulement |
 | 163 | v1 | Twelve hours (EN, UGC) | accepted | Welockin3 : Instagram + TikTok + YouTube 23/12 19:00 |  |
 | 164 | v1 | 27 tabs open (EN, UGC, TDAH : pas d'allégation de santé) | refusé | non | refusée le 23/12 |
 | 165 | v1 | The code (EN, UGC, addiction : sujet sensible) | accepted | Welockin : TikTok + YouTube 24/12 01:00 | sujet sensible (addiction) |
@@ -139,6 +141,7 @@ Règles :
 | 167 | v2 | Popcorn brain, mix normal, vitesse naturelle (EN) | accepted | Welockin : TikTok + YouTube 23/12 17:00 | « Accepter le mix v2 » (22/12) |
 | 168 | v1 | Popcorn brain (EN, UGC, montage de la pub) | refusé | non | refusée le 23/12 |
 | 168 | v2 | Popcorn brain (EN, UGC, nouvelle prise du client, même montage) | pas accepté | non | rendue le 23/12 à 03:44, pas de réponse du client notée |
+| 168 | v3 | Popcorn brain (EN, version pub Meta, Royaume-Uni) | pas accepté | non | reprise de la v2 choisie par le client : début « Doctors have a new name… » et phrase « depressing » coupés, nouveau titre, mention « AI-generated actor » ; pour la pub seulement |
 | 169 | v1 | Le même ex toxique (relais) (EN, mix des clips du 22/12) | accepted | Welockin2 : Instagram + TikTok + YouTube 25/12 21:00 |  |
 | 170 | v1 | Le groupe de révision (4 écrans) (EN, mix des clips du 22/12) | accepted | Welockin3 : Instagram + TikTok + YouTube 25/12 03:00 |  |
 | 171 | v1 | Partiels et temps d'écran (duo) (FR, mix des clips du 22/12) | accepted | Welockin4 : Instagram + TikTok 23/12 17:00 |  |
