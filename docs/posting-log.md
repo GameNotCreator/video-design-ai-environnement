@@ -1030,3 +1030,20 @@ carrousel à venir, rien à mettre en brouillon. Le 481888619 est en erreur et n
 | 2026-12-24 05:00 | video-172 v1 | Welockin2 | 481440595 | https://www.instagram.com/reel/DhUTGayCG5x/ , https://www.tiktok.com/@welockin.korea/video/7722716106988801301 ; **YouTube en erreur** (quota) |
 | 2026-12-24 09:00 | video-160 v1 | Welockin | 481439794 | https://www.tiktok.com/@welockin.study/video/7722777980581252391 , https://www.youtube.com/shorts/p3R6AR0sZhg |
 | 2026-12-24 09:00 | video-155 v4 | Welockin4 | 481440239 | https://www.instagram.com/reel/DhUuk2thKFE/ , https://www.tiktok.com/@mystudyskills.ita/video/7722778176572640534 |
+
+### 24/12 (soir) : 18:00 réservé au diaporama, déplacements proposés (en attente de l'accord du client)
+
+Demande du client (`docs/strategie.md` §0p) : plus aucune vidéo à moins de 3 h de 18:00, viser 4 h. File relue le 24/12 à 20:40 (Metricool,
+4 marques, jusqu'au 03/01) ; `tools/check_spacing.py` (créneau 18:00 par défaut) trouve 4 vidéos trop proches. **Rien n'est déplacé avant son oui.**
+
+| Marque | Réseaux | Id Metricool | Avant | Après (proposé) |
+|---|---|---|---|---|
+| Welockin (8360223) | TikTok + YouTube | 481451981 | 25/12 17:00 | 27/12 09:00 (le 25/12 n'a plus de place à 3 h de 13:05, 18:00 et 21:00) |
+| Welockin4 (8942506) | Instagram + TikTok + YouTube | 481452045 | 25/12 17:00 | 25/12 14:00 |
+| Welockin3 (8650494) | Instagram + TikTok + YouTube | 481441675 | 25/12 19:00 | 25/12 22:00 |
+| Welockin3 (8650494) | Instagram + TikTok + YouTube | 481452123 | 26/12 19:00 | 26/12 22:00 |
+
+Gardés : les vidéos de Welockin2 à 21:00 (3 h pile), les posts Meta du client sur Welockin (25/12 13:05 et 21:00, 26/12 13:15), les
+diaporamas de Codex (Welockin2 le 25/12 à 18:00 : 484697159 et 484697312). Tâches planifiées de Claude : aucune ne programme de vidéo
+(le widget ne fait que lire ; l'analyse quotidienne et le bilan du dimanche ne font que contrôler ; « Post WeLockIn » est désactivée depuis le
+09/12) ; leur contrôle sait maintenant que le diaporama de 18:00 ne se touche pas et qu'une vidéo trop proche attend le oui du client.

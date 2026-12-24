@@ -6,6 +6,7 @@ demande la plus récente l'emporte sur les plus anciennes.
 
 | § | Demande | État au 24/12/2026 |
 |---|---|---|
+| 0p | 18:00 réservé au diaporama du jour : les vidéos s'en écartent de 3 h, idéalement 4 (24/12, soir) | **en vigueur** |
 | 0o | carrousels UK sur `main`, validation officielle et diffusion automatique des séries secondaires (24/12) | **en vigueur** |
 | 0n | travailler dans `main` ; un tableau de bord public, mis à jour à chaque donnée neuve (24/12) | **en vigueur** |
 | 0m | plus aucun carrousel sans accord (23/12) | en vigueur sauf exception du §0o |
@@ -22,6 +23,19 @@ demande la plus récente l'emporte sur les plus anciennes.
 | 0b | 3 vidéos FR par jour au maximum, 08:00, 14:00, 21:00 (09/12) | remplacée par 0i |
 | 1, 1b, 2, 3 | demandes des 01 et 07/12, calendrier, comptes | historique, sauf « jamais les comptes perso » et « jamais nommer un concurrent » |
 | 4 à 7 | Metricool Starter, concurrents, mesure, LinkedIn | méthode toujours utile ; heures et comptes : `docs/usine.md` |
+
+## 0p. Demande du 24/12 (soir) : 18 h réservé au diaporama
+
+> « Je réserve désormais 18 h, heure de Zurich, pour un seul diaporama par jour sur chacune des quatre marques WeLockIn. Codex gère les
+> diaporamas. […] propose-moi les déplacements de vidéos nécessaires pour laisser au moins 3 h de chaque côté de 18 h, idéalement 4 h. […]
+> Attends mon accord avant de déplacer les vidéos. Ne touche pas aux diaporamas et ne crée aucune deuxième automatisation. Réserve aussi ce
+> créneau pour les prochaines vidéos. » Puis : « Vérifie les planifications Claude aussi, pour qu'il n'y ait pas de conflit. »
+
+- Aucune vidéo entre 15:00 et 21:00 (Zurich) sur aucune marque ; viser 14:00 et 22:00. Welockin2 garde ses vidéos de 21:00 (3 h pile).
+- Les diaporamas de 18:00 sont à Codex : un agent vidéo ne les déplace, ne les modifie et ne les passe jamais en brouillon.
+- Une vidéo déjà programmée trop près de 18:00 se signale au client ; on ne la déplace qu'après son oui. `tools/check_spacing.py` le
+  contrôle par défaut (`--slideshow 18:00`) et compte le diaporama en plus des 3 vidéos du jour.
+- Proposition du 24/12, en attente : Welockin et Welockin4 à 01:00, 09:00, 14:00 ; Welockin3 à 03:00, 11:00, 22:00 ; Welockin2 inchangé.
 
 ## 0o. Carrousels UK du matin et validation du 24/12
 

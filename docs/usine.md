@@ -53,7 +53,7 @@ Quand deux textes se contredisent, le premier de la liste gagne :
 | Tableau de bord | toute donnée neuve (Metricool, stats, réponse du client, post programmé) y est mise le jour même, sur `main` | 24/12 | `docs/dashboard.md` |
 | Accord | aucune vidéo programmée sans le oui du client, version par version | 15/12 | `docs/validation.md` |
 | Cadence | **3 vidéos par jour et par marque, une toutes les 8 h**, tous les jours, week-end compris | 23/12 | `docs/strategie.md` §0i |
-| Créneaux (Zurich) | Welockin et Welockin4 : 01:00, 09:00, 17:00 · Welockin2 : 05:00, 13:00, 21:00 · Welockin3 : 03:00, 11:00, 19:00 | 23/12 | §0i |
+| Créneaux (Zurich) | Welockin et Welockin4 : 01:00, 09:00, 17:00 · Welockin2 : 05:00, 13:00, 21:00 · Welockin3 : 03:00, 11:00, 19:00. **18:00 est réservé au diaporama du jour (24/12) : aucune vidéo entre 15:00 et 21:00, viser 4 h d'écart.** 17:00 et 19:00 ne servent donc plus ; proposé au client le 24/12 : Welockin et Welockin4 à 14:00, Welockin3 à 22:00 (en attente de son accord) ; Welockin2 garde 21:00 | 23/12, 24/12 | §0i, §0p |
 | Écart minimal | jamais moins de 3 h entre deux posts d'un même compte, posts du client compris | 02/12 | §0 |
 | Une vidéo, une marque | jamais la même vidéo sur deux marques ; une version différente, seulement si le client choisit | 18/12 | `docs/validation.md` |
 | Création de carrousels UK | Chaque matin, préparer **20 nouveautés**, 5 par marque, 3 images chacune. Choisir des sujets et des textes propres à chaque marque. Déposer le lot sur `main`. Les 40 hors-série du 24/12 (C024 à C063, 10 par marque) s’ajoutent à ce quota. | 24/12 | `docs/strategie.md` §0o |
