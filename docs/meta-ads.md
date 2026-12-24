@@ -13,11 +13,13 @@ contredisent cette page, cette page gagne.
 
 - Deux comptes publicitaires Meta sont reliés au connecteur **Windsor.ai** (`facebook`) : agent en lecture, et en écriture avec accord.
 - Aucune campagne n'a diffusé dans les 29 derniers jours. Avant, on ne sait pas : l'essai Windsor s'arrête à 30 jours.
-- **Rien n'est lancé.** Le client doit d'abord donner ce qui manque : voir §12.
 - **Décidé par le client (23/12 au soir)** : première campagne au **Royaume-Uni**, en anglais, créée à la main dans le Gestionnaire de publicités.
   Sélection : 195 v1c, 162 v1, 155 v1, 168 v2 (pour la pub seulement). Aucune n'est utilisable telle quelle, voir §10. Budget, textes et dates :
   fixés avec le client le 24/12, hors dépôt. Départ avec 5 pubs (client, 24/12) : 195 v3a, 162 v3, 168 v2 et les carrousels UK 01 et 02
   (images générées par IA, `carousels/2027-01/UK/`). La 155 v7 est prête mais mise de côté ; la 168 attend une page de crédits photo (CC BY).
+- **Publiée par le client le 24/12 vers 03:40 (Zurich)** : `WL_TEST_LEADS_UK_EN_20261224`, objectif Prospects (clic sur un téléchargement), Angleterre, 18-28 ans,
+  iPhone, fils + Stories + Reels, du 24/12 au 31/12 à 09:00. À contrôler sur le tableau du client : 5 pubs, la 168 éteinte jusqu'à la page `/credits`,
+  aucune vidéo de la 195 restée dans la 162 ou la 168. Pas de jugement avant le 28 ; aucun réglage d'ici au 31. Compte non relié à Windsor.
 - **Mesure (vérifié le 24/12)** : pixel Meta en ligne sur welock.in, après accord du visiteur seulement ; `PageView` par page et `Lead` au clic sur un
   téléchargement (`content_name` : ios, macos, windows), reçus par Meta. Aucun SDK Meta dans l'appli iPhone : Meta ne voit pas les installations.
 
