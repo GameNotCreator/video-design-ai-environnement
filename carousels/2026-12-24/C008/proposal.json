@@ -5,11 +5,16 @@
   "date": "2026-12-24",
   "topic": "Distractions numériques",
   "title": "YOU NEEDED A CALCULATOR. HOW DID YOU END UP ON REELS?",
-  "status": "pending",
+  "status": "accepted",
   "images": [
     "carousels/2026-12-24/C008/01.jpg",
     "carousels/2026-12-24/C008/02.jpg",
     "carousels/2026-12-24/C008/03.jpg"
   ],
-  "aiGenerated": true
+  "aiGenerated": true,
+  "decision": {
+    "source": "chat",
+    "date": "2026-12-24",
+    "version": 1
+  }
 }

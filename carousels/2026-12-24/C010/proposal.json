@@ -5,11 +5,16 @@
   "date": "2026-12-24",
   "topic": "Distractions numériques",
   "title": "2× SPEED. THIRD REWIND. WHAT DID THE LECTURER SAY?",
-  "status": "pending",
+  "status": "accepted",
   "images": [
     "carousels/2026-12-24/C010/01.jpg",
     "carousels/2026-12-24/C010/02.jpg",
     "carousels/2026-12-24/C010/03.jpg"
   ],
-  "aiGenerated": true
+  "aiGenerated": true,
+  "decision": {
+    "source": "chat",
+    "date": "2026-12-24",
+    "version": 1
+  }
 }

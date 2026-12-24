@@ -6,7 +6,7 @@ window.WLI_CAROUSELS = [
     "brand": "Welockin",
     "topic": "Examens de janvier",
     "title": "HOME FOR CHRISTMAS. JANUARY EXAMS IN YOUR BAG.",
-    "status": "pending",
+    "status": "accepted",
     "images": [
       "carousels/2026-12-24/C001/01.jpg",
       "carousels/2026-12-24/C001/02.jpg",
@@ -22,7 +22,7 @@ window.WLI_CAROUSELS = [
     "brand": "Welockin",
     "topic": "Examens de janvier",
     "title": "YOU GOT THE LAST SEAT IN THE LIBRARY. NOW WHAT?",
-    "status": "pending",
+    "status": "accepted",
     "images": [
       "carousels/2026-12-24/C002/01.jpg",
       "carousels/2026-12-24/C002/02.jpg",
@@ -38,7 +38,7 @@ window.WLI_CAROUSELS = [
     "brand": "Welockin",
     "topic": "Examens de janvier",
     "title": "3 STOPS LEFT. CAN YOU RECALL 3 KEY IDEAS?",
-    "status": "pending",
+    "status": "rejected",
     "images": [
       "carousels/2026-12-24/C003/01.jpg",
       "carousels/2026-12-24/C003/02.jpg",
@@ -54,7 +54,7 @@ window.WLI_CAROUSELS = [
     "brand": "Welockin",
     "topic": "Examens de janvier",
     "title": "10 MARKS LEFT. 2 MINUTES ON THE CLOCK.",
-    "status": "pending",
+    "status": "rejected",
     "images": [
       "carousels/2026-12-24/C004/01.jpg",
       "carousels/2026-12-24/C004/02.jpg",
@@ -70,7 +70,7 @@ window.WLI_CAROUSELS = [
     "brand": "Welockin",
     "topic": "Examens de janvier",
     "title": "EXAM TOMORROW? 3 THINGS TO DO BEFORE BED.",
-    "status": "pending",
+    "status": "accepted",
     "images": [
       "carousels/2026-12-24/C005/01.jpg",
       "carousels/2026-12-24/C005/02.jpg",
@@ -86,7 +86,7 @@ window.WLI_CAROUSELS = [
     "brand": "Welockin2",
     "topic": "Distractions numériques",
     "title": "84 MESSAGES IN THE GROUP CHAT. 12 WORDS IN YOUR ESSAY.",
-    "status": "pending",
+    "status": "rejected",
     "images": [
       "carousels/2026-12-24/C006/01.jpg",
       "carousels/2026-12-24/C006/02.jpg",
@@ -102,7 +102,7 @@ window.WLI_CAROUSELS = [
     "brand": "Welockin2",
     "topic": "Distractions numériques",
     "title": "HOW DID YOUR 5-MINUTE BREAK TURN INTO AN HOUR?",
-    "status": "pending",
+    "status": "accepted",
     "images": [
       "carousels/2026-12-24/C007/01.jpg",
       "carousels/2026-12-24/C007/02.jpg",
@@ -118,7 +118,7 @@ window.WLI_CAROUSELS = [
     "brand": "Welockin2",
     "topic": "Distractions numériques",
     "title": "YOU NEEDED A CALCULATOR. HOW DID YOU END UP ON REELS?",
-    "status": "pending",
+    "status": "accepted",
     "images": [
       "carousels/2026-12-24/C008/01.jpg",
       "carousels/2026-12-24/C008/02.jpg",
@@ -134,7 +134,7 @@ window.WLI_CAROUSELS = [
     "brand": "Welockin2",
     "topic": "Distractions numériques",
     "title": "37 TABS OPEN. WHICH ONE’S THE DISSERTATION?",
-    "status": "pending",
+    "status": "rejected",
     "images": [
       "carousels/2026-12-24/C009/01.jpg",
       "carousels/2026-12-24/C009/02.jpg",
@@ -150,7 +150,7 @@ window.WLI_CAROUSELS = [
     "brand": "Welockin2",
     "topic": "Distractions numériques",
     "title": "2× SPEED. THIRD REWIND. WHAT DID THE LECTURER SAY?",
-    "status": "pending",
+    "status": "accepted",
     "images": [
       "carousels/2026-12-24/C010/01.jpg",
       "carousels/2026-12-24/C010/02.jpg",
@@ -166,7 +166,7 @@ window.WLI_CAROUSELS = [
     "brand": "Welockin3",
     "topic": "Ingénierie",
     "title": "LAB REPORT DUE AT MIDNIGHT. DISCUSSION STILL BLANK?",
-    "status": "pending",
+    "status": "accepted",
     "images": [
       "carousels/2026-12-24/C011/01.jpg",
       "carousels/2026-12-24/C011/02.jpg",
@@ -182,7 +182,7 @@ window.WLI_CAROUSELS = [
     "brand": "Welockin3",
     "topic": "Ingénierie",
     "title": "RIGHT FORMULA. RIGHT NUMBERS. ANSWER 1,000 TIMES TOO BIG?",
-    "status": "pending",
+    "status": "rejected",
     "images": [
       "carousels/2026-12-24/C012/01.jpg",
       "carousels/2026-12-24/C012/02.jpg",
@@ -198,7 +198,7 @@ window.WLI_CAROUSELS = [
     "brand": "Welockin3",
     "topic": "Ingénierie",
     "title": "YOUR CODE RUNS. SO WHY IS THE ANSWER WRONG?",
-    "status": "pending",
+    "status": "accepted",
     "images": [
       "carousels/2026-12-24/C013/01.jpg",
       "carousels/2026-12-24/C013/02.jpg",
@@ -214,7 +214,7 @@ window.WLI_CAROUSELS = [
     "brand": "Welockin3",
     "topic": "Ingénierie",
     "title": "TWO RESISTORS. 6 OHMS. 3 OHMS. HOW DO YOU GET 2 OHMS?",
-    "status": "pending",
+    "status": "accepted",
     "images": [
       "carousels/2026-12-24/C014/01.jpg",
       "carousels/2026-12-24/C014/02.jpg",
@@ -230,7 +230,7 @@ window.WLI_CAROUSELS = [
     "brand": "Welockin3",
     "topic": "Ingénierie",
     "title": "BEAM QUESTION? 3 THINGS TO DRAW BEFORE YOUR FIRST EQUATION.",
-    "status": "pending",
+    "status": "accepted",
     "images": [
       "carousels/2026-12-24/C015/01.jpg",
       "carousels/2026-12-24/C015/02.jpg",
@@ -246,7 +246,7 @@ window.WLI_CAROUSELS = [
     "brand": "Welockin4",
     "topic": "Médecine",
     "title": "THE OSCE BELL GOES. YOU’RE MID-SENTENCE.",
-    "status": "pending",
+    "status": "rejected",
     "images": [
       "carousels/2026-12-24/C016/01.jpg",
       "carousels/2026-12-24/C016/02.jpg",
@@ -262,7 +262,7 @@ window.WLI_CAROUSELS = [
     "brand": "Welockin4",
     "topic": "Médecine",
     "title": "OSCE TOMORROW? EXPLAIN AN ECG TO YOUR FLATMATE",
-    "status": "pending",
+    "status": "rejected",
     "images": [
       "carousels/2026-12-24/C017/01.jpg",
       "carousels/2026-12-24/C017/02.jpg",
@@ -278,7 +278,7 @@ window.WLI_CAROUSELS = [
     "brand": "Welockin4",
     "topic": "Médecine",
     "title": "CAN YOU NAME ALL FOUR HEART VALVES?",
-    "status": "pending",
+    "status": "accepted",
     "images": [
       "carousels/2026-12-24/C018/01.jpg",
       "carousels/2026-12-24/C018/02.jpg",
@@ -294,7 +294,7 @@ window.WLI_CAROUSELS = [
     "brand": "Welockin4",
     "topic": "Médecine",
     "title": "PASSMED SAYS YOU GOT IT RIGHT. YOU GUESSED.",
-    "status": "pending",
+    "status": "rejected",
     "images": [
       "carousels/2026-12-24/C019/01.jpg",
       "carousels/2026-12-24/C019/02.jpg",
@@ -310,7 +310,7 @@ window.WLI_CAROUSELS = [
     "brand": "Welockin4",
     "topic": "Médecine",
     "title": "BACK FROM PLACEMENT. TOO KNACKERED TO REVISE?",
-    "status": "pending",
+    "status": "rejected",
     "images": [
       "carousels/2026-12-24/C020/01.jpg",
       "carousels/2026-12-24/C020/02.jpg",
@@ -326,7 +326,7 @@ window.WLI_CAROUSELS = [
     "brand": "Welockin",
     "topic": "Série initiale · Janvier",
     "title": "JANUARY EXAMS ARE CLOSER THAN YOU THINK.",
-    "status": "pending",
+    "status": "rejected",
     "images": [
       "carousels/2027-01/UK/01-January-Exams/01-Cover.png",
       "carousels/2027-01/UK/01-January-Exams/02-Guide.png",
@@ -342,7 +342,7 @@ window.WLI_CAROUSELS = [
     "brand": "Welockin",
     "topic": "Série initiale · Janvier",
     "title": "HOW TO LOCK IN BEFORE JANUARY EXAMS.",
-    "status": "pending",
+    "status": "rejected",
     "images": [
       "carousels/2027-01/UK/02-How-to-Lock-In/01-Cover.png",
       "carousels/2027-01/UK/02-How-to-Lock-In/02-Guide.png",
@@ -358,7 +358,7 @@ window.WLI_CAROUSELS = [
     "brand": "Welockin2",
     "topic": "Série initiale · Janvier",
     "title": "3 APPS TO BLOCK BEFORE EXAM SEASON.",
-    "status": "pending",
+    "status": "accepted",
     "images": [
       "carousels/2027-01/UK/03-Apps-to-Block/01-Cover.png",
       "carousels/2027-01/UK/03-Apps-to-Block/02-Guide.png",
