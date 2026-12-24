@@ -1,6 +1,6 @@
 # Ce qui marche — stats réelles et règles qui en découlent
 
-Mise à jour : **2026-12-23** (analyse du jour ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
+Mise à jour : **2026-12-24** (analyse du jour ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
 - **stats privées Windsor.ai** (TikTok Studio + YouTube Studio : rétention seconde par seconde, pays, sources de
   trafic) → `docs/stats/2026-11-25/windsor_*.csv`, procédure `docs/stats/windsor.md` ;
 - stats publiques (`python3 tools/stats.py`) → `docs/stats/2026-11-25/youtube.csv`, `tiktok.csv`.
@@ -11,6 +11,21 @@ Instagram `mystudy.skills`, Facebook `Welockin` (Instagram et Facebook : reliés
 Limites : petits volumes (quelques centaines de vues), une vidéo par concept. Ce sont des tendances à confirmer, pas
 des lois. Une vidéo de moins de 48 h n'est pas encore jugée (video-17, video-22 au 25/11). Les chiffres YouTube de
 Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
+
+## Analyse du 24/12 (12:50) : ~700 sur @welockin.study, en français comme en anglais ; YouTube refuse les envois de nuit
+
+- **TikTok @welockin.study** : video-153 (FR) 716 vues à 40 h et video-154 (FR) 707 à 28 h, au niveau des vidéos anglaises
+  (video-167 669, video-130 697, video-144 730). Moins de 48 h pour les deux vidéos françaises : à juger demain (si elles
+  restent au niveau, règle : la langue ne change rien sur ce compte).
+- **Nuit** (rythme de 8 h depuis le 23/12) : video-165 (Welockin, 01:00) 306 vues à 12 h, video-173 (Welockin3, 03:00) 255 à
+  10 h. Trop tôt pour juger. **Les 4 envois YouTube de la nuit ont échoué** (01:00, 01:00, 03:00, 05:00 : quota quotidien
+  d'envois de Metricool, « Quota exceeded … Video Uploads per day ») ; ceux de 09:00 et après sont partis. La règle
+  « YouTube : créneaux de jour » (19/12) allait déjà dans ce sens. Proposé au client : YouTube seulement aux créneaux de jour.
+- **YouTube de jour** : video-160 239 en 4 h (09:00) ; video-167 91 à 20 h (17:00), faible.
+- **study_lock.in** : video-163 455 en 18 h, video-155 425 à 38 h. **@welockin.korea** : video-161 425 à 24 h, video-129 445 à
+  52 h. **@mystudyskills.ita** : toujours 0.
+- **Planning** : conforme (3 h, aucun carrousel sans accord). Le TikTok de Welockin a 5 posts le 24/12 et le 25/12, avec la
+  campagne Meta en organique que le client a demandée ce midi (`docs/strategie.md` §0n) ; écarts de 3 h respectés.
 
 ## Analyse du 23/12 (12:50) : @welockin.study tient autour de 700 ; règle « Où juger un script » retirée
 

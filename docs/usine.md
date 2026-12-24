@@ -52,17 +52,18 @@ Quand deux textes se contredisent, le premier de la liste gagne :
 |---|---|---|---|
 | Tableau de bord | toute donnée neuve (Metricool, stats, réponse du client, post programmé) y est mise le jour même, sur `main` | 24/12 | `docs/dashboard.md` |
 | Accord | aucune vidéo programmée sans le oui du client, version par version | 15/12 | `docs/validation.md` |
-| Cadence | **3 vidéos par jour et par marque, une toutes les 8 h**, tous les jours, week-end compris | 23/12 | `docs/strategie.md` §0i |
-| Créneaux (Zurich) | Welockin et Welockin4 : 01:00, 09:00, 17:00 · Welockin2 : 05:00, 13:00, 21:00 · Welockin3 : 03:00, 11:00, 19:00 | 23/12 | §0i |
+| Cadence | **Welockin2, Welockin3 et Welockin4 : une vidéo par jour.** **Welockin (compte principal) : une vidéo tous les 3 jours** : 27/12, 31/12, puis 03/01, 06/01, 09/01… Chaque marque garde l'ordre de sa file. Contrôle : `tools/check_spacing.py --per-day 1` (Welockin : `--per-day 1 --hours 60`) | 24/12 soir | `docs/strategie.md` §0q |
+| Créneaux (Zurich) | **10:00 pour toutes les vidéos des 4 marques.** **18:00 : le diaporama du jour** (Codex), jamais déplacé ni passé en brouillon par un agent vidéo ; aucune vidéo entre 15:00 et 21:00 | 24/12 soir | §0q, §0p |
 | Écart minimal | jamais moins de 3 h entre deux posts d'un même compte, posts du client compris | 02/12 | §0 |
+| TikTok « Germany » et « Italy » | ne plus s'en servir (0 vue, bannis ; le client les supprime). Le TikTok de Welockin4 (@mystudyskills.ita) est retiré de ses posts ; @mystudyskills.ger n'est relié à aucune marque depuis le 18/12 | 24/12 soir | §0q |
 | Une vidéo, une marque | jamais la même vidéo sur deux marques ; une version différente, seulement si le client choisit | 18/12 | `docs/validation.md` |
 | Création de carrousels UK | Chaque matin, préparer **20 nouveautés**, 5 par marque, 3 images chacune. Choisir des sujets et des textes propres à chaque marque. Déposer le lot sur `main`. Les 40 hors-série du 24/12 (C024 à C063, 10 par marque) s’ajoutent à ce quota. | 24/12 | `docs/strategie.md` §0o |
 | Horaire des carrousels | **Un seul diaporama par marque et par jour, strictement à 18 h dans le fuseau Europe/Zurich**, été comme hiver. Aucun rattrapage à une autre heure. Garder au moins 3 h avec les publications voisines sur chaque compte, viser 4 h. Si une vidéo bloque 18 h, la signaler au responsable des vidéos et attendre sa reprogrammation. Ne pas décaler le diaporama. | 24/12 | §0o |
 | Carrousels Welockin | Diffuser le même diaporama sur Instagram, Facebook et TikTok officiels après accord explicite pour cet identifiant et cette version. Sans accord, passer le créneau. | 24/12 | §0o |
 | Carrousels Welockin2, Welockin3 et Welockin4 | Diffuser le même diaporama sur Instagram et TikTok de la marque, en plus des vidéos. Seules les nouvelles versions marquées `"distribution": "automatic"` sont dispensées de validation individuelle. Elles restent `pending` sans décision du client. | 24/12 | §0o |
 | Diffusion des carrousels | Exclure tout refus. Vérifier Metricool et `docs/posting-log.md`. Toute autre photo nécessite un accord précis. | 24/12 | §0m et §0o |
-| Instagram et Facebook officiels | Seuls les carrousels UK de la marque Welockin validés pour cette version sont autorisés. Les autres posts et les commentaires restent interdits. | 24/12 | §0f et §0o |
-| Langue | anglais par défaut. Français : seulement le TikTok de Welockin, et le TikTok et l'Instagram de Welockin4, aux créneaux de jour (09:00, 17:00) ; **jamais sur YouTube** | 23/12 | §0i |
+| Instagram et Facebook officiels | Les vidéos du compte principal (Welockin, une tous les 3 jours à 10:00, en même temps que TikTok et YouTube) et les carrousels UK validés pour cette version. Rien d'autre, et toujours aucun commentaire. | 24/12 soir | §0q, §0f et §0o |
+| Langue | anglais par défaut. Français : seulement le TikTok de Welockin et l'Instagram de Welockin4 ; **jamais sur YouTube** | 23/12, 24/12 soir | §0i, §0q |
 | Marque Welockin3 | tout en anglais | 17/12 | `docs/validation.md` |
 | Style | le client envoie un reel ou un clip : on suit sa demande. Sinon 2.5D pixel art (`hd-2d`) | 12/12, 22/12 | §5 |
 | Rythme d'un montage | pas trop rapide : voix à vitesse réelle, pauses gardées (0,3 à 0,5 s), transitions d'environ 0,4 s | 22/12 | `AGENTS.md` §1 |
@@ -73,7 +74,8 @@ Quand deux textes se contredisent, le premier de la liste gagne :
 | Comptes perso | jamais (TikTok « Hedi Fourati », Threads, profils LinkedIn) ; seule exception : la chaîne YouTube reliée à Welockin2 | 23/12 | §0i |
 | Argent (pubs) | rien n'est créé, activé ni augmenté sans un oui écrit sur le montant | 23/12 | `docs/meta-ads.md` §1 |
 
-**Remplacé, à ne plus appliquer** : 6 vidéos par jour ; 08:00 / 14:00 / 21:00 ; YouTube la nuit à 02:00 et 05:00 ; une vidéo toutes les 12 h ;
+**Remplacé, à ne plus appliquer** : 3 vidéos par jour et par marque, une toutes les 8 h (23/12), ses créneaux (01:00, 09:00, 17:00 ; 05:00,
+13:00, 21:00 ; 03:00, 11:00, 19:00) et les horaires proposés le 24/12 (14:00, 22:00) ; le TikTok de Welockin4 ; 6 vidéos par jour ; 08:00 / 14:00 / 21:00 ; YouTube la nuit à 02:00 et 05:00 ; une vidéo toutes les 12 h ;
 4 posts par jour le week-end ; Instagram et Facebook en français ; Welockin3 géré par Codex ; « Haut ou bas ? » en premier commentaire partout.
 
 ## 4. Les marques et les comptes
@@ -82,16 +84,16 @@ Lu dans Metricool (`getBrandSettings`) le 23/12/2026. Fuseau : Europe/Zurich. Le
 
 | Marque Metricool | blogId | TikTok | YouTube | Instagram | Autres |
 |---|---|---|---|---|---|
-| **Welockin** | 8360223 | @welockin.study | @welockin-students (`UCESYUmes8WTPj_a0-2hPmYw`) | welock.in (carrousels UK approuvés uniquement) | Facebook 1426570190546010 (même restriction) · LinkedIn, page WeLockIn (`urn:li:organization:146995699`) : permis, rien publié depuis le 15/12 |
+| **Welockin** | 8360223 | @welockin.study | @welockin-students (`UCESYUmes8WTPj_a0-2hPmYw`) | welock.in (vidéos du compte principal depuis le 27/12, et carrousels UK approuvés) | Facebook 1426570190546010 (idem) · LinkedIn, page WeLockIn (`urn:li:organization:146995699`) : permis, rien publié depuis le 15/12 |
 | **Welockin2** | 8497660 | @welockin.korea | `UCpZ6rMCtIjkvEBMBrAxe12A` (« Hedi Fourati », gardée à la demande du client ; **1 à 6 vues par Short depuis le 07/12**, sauf un à 1 311 le 15/12 : à vérifier dans YouTube Studio) | thestudystack1 | – |
 | **Welockin3** | 8650494 | @study_lock.in | `UCTfh9F_XTrBTDltXp8s69-g` | mystudy.skills | – |
-| **Welockin4** | 8942506 | @mystudyskills.ita (**0 à 2 vues par post depuis le 16/12** : compte non distribué) | `UC7Qol6CoI6gJ0HwY0-FkRxQ` | game_notcreator | – |
+| **Welockin4** | 8942506 | ~~@mystudyskills.ita~~ **ne sert plus** (0 vue depuis le 16/12 ; le client le supprime, 24/12) | `UC7Qol6CoI6gJ0HwY0-FkRxQ` | game_notcreator | – |
 
 Autres outils : **Windsor.ai** (stats privées, 30 derniers jours ; comptes publicitaires Meta reliés, aucune diffusion sur ces 30 jours), App Store
 (id 6796330736), site welock.in.
 
-**File au 23/12** : pleine jusqu'au 26/12 09:00 (Welockin, Welockin4), 27/12 03:00 (Welockin3), 27/12 13:00 (Welockin2). Il faut 12 vidéos
-acceptées par jour pour les 4 marques. Attendent une réponse du client : 195 (8 titres), 168 v2, et les versions françaises 155 v5, 156 à 159 v4
+**File au 24/12 (soir)** : Welockin jusqu'au 15/01 (7 vidéos), Welockin2 jusqu'au 01/01 (8), Welockin3 jusqu'au 31/12 (7), Welockin4
+jusqu'au 28/12 (4). Il faut 3 vidéos acceptées par jour pour Welockin2 à 4, et une tous les 3 jours pour Welockin. Attendent une réponse du client : 195 (8 titres), 168 v2, et les versions françaises 155 v5, 156 à 159 v4
 (leur image finale dit « gratuit » : à refaire avant de les programmer).
 
 ## 5. Les formats

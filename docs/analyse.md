@@ -25,6 +25,8 @@ vidéo de chaque plateforme, ce qu'elle a de différent, et le choix de la proch
 - **Public** : `. tools/env.sh && python3 tools/stats.py`.
 - **Carrousels** : `tools/check_spacing.py` sur la file de chaque marque. Tout carrousel ou post photo à venir sans le oui du client passe en brouillon
   (`updateScheduledPost`, `draft: true`, post entier renvoyé) **au même passage**, et on le lui dit (demande du 23/12, `docs/strategie.md` §0m).
+  **Sauf les diaporamas de 18:00** (Codex, `docs/strategie.md` §0o et §0p) : jamais déplacés ni passés en brouillon. Une vidéo à moins de 3 h
+  de 18:00 se signale au client, et on ne la déplace qu'après son oui (24/12).
 - Un outil en panne : le dire dans le message au client, analyser avec ce qu'on a, ne rien inventer.
 
 ## 2. Évolution (chaque jour) → `docs/stats/evolution.md`
@@ -37,8 +39,8 @@ Lire à **24 h, 48 h et 7 j** (une vidéo de moins de 48 h n'est pas jugée) et 
 - les formats (`docs/usine.md` §5) : UGC, mix UGC, format B, pixel ;
 - les 4 marques entre elles, et chaque réseau ; les langues (français contre anglais) ;
 - les créneaux de chaque marque, nuit contre jour ;
-- la cadence : à 3 vidéos par jour et par marque depuis le 23/12, les vues par vidéo baissent-elles ? (le 08/12, à 6 par jour sur un seul compte,
-  TikTok et YouTube étaient tombés à 0) ;
+- la cadence : 3 vidéos par jour et par marque les 23 et 24/12, puis une par jour (Welockin2 à 4) et une tous les 3 jours (Welockin) à partir
+  du 25/12 : les vues par vidéo remontent-elles ? (le 08/12, à 6 par jour sur un seul compte, TikTok et YouTube étaient tombés à 0) ;
 - les pubs, quand il y en aura : `docs/meta-ads.md` §13. La meilleure vidéo organique de la semaine devient candidate à une pub.
 
 ## 3. Impact et règles (chaque jour)

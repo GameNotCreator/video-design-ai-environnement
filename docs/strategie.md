@@ -6,15 +6,17 @@ demande la plus récente l'emporte sur les plus anciennes.
 
 | § | Demande | État au 24/12/2026 |
 |---|---|---|
+| 0q | une vidéo par jour à 10:00 sur Welockin2, 3 et 4 ; Welockin une tous les 3 jours à 10:00, Instagram et Facebook officiels compris ; plus de TikTok « Germany » ni « Italy » (24/12, soir) | **en vigueur** |
+| 0p | 18:00 réservé au diaporama du jour : les vidéos s'en écartent de 3 h, idéalement 4 (24/12, soir) | **en vigueur** ; ses horaires proposés sont remplacés par 0q |
 | 0o | carrousels UK sur `main`, validation officielle et diffusion automatique des séries secondaires (24/12) | **en vigueur** |
 | 0n | travailler dans `main` ; un tableau de bord public, mis à jour à chaque donnée neuve (24/12) | **en vigueur** |
 | 0m | plus aucun carrousel sans accord (23/12) | en vigueur sauf exception du §0o |
 | 0l | instructions refaites, branches réunies, skills Meta Ads, Pinterest (23/12) | **en vigueur** |
 | 0j | appli payante, gratuite à installer (23/12) | **en vigueur** |
-| 0i | 3 vidéos par jour et par marque, une toutes les 8 h (23/12) | **en vigueur** |
-| 0f | restriction sur Instagram et Facebook officiels (14/12) | en vigueur sauf pour les carrousels UK approuvés (§0o) |
+| 0i | 3 vidéos par jour et par marque, une toutes les 8 h (23/12) | remplacée par 0q |
+| 0f | restriction sur Instagram et Facebook officiels (14/12) | en vigueur sauf pour les vidéos du compte principal (0q) et les carrousels UK approuvés (§0o) |
 | 0g | 4 marques, une vidéo par marque, accord avant de programmer (15 et 18/12) | en vigueur, sauf la cadence de 12 h (0i) |
-| 0 | au moins 3 h entre deux posts d'un compte (02/12) | en vigueur ; ses créneaux sont remplacés (0i) |
+| 0 | au moins 3 h entre deux posts d'un compte (02/12) | en vigueur ; ses créneaux sont remplacés (0q) |
 | 0d | montrer la vidéo avant de la programmer (12/12) | en vigueur, précisé par 0g |
 | 0c | alterner avec un format plus original (12/12) | devenu le format B, puis l'UGC (`docs/usine.md` §5) |
 | 0h | deux fois plus de posts le week-end (20/12) | remplacée par 0i |
@@ -22,6 +24,43 @@ demande la plus récente l'emporte sur les plus anciennes.
 | 0b | 3 vidéos FR par jour au maximum, 08:00, 14:00, 21:00 (09/12) | remplacée par 0i |
 | 1, 1b, 2, 3 | demandes des 01 et 07/12, calendrier, comptes | historique, sauf « jamais les comptes perso » et « jamais nommer un concurrent » |
 | 4 à 7 | Metricool Starter, concurrents, mesure, LinkedIn | méthode toujours utile ; heures et comptes : `docs/usine.md` |
+
+## 0q. Demande du 24/12 (soir, vers 20:35) : une vidéo par jour, le compte principal tous les 3 jours
+
+> « On va passer au rythme de une vidéo par jour. Euh, à part le compte Facebook et le compte Insta principal, où on va poster euh, notre
+> prochain post, mets 3 jours d'écart… notre prochain post, tu le fais le 27… à 10h du matin… la vidéo qui va suivre… le 31 à 10h du matin.
+> Et celle qui va suivre aussi… en janvier, etc. 3 jours après. Donc ça, c'est pour le compte principal. Et pour les comptes secondaires, tu
+> fais une vidéo par jour. Parmi celles qu'on a schedule, tu répartis bien comme celle qu'on avait prévue. Tu répartis bien une à 10h du
+> matin. Et les slideshows, tu les laisses à 18h. Heure Zurich… Je vais supprimer le compte We Lock in Germany de TikTok et le compte We
+> Lock in Italy de TikTok. Parce que ils ne font 0 vue. Ils sont en ban… je préférerais qu'on ne les utilise pas… » (message dicté)
+>
+> « Non, on va pas le mettre le carrousel de 21h10 [Welockin]. Et pour [Welockin2], on va annuler aussi. »
+
+Sur le résumé de Claude (Welockin le 27/12 et le 31/12 à 10:00, puis 3 jours après ; Instagram et Facebook principaux ajoutés à ces vidéos ;
+les 3 autres marques une vidéo par jour à 10:00, dans l'ordre prévu ; diaporamas à 18:00 ; plus de TikTok Germany ni Italy) : « Oui applique ».
+
+- **Welockin** (compte principal) : une vidéo tous les 3 jours à 10:00, sur TikTok, YouTube, Instagram et Facebook : 27/12, 31/12, puis
+  03/01, 06/01, 09/01, 12/01, 15/01 (« 3 jours après », compté depuis le 31/12).
+- **Welockin2, Welockin3 et Welockin4** : une vidéo par jour à 10:00, dans l'ordre de leur file.
+- **Diaporamas** : 18:00, à Codex, inchangés (§0p, §0o).
+- **TikTok** « Germany » (@mystudyskills.ger, relié à aucune marque depuis le 18/12) et « Italy » (@mystudyskills.ita, Welockin4) : plus
+  utilisés ; le client les supprime.
+- Annulés, en brouillon : le carrousel UK 01 de Welockin (24/12, 21:10) et la vidéo de Welockin2 de 21:00 (« attempt 3… Dickens »).
+- Remplace le §0i (3 vidéos par jour, une toutes les 8 h) et les horaires proposés au §0p. Déplacements, id par id : `docs/posting-log.md`.
+
+## 0p. Demande du 24/12 (soir) : 18 h réservé au diaporama
+
+> « Je réserve désormais 18 h, heure de Zurich, pour un seul diaporama par jour sur chacune des quatre marques WeLockIn. Codex gère les
+> diaporamas. […] propose-moi les déplacements de vidéos nécessaires pour laisser au moins 3 h de chaque côté de 18 h, idéalement 4 h. […]
+> Attends mon accord avant de déplacer les vidéos. Ne touche pas aux diaporamas et ne crée aucune deuxième automatisation. Réserve aussi ce
+> créneau pour les prochaines vidéos. » Puis : « Vérifie les planifications Claude aussi, pour qu'il n'y ait pas de conflit. »
+
+- Aucune vidéo entre 15:00 et 21:00 (Zurich) sur aucune marque ; viser 14:00 et 22:00. Welockin2 garde ses vidéos de 21:00 (3 h pile).
+- Les diaporamas de 18:00 sont à Codex : un agent vidéo ne les déplace, ne les modifie et ne les passe jamais en brouillon.
+- Une vidéo déjà programmée trop près de 18:00 se signale au client ; on ne la déplace qu'après son oui. `tools/check_spacing.py` le
+  contrôle par défaut (`--slideshow 18:00`) et compte le diaporama en plus des 3 vidéos du jour.
+- ~~Proposition du 24/12, en attente : Welockin et Welockin4 à 01:00, 09:00, 14:00 ; Welockin3 à 03:00, 11:00, 22:00 ; Welockin2 inchangé.~~
+  Remplacée le soir même par le §0q : toutes les vidéos à 10:00.
 
 ## 0o. Carrousels UK du matin et validation du 24/12
 
@@ -172,7 +211,7 @@ Le client, le 13/12 : « Passe en anglais sur la langue du insta pour voir si ç
 - Chaque vidéo livrée est « pas accepté » jusqu'au oui du client ; on ne programme que les « accepted ».
   Registre : `docs/validation.md`.
 
-## 0i. Demande du 23/12 (prioritaire) : 3 vidéos par jour, une toutes les 8 h
+## 0i. Demande du 23/12 : 3 vidéos par jour, une toutes les 8 h (remplacée le 24/12 au soir par le §0q)
 
 > « Je veux que tu passes a 3 videos par jour, une toute les 8h » (23/12, vers 00:15).
 

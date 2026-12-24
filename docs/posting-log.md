@@ -1042,6 +1042,89 @@ Programmations confirmées dans Metricool pour la même création sur les deux r
 
 Au contrôle du 24/12 au soir, les vidéos de Welockin3 à 19 h et de Welockin4 à 17 h bloquent le 25/12 à 18 h. Relire le calendrier avant toute programmation. Sur Welockin, les entrées photo 484154041, 484154158 et 484024489 ont des titres ou médias associés aux sujets de C021 et C022 v1. Ces versions restent refusées au registre. Ne pas déduire une validation de ces entrées.
 
+### 24/12 (soir) : 18:00 réservé au diaporama, déplacements proposés (en attente de l'accord du client)
+
+Demande du client (`docs/strategie.md` §0p) : plus aucune vidéo à moins de 3 h de 18:00, viser 4 h. File relue le 24/12 à 20:40 (Metricool,
+4 marques, jusqu'au 03/01) ; `tools/check_spacing.py` (créneau 18:00 par défaut) trouve 4 vidéos trop proches. **Rien n'est déplacé avant son oui.**
+
+| Marque | Réseaux | Id Metricool | Avant | Après (proposé) |
+|---|---|---|---|---|
+| Welockin (8360223) | TikTok + YouTube | 481451981 | 25/12 17:00 | 27/12 09:00 (le 25/12 n'a plus de place à 3 h de 13:05, 18:00 et 21:00) |
+| Welockin4 (8942506) | Instagram + TikTok + YouTube | 481452045 | 25/12 17:00 | 25/12 14:00 |
+| Welockin3 (8650494) | Instagram + TikTok + YouTube | 481441675 | 25/12 19:00 | 25/12 22:00 |
+| Welockin3 (8650494) | Instagram + TikTok + YouTube | 481452123 | 26/12 19:00 | 26/12 22:00 |
+
+Gardés : les vidéos de Welockin2 à 21:00 (3 h pile), les posts Meta du client sur Welockin (25/12 13:05 et 21:00, 26/12 13:15), les
+diaporamas de Codex (Welockin2 le 25/12 à 18:00 : 484697159 et 484697312). Tâches planifiées de Claude : aucune ne programme de vidéo
+(le widget ne fait que lire ; l'analyse quotidienne et le bilan du dimanche ne font que contrôler ; « Post WeLockIn » est désactivée depuis le
+09/12) ; leur contrôle sait maintenant que le diaporama de 18:00 ne se touche pas et qu'une vidéo trop proche attend le oui du client.
+
+### 24/12 (20:40) : nouveau rythme demandé, 9 posts retenus en brouillon
+
+Le client (24/12, vers 20:35) : une vidéo par jour à 10:00 sur Welockin2, 3 et 4, en reprenant les vidéos déjà programmées dans leur ordre ;
+sur le compte principal (Welockin), la prochaine vidéo le 27/12 à 10:00, puis le 31/12 à 10:00, puis 3 jours plus tard ; les diaporamas restent à
+18:00 ; les TikTok « Germany » et « Italy » ne servent plus (0 vue). Puis : « on va pas mettre le carrousel de 21h10 Welockin, et pour Welockin2 on
+va annuler aussi ». Passés en brouillon (`draft: true`, rien de supprimé ; l'id change, l'uuid reste) en attendant qu'il valide le résumé :
+
+| Marque | Était prévu | Réseaux | Ancien id | Nouvel id (brouillon) |
+|---|---|---|---|---|
+| Welockin2 | 24/12 21:00 (annulé par le client) | Instagram + TikTok + YouTube | 481440813 | 484709083 |
+| Welockin | 24/12 21:10, carrousel UK 01 (annulé par le client) | Facebook + TikTok | 484154041 | 484709138 |
+| Welockin | 25/12 01:00 | TikTok + YouTube | 481439993 | 484711027 |
+| Welockin | 25/12 09:00 | TikTok + YouTube | 481440056 | 484711101 |
+| Welockin | 25/12 09:00, carrousel UK 01 | Instagram | 484154158 | 484711164 |
+| Welockin4 | 25/12 01:00 | Instagram + TikTok + YouTube | 481440363 | 484711344 |
+| Welockin4 | 25/12 09:00 (FR) | Instagram + TikTok | 481440446 | 484711403 |
+| Welockin3 | 25/12 03:00 | Instagram + TikTok + YouTube | 481441577 | 484711438 |
+| Welockin2 | 25/12 05:00 | Instagram + TikTok + YouTube | 481440913 | 484711479 |
+
+Publié le 24/12, toutes marques : 12 vidéos, aucun diaporama ni carrousel (Welockin 01:00, 09:00, 12:20, 17:00 ; Welockin2 05:00, 13:00 ;
+Welockin3 03:00, 11:00, 19:00 ; Welockin4 01:00, 09:00, 17:00 ; les 4 YouTube de la nuit en erreur de quota).
+
+### 24/12 (20:52) : nouveau rythme appliqué (« Oui applique »)
+
+Toutes les vidéos à 10:00 (Zurich). Welockin2, 3 et 4 : une par jour, dans l'ordre de leur file. Welockin : une tous les 3 jours, désormais
+aussi sur l'Instagram et le Facebook officiels. Welockin4 : son TikTok (@mystudyskills.ita) est retiré. Règle : `docs/strategie.md` §0q.
+`tools/check_spacing.py` : 0 alerte sur les 4 marques (Welockin `--per-day 1 --hours 60`, les autres `--per-day 1`). Le diaporama de
+Welockin2 du 25/12 à 18:00 (Codex : 484697159, 484697312) n'a pas été touché. Les vidéos de Welockin3 (19:00) et de
+Welockin4 (17:00) qui bloquaient le 25/12 à 18:00 (note de Codex ci-dessus) passent à 10:00 : 18:00 est libre sur les 4 marques. * = retenu en brouillon à 20:40 (section précédente).
+
+| Marque | Vidéo (titre YouTube) | Avant | Après | Réseaux | Ancien id → nouvel id |
+|---|---|---|---|---|---|
+| Welockin2 | Is your university winning? | 25/12 05:00* | 25/12 10:00 | Instagram + TikTok + YouTube | 484711479 → 484724595 |
+| Welockin2 | Deleting the apps won't save you | 25/12 13:00 | 26/12 10:00 | Instagram + TikTok + YouTube | 481441029 → 484724668 |
+| Welockin2 | We're all dating the same toxic ex | 25/12 21:00 | 27/12 10:00 | Instagram + TikTok + YouTube | 481441148 → 484724738 |
+| Welockin2 | Do you have popcorn brain? | 26/12 05:00 | 28/12 10:00 | Instagram + TikTok + YouTube | 481441232 → 484724790 |
+| Welockin2 | My study plan lasted one day | 26/12 13:00 | 29/12 10:00 | Instagram + TikTok + YouTube | 481441310 → 484724838 |
+| Welockin2 | Your uni is losing | 26/12 21:00 | 30/12 10:00 | Instagram + TikTok + YouTube | 481452186 → 484724895 |
+| Welockin2 | My best friend has the code | 27/12 05:00 | 31/12 10:00 | Instagram + TikTok + YouTube | 481463546 → 484724950 |
+| Welockin2 | Library at 6, TikTok at 6:02 | 27/12 13:00 | 01/01 10:00 | Instagram + TikTok + YouTube | 481463602 → 484725003 |
+| Welockin3 | Every study group has a Leo | 25/12 03:00* | 25/12 10:00 | Instagram + TikTok + YouTube | 484711438 → 484725060 |
+| Welockin3 | Doomscrolling is cooking your brain | 25/12 11:00 | 26/12 10:00 | Instagram + TikTok + YouTube | 481441629 → 484725113 |
+| Welockin3 | A lock I can't open myself | 25/12 19:00 | 27/12 10:00 | Instagram + TikTok + YouTube | 481441675 → 484725159 |
+| Welockin3 | This app won't let you doomscroll | 26/12 03:00 | 28/12 10:00 | Instagram + TikTok + YouTube | 481441799 → 484725204 |
+| Welockin3 | Discipline is overrated | 26/12 11:00 | 29/12 10:00 | Instagram + TikTok + YouTube | 481441849 → 484725252 |
+| Welockin3 | Did you check this new app? | 26/12 19:00 | 30/12 10:00 | Instagram + TikTok + YouTube | 481452123 → 484725290 |
+| Welockin3 | Finals in 2 weeks, study plan untouched | 27/12 03:00 | 31/12 10:00 | Instagram + TikTok + YouTube | 481463467 → 484725344 |
+| Welockin4 | POV: you open a book after 4 hours of TikTok | 25/12 01:00* | 25/12 10:00 | Instagram + YouTube | 484711344 → 484725519 |
+| Welockin4 | « J'ai pas le temps » (FR) | 25/12 09:00* | 26/12 10:00 | Instagram | 484711403 → 484725604 |
+| Welockin4 | The museum of doomscrolling | 25/12 17:00 | 27/12 10:00 | Instagram + YouTube | 481452045 → 484725680 |
+| Welockin4 | « J'avais le temps » (FR) | 26/12 09:00 | 28/12 10:00 | Instagram | 481463255 → 484725745 |
+| Welockin | Nobody covers for Leo | 25/12 01:00* | 27/12 10:00 | Facebook + Instagram + TikTok + YouTube | 484711027 → 484725963 |
+| Welockin | 47 videos since "last one" | 25/12 09:00* | 31/12 10:00 | Facebook + Instagram + TikTok + YouTube | 484711101 → 484726066 |
+| Welockin | I pay thousands to watch TikTok (video-162) | 25/12 13:05 | 03/01 10:00 | Facebook + Instagram + TikTok + YouTube | 484024419 → 484726294 |
+| Welockin | Who stole my semester? | 25/12 17:00 | 06/01 10:00 | Facebook + Instagram + TikTok + YouTube | 481451981 → 484726336 |
+| Welockin | "Just 5 minutes" turned into 2 hours | 26/12 01:00 | 09/01 10:00 | Facebook + Instagram + TikTok + YouTube | 481463107 → 484726380 |
+| Welockin | I took the leaderboard personally | 26/12 09:00 | 12/01 10:00 | Facebook + Instagram + TikTok + YouTube | 481463139 → 484726418 |
+| Welockin | Do you have popcorn brain? (video-168) | 26/12 13:15 | 15/01 10:00 | Facebook + Instagram + TikTok + YouTube | 484024595 → 484726531 |
+
+Restent en brouillon (rien de supprimé) :
+- Welockin, carrousel UK 01 (24/12 21:10, Facebook + TikTok : 484709138 ; son volet Instagram du 25/12 09:00 : 484711164) : annulé par le client.
+- Welockin2, « attempt 3… Dickens » (24/12 21:00) : 484709083, annulé par le client.
+- Welockin, carrousel UK 02 (25/12 21:00, Facebook + Instagram + TikTok) : 484024489 → 484726707. Aucun carrousel sans le oui du client (§0m).
+- Welockin, YouTube seul, video-117 « Bro, I haven't even opened the book » (01/01 14:00) : 470288210 → 484726753. Il tombait 28 h après la
+  vidéo du 31/12, hors du rythme de 3 jours : à replacer si le client le veut.
+
 ### 24/12/2026 · Vérification à 21 h 09 (Zurich)
 
 Le calendrier Metricool relu du 24 au 27 décembre confirme C034 v1 le 25 à 18 h sur les deux réseaux de Welockin2. Les deux identifiants du tableau ci-dessus sont inchangés. Les diaporamas officiels aux sujets refusés sont maintenant en brouillon.
