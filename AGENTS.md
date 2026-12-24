@@ -352,6 +352,8 @@ Characters: <nombre> / 2200
 
 ## 9. Git
 
+Pour chaque carrousel, suivre `tools/carousel-studio/README.md`. Ajouter les trois images et la légende au registre du tableau de bord sur **main**. Attendre l’accord explicite du client pour cette version avant toute programmation sur les réseaux.
+
 - Committer : sources de la vidéo, `TREATMENT.md`, `CREDITS`, `build.sh`, `script.md`, `output/` (MP4 compressé,
   description, poster, contact sheet, srt). Ne pas committer `out/`, `stills/`, la bibliothèque `.lemo-opuscar/`, `.tools/`.
 - Messages de commit : `video-N: <ce qui a changé>`.

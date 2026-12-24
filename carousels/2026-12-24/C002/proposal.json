@@ -1,0 +1,15 @@
+{
+  "id": "C002",
+  "brand": "Welockin",
+  "version": 1,
+  "date": "2026-12-24",
+  "topic": "Examens de janvier",
+  "title": "YOU GOT THE LAST SEAT IN THE LIBRARY. NOW WHAT?",
+  "status": "pending",
+  "images": [
+    "carousels/2026-12-24/C002/01.jpg",
+    "carousels/2026-12-24/C002/02.jpg",
+    "carousels/2026-12-24/C002/03.jpg"
+  ],
+  "aiGenerated": true
+}

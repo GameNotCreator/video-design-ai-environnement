@@ -1,0 +1,50 @@
+{
+  "slug": "after-placement",
+  "hook": [
+    "BACK FROM",
+    "|PLACEMENT.|",
+    "TOO KNACKERED",
+    "TO |REVISE?|"
+  ],
+  "guide": "|TEN MINUTES| WILL DO",
+  "steps": [
+    [
+      "Pick one question",
+      "What did you mean to look up on",
+      "the ward round? Skip patient details."
+    ],
+    [
+      "Find one answer",
+      "Check your lecture notes. Write the",
+      "answer down in your own words."
+    ],
+    [
+      "Leave one for tomorrow",
+      "Still unsure about something? Jot",
+      "down a question for your tutor."
+    ]
+  ],
+  "end": [
+    "|TEN MINUTES.|",
+    "THEN TEA."
+  ],
+  "body": [
+    "Schedule a ten-minute block in WeLockIn.",
+    "Your socials come back when it ends."
+  ],
+  "art": [
+    "10:00",
+    "AFTER PLACEMENT",
+    "Recall",
+    "Check",
+    "Rest"
+  ],
+  "style": "timer",
+  "detail": 0.57,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ]
+}

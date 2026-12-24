@@ -481,14 +481,15 @@ function videoSheet(n) {
 }
 
 /* ---------- router ---------- */
-const PAGES = { accueil: ["Accueil", pageHome], calendrier: ["Calendrier", pageCalendar], videos: ["Vidéos", pageVideos], chiffres: ["Chiffres", pageNumbers], decisions: ["Décisions", pageDecisions], idees: ["Idées et leçons", pageIdeas], usine: ["L'usine", pageFactory], welockin: ["WeLockIn", pageProduct] };
+const PAGES = { accueil: ["Accueil", pageHome], calendrier: ["Calendrier", pageCalendar], videos: ["Vidéos", pageVideos], carrousels: ["Carrousels", () => window.pageCarousels?.() || head("Carrousels", "Ouvre la version en ligne pour consulter les carrousels.")], chiffres: ["Chiffres", pageNumbers], decisions: ["Décisions", pageDecisions], idees: ["Idées et leçons", pageIdeas], usine: ["L'usine", pageFactory], welockin: ["WeLockIn", pageProduct] };
 let page = "accueil", back = "accueil";
 function render(keep = true) {
   const y = scrollY, [name, arg] = page.split("/"), entry = PAGES[name] || PAGES.accueil;
   drawings.length = 0; hideTip();
   main.replaceChildren(...[entry[1](arg)].flat(9).filter(x => x != null && x !== false && x !== ""));
   document.title = `${entry[0]} · L'usine WeLockIn`;
-  document.getElementById("nav").replaceChildren(...Object.entries(PAGES).map(([k, [t]]) => h("a", { href: "#" + k, "aria-current": k === name ? "page" : null }, t, k === "videos" && PENDING.length ? h("b", { title: "versions qui attendent ta réponse" }, String(sum(PENDING.map(x => x.wait.length)))) : "")));
+  const pending = { videos: sum(PENDING.map(x => x.wait.length)), carrousels: window.WLI_CAROUSELS?.filter(c => c.status === "pending").length };
+  document.getElementById("nav").replaceChildren(...Object.entries(PAGES).map(([k, [t]]) => h("a", { href: "#" + k, "aria-current": k === name ? "page" : null }, t, pending[k] ? h("b", { title: "versions qui attendent ta réponse" }, fmt(pending[k])) : "")));
   document.querySelector("nav [aria-current]")?.scrollIntoView({ block: "nearest", inline: "center" });
   scrollTo(0, keep ? y : 0);
 }

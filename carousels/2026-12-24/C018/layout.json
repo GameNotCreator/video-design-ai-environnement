@@ -1,0 +1,43 @@
+{
+  "slug": "heart-valves",
+  "hook": [
+    "CAN YOU NAME",
+    "|ALL FOUR|",
+    "|HEART VALVES?|"
+  ],
+  "guide": "|ACTIVE RECALL| DRILL",
+  "steps": [
+    [
+      "Close your notes",
+      "Sketch the four chambers of the",
+      "heart on a blank sheet of paper."
+    ],
+    [
+      "Label each valve",
+      "Add the names from memory. Put a",
+      "question mark wherever you’re stuck."
+    ],
+    [
+      "Check your diagram",
+      "Mitral, aortic, tricuspid, pulmonary.",
+      "Check each position in your notes."
+    ]
+  ],
+  "end": [
+    "|ANKI STAYS.|",
+    "TIKTOK WAITS."
+  ],
+  "body": [
+    "WeLockIn blocks TikTok on your iPhone",
+    "and laptop while you keep Anki open."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.4,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ]
+}

@@ -619,13 +619,13 @@ def main():
         f.write(body)
     if a.single:
         page = open(path("docs", "index.html"), encoding="utf-8").read()
-        for name in ("style.css", "app.js"):
+        for name in ("style.css", "carousels.css", "carousel-data.js", "carousels.js", "app.js"):
             src = open(os.path.join(OUT, name), encoding="utf-8").read()
-            if name == "style.css":
+            if name.endswith(".css"):
                 src = re.sub(r"url\(([\w.-]+)\)", lambda m: "url(data:font/woff2;base64," + base64.b64encode(open(os.path.join(OUT, m[1]), "rb").read()).decode() + ")", src)
-                page = page.replace('<link rel="stylesheet" href="dashboard/style.css">', f"<style>\n{src}\n</style>")
+                page = page.replace(f'<link rel="stylesheet" href="dashboard/{name}">', f"<style>\n{src}\n</style>")
             else:
-                page = page.replace('<script src="dashboard/app.js"></script>', "<script>\n" + src.replace("</script", "<\\/script") + "\n</script>")
+                page = page.replace(f'<script src="dashboard/{name}"></script>', "<script>\n" + src.replace("</script", "<\\/script") + "\n</script>")
         thumbs = {v["n"]: "data:image/webp;base64," + base64.b64encode(open(os.path.join(OUT, "thumbs", f"{v['n']}.webp"), "rb").read()).decode()
                   for v in videos if v.get("thumb")}
         page = page.replace('<script src="dashboard/data.js"></script>', "<script>\n" + body + "window.THUMBS = " + json.dumps(thumbs) + ";\n</script>")

@@ -1,0 +1,44 @@
+{
+  "slug": "lab-discussion",
+  "hook": [
+    "LAB REPORT DUE",
+    "AT MIDNIGHT.",
+    "|DISCUSSION|",
+    "|STILL BLANK?|"
+  ],
+  "guide": "START WITH |ONE GRAPH|",
+  "steps": [
+    [
+      "Name the trend",
+      "Pick the clearest pattern. What",
+      "changed as you added more weight?"
+    ],
+    [
+      "Check the prediction",
+      "Compare one reading with the value",
+      "you expected. How far off was it?"
+    ],
+    [
+      "Explain the gap",
+      "Could the clamp have slipped? Say",
+      "how that would affect your reading."
+    ]
+  ],
+  "end": [
+    "|ONE GRAPH.|",
+    "ONE PARAGRAPH."
+  ],
+  "body": [
+    "Block social apps with WeLockIn while",
+    "you keep your lab notes open."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.53,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ]
+}

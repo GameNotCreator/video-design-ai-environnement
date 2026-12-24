@@ -1,0 +1,49 @@
+{
+  "slug": "osce-flatmate",
+  "hook": [
+    "|OSCE TOMORROW?|",
+    "EXPLAIN AN ECG",
+    "TO YOUR |FLATMATE|"
+  ],
+  "guide": "THE |FLATMATE| TEST",
+  "steps": [
+    [
+      "Start with a question",
+      "Ask your flatmate what they’d want",
+      "to know before having an ECG."
+    ],
+    [
+      "Ban medical jargon",
+      "Explain it in everyday words. Let",
+      "them stop you if you lose them."
+    ],
+    [
+      "Swap roles",
+      "Get them to explain it back. Which",
+      "bit could you put more clearly?"
+    ]
+  ],
+  "end": [
+    "|TEN MINUTES.|",
+    "PLAIN ENGLISH."
+  ],
+  "body": [
+    "Schedule ten minutes in WeLockIn to block",
+    "your socials while you practise out loud."
+  ],
+  "art": [
+    "10:00",
+    "EXPLAIN AN ECG",
+    "Ask",
+    "Explain",
+    "Listen"
+  ],
+  "style": "timer",
+  "detail": 0.45,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ]
+}

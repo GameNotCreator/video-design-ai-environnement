@@ -1,0 +1,50 @@
+{
+  "slug": "calculator",
+  "hook": [
+    "YOU NEEDED",
+    "A |CALCULATOR.|",
+    "HOW DID YOU",
+    "END UP ON |REELS?|"
+  ],
+  "guide": "|KEEP| THE CALCULATOR",
+  "steps": [
+    [
+      "Pick a problem",
+      "Choose one calculation from your",
+      "problem sheet. Write out the units."
+    ],
+    [
+      "Choose what to block",
+      "Add Instagram to WeLockIn. Leave",
+      "the calculator and notes off the list."
+    ],
+    [
+      "Check your answer",
+      "Estimate the result first. Then",
+      "check it on your phone."
+    ]
+  ],
+  "end": [
+    "|MATHS ON.|",
+    "REELS OFF."
+  ],
+  "body": [
+    "Choose which apps WeLockIn blocks.",
+    "Your calculator stays within reach."
+  ],
+  "art": [
+    "list",
+    "Problem sheet",
+    "Instagram",
+    "TikTok",
+    "Reddit"
+  ],
+  "style": "list",
+  "detail": 0.64,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ]
+}

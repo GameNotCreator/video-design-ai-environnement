@@ -55,3 +55,9 @@ de recherche de ne pas l'indexer, mais qui a le lien la voit. Jamais de montant 
 `python3 -m http.server 8123 -d docs`, puis ouvrir les 8 rubriques en 1360 et en 390 de large, en clair et en sombre : pas d'erreur dans la console, pas de défilement
 horizontal. `python3 tools/dashboard.py --single page.html` met tout dans un seul fichier, à envoyer au client. Couleurs : bleu, orange, vert d'eau et jaune = les
 4 marques, dans cet ordre, et rien d'autre ; le rouge du fez sert à la page, vert, ambre et rouge foncé aux états, toujours avec un mot.
+
+## Carrousels à examiner
+
+Depuis le 24 décembre, déposer **chaque nouveau carrousel sur main** avec son identifiant, sa version, sa marque, ses trois images et sa légende. Les sources sont dans `carousels/`. La [rubrique Carrousels](https://gamenotcreator.github.io/video-design-ai-environnement/#carrousels) lit l’index créé par `python3 tools/carousel-studio/register.py`. Suivre le [guide du studio](../tools/carousel-studio/README.md). Les décisions de cet onglet sont indépendantes des validations de vidéos.
+
+« Approuver » et « Refuser » enregistrent un choix sur l’appareil. Utiliser ensuite « Copier pour le chat » ou « Préparer sur GitHub », puis confirmer la création du ticket. Le ticket est public et ne contient que les identifiants, versions et décisions. Le choix est inscrit dans le registre après vérification de sa provenance. Ne jamais diffuser une proposition en attente ni une version refusée.

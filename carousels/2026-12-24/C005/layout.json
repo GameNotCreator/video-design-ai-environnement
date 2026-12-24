@@ -1,0 +1,49 @@
+{
+  "slug": "night-before",
+  "hook": [
+    "|EXAM TOMORROW?|",
+    "3 THINGS TO DO",
+    "|BEFORE BED.|"
+  ],
+  "guide": "THE |NIGHT BEFORE|",
+  "steps": [
+    [
+      "Check the details",
+      "Look up the room and start time.",
+      "Work out when you need to leave."
+    ],
+    [
+      "Pack what’s allowed",
+      "Check the exam rules. Put your ID",
+      "and permitted kit by the door."
+    ],
+    [
+      "Write one morning prompt",
+      "Pick one question you’ve done before.",
+      "Leave it by your breakfast mug."
+    ]
+  ],
+  "end": [
+    "|SET THE ALARM.|",
+    "CLOSE THE FEED."
+  ],
+  "body": [
+    "Schedule WeLockIn to block social apps",
+    "at bedtime. Keep your alarm available."
+  ],
+  "art": [
+    "list",
+    "Bedtime",
+    "Group chat",
+    "TikTok",
+    "Instagram"
+  ],
+  "style": "list",
+  "detail": 0.5,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ]
+}

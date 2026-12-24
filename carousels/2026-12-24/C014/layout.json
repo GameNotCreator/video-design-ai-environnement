@@ -1,0 +1,50 @@
+{
+  "slug": "parallel-resistors",
+  "hook": [
+    "TWO RESISTORS.",
+    "6 OHMS. 3 OHMS.",
+    "HOW DO YOU GET",
+    "|2 OHMS?|"
+  ],
+  "guide": "DRAW IT |IN PARALLEL|",
+  "steps": [
+    [
+      "Sketch two branches",
+      "Put one resistor on each branch.",
+      "Connect both across the same points."
+    ],
+    [
+      "Add the reciprocals",
+      "One sixth plus one third makes",
+      "one half. Now flip it to get 2 ohms."
+    ],
+    [
+      "Check the result",
+      "The total should be smaller than",
+      "either resistor. Is 2 less than 3?"
+    ]
+  ],
+  "end": [
+    "|YOUR TURN.|",
+    "TRY 4 AND 12."
+  ],
+  "body": [
+    "Block your feeds for one more problem.",
+    "Keep your calculator handy with WeLockIn."
+  ],
+  "art": [
+    "3 OHMS",
+    "4 AND 12 IN PARALLEL",
+    "1/4",
+    "+ 1/12",
+    "= 1/3"
+  ],
+  "style": "timer",
+  "detail": 0.55,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ]
+}

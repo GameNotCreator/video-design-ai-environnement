@@ -1,0 +1,43 @@
+{
+  "slug": "lucky-guess",
+  "hook": [
+    "|PASSMED| SAYS",
+    "YOU GOT IT RIGHT.",
+    "|YOU GUESSED.|"
+  ],
+  "guide": "|REVIEW| A LUCKY GUESS",
+  "steps": [
+    [
+      "Find the two options",
+      "Which two answers were you torn",
+      "between before you clicked?"
+    ],
+    [
+      "Spot the clue",
+      "Read the explanation. Which detail",
+      "in the question tipped the balance?"
+    ],
+    [
+      "Change one detail",
+      "What would have to change for your",
+      "other answer to make sense?"
+    ]
+  ],
+  "end": [
+    "|KEEP PASSMED.|",
+    "BLOCK THE FEED."
+  ],
+  "body": [
+    "Use WeLockIn to block Instagram on your",
+    "iPhone and laptop while you review."
+  ],
+  "art": [
+    "list",
+    "Review time",
+    "Instagram",
+    "TikTok",
+    "Reddit"
+  ],
+  "style": "list",
+  "detail": 0.57
+}
