@@ -16,7 +16,7 @@ contredisent cette page, cette page gagne.
 - **Rien n'est lancé.** Le client doit d'abord donner ce qui manque : voir §12.
 - **Décidé par le client (23/12 au soir)** : première campagne au **Royaume-Uni**, en anglais, créée à la main dans le Gestionnaire de publicités.
   Sélection : 195 v1c, 162 v1, 155 v1, 168 v2 (pour la pub seulement). Aucune n'est utilisable telle quelle, voir §10. Budget, textes et dates :
-  fixés avec le client le 24/12, hors dépôt. Départ avec 5 pubs (client, 24/12) : 195 v3a, 162 v3, 168 v4 et les carrousels UK 01 et 02
+  fixés avec le client le 24/12, hors dépôt. Départ avec 5 pubs (client, 24/12) : 195 v3a, 162 v3, 168 v2 et les carrousels UK 01 et 02
   (images générées par IA, `carousels/2027-01/UK/`). La 155 v7 est prête mais mise de côté ; la 168 attend une page de crédits photo (CC BY).
 - **Mesure (vérifié le 24/12)** : pixel Meta en ligne sur welock.in, après accord du visiteur seulement ; `PageView` par page et `Lead` au clic sur un
   téléchargement (`content_name` : ios, macos, windows), reçus par Meta. Aucun SDK Meta dans l'appli iPhone : Meta ne voit pas les installations.
@@ -275,7 +275,8 @@ Une pub est relue par Meta et engage la marque : plus strict qu'un post. **Cinq 
 3. **Faits** : tout est dans `brand/welockin/facts.md`. Pas de « gratuit » seul, pas de concurrent nommé, pas d'Android, pas de chiffre
    d'utilisateurs, pas d'université ni de classement.
 4. **Santé** : pas de promesse (TDAH, addiction, « docteurs »). « Doctors have a new name for… » (série « popcorn brain », 167 à 183) est
-   inexact : à couper pour une pub.
+   inexact : à couper pour une pub. Exception du client (24/12) : la 168 v2 part telle quelle. Le mot vient d'un chercheur (David Levy, 2011) et des médecins
+   l'emploient, mais ce n'est pas un terme médical.
 5. **IA** : visage ou voix générés → étiquette IA activée, jamais présentés comme un vrai utilisateur (« ça a marché pour moi »).
    Le client (24/12) : pas de mention sur l'image, « on le configurera sur meta ads » : cocher la case de contenu IA sur chaque pub concernée.
 

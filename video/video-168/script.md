@@ -25,3 +25,5 @@ You get to keep all of your apps, but you quit rotting your brain. So go downloa
 - v3 (24/12) : version **pub Meta, Royaume-Uni** de la v2 (sélection du client du 23/12). « Doctors have a new name for… popcorn brain » (inexact) et « Everyday life becomes
   depressing and unstimulating » (santé) coupés ; titre « this is why studying feels so boring now » ; « AI-generated actor » affiché ; image remontée de 90 px. 43 s → 35 s.
 - v4 (24/12) : comme la v3, sans l'étiquette « AI-generated actor » (« pas besoin de l'écrire sur les vidéos, on le configurera sur meta ads »).
+- 24/12 : le client garde la **v2 telle quelle** pour la pub (« ne change rien, même le doctor has a new name, ça marche »). v3 et v4 abandonnées. `output/meta_4x5/video-168_v2_4x5.mp4` :
+  la même en 4:5 (bande y 170 à 1520) pour les fils.
