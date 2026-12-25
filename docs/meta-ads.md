@@ -33,6 +33,9 @@ contredisent cette page, cette page gagne.
   verrouille à la publication, et tous les ensembles d'une campagne à budget partagé doivent avoir le même (erreur 1885760) : dupliquer la campagne entière.
 - **Compteur (25/12 à 13:52, Zurich)** : la console admin, bloc « Where they came from », compte les clics redirigés vers l'App Store (source `meta-ads`). Des clics, pas des
   personnes ni des téléchargements ; robots connus exclus. Le premier est un test. Serveur `4e38ffa`, admin `88438ba`, site `6be10e3`.
+- **Clic → ouverture de l'app → compte (25/12)** : le serveur garde l'heure de chaque clic depuis 15:06 (Zurich, `6919325`) et la compare aux premières ouvertures de l'app
+  iPhone (Royaume-Uni), à 10 et 30 minutes, moins la part du hasard. Une estimation, à lire à partir d'une centaine de clics. Le bloc de la console admin est prêt
+  (branche `claude/meta-ads-matching`, `7699e33`) et attend l'accord du client pour être publié.
 
 ## 1. L'argent : règles absolues
 
