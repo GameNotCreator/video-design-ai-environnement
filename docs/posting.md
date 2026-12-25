@@ -29,7 +29,7 @@ Les demandes du client qui ont mené là (26/11 au 24/12) sont dans `docs/strate
   (vérifier `curl -sI` → 200 avant).
 - TikTok : `tiktokData` avec **`title` obligatoire** (la première ligne de la légende), `privacyOption`
   PUBLIC_TO_EVERYONE, `disableDuet`/`disableStitch` true, `commercialContentOwnBrand` true, `isAigc` true dès qu'un visage ou une voix est généré,
-  `videoCoverMilliseconds` = instant de la couverture. Carrousel photo : images en **JPEG ou WebP**, TikTok refuse le PNG (erreur du 23/12).
+  `videoCoverMilliseconds` = instant de la couverture. Carrousel photo : **`autoAddMusic: true`, toujours** (25/12, `docs/prompts/musique-slideshows.md`) ; images en **JPEG ou WebP**, TikTok refuse le PNG (erreur du 23/12).
 - Facebook et Instagram officiels de Welockin restent interdits pour les vidéos. La seule exception concerne les carrousels UK approuvés.
 - Vidéos : jamais à moins de 3 h de 18:00, l'heure du diaporama du jour (viser 4 h) ; `tools/check_spacing.py` le contrôle par défaut (24/12, `docs/strategie.md` §0p).
 - Instagram : `instagramData: {"type": "REEL", "showReelOnFeed": true, "isAiGenerated": true dès qu'un visage ou une voix est généré}` ; même texte que TikTok.

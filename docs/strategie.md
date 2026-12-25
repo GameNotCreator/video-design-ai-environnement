@@ -6,7 +6,7 @@ demande la plus récente l'emporte sur les plus anciennes.
 
 | § | Demande | État au 24/12/2026 |
 |---|---|---|
-| 0t | slideshows TikTok : une musique tendance StudyTok, choisie selon les vues (25/12) | **en vigueur** |
+| 0t | slideshows TikTok : une musique tendance StudyTok, posée sans intervention du client (25/12) | **en vigueur** |
 | 0s | compte principal : les deux slideshows de la campagne d'abord, puis un par jour à 18:00 ; popcorn brain le 26/12 au matin (25/12) | **en vigueur** |
 | 0q | une vidéo par jour à 10:00 sur Welockin2, 3 et 4 ; Welockin une tous les 3 jours à 10:00, Instagram et Facebook officiels compris ; plus de TikTok « Germany » ni « Italy » (24/12, soir) | **en vigueur** |
 | 0p | 18:00 réservé au diaporama du jour : les vidéos s'en écartent de 3 h, idéalement 4 (24/12, soir) | **en vigueur** ; ses horaires proposés sont remplacés par 0q |
@@ -34,7 +34,9 @@ demande la plus récente l'emporte sur les plus anciennes.
 > niche des étudiants. […] En fonction du nombre de vues, il préférera les musiques à d'autres. Enfin, je veux que ça soit stratégique. »
 
 - Prompt pour ChatGPT, méthode de classement et vérifications : `docs/prompts/musique-slideshows.md`.
-- **TikTok** : chanson choisie à la main sur le site de Metricool ; le connecteur ne met qu'une musique au hasard, gardée en secours.
+- Précision du client, le même soir : « j'ai pas envie de sélectionner moi […] les musiques. […] on laisse le truc automatisé avec des musiques. Donc la
+  prochaine fois qu'il fait ses posts sur TikTok, ce sera avec musique. » **Aucune validation de musique à lui demander.**
+- **TikTok** : `autoAddMusic` toujours à `true` avec le connecteur. L'agent pose sa propre chanson seulement s'il a un navigateur connecté à Metricool.
 - **Instagram** : impossible sur un slideshow programmé, donc sans musique.
 
 ## 0s. Demande du 25/12 (18:10) : un slideshow par jour sur le compte principal
