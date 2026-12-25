@@ -5,6 +5,8 @@ Les demandes du client qui ont mené là (26/11 au 24/12) sont dans `docs/strate
 
 ## Carrousels UK
 
+Suivre les [contrôles de musique TikTok](musiques-slideshows.md) avant et après chaque programmation. Après confirmation d’une chanson choisie, aucune réécriture par le connecteur. Les quatre créneaux officiels du 26 au 29 décembre 2026 restent en lecture seule.
+
 1. Lire `carousels/**/proposal.json` et écarter toute version `rejected`. Sur Welockin, vérifier l’accord explicite `accepted` pour cette marque, cet identifiant et cette version. Sur Welockin2, Welockin3 et Welockin4, seuls les nouveaux carrousels marqués `"distribution": "automatic"` peuvent partir sans décision individuelle. Laisser leur statut à `pending` en l’absence de réponse.
 2. Vérifier les comptes dans `getBrandSettings`, puis comparer `getScheduledPosts` et `docs/posting-log.md` par marque, réseau, identifiant et version. Vérifier les diaporamas déjà diffusés ou programmés pour le jour de Zurich afin d’éviter tout doublon.
 3. Programmer un seul diaporama par marque et par jour à **18 h précises** avec le fuseau `Europe/Zurich` toute l’année. Utiliser le même diaporama sur les réseaux de la marque indiqués dans `docs/usine.md` §3. En cas d’incertitude ou de créneau manqué, signaler le problème et passer le créneau. Aucun rattrapage à une autre heure.

@@ -33,6 +33,8 @@ Vérifier chaque rendu 1080 × 1350, le tableau de bord, puis pousser les nouvea
 
 ## Décisions et diffusion
 
+La [procédure musicale](../../docs/musiques-slideshows.md) décrit le contrôle avant et après chaque envoi TikTok avec `check_music.py`. Le lundi, utiliser `music_report.py` pour le bilan du [journal musical](../../docs/stats/musiques-slideshows.csv). Les deux outils sont en lecture seule.
+
 **Musique (client, 25/12)** : chaque diaporama TikTok est programmé avec `tiktokData.autoAddMusic: true`, puis relu dans Metricool pour vérifier ce champ. Ne jamais demander au propriétaire de choisir une chanson. Choix d’une chanson précise, journal et amélioration : [prompt musique](../../docs/prompts/musique-slideshows.md).
 
 Pour chaque marque, sélectionner un seul diaporama par jour à 18 h précises (`Europe/Zurich`), sans rattrapage à une autre heure. Sur Welockin, attendre l’accord du propriétaire pour l’identifiant et la version. Sur les marques secondaires, la diffusion automatique des versions désignées laisse `status` à `pending` en l’absence de décision individuelle. Ne jamais créer de fausse décision `accepted`. Tout refus bloque la version. Le registre indique le mode de diffusion. Vérifier les programmations réelles dans Metricool et `docs/posting-log.md` selon la [procédure de diffusion](../../docs/posting.md).

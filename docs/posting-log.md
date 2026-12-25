@@ -1197,3 +1197,9 @@ Publiés aujourd'hui, aucune erreur :
 - Contenu IA déclaré sur Instagram pour les diaporamas ; TikTok ne le permet pas pour des photos. Musique TikTok ajoutée automatiquement.
 - C021 et C022 partent avec leur légende du 24/12 (« Free to download »), pas avec celle du `caption.txt`. C022 v2 : `carousels/2027-01/UK/02-How-to-Lock-In-v2/`.
 - Reste un vieux brouillon de C021 (Facebook + TikTok, 24/12 21:10, 484709138) : ne pas l'activer, il ferait doublon.
+
+### 25/12/2026 · Contrôle musical du soir
+
+C034 v1 sur Welockin2 (TikTok 484697312) et C044 v1 sur Welockin3 (485237399) sont publiés. Le champ `autoAddMusic` est absent des deux réponses. Le propriétaire signale qu’ils sont partis sans musique. L’accès aux métadonnées publiques de TikTok a renvoyé HTTP 403 lors de ce contrôle. Ces deux publications restent hors comparaison des modes musicaux.
+
+Les quatre diaporamas officiels du tableau précédent ont tous `autoPublish=true` et `tiktokData.autoAddMusic=true` selon la relecture de Metricool. Les quatre créneaux sont protégés. Aucun changement effectué. Le [journal musical](stats/musiques-slideshows.csv) distingue le mode demandé du morceau identifié après publication.
