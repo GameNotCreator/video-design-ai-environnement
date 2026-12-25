@@ -1,0 +1,51 @@
+{
+  "slug": "melting-ice-waterline",
+  "hook": [
+    "THE ICE MELTS.",
+    "DOES THE",
+    "|WATER LEVEL|",
+    "|RISE?|"
+  ],
+  "guide": "WATCH |THE WATERLINE|",
+  "steps": [
+    [
+      "Mark the level",
+      "Picture a glass of fresh water with",
+      "a 20 g ice cube floating in it."
+    ],
+    [
+      "Use Archimedes’ principle",
+      "The cube pushes aside its own weight",
+      "in water. That’s 20 g of water."
+    ],
+    [
+      "Let the cube melt",
+      "You get 20 g of water back. At the",
+      "same density, the level stays put."
+    ]
+  ],
+  "end": [
+    "|TWO CUBES.|",
+    "SAME RESULT?"
+  ],
+  "body": [
+    "Start a shared timer in WeLockIn.",
+    "Give a mate a minute to explain why."
+  ],
+  "art": [
+    "01:00",
+    "ICE CUBE QUIZ",
+    "Sketch",
+    "Predict",
+    "Explain"
+  ],
+  "style": "timer",
+  "detail": 0.48,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "science.png"
+}

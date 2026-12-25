@@ -1130,3 +1130,17 @@ Restent en brouillon (rien de supprimé) :
 Le calendrier Metricool relu du 24 au 27 décembre confirme C034 v1 le 25 à 18 h sur les deux réseaux de Welockin2. Les deux identifiants du tableau ci-dessus sont inchangés. Les diaporamas officiels aux sujets refusés sont maintenant en brouillon.
 
 Les lectures du 25 décembre indiquent une vidéo à 10 h pour Welockin3 (484725060) et une à 10 h pour Welockin4 (484725519). Les vidéos auparavant prévues à 19 h et 17 h ne figurent plus dans la file du 25 au moment du relevé. Le contrôle de programmation a bloqué les envois Instagram de C044 et C054 à 18 h en raison du conflit avec les horaires antérieurs. Aucun des deux diaporamas ne figure dans le calendrier lors de la relecture. Ne pas les compter comme programmés. Vérifier à nouveau les créneaux, la cadence et les comptes avant tout nouvel envoi. Metricool ne liste plus de compte TikTok connecté à Welockin4 au moment du relevé.
+
+### 25/12/2026 · Contrôle des diaporamas de 18 h à Zurich
+
+C034 v1 reste programmé sur Welockin2 avec les deux identifiants consignés le 24 décembre. Les deux programmations ci-dessous utilisent les trois JPEG de chaque version du commit `839ccf2de862b5118af7d083eda81d32bd7950c9`. Les trois créations de la réserve restent en diffusion automatique, sans décision individuelle.
+
+| Date à Zurich | Marque | Carrousel | Réseau | Identifiant Metricool | État lors du contrôle |
+|---|---|---|---|---|---|
+| 25/12/2026 18:00 | Welockin3 | C044 v1 | Instagram | [485237399](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-6761446594088058202) | Programmé |
+| 25/12/2026 18:00 | Welockin3 | C044 v1 | TikTok | [485237399](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-6761446594088058202) | Programmé |
+| 25/12/2026 18:00 | Welockin4 | C054 v1 | Instagram | [485237633](https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=2531207926368585631) | Programmé |
+
+Le 25 à 08 h 12, la relecture confirme cinq destinations pour trois diaporamas. C044 est un envoi groupé. Metricool ne liste aucun compte TikTok connecté à Welockin4. Le 25 et le 26, les vidéos des trois marques secondaires sont prévues à 10 h. Aucune vidéo déplacée. Le créneau de 18 h du 26 reste disponible.
+
+Sur Welockin, C001 v1 figure comme accepté dans le registre du 24 décembre. Le contrôle automatique a bloqué sa programmation faute de pouvoir vérifier un accord explicite pour cette version, sa légende et les trois réseaux officiels. Aucun envoi officiel n’a été créé. Conserver la décision existante et attendre la confirmation du propriétaire avant toute nouvelle tentative. Les anciennes entrées liées à C021 et C022 v1 restent en brouillon.

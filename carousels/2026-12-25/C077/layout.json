@@ -1,0 +1,51 @@
+{
+  "slug": "snowshoe-pressure",
+  "hook": [
+    "WHY DO",
+    "|SNOWSHOES|",
+    "SINK LESS",
+    "THAN BOOTS?"
+  ],
+  "guide": "COMPARE |FOOTPRINTS|",
+  "steps": [
+    [
+      "Start with both boots",
+      "Say you stand still on level snow.",
+      "Your weight is 600 N over 0.04 m²."
+    ],
+    [
+      "Find the average pressure",
+      "Divide force by contact area.",
+      "600 N over 0.04 m² gives 15,000 Pa."
+    ],
+    [
+      "Triple the contact area",
+      "With snowshoes, spread the same 600 N",
+      "over 0.12 m². You get 5,000 Pa."
+    ]
+  ],
+  "end": [
+    "|SAME WEIGHT.|",
+    "LESS PRESSURE."
+  ],
+  "body": [
+    "Save a blocklist in WeLockIn for your",
+    "next set of mechanics questions."
+  ],
+  "art": [
+    "list",
+    "MECHANICS",
+    "Short videos",
+    "Social feeds",
+    "Group chats"
+  ],
+  "style": "list",
+  "detail": 0.52,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "science.png"
+}

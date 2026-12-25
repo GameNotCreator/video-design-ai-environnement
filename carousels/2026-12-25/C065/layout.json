@@ -1,0 +1,50 @@
+{
+  "slug": "library-ebook",
+  "hook": [
+    "|LIBRARY SHUT.|",
+    "YOUR BOOK’S",
+    "ON CAMPUS."
+  ],
+  "guide": "FIND THE |E-BOOK|",
+  "steps": [
+    [
+      "Start with the module",
+      "Open your online reading list.",
+      "Find the author and the title."
+    ],
+    [
+      "Try the library link",
+      "Look for an online copy. Sign in",
+      "with your uni account if asked."
+    ],
+    [
+      "Check the edition",
+      "Page numbers can change. Match",
+      "the chapter title before you read."
+    ]
+  ],
+  "end": [
+    "|BOOK OPEN.|",
+    "FEED CLOSED."
+  ],
+  "body": [
+    "Use WeLockIn to block social sites",
+    "while you read on your laptop."
+  ],
+  "art": [
+    "list",
+    "Chapter five",
+    "Reddit",
+    "Instagram",
+    "TikTok"
+  ],
+  "style": "list",
+  "detail": 0.49,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "official.png"
+}

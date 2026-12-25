@@ -1,0 +1,50 @@
+{
+  "slug": "back-to-back",
+  "hook": [
+    "|TWO EXAMS.|",
+    "ONE LUNCH",
+    "BREAK."
+  ],
+  "guide": "PACK FOR |PAPER TWO|",
+  "steps": [
+    [
+      "Make a pocket card",
+      "Write three prompts for paper two.",
+      "Put the answers on the back."
+    ],
+    [
+      "Leave paper one behind",
+      "Skip the answer swap at the door.",
+      "Eat lunch and find the next venue."
+    ],
+    [
+      "Try the prompts once",
+      "Check the back, then put the card",
+      "away before you enter the hall."
+    ]
+  ],
+  "end": [
+    "|LUNCH FIRST.|",
+    "THEN THE CARD."
+  ],
+  "body": [
+    "Use WeLockIn to block social apps",
+    "while you practise the three prompts."
+  ],
+  "art": [
+    "list",
+    "Between exams",
+    "Instagram",
+    "TikTok",
+    "Reddit"
+  ],
+  "style": "list",
+  "detail": 0.49,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "mix.png"
+}

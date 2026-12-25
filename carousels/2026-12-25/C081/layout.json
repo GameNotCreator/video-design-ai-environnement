@@ -1,0 +1,45 @@
+{
+  "slug": "pulmonary-veins-return",
+  "hook": [
+    "CAN A |VEIN|",
+    "CARRY BLOOD",
+    "RICH IN",
+    "|OXYGEN?|"
+  ],
+  "guide": "FOLLOW THE |ARROWS|",
+  "steps": [
+    [
+      "Start at the lungs",
+      "Blood picks up oxygen here. Draw an",
+      "arrow back towards the heart."
+    ],
+    [
+      "Name the vessels",
+      "The pulmonary veins carry this",
+      "oxygen-rich blood to the left atrium."
+    ],
+    [
+      "Draw the outward route",
+      "From the right ventricle, blood goes",
+      "via the pulmonary arteries to the lungs."
+    ]
+  ],
+  "end": [
+    "|TRY IT IN|",
+    "BLACK INK."
+  ],
+  "body": [
+    "Block feeds on your iPhone and laptop",
+    "with WeLockIn while you draw the loop."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.44,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "medical.png"
+}

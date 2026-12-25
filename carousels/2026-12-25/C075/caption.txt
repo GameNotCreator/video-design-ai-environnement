@@ -1,0 +1,7 @@
+You spend half an hour drawing one tiny snowflake. The brief says 32 bytes for the pixels. Do you need to rub anything out?
+
+A black and white 16 × 16 bitmap fits exactly at one bit per pixel. Give yourself four colours and you need two bits per pixel, or 64 bytes in total. That’s the raw pixel data, excluding the palette and file headers.
+
+Block social apps on your phone and laptop with WeLockIn at welock.in
+
+#ComputerScience #PixelArt #Binary #Revision

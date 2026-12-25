@@ -1,5 +1,340 @@
 window.WLI_CAROUSELS = [
   {
+    "id": "C064",
+    "version": 1,
+    "date": "2026-12-25",
+    "brand": "Welockin",
+    "topic": "Job étudiant et révisions",
+    "title": "BOXING DAY SHIFT MOVED. THERE GOES THE PLAN.",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-25/C064/01.jpg",
+      "carousels/2026-12-25/C064/02.jpg",
+      "carousels/2026-12-25/C064/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "You agreed to cover the Boxing Day shift. Now your revision timetable says you’ll be in two places at once.\n\nPlan around the hours you’ve actually got. If you get home at six, put dinner in the diary before you try to squeeze in a supply curve. Keep one spare slot for the day the bus doesn’t turn up.\n\nSchedule your revision in WeLockIn at welock.in\n\n#StudentJobs #BoxingDay #JanuaryExams"
+  },
+  {
+    "id": "C065",
+    "version": 1,
+    "date": "2026-12-25",
+    "brand": "Welockin",
+    "topic": "Accès aux manuels pendant les fêtes",
+    "title": "LIBRARY SHUT. YOUR BOOK’S ON CAMPUS.",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-25/C065/01.jpg",
+      "carousels/2026-12-25/C065/02.jpg",
+      "carousels/2026-12-25/C065/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "The textbook you need is sitting on a shelf in halls. You’re three counties away.\n\nTry the link on your module reading list before you go hunting for a PDF. If the library only has an older edition online, check that the chapter covers the material your lecturer set.\n\nKeep the library tab open and block your socials with WeLockIn at welock.in\n\n#UniLibrary #ReadingList #UKStudents"
+  },
+  {
+    "id": "C066",
+    "version": 1,
+    "date": "2026-12-25",
+    "brand": "Welockin",
+    "topic": "Dissertation comparative",
+    "title": "IT SAID COMPARE. YOU WROTE TWO ESSAYS.",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-25/C066/01.jpg",
+      "carousels/2026-12-25/C066/02.jpg",
+      "carousels/2026-12-25/C066/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "All of Athens on page one. All of Rome on page two. The first time they meet is in the conclusion.\n\nTry putting both buildings in the same paragraph. A row of columns frames a temple. Repeated arches let spectators enter an amphitheatre from several sides. What does that tell you about who used each space?\n\nTry a timed paragraph with WeLockIn at welock.in\n\n#EssayWriting #Classics #StudyTips"
+  },
+  {
+    "id": "C067",
+    "version": 1,
+    "date": "2026-12-25",
+    "brand": "Welockin",
+    "topic": "Analyse d’un examen blanc",
+    "title": "ONE MARK OFF. WHERE DID IT GO?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-25/C067/01.jpg",
+      "carousels/2026-12-25/C067/02.jpg",
+      "carousels/2026-12-25/C067/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "You knew the answer. You even drew the curve properly. Then you left the seconds off the time axis.\n\nMake a note you can actually use in January. ‘Time (s) on the horizontal axis’ will help you more than ‘be careful’. Test the habit on a different graph tomorrow.\n\nChoose your revision blocklist in WeLockIn at welock.in\n\n#MockExams #ExamTechnique #RevisionTips"
+  },
+  {
+    "id": "C068",
+    "version": 1,
+    "date": "2026-12-25",
+    "brand": "Welockin",
+    "topic": "Deux examens le même jour",
+    "title": "TWO EXAMS. ONE LUNCH BREAK.",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-25/C068/01.jpg",
+      "carousels/2026-12-25/C068/02.jpg",
+      "carousels/2026-12-25/C068/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "The group chat will still be arguing about question four when you sit down for your afternoon exam.\n\nPack a snack and a small revision card the night before. Put the room and start time at the top. Leave the card with your other revision materials outside the exam room, following your uni’s rules.\n\nBlock your socials for a short recap with WeLockIn at welock.in\n\n#JanuaryExams #ExamDay #StudentLife"
+  },
+  {
+    "id": "C069",
+    "version": 1,
+    "date": "2026-12-25",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "LOOKING FOR A DIAGRAM. FOUND EVERY DOG PHOTO.",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-25/C069/01.jpg",
+      "carousels/2026-12-25/C069/02.jpg",
+      "carousels/2026-12-25/C069/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "You wanted the diagram from the last lecture before reading week. Somehow you’re watching the dog open his Christmas present.\n\nTry searching Photos on your iPhone by month and year. Pop the whiteboard shot in an album with the module code so you can go straight there in January.\n\nKeep Photos handy and block your socials with WeLockIn at welock.in\n\n#UniLife #RevisionTips #iPhoneTips"
+  },
+  {
+    "id": "C070",
+    "version": 1,
+    "date": "2026-12-25",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "SAVED ANOTHER STUDY TIP. TRIED ONE YET?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-25/C070/01.jpg",
+      "carousels/2026-12-25/C070/02.jpg",
+      "carousels/2026-12-25/C070/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "If your saved folder looks like a revision course, try one of the tips before you add another.\n\nTake blurting. Pick a topic, shut your notes and fill a page with what you can remember in five minutes. Check what’s missing and write yourself a question for tomorrow.\n\nGive it five minutes away from the feed with WeLockIn at welock.in\n\n#StudyTok #Blurting #JanuaryExams"
+  },
+  {
+    "id": "C071",
+    "version": 1,
+    "date": "2026-12-25",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "WHICH SHADE OF PINK IS ON THE SYLLABUS?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-25/C071/01.jpg",
+      "carousels/2026-12-25/C071/02.jpg",
+      "carousels/2026-12-25/C071/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Blush, coral or dusty rose? You’ve spent longer on the heading than the topic underneath it.\n\nGive pink a job. Use it to flag a term you’d struggle to explain. Add an example from everyday life and see if you still need the highlight.\n\nPut Pinterest on your WeLockIn blocklist while you take notes on your iPad. Set it up at welock.in\n\n#DigitalNotes #iPadNotes #StudyHabits"
+  },
+  {
+    "id": "C072",
+    "version": 1,
+    "date": "2026-12-25",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "ON ZOOM, ARE YOU JUST WATCHING YOURSELF?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-25/C072/01.jpg",
+      "carousels/2026-12-25/C072/02.jpg",
+      "carousels/2026-12-25/C072/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "You’ve counted the mugs on the shelf behind you. What did your coursemate just say?\n\nOn Zoom for desktop, hover over your video, click the three dots and choose Hide Self View. Your camera stays on for everyone else. Listen out for one example you can add to your notes.\n\nKeep Zoom open and block your socials on your laptop and iPhone with WeLockIn at welock.in\n\n#ZoomTips #StudyGroup #OnlineLearning"
+  },
+  {
+    "id": "C073",
+    "version": 1,
+    "date": "2026-12-25",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "SAFARI’S SHUT. WHY ARE NEWS ALERTS STILL POPPING UP?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-25/C073/01.jpg",
+      "carousels/2026-12-25/C073/02.jpg",
+      "carousels/2026-12-25/C073/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "You’ve quit Safari and a headline still slides across the top of your essay. The website can send alerts even with the browser closed.\n\nOn your Mac, open System Settings, go to Notifications and select the news site. Switch off Allow Notifications for that site.\n\nIf you find yourself typing the address out of habit, schedule a reading session with WeLockIn at welock.in\n\n#MacTips #StudyFocus #DigitalDistractions"
+  },
+  {
+    "id": "C074",
+    "version": 1,
+    "date": "2026-12-25",
+    "brand": "Welockin3",
+    "topic": "Physique · Flottabilité",
+    "title": "THE ICE MELTS. DOES THE WATER LEVEL RISE?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-25/C074/01.jpg",
+      "carousels/2026-12-25/C074/02.jpg",
+      "carousels/2026-12-25/C074/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Your uncle thinks the glass will overflow before the Christmas pudding arrives. The bit of ice sticking out does look suspicious.\n\nA floating ice cube has already displaced its own weight in fresh water. Treat the water’s density as constant and the meltwater fills exactly that space. Two floating cubes work the same way.\n\nGive a mate a minute to sketch the answer with WeLockIn at welock.in\n\n#PhysicsRevision #Buoyancy #StudyTok"
+  },
+  {
+    "id": "C075",
+    "version": 1,
+    "date": "2026-12-25",
+    "brand": "Welockin3",
+    "topic": "Informatique · Image binaire",
+    "title": "CAN A SNOWFLAKE FIT IN 32 BYTES?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-25/C075/01.jpg",
+      "carousels/2026-12-25/C075/02.jpg",
+      "carousels/2026-12-25/C075/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "You spend half an hour drawing one tiny snowflake. The brief says 32 bytes for the pixels. Do you need to rub anything out?\n\nA black and white 16 × 16 bitmap fits exactly at one bit per pixel. Give yourself four colours and you need two bits per pixel, or 64 bytes in total. That’s the raw pixel data, excluding the palette and file headers.\n\nBlock social apps on your phone and laptop with WeLockIn at welock.in\n\n#ComputerScience #PixelArt #Binary #Revision"
+  },
+  {
+    "id": "C076",
+    "version": 1,
+    "date": "2026-12-25",
+    "brand": "Welockin3",
+    "topic": "Énergie · Kilowattheure",
+    "title": "KETTLE ON FOR 2 MINUTES. HOW MUCH ENERGY?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-25/C076/01.jpg",
+      "carousels/2026-12-25/C076/02.jpg",
+      "carousels/2026-12-25/C076/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "You’re making tea for the whole flat. Your coursemate reckons a 3 kW kettle uses 3 kWh every time you switch it on.\n\nIt would have to run at full power for an hour to do that. Three minutes at 3 kW uses 3 × 3/60 = 0.15 kWh. How much would two rounds of that use?\n\nSet a short WeLockIn timer at welock.in and try it before the tea goes cold.\n\n#EngineeringStudent #Energy #PhysicsRevision"
+  },
+  {
+    "id": "C077",
+    "version": 1,
+    "date": "2026-12-25",
+    "brand": "Welockin3",
+    "topic": "Mécanique · Pression",
+    "title": "WHY DO SNOWSHOES SINK LESS THAN BOOTS?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-25/C077/01.jpg",
+      "carousels/2026-12-25/C077/02.jpg",
+      "carousels/2026-12-25/C077/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Your boots leave deep prints. A mate in snowshoes leaves much shallower tracks. What changes if you both weigh the same?\n\nOn level snow, spreading the same load over three times the area cuts the average pressure to a third. Try the calculation again with a rucksack that adds 60 N. What pressure do you get over 0.12 m²?\n\nSave your mechanics blocklist in WeLockIn at welock.in\n\n#Mechanics #PhysicsStudent #Snowshoes #StudyTok"
+  },
+  {
+    "id": "C078",
+    "version": 1,
+    "date": "2026-12-25",
+    "brand": "Welockin3",
+    "topic": "Algorithmique · Recherche dichotomique",
+    "title": "7 BOOKS. CAN YOU FIND VOLUME 30 IN 3 CHECKS?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-25/C078/01.jpg",
+      "carousels/2026-12-25/C078/02.jpg",
+      "carousels/2026-12-25/C078/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Cover the numbers on seven book spines with sticky notes. Your mate gets to peek under three. Can they find the volume you picked?\n\nPut the books in numerical order first. Each time they check the middle book, they can rule out half the remaining shelf. To find 19 in the row on slide two, they’ll check 26, then 14, then 19.\n\nStart a shared session with WeLockIn at welock.in and swap roles.\n\n#Algorithms #ComputerScience #BinarySearch"
+  },
+  {
+    "id": "C079",
+    "version": 1,
+    "date": "2026-12-25",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "PLACEMENT TOMORROW. WHICH WAY IN?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-25/C079/01.jpg",
+      "carousels/2026-12-25/C079/02.jpg",
+      "carousels/2026-12-25/C079/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Your bus gets you to the hospital. Where do you go from there?\n\nBefore your first placement, find the meeting point in your joining email and work backwards to the nearest entrance. Save the hospital map on your phone so you can find it on the bus.\n\nSet up a blocklist for tonight’s prep with WeLockIn at welock.in.\n\n#MedSchoolUK #ClinicalPlacement #MedStudent #UniLife"
+  },
+  {
+    "id": "C080",
+    "version": 1,
+    "date": "2026-12-25",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "ATLAS OR AXIS? WHICH ONE HAS THE DENS?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-25/C080/01.jpg",
+      "carousels/2026-12-25/C080/02.jpg",
+      "carousels/2026-12-25/C080/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "The peg sits inside the ring of C1. So why does it stay behind when you lift C1 off the model?\n\nIt belongs to C2, the axis. The ring of C1, the atlas, turns around it. Cover the labels and ask your mate to point to the base of the peg before naming the bone.\n\nStart a group revision session in WeLockIn at welock.in.\n\n#Neuroanatomy #AnatomySpotter #MedSchoolUK"
+  },
+  {
+    "id": "C081",
+    "version": 1,
+    "date": "2026-12-25",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "CAN A VEIN CARRY BLOOD RICH IN OXYGEN?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-25/C081/01.jpg",
+      "carousels/2026-12-25/C081/02.jpg",
+      "carousels/2026-12-25/C081/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Put the red and blue pens away. Can you still tell an artery from a vein on a heart diagram?\n\nCheck which way the blood flows. Veins carry blood towards the heart. The pulmonary veins bring oxygen-rich blood from the lungs into the left atrium. Draw that arrow first, then add the route back to the lungs.\n\nBlock social apps and sites on both screens with WeLockIn at welock.in.\n\n#CardiacAnatomy #MedStudent #Physiology #RevisionTips"
+  },
+  {
+    "id": "C082",
+    "version": 1,
+    "date": "2026-12-25",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "TALUS OR CALCANEUS? WHICH FORMS THE HEEL?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-25/C082/01.jpg",
+      "carousels/2026-12-25/C082/02.jpg",
+      "carousels/2026-12-25/C082/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "You can name the heel bone. Can you name the one sandwiched between it and the tibia?\n\nIt’s the talus. On a side view of the foot, cover the labels with a sticky note. Write the names on the note next to the bones and peel it back to check.\n\nChoose which apps to block for your next spotter with WeLockIn at welock.in.\n\n#FootAnatomy #AnatomyRevision #MedSchoolUK"
+  },
+  {
+    "id": "C083",
+    "version": 1,
+    "date": "2026-12-25",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "18 DETECTED. 2 MISSED. WHAT’S THE SENSITIVITY?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-25/C083/01.jpg",
+      "carousels/2026-12-25/C083/02.jpg",
+      "carousels/2026-12-25/C083/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "The trickiest part of a sensitivity question can be deciding what goes under the line.\n\nIn this made-up example, the test found 18 cases and missed two. Both groups go in the denominator. That gives 18 out of 20, or 90%. If it found 16 and missed four instead, sensitivity would be 80%.\n\nGive your next stats question five minutes with WeLockIn at welock.in.\n\n#MedicalStatistics #MedSchoolUK #ExamRevision #Epidemiology"
+  },
+  {
     "id": "C024",
     "version": 1,
     "date": "2026-12-24",

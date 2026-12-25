@@ -1,0 +1,7 @@
+The trickiest part of a sensitivity question can be deciding what goes under the line.
+
+In this made-up example, the test found 18 cases and missed two. Both groups go in the denominator. That gives 18 out of 20, or 90%. If it found 16 and missed four instead, sensitivity would be 80%.
+
+Give your next stats question five minutes with WeLockIn at welock.in.
+
+#MedicalStatistics #MedSchoolUK #ExamRevision #Epidemiology

@@ -1,0 +1,45 @@
+{
+  "slug": "hide-self-view",
+  "hook": [
+    "ON |ZOOM,|",
+    "ARE YOU JUST",
+    "WATCHING",
+    "|YOURSELF?|"
+  ],
+  "guide": "HIDE |SELF VIEW|",
+  "steps": [
+    [
+      "Check the camera once",
+      "Join the call on your laptop. Get",
+      "the angle right before you start."
+    ],
+    [
+      "Hover over your own video",
+      "Click the three dots on your tile.",
+      "Choose Hide Self View."
+    ],
+    [
+      "Listen for an example",
+      "Your mates can still see you. Jot",
+      "down one example the speaker gives."
+    ]
+  ],
+  "end": [
+    "|ZOOM ON.|",
+    "FEEDS OFF."
+  ],
+  "body": [
+    "Keep Zoom open. Block social feeds",
+    "on your laptop and iPhone with WeLockIn."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.46,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "digital.png"
+}

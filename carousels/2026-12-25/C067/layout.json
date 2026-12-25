@@ -1,0 +1,50 @@
+{
+  "slug": "lost-mark",
+  "hook": [
+    "|ONE MARK OFF.|",
+    "WHERE DID",
+    "IT GO?"
+  ],
+  "guide": "TRACE THE |MARK|",
+  "steps": [
+    [
+      "Find the missing bit",
+      "Your graph has the right curve.",
+      "The axis has no units."
+    ],
+    [
+      "Redraw it on scrap paper",
+      "Hide the mark scheme. Label both",
+      "axes before you plot a point."
+    ],
+    [
+      "Try a different graph",
+      "Next time, check the labels and",
+      "units before you turn the page."
+    ]
+  ],
+  "end": [
+    "|NEW GRAPH.|",
+    "SAME CHECK."
+  ],
+  "body": [
+    "Block social apps with WeLockIn",
+    "while you redo the question."
+  ],
+  "art": [
+    "list",
+    "Mock review",
+    "TikTok",
+    "Instagram",
+    "Snapchat"
+  ],
+  "style": "list",
+  "detail": 0.42,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "official.png"
+}

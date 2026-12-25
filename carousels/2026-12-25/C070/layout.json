@@ -1,0 +1,50 @@
+{
+  "slug": "saved-study-tips",
+  "hook": [
+    "SAVED ANOTHER",
+    "|STUDY TIP.|",
+    "TRIED ONE YET?"
+  ],
+  "guide": "|TEST| A SAVED TIP",
+  "steps": [
+    [
+      "Pick one clip",
+      "Find the one about blurting. Write",
+      "a topic at the top of a blank page."
+    ],
+    [
+      "Close the video",
+      "Give yourself five minutes to jot",
+      "down what you remember, notes shut."
+    ],
+    [
+      "Check the gaps",
+      "Open your notes. Pick one thing you",
+      "missed and turn it into a question."
+    ]
+  ],
+  "end": [
+    "|ONE TIP.|",
+    "FIVE MINUTES."
+  ],
+  "body": [
+    "Use WeLockIn to block the video app",
+    "while you try the technique on paper."
+  ],
+  "art": [
+    "05:00",
+    "BLURTING",
+    "Pick",
+    "Write",
+    "Check"
+  ],
+  "style": "timer",
+  "detail": 0.48,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "digital.png"
+}

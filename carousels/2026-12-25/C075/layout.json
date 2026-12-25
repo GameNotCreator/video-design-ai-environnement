@@ -1,0 +1,45 @@
+{
+  "slug": "snowflake-bitmap",
+  "hook": [
+    "CAN A",
+    "|SNOWFLAKE|",
+    "FIT IN",
+    "|32 BYTES?|"
+  ],
+  "guide": "COUNT |THE PIXELS|",
+  "steps": [
+    [
+      "Pick a square grid",
+      "Sketch a snowflake on a 16 × 16 grid.",
+      "Count the background too. 256 pixels."
+    ],
+    [
+      "Give each pixel one bit",
+      "Use 0 for black and 1 for white.",
+      "That gives you 256 bits of raw data."
+    ],
+    [
+      "Pack eight bits per byte",
+      "Divide 256 by 8. The pixels take up",
+      "32 bytes, excluding any file headers."
+    ]
+  ],
+  "end": [
+    "|FOUR COLOURS.|",
+    "HOW MANY BYTES?"
+  ],
+  "body": [
+    "Keep your drawing app open. WeLockIn",
+    "blocks the feeds you pick on both screens."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.47,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "science.png"
+}
