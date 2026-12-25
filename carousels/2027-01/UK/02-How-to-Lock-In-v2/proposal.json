@@ -1,0 +1,20 @@
+{
+  "id": "C022",
+  "version": 2,
+  "date": "2026-12-25",
+  "brand": "Welockin",
+  "topic": "Série initiale · Janvier",
+  "title": "HOW TO LOCK IN BEFORE JANUARY EXAMS.",
+  "images": [
+    "carousels/2027-01/UK/02-How-to-Lock-In-v2/01.jpg",
+    "carousels/2027-01/UK/02-How-to-Lock-In-v2/02.jpg",
+    "carousels/2027-01/UK/02-How-to-Lock-In-v2/03.jpg"
+  ],
+  "status": "accepted",
+  "aiGenerated": true,
+  "decision": {
+    "source": "chat",
+    "date": "2026-12-25",
+    "version": 2
+  }
+}

@@ -1180,7 +1180,20 @@ Publiés aujourd'hui, aucune erreur :
 - **Welockin (compte principal)** : rien aujourd'hui, prochaine vidéo le 27/12 à 10:00. Aucun diaporama : C001, C002 et C005 v1 sont acceptés au registre, mais l'envoi attend
   une confirmation du client pour l'identifiant, la version et les trois réseaux.
 - **Diaporamas** : aucun n'est programmé après aujourd'hui sur les 4 marques.
-- **video-168 (popcorn brain)** : le 15/01 à 10:00 depuis le nouveau rythme, et non plus le 26/12. La campagne Meta finit le 31/12 : elle ne pourra pas s'en servir
-  comme publication existante, sauf si le client avance la date.
-- **C021 et C022 v1** sont refusés au registre pour les posts, et tournent en pub Meta depuis le 24/12 (choix du client, `docs/meta-ads.md`). Les deux décisions coexistent.
+- video-168 et les slideshows C021 et C022 : décision du client un peu plus tard, section suivante.
 - `docs/validation.md` : 25 lignes portaient encore les horaires d'avant le 24/12 au soir ; recalées sur Metricool.
+
+### 25/12 (18:17) : slideshows du compte principal et popcorn brain (demande du client, `docs/strategie.md` §0s)
+
+| Date (Zurich) | Post | Réseaux | Ancien id → nouvel id | Lien |
+|---|---|---|---|---|
+| 2026-12-26 10:00 | video-168 v2 | Instagram + Facebook + TikTok + YouTube | 484726531 → 485769628 (était le 15/01) | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-4636822534910754661 |
+| 2026-12-26 18:00 | diaporama C021 v1 | Instagram + Facebook + TikTok | 484711164 → 485769698 (était en brouillon) | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8139544462109029319 |
+| 2026-12-27 18:00 | diaporama C022 v2 | Instagram + Facebook + TikTok | 484726707 → 485769751 (était en brouillon) | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=5694616264314867504 |
+| 2026-12-28 18:00 | diaporama C002 v1 | Instagram + Facebook + TikTok | 485770288 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8622434627142138134 |
+| 2026-12-29 18:00 | diaporama C005 v1 | Instagram + Facebook + TikTok | 485770365 | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-5636491013005229266 |
+| 2027-01-15 10:00 | video-159 v3 | Instagram + Facebook + TikTok + YouTube | 484725963 → 485769998 (était le 27/12) | https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-45200912567874692 |
+
+- Contenu IA déclaré sur Instagram pour les diaporamas ; TikTok ne le permet pas pour des photos. Musique TikTok ajoutée automatiquement.
+- C021 et C022 partent avec leur légende du 24/12 (« Free to download »), pas avec celle du `caption.txt`. C022 v2 : `carousels/2027-01/UK/02-How-to-Lock-In-v2/`.
+- Reste un vieux brouillon de C021 (Facebook + TikTok, 24/12 21:10, 484709138) : ne pas l'activer, il ferait doublon.

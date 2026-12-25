@@ -335,6 +335,22 @@ window.WLI_CAROUSELS = [
     "caption": "The trickiest part of a sensitivity question can be deciding what goes under the line.\n\nIn this made-up example, the test found 18 cases and missed two. Both groups go in the denominator. That gives 18 out of 20, or 90%. If it found 16 and missed four instead, sensitivity would be 80%.\n\nGive your next stats question five minutes with WeLockIn at welock.in.\n\n#MedicalStatistics #MedSchoolUK #ExamRevision #Epidemiology"
   },
   {
+    "id": "C022",
+    "version": 2,
+    "date": "2026-12-25",
+    "brand": "Welockin",
+    "topic": "Série initiale · Janvier",
+    "title": "HOW TO LOCK IN BEFORE JANUARY EXAMS.",
+    "status": "accepted",
+    "images": [
+      "carousels/2027-01/UK/02-How-to-Lock-In-v2/01.jpg",
+      "carousels/2027-01/UK/02-How-to-Lock-In-v2/02.jpg",
+      "carousels/2027-01/UK/02-How-to-Lock-In-v2/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "Is the kitchen table your new uni library over the holidays? Here’s a revision plan you can finish before dinner.\n\n25 minutes — Try a few past paper questions with your notes closed.\n\n5 minutes — Step away from the table. Put the kettle on.\n\n20 minutes — Get the mark scheme out. Find a question where you dropped marks and have another go.\n\nSet a 50-minute session in WeLockIn with a five-minute break after the first 25. When the break ends, WeLockIn blocks your chosen apps and sites again.\n\nGet WeLockIn at https://welock.in"
+  },
+  {
     "id": "C024",
     "version": 1,
     "date": "2026-12-24",
@@ -1331,7 +1347,7 @@ window.WLI_CAROUSELS = [
     "brand": "Welockin",
     "topic": "Série initiale · Janvier",
     "title": "JANUARY EXAMS ARE CLOSER THAN YOU THINK.",
-    "status": "rejected",
+    "status": "accepted",
     "images": [
       "carousels/2027-01/UK/01-January-Exams/01-Cover.png",
       "carousels/2027-01/UK/01-January-Exams/02-Guide.png",

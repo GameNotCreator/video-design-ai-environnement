@@ -59,7 +59,7 @@ Quand deux textes se contredisent, le premier de la liste gagne :
 | Une vidéo, une marque | jamais la même vidéo sur deux marques ; une version différente, seulement si le client choisit | 18/12 | `docs/validation.md` |
 | Création de carrousels UK | Chaque matin, préparer **20 nouveautés**, 5 par marque, 3 images chacune. Choisir des sujets et des textes propres à chaque marque. Déposer le lot sur `main`. Les 40 hors-série du 24/12 (C024 à C063, 10 par marque) s’ajoutent à ce quota. | 24/12 | `docs/strategie.md` §0o |
 | Horaire des carrousels | **Un seul diaporama par marque et par jour, strictement à 18 h dans le fuseau Europe/Zurich**, été comme hiver. Aucun rattrapage à une autre heure. Garder au moins 3 h avec les publications voisines sur chaque compte, viser 4 h. Si une vidéo bloque 18 h, la signaler au responsable des vidéos et attendre sa reprogrammation. Ne pas décaler le diaporama. | 24/12 | §0o |
-| Carrousels Welockin | Diffuser le même diaporama sur Instagram, Facebook et TikTok officiels après accord explicite pour cet identifiant et cette version. Sans accord, passer le créneau. | 24/12 | §0o |
+| Carrousels Welockin | **Un par jour à 18:00 depuis le 26/12**, sur Instagram, Facebook et TikTok officiels, avec l'accord explicite du client pour cet identifiant et cette version. Programmés : C021 v1 (26/12), C022 v2 (27/12), C002 v1 (28/12), C005 v1 (29/12). Sans accord pour la suite, passer le créneau et le lui demander. | 24/12, 25/12 | §0o, §0s |
 | Carrousels Welockin2, Welockin3 et Welockin4 | Diffuser le même diaporama sur Instagram et TikTok de la marque, en plus des vidéos. Seules les nouvelles versions marquées `"distribution": "automatic"` sont dispensées de validation individuelle. Elles restent `pending` sans décision du client. | 24/12 | §0o |
 | Diffusion des carrousels | Exclure tout refus. Vérifier Metricool et `docs/posting-log.md`. Toute autre photo nécessite un accord précis. | 24/12 | §0m et §0o |
 | Instagram et Facebook officiels | Les vidéos du compte principal (Welockin, une tous les 3 jours à 10:00, en même temps que TikTok et YouTube) et les carrousels UK validés pour cette version. Rien d'autre, et toujours aucun commentaire. | 24/12 soir | §0q, §0f et §0o |
@@ -92,9 +92,9 @@ Lu dans Metricool (`getBrandSettings`) le 23/12/2026. Fuseau : Europe/Zurich. Le
 Autres outils : **Windsor.ai** (stats privées, 30 derniers jours ; comptes publicitaires Meta reliés, aucune diffusion sur ces 30 jours), App Store
 (id 6796330736), site welock.in.
 
-**File au 25/12 (18:07)** : Welockin (compte principal) jusqu'au 15/01 (7 vidéos : 27/12, 31/12, 03/01, 06/01, 09/01, 12/01, 15/01), Welockin2 jusqu'au
-01/01 (7), Welockin3 jusqu'au 31/12 (6), Welockin4 jusqu'au 28/12 (3). **Welockin4 est vide à partir du 29/12.** Aucun diaporama programmé après
-celui du 25/12. Il faut une vidéo acceptée par jour pour Welockin2 à 4, et une tous les 3 jours pour Welockin. Attendent une réponse du client : 195 (ses autres
+**File au 25/12 (18:07)** : Welockin (compte principal) jusqu'au 15/01 (7 vidéos : 26/12, 31/12, 03/01, 06/01, 09/01, 12/01, 15/01), Welockin2 jusqu'au
+01/01 (7), Welockin3 jusqu'au 31/12 (6), Welockin4 jusqu'au 28/12 (3). **Welockin4 est vide à partir du 29/12.** Diaporamas : Welockin jusqu'au 29/12 ;
+aucun après le 25/12 sur les trois autres marques. Il faut une vidéo acceptée par jour pour Welockin2 à 4, et une tous les 3 jours pour Welockin. Attendent une réponse du client : 195 (ses autres
 titres) et les versions françaises 155 v5, 156 à 159 v4 (leur image finale dit « gratuit » : à refaire avant de les programmer).
 
 ## 5. Les formats

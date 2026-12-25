@@ -127,7 +127,7 @@ Règles :
 | 158 | v4_fr | Help your university win (FR, voix et lèvres doublées) | pas accepté | non | envoyée le 22 ou 23/12, en attente du client ; l'image finale dit « gratuit », à refaire avant de programmer |
 | 159 | v1 | Lock in together (EN, UGC) | remplacée | non | remplacée par la v2, ne pas programmer |
 | 159 | v2 | Lock in together (EN, UGC) | accepted | Welockin3 : Instagram + TikTok + YouTube 23/12 11:00 |  |
-| 159 | v3 | Lock in together (EN, UGC, nouveau personnage et nouvelle voix) | accepted | Welockin : Instagram + Facebook + TikTok + YouTube 27/12 10:00 |  |
+| 159 | v3 | Lock in together (EN, UGC, nouveau personnage et nouvelle voix) | accepted | Welockin : Instagram + Facebook + TikTok + YouTube 15/01 10:00 |  |
 | 159 | v4_es | Lock in together (ES, voix et lèvres doublées) | pas faite | non | description prête, pas de MP4 : à lancer seulement avec l'accord du client |
 | 159 | v4_fr | Lock in together (FR, voix et lèvres doublées) | pas accepté | non | envoyée le 22 ou 23/12, en attente du client ; l'image finale dit « gratuit », à refaire avant de programmer |
 | 160 | v1 | Someone wants your spot (EN, UGC) | accepted | Welockin : TikTok + YouTube 24/12 09:00 |  |
@@ -142,7 +142,7 @@ Règles :
 | 167 | v1 | Popcorn brain, podcast x vraie vie (EN) | remplacée | non | trop rapide, personnage modifié |
 | 167 | v2 | Popcorn brain, mix normal, vitesse naturelle (EN) | accepted | Welockin : TikTok + YouTube 23/12 17:00 | « Accepter le mix v2 » (22/12) |
 | 168 | v1 | Popcorn brain (EN, UGC, montage de la pub) | refusé | non | refusée le 23/12 |
-| 168 | v2 | Popcorn brain (EN, UGC, nouvelle prise du client, même montage) | accepted | Welockin : Instagram + Facebook + TikTok + YouTube 15/01 10:00 | publiée par le client en pub Meta le 24/12, puis en organique à sa demande (acceptée le 24/12 pour la pub Meta (Royaume-Uni), sans rien changer (« j'aime bien toute la video, ne change rien ») ; contenu IA à déclarer) |
+| 168 | v2 | Popcorn brain (EN, UGC, nouvelle prise du client, même montage) | accepted | Welockin : Instagram + Facebook + TikTok + YouTube 26/12 10:00 | publiée par le client en pub Meta le 24/12, puis en organique à sa demande (acceptée le 24/12 pour la pub Meta (Royaume-Uni), sans rien changer (« j'aime bien toute la video, ne change rien ») ; contenu IA à déclarer) |
 | 168 | v3 | Popcorn brain (EN, version pub Meta, Royaume-Uni) | remplacée | non | reprise de la v2 choisie par le client : début « Doctors have a new name… » et phrase « depressing » coupés, nouveau titre, mention « AI-generated actor » ; remplacée par la v4 |
 | 168 | v4 | Popcorn brain (EN, version pub Meta, Royaume-Uni) | refusé | non | reprise de la v2 choisie par le client : début « Doctors have a new name… » et phrase « depressing » coupés, nouveau titre ; contenu IA à déclarer dans Meta ; pour la pub seulement |
 | 169 | v1 | Le même ex toxique (relais) (EN, mix des clips du 22/12) | accepted | Welockin2 : Instagram + TikTok + YouTube 27/12 10:00 |  |

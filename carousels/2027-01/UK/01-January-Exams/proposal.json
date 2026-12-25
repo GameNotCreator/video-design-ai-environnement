@@ -10,11 +10,11 @@
     "carousels/2027-01/UK/01-January-Exams/02-Guide.png",
     "carousels/2027-01/UK/01-January-Exams/03-WeLockIn.png"
   ],
-  "status": "rejected",
+  "status": "accepted",
   "aiGenerated": true,
   "decision": {
     "source": "chat",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "version": 1
   }
 }

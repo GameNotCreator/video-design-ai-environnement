@@ -6,6 +6,7 @@ demande la plus récente l'emporte sur les plus anciennes.
 
 | § | Demande | État au 24/12/2026 |
 |---|---|---|
+| 0s | compte principal : les deux slideshows de la campagne d'abord, puis un par jour à 18:00 ; popcorn brain le 26/12 au matin (25/12) | **en vigueur** |
 | 0q | une vidéo par jour à 10:00 sur Welockin2, 3 et 4 ; Welockin une tous les 3 jours à 10:00, Instagram et Facebook officiels compris ; plus de TikTok « Germany » ni « Italy » (24/12, soir) | **en vigueur** |
 | 0p | 18:00 réservé au diaporama du jour : les vidéos s'en écartent de 3 h, idéalement 4 (24/12, soir) | **en vigueur** ; ses horaires proposés sont remplacés par 0q |
 | 0r | les pubs Meta aussi en organique sur les comptes principaux, espacées (24/12, midi) | calendrier remplacé le soir par 0q ; la 195 est sortie, les 162 et 168 suivent le rythme de 0q, les deux carrousels sont en brouillon |
@@ -25,6 +26,17 @@ demande la plus récente l'emporte sur les plus anciennes.
 | 0b | 3 vidéos FR par jour au maximum, 08:00, 14:00, 21:00 (09/12) | remplacée par 0i |
 | 1, 1b, 2, 3 | demandes des 01 et 07/12, calendrier, comptes | historique, sauf « jamais les comptes perso » et « jamais nommer un concurrent » |
 | 4 à 7 | Metricool Starter, concurrents, mesure, LinkedIn | méthode toujours utile ; heures et comptes : `docs/usine.md` |
+
+## 0s. Demande du 25/12 (18:10) : un slideshow par jour sur le compte principal
+
+> « J'aimerais bien qu'on commence pour le compte principal, j'aimerais bien qu'on publie […] les slideshows de la campagne au début. Et puis on continue avec
+> d'autres slideshows, un par jour. […] un slideshow demain, un slideshow après-demain […] À 18h comme d'habitude. Et demain matin, oublie pas, on a le post […]
+> du gars Popcorn Brain, non ? Sur Insta, et sur TikTok, et sur Facebook. »
+
+- **C021 v1 et C022 v2** (les slideshows de la campagne ; v2 = couverture sans le trait noir) : son oui remplace le refus du 24/12. Instagram, Facebook et TikTok.
+- Ensuite, un par jour parmi les versions acceptées : C002 v1 le 28/12, C005 v1 le 29/12. À partir du 30/12, il faut son accord sur d'autres.
+- **video-168** remontée du 15/01 au 26/12 à 10:00, échangée avec video-159 (« Nobody covers for Leo »), pour garder un seul post vidéo tous les 3 jours environ.
+- Programmés par Claude à sa demande directe, par exception au §0p. L'agent des diaporamas ne reprogramme rien à ces dates sur Welockin.
 
 ## 0q. Demande du 24/12 (soir, vers 20:35) : une vidéo par jour, le compte principal tous les 3 jours
 
