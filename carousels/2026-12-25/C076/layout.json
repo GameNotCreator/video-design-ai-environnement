@@ -1,0 +1,51 @@
+{
+  "slug": "kettle-kilowatt-hours",
+  "hook": [
+    "KETTLE ON",
+    "FOR 2 MINUTES.",
+    "|HOW MUCH|",
+    "|ENERGY?|"
+  ],
+  "guide": "FROM |kW TO kWh|",
+  "steps": [
+    [
+      "Read the power rating",
+      "Suppose the kettle draws a steady",
+      "3 kW for two minutes."
+    ],
+    [
+      "Put the time in hours",
+      "Two minutes is 2 divided by 60,",
+      "or one thirtieth of an hour."
+    ],
+    [
+      "Multiply power by time",
+      "Three times one thirtieth is 0.1.",
+      "The kettle uses 0.1 kWh."
+    ]
+  ],
+  "end": [
+    "YOUR TURN.",
+    "|TRY 3 MINUTES.|"
+  ],
+  "body": [
+    "Block your socials with WeLockIn for",
+    "one more calculation while the tea brews."
+  ],
+  "art": [
+    "03:00",
+    "TEA BREAK MATHS",
+    "Power",
+    "Time",
+    "Energy"
+  ],
+  "style": "timer",
+  "detail": 0.51,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "science.png"
+}

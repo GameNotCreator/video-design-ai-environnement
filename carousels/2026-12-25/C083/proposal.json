@@ -1,0 +1,16 @@
+{
+  "id": "C083",
+  "brand": "Welockin4",
+  "version": 1,
+  "date": "2026-12-25",
+  "topic": "Médecine",
+  "title": "18 DETECTED. 2 MISSED. WHAT’S THE SENSITIVITY?",
+  "status": "pending",
+  "images": [
+    "carousels/2026-12-25/C083/01.jpg",
+    "carousels/2026-12-25/C083/02.jpg",
+    "carousels/2026-12-25/C083/03.jpg"
+  ],
+  "aiGenerated": true,
+  "distribution": "automatic"
+}

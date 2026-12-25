@@ -1,0 +1,51 @@
+{
+  "slug": "headline-alerts",
+  "hook": [
+    "|SAFARI’S SHUT.|",
+    "WHY ARE NEWS",
+    "|ALERTS| STILL",
+    "POPPING UP?"
+  ],
+  "guide": "QUIET THE |HEADLINES|",
+  "steps": [
+    [
+      "Find the source",
+      "Read the site name on the banner.",
+      "You can leave the story unopened."
+    ],
+    [
+      "On your Mac",
+      "Open System Settings, then click",
+      "Notifications. Find that website."
+    ],
+    [
+      "Turn off its alerts",
+      "Switch off Allow Notifications for",
+      "that site. Read the news after tea."
+    ]
+  ],
+  "end": [
+    "|NEWS LATER.|",
+    "READ ON."
+  ],
+  "body": [
+    "Schedule WeLockIn to block news sites",
+    "while you finish your reading."
+  ],
+  "art": [
+    "20:00",
+    "EVENING READING",
+    "Settle",
+    "Read",
+    "Recap"
+  ],
+  "style": "timer",
+  "detail": 0.51,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "mix.png"
+}

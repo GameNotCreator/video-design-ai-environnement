@@ -1,0 +1,9 @@
+If you got 9 ohms, you’ve worked out the series answer. Try drawing the same two resistors side by side, connected across the same pair of points.
+
+Now swap them for 4 ohms and 12 ohms. Have a go before you check the answer below.
+
+You should get 3 ohms in parallel.
+
+Block your feeds for one more question with WeLockIn at https://welock.in
+
+#EngineeringStudent #UniLife #Revision

@@ -1,0 +1,7 @@
+Cover the numbers on seven book spines with sticky notes. Your mate gets to peek under three. Can they find the volume you picked?
+
+Put the books in numerical order first. Each time they check the middle book, they can rule out half the remaining shelf. To find 19 in the row on slide two, they’ll check 26, then 14, then 19.
+
+Start a shared session with WeLockIn at welock.in and swap roles.
+
+#Algorithms #ComputerScience #BinarySearch

@@ -1,0 +1,50 @@
+{
+  "slug": "train-wifi",
+  "hook": [
+    "NO WI-FI",
+    "ON THE |TRAIN?|",
+    "GOOD."
+  ],
+  "guide": "YOUR |OFFLINE| KIT",
+  "steps": [
+    [
+      "Before you board",
+      "Save a past paper and its mark scheme.",
+      "Check both open in flight mode."
+    ],
+    [
+      "Choose a stopping point",
+      "Pick one question you can finish",
+      "before the next change."
+    ],
+    [
+      "Use the last five minutes",
+      "Mark your answer. Put a star next to",
+      "the step you’d ask your tutor about."
+    ]
+  ],
+  "end": [
+    "|SIGNAL BACK?|",
+    "STAY ON TASK."
+  ],
+  "body": [
+    "Set WeLockIn to block your social apps",
+    "before you leave for the station."
+  ],
+  "art": [
+    "list",
+    "Train journey",
+    "TikTok",
+    "Instagram",
+    "Reddit"
+  ],
+  "style": "list",
+  "detail": 0.39,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "planche-01.png"
+}

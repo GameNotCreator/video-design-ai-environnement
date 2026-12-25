@@ -1,0 +1,44 @@
+{
+  "slug": "lens-ray-diagram",
+  "hook": [
+    "WILL THE",
+    "|IMAGE FLIP?|",
+    "DRAW TWO RAYS."
+  ],
+  "guide": "SKETCH |A THIN LENS|",
+  "steps": [
+    [
+      "Set up the diagram",
+      "Draw a converging lens. Place an arrow",
+      "three focal lengths to its left."
+    ],
+    [
+      "Draw the first ray",
+      "From the tip, go parallel to the axis.",
+      "At the lens, turn towards the far focus."
+    ],
+    [
+      "Go through the centre",
+      "Draw a ray through the lens centre",
+      "from the tip. They meet below the axis."
+    ]
+  ],
+  "end": [
+    "|UPSIDE DOWN.|",
+    "HOW BIG?"
+  ],
+  "body": [
+    "Keep your optics notes open. WeLockIn",
+    "can block feeds on both your devices."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.33,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "planche-07.png"
+}

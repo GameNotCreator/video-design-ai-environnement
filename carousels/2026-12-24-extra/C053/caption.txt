@@ -1,0 +1,7 @@
+Before you run it, what does "STUDY"[1:4] give you?
+
+If you wrote TUDY, you’ve included the stop index. Python stops just before 4. Try "STUDY"[2:5] next. The stop index can be one past the final letter.
+
+Check your answer in the interpreter. Keep the editor open and block your feeds with WeLockIn at welock.in
+
+#PythonTips #ComputerScience #CodingPractice

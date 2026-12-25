@@ -1,0 +1,50 @@
+{
+  "slug": "five-minute-break",
+  "hook": [
+    "HOW DID YOUR",
+    "|5-MINUTE BREAK|",
+    "TURN INTO",
+    "|AN HOUR?|"
+  ],
+  "guide": "A |5-MINUTE| TEA BREAK",
+  "steps": [
+    [
+      "Before you get up",
+      "Write down the exact question",
+      "you’ll tackle when you get back."
+    ],
+    [
+      "While the tea brews",
+      "Stretch your legs. Leave the phone",
+      "on your desk for five minutes."
+    ],
+    [
+      "When you sit down",
+      "Read the question on your desk.",
+      "Write the first line of your answer."
+    ]
+  ],
+  "end": [
+    "|FIVE MINUTES.|",
+    "KETTLE ON."
+  ],
+  "body": [
+    "Add a timed break in WeLockIn. It blocks",
+    "your chosen apps again when it ends."
+  ],
+  "art": [
+    "05:00",
+    "TEA BREAK",
+    "Stretch",
+    "Brew",
+    "Return"
+  ],
+  "style": "timer",
+  "detail": 0.46,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ]
+}

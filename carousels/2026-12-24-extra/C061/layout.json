@@ -1,0 +1,45 @@
+{
+  "slug": "colon-front-view",
+  "hook": [
+    "YOUR RIGHT",
+    "OR |THEIRS?|",
+    "TRACE THE",
+    "|COLON.|"
+  ],
+  "guide": "FOLLOW THE |COLON|",
+  "steps": [
+    [
+      "Mark the model’s right",
+      "Facing the model? Its right is on",
+      "your left. Put an R on your sketch."
+    ],
+    [
+      "Draw up, across and down",
+      "The ascending colon runs up their",
+      "right. The transverse colon crosses."
+    ],
+    [
+      "Finish on their left",
+      "Draw the descending colon down to",
+      "the S-shaped sigmoid colon."
+    ]
+  ],
+  "end": [
+    "|TWO SCREENS.|",
+    "ONE DIAGRAM."
+  ],
+  "body": [
+    "WeLockIn blocks distracting apps and",
+    "sites across your connected devices."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.37,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "planche-10.png"
+}

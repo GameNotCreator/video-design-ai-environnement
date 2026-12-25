@@ -1,0 +1,7 @@
+You’re making tea for the whole flat. Your coursemate reckons a 3 kW kettle uses 3 kWh every time you switch it on.
+
+It would have to run at full power for an hour to do that. Three minutes at 3 kW uses 3 × 3/60 = 0.15 kWh. How much would two rounds of that use?
+
+Set a short WeLockIn timer at welock.in and try it before the tea goes cold.
+
+#EngineeringStudent #Energy #PhysicsRevision

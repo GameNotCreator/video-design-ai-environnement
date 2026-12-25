@@ -1,0 +1,50 @@
+{
+  "slug": "first-placement-entrance",
+  "hook": [
+    "|PLACEMENT|",
+    "TOMORROW.",
+    "|WHICH WAY IN?|"
+  ],
+  "guide": "BEFORE YOUR |FIRST DAY|",
+  "steps": [
+    [
+      "Check the joining email",
+      "Find the start time, meeting point",
+      "and who to ask for when you arrive."
+    ],
+    [
+      "Plan the last bit on foot",
+      "Trace the walk from the bus stop to",
+      "the right entrance on the site map."
+    ],
+    [
+      "Pack your bag tonight",
+      "Put your student ID, notebook and pen",
+      "with the kit on your placement list."
+    ]
+  ],
+  "end": [
+    "|MAP OPEN.|",
+    "BAG PACKED."
+  ],
+  "body": [
+    "Keep maps and email handy. Block social",
+    "apps with WeLockIn while you get ready."
+  ],
+  "art": [
+    "list",
+    "Placement prep",
+    "Instagram",
+    "TikTok",
+    "Snapchat"
+  ],
+  "style": "list",
+  "detail": 0.53,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "medical.png"
+}

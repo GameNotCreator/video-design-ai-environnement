@@ -1,0 +1,51 @@
+{
+  "slug": "boxing-day-rota",
+  "hook": [
+    "|BOXING DAY|",
+    "SHIFT MOVED.",
+    "THERE GOES",
+    "THE |PLAN.|"
+  ],
+  "guide": "CHECK THE |ROTA|",
+  "steps": [
+    [
+      "Put the shift in first",
+      "Add the bus journey both ways.",
+      "When will you actually be home?"
+    ],
+    [
+      "Save one task",
+      "Swap ‘revise economics’ for ‘draw",
+      "the supply curve from memory’."
+    ],
+    [
+      "Give it a spare slot",
+      "Pencil in a second time in case",
+      "you get asked to stay till close."
+    ]
+  ],
+  "end": [
+    "|ROTA CHANGED?|",
+    "MOVE THE SLOT."
+  ],
+  "body": [
+    "Schedule a short session in WeLockIn",
+    "once you know when you finish."
+  ],
+  "art": [
+    "10:00",
+    "AFTER WORK",
+    "Draw",
+    "Label",
+    "Check"
+  ],
+  "style": "timer",
+  "detail": 0.43,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "official.png"
+}

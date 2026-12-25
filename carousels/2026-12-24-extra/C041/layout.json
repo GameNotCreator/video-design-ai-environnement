@@ -1,0 +1,44 @@
+{
+  "slug": "episode-autoplay",
+  "hook": [
+    "ONE EPISODE",
+    "LATER.",
+    "|SAME PAGE.|"
+  ],
+  "guide": "STOP |AUTOPLAY|",
+  "steps": [
+    [
+      "Change the setting",
+      "Turn off autoplay for the next",
+      "episode in your streaming profile."
+    ],
+    [
+      "Leave the remote by the TV",
+      "When the credits roll, get up to",
+      "switch the telly off."
+    ],
+    [
+      "Pick up the book",
+      "Read one page. Close it and say",
+      "what you’d put in the margin."
+    ]
+  ],
+  "end": [
+    "|CREDITS ROLL.|",
+    "TURN THE PAGE."
+  ],
+  "body": [
+    "Use WeLockIn on your phone and laptop",
+    "to keep the next episode off both."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.44,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "planche-06.png"
+}

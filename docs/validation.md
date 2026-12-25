@@ -55,7 +55,7 @@ Règles :
 | 109 | v1 | In this town, everybody studies | accepted | Welockin : TikTok + YouTube 18/12 09:00 |  |
 | 110 | v1 | Le téléphone qui défile tout seul | refusé | brouillon (TikTok et YouTube) |  |
 | 111 | v1 | Le mineur qui scrolle | refusé | brouillon Metricool, ne part pas |  |
-| 112 | v1 | HUSS College : « everybody studies except me » | accepted | Welockin : TikTok 19/12 09:00 ; YouTube 01/01 14:00 |  |
+| 112 | v1 | HUSS College : « everybody studies except me » | accepted | Welockin : TikTok 19/12 09:00 (YouTube en brouillon depuis le 24/12) |  |
 | 113 | v1 | Le petit danseur : « I want to study but… » | refusé | brouillon Metricool, ne part pas |  |
 | 114 | v1 | Le mur de diamants | accepted | Welockin2 : Instagram + TikTok + YouTube 16/12 09:00 ; Welockin3 : Instagram + TikTok + YouTube 17/12 23:00 | sortie sur deux marques avant la règle du 18/12 |
 | 115 | v1 | La balle qui revient | accepted | Welockin4 : Instagram + TikTok + YouTube 16/12 09:00 |  |
@@ -103,11 +103,11 @@ Règles :
 | 153 | v4_es | Partiels de janvier (ES, voix et lèvres doublées) | pas faite | non | description prête, pas de MP4 : à lancer seulement avec l'accord du client |
 | 154 | v1 | Mon temps d'écran (FR, UGC) | remplacée | non | remplacée par la v2, ne pas programmer |
 | 154 | v2 | Mon temps d'écran (FR, UGC) | accepted | Welockin : TikTok 23/12 09:00 |  |
-| 154 | v3 | Mon temps d'écran (FR, UGC, nouveau personnage et nouvelle voix) | accepted | Welockin4 : Instagram + TikTok 25/12 09:00 |  |
+| 154 | v3 | Mon temps d'écran (FR, UGC, nouveau personnage et nouvelle voix) | accepted | Welockin4 : Instagram 26/12 10:00 |  |
 | 154 | v4_es | Mon temps d'écran (ES, voix et lèvres doublées) | pas faite | non | description prête, pas de MP4 : à lancer seulement avec l'accord du client |
 | 155 | v1 | An access problem (EN, UGC) | remplacée | non | remplacée par la v2, ne pas programmer |
 | 155 | v2 | An access problem (EN, UGC) | accepted | Welockin3 : Instagram + TikTok + YouTube 22/12 23:00 |  |
-| 155 | v3 | An access problem (EN, UGC, nouveau personnage et nouvelle voix) | accepted | Welockin3 : Instagram + TikTok + YouTube 26/12 11:00 |  |
+| 155 | v3 | An access problem (EN, UGC, nouveau personnage et nouvelle voix) | accepted | Welockin3 : Instagram + TikTok + YouTube 29/12 10:00 |  |
 | 155 | v4_es | An access problem (ES, voix et lèvres doublées) | pas faite | non | description prête, pas de MP4 : à lancer seulement avec l'accord du client |
 | 155 | v4_fr | An access problem (FR, voix et lèvres doublées) | accepted | Welockin4 : Instagram + TikTok 24/12 09:00 | acceptée le 23/12 ; la v5_fr a un rythme plus naturel |
 | 155 | v5_fr | An access problem (FR, doublée, rythme naturel) | pas accepté | non | envoyée le 23/12, en attente du client ; la v4_fr est déjà programmée ; l'image finale dit « gratuit », à refaire avant de programmer |
@@ -115,11 +115,11 @@ Règles :
 | 155 | v7 | An access problem (EN, version pub Meta, Royaume-Uni) | pas accepté | non | reprise de la v1 choisie par le client : sans Drake, « My evenings are mine again » coupé, « Free to download », textes remontés ; contenu IA à déclarer dans Meta ; pour la pub seulement |
 | 156 | v1 | My study plan (EN, UGC) | remplacée | non | remplacée par la v2, ne pas programmer |
 | 156 | v2 | My study plan (EN, UGC) | accepted | Welockin2 : Instagram + TikTok + YouTube 22/12 21:00 |  |
-| 156 | v3 | My study plan (EN, UGC, nouveau personnage et nouvelle voix) | accepted | Welockin2 : Instagram + TikTok + YouTube 26/12 13:00 |  |
+| 156 | v3 | My study plan (EN, UGC, nouveau personnage et nouvelle voix) | accepted | Welockin2 : Instagram + TikTok + YouTube 29/12 10:00 |  |
 | 156 | v4_fr | My study plan (FR, voix et lèvres doublées) | pas accepté | non | envoyée le 22 ou 23/12, en attente du client ; l'image finale dit « gratuit », à refaire avant de programmer |
 | 157 | v1 | Only my best friend has the code (EN, UGC) | remplacée | non | remplacée par la v2, ne pas programmer |
 | 157 | v2 | Only my best friend has the code (EN, UGC) | accepted | Welockin4 : Instagram + TikTok + YouTube 23/12 09:00 | sujet sensible (paris) |
-| 157 | v3 | Only my best friend has the code (EN, UGC, nouveau personnage et nouvelle voix) | accepted | Welockin3 : Instagram + TikTok + YouTube 25/12 19:00 | sujet sensible (paris) |
+| 157 | v3 | Only my best friend has the code (EN, UGC, nouveau personnage et nouvelle voix) | accepted | Welockin3 : Instagram + TikTok + YouTube 27/12 10:00 | sujet sensible (paris) |
 | 157 | v4_fr | Only my best friend has the code (FR, voix et lèvres doublées) | pas accepté | non | envoyée le 22 ou 23/12, en attente du client ; sujet sensible (paris) ; l'image finale dit « gratuit », à refaire avant de programmer |
 | 158 | v1 | Help your university win (EN, UGC) | remplacée | non | remplacée par la v2, ne pas programmer |
 | 158 | v2 | Help your university win (EN, UGC) | accepted | Welockin2 : Instagram + TikTok + YouTube 23/12 21:00 | « EPFL première » : confirmé par le client le 22/12, à revérifier avant toute réutilisation |
@@ -127,50 +127,50 @@ Règles :
 | 158 | v4_fr | Help your university win (FR, voix et lèvres doublées) | pas accepté | non | envoyée le 22 ou 23/12, en attente du client ; l'image finale dit « gratuit », à refaire avant de programmer |
 | 159 | v1 | Lock in together (EN, UGC) | remplacée | non | remplacée par la v2, ne pas programmer |
 | 159 | v2 | Lock in together (EN, UGC) | accepted | Welockin3 : Instagram + TikTok + YouTube 23/12 11:00 |  |
-| 159 | v3 | Lock in together (EN, UGC, nouveau personnage et nouvelle voix) | accepted | Welockin : TikTok + YouTube 25/12 01:00 |  |
+| 159 | v3 | Lock in together (EN, UGC, nouveau personnage et nouvelle voix) | accepted | Welockin : Instagram + Facebook + TikTok + YouTube 27/12 10:00 |  |
 | 159 | v4_es | Lock in together (ES, voix et lèvres doublées) | pas faite | non | description prête, pas de MP4 : à lancer seulement avec l'accord du client |
 | 159 | v4_fr | Lock in together (FR, voix et lèvres doublées) | pas accepté | non | envoyée le 22 ou 23/12, en attente du client ; l'image finale dit « gratuit », à refaire avant de programmer |
 | 160 | v1 | Someone wants your spot (EN, UGC) | accepted | Welockin : TikTok + YouTube 24/12 09:00 |  |
 | 161 | v1 | My phone is my toxic ex (EN, UGC) | accepted | Welockin2 : Instagram + TikTok + YouTube 23/12 13:00 |  |
 | 162 | v1 | Paying tuition to watch strangers dance (EN, UGC) | refusé | non | refusée le 23/12 |
 | 162 | v2 | Paying tuition to watch strangers dance (EN, version pub Meta, Royaume-Uni) | remplacée | non | reprise de la v1 choisie par le client : sans Drake, gros mot coupé, euros remplacés par des livres dessinées, mention « AI-generated actor », textes remontés ; remplacée par la v3 |
-| 162 | v3 | Paying tuition to watch strangers dance (EN, version pub Meta, Royaume-Uni) | accepted | Welockin : Instagram + Facebook + TikTok + YouTube 25/12 13:05 | publiée par le client en pub Meta le 24/12, puis en organique à sa demande (reprise de la v1 choisie par le client : sans Drake, gros mot coupé, euros remplacés par des livres dessinées, textes remontés ; contenu IA à déclarer dans Meta ; pour la pub seulement) |
+| 162 | v3 | Paying tuition to watch strangers dance (EN, version pub Meta, Royaume-Uni) | accepted | Welockin : Instagram + Facebook + TikTok + YouTube 03/01 10:00 | publiée par le client en pub Meta le 24/12, puis en organique à sa demande (reprise de la v1 choisie par le client : sans Drake, gros mot coupé, euros remplacés par des livres dessinées, textes remontés ; contenu IA à déclarer dans Meta ; pour la pub seulement) |
 | 163 | v1 | Twelve hours (EN, UGC) | accepted | Welockin3 : Instagram + TikTok + YouTube 23/12 19:00 |  |
 | 164 | v1 | 27 tabs open (EN, UGC, TDAH : pas d'allégation de santé) | refusé | non | refusée le 23/12 |
 | 165 | v1 | The code (EN, UGC, addiction : sujet sensible) | accepted | Welockin : TikTok + YouTube 24/12 01:00 | sujet sensible (addiction) |
-| 166 | v1 | The world ranking issue (EN, UGC) | accepted | Welockin2 : Instagram + TikTok + YouTube 25/12 05:00 |  |
+| 166 | v1 | The world ranking issue (EN, UGC) | accepted | Welockin2 : Instagram + TikTok + YouTube 25/12 10:00 |  |
 | 167 | v1 | Popcorn brain, podcast x vraie vie (EN) | remplacée | non | trop rapide, personnage modifié |
 | 167 | v2 | Popcorn brain, mix normal, vitesse naturelle (EN) | accepted | Welockin : TikTok + YouTube 23/12 17:00 | « Accepter le mix v2 » (22/12) |
 | 168 | v1 | Popcorn brain (EN, UGC, montage de la pub) | refusé | non | refusée le 23/12 |
-| 168 | v2 | Popcorn brain (EN, UGC, nouvelle prise du client, même montage) | accepted | Welockin : Instagram + Facebook + TikTok + YouTube 26/12 13:15 | publiée par le client en pub Meta le 24/12, puis en organique à sa demande (acceptée le 24/12 pour la pub Meta (Royaume-Uni), sans rien changer (« j'aime bien toute la video, ne change rien ») ; contenu IA à déclarer) |
+| 168 | v2 | Popcorn brain (EN, UGC, nouvelle prise du client, même montage) | accepted | Welockin : Instagram + Facebook + TikTok + YouTube 15/01 10:00 | publiée par le client en pub Meta le 24/12, puis en organique à sa demande (acceptée le 24/12 pour la pub Meta (Royaume-Uni), sans rien changer (« j'aime bien toute la video, ne change rien ») ; contenu IA à déclarer) |
 | 168 | v3 | Popcorn brain (EN, version pub Meta, Royaume-Uni) | remplacée | non | reprise de la v2 choisie par le client : début « Doctors have a new name… » et phrase « depressing » coupés, nouveau titre, mention « AI-generated actor » ; remplacée par la v4 |
 | 168 | v4 | Popcorn brain (EN, version pub Meta, Royaume-Uni) | refusé | non | reprise de la v2 choisie par le client : début « Doctors have a new name… » et phrase « depressing » coupés, nouveau titre ; contenu IA à déclarer dans Meta ; pour la pub seulement |
-| 169 | v1 | Le même ex toxique (relais) (EN, mix des clips du 22/12) | accepted | Welockin2 : Instagram + TikTok + YouTube 25/12 21:00 |  |
-| 170 | v1 | Le groupe de révision (4 écrans) (EN, mix des clips du 22/12) | accepted | Welockin3 : Instagram + TikTok + YouTube 25/12 03:00 |  |
+| 169 | v1 | Le même ex toxique (relais) (EN, mix des clips du 22/12) | accepted | Welockin2 : Instagram + TikTok + YouTube 27/12 10:00 |  |
+| 170 | v1 | Le groupe de révision (4 écrans) (EN, mix des clips du 22/12) | accepted | Welockin3 : Instagram + TikTok + YouTube 25/12 10:00 |  |
 | 171 | v1 | Partiels et temps d'écran (duo) (FR, mix des clips du 22/12) | accepted | Welockin4 : Instagram + TikTok 23/12 17:00 |  |
 | 172 | v1 | Buried in popcorn (EN, UGC, même prise que la 168) | accepted | Welockin2 : Instagram + TikTok + YouTube 24/12 05:00 |  |
 | 173 | v1 | The call (EN, UGC, même prise que la 168) | accepted | Welockin3 : Instagram + TikTok + YouTube 24/12 03:00 |  |
 | 174 | v1 | The lecture (EN, UGC, même prise que la 168) | accepted | Welockin4 : Instagram + TikTok + YouTube 24/12 01:00 |  |
-| 175 | v1 | The museum (EN, UGC, même prise que la 168) | accepted | Welockin4 : Instagram + TikTok + YouTube 25/12 17:00 |  |
+| 175 | v1 | The museum (EN, UGC, même prise que la 168) | accepted | Welockin4 : Instagram + YouTube 27/12 10:00 |  |
 | 176 | v1 | Keep your apps, démo de l’app (EN, prise popcorn brain) | accepted | Welockin3 : Instagram + TikTok + YouTube 24/12 19:00 |  |
 | 177 | v1 | The deck, slides (EN, prise popcorn brain) | accepted | Welockin2 : Instagram + TikTok + YouTube 24/12 21:00 |  |
-| 178 | v1 | One more video, le feed (EN, prise popcorn brain) | accepted | Welockin : TikTok + YouTube 25/12 09:00 |  |
-| 179 | v1 | Deleting the apps, mèmes (EN, prise popcorn brain) | accepted | Welockin2 : Instagram + TikTok + YouTube 25/12 13:00 |  |
-| 180 | v1 | Popcorn brain, le diaporama (EN, montage de la prise du 22/12) | accepted | Welockin3 : Instagram + TikTok + YouTube 25/12 11:00 |  |
-| 181 | v1 | Popcorn brain, montage mèmes (EN, montage de la prise du 22/12) | accepted | Welockin4 : Instagram + TikTok + YouTube 25/12 01:00 |  |
-| 182 | v1 | Popcorn brain, le fil qui refuse (EN, montage de la prise du 22/12) | accepted | Welockin3 : Instagram + TikTok + YouTube 26/12 03:00 |  |
-| 183 | v1 | Popcorn brain (copie du montage de la pub) | accepted | Welockin2 : Instagram + TikTok + YouTube 26/12 05:00 |  |
+| 178 | v1 | One more video, le feed (EN, prise popcorn brain) | accepted | Welockin : Instagram + Facebook + TikTok + YouTube 31/12 10:00 |  |
+| 179 | v1 | Deleting the apps, mèmes (EN, prise popcorn brain) | accepted | Welockin2 : Instagram + TikTok + YouTube 26/12 10:00 |  |
+| 180 | v1 | Popcorn brain, le diaporama (EN, montage de la prise du 22/12) | accepted | Welockin3 : Instagram + TikTok + YouTube 26/12 10:00 |  |
+| 181 | v1 | Popcorn brain, montage mèmes (EN, montage de la prise du 22/12) | accepted | Welockin4 : Instagram + YouTube 25/12 10:00 |  |
+| 182 | v1 | Popcorn brain, le fil qui refuse (EN, montage de la prise du 22/12) | accepted | Welockin3 : Instagram + TikTok + YouTube 28/12 10:00 |  |
+| 183 | v1 | Popcorn brain (copie du montage de la pub) | accepted | Welockin2 : Instagram + TikTok + YouTube 28/12 10:00 |  |
 | 184 | v1 | Someone wants your spot (relais 2) (EN, mix des clips du 22/12) | accepted | Welockin3 : Instagram + TikTok + YouTube 24/12 11:00 |  |
 | 185 | v1 | Someone paid for these hours (relais 3) (EN, mix des clips du 22/12) | accepted | Welockin2 : Instagram + TikTok + YouTube 24/12 13:00 |  |
-| 186 | v1 | Who stole my semester? (l'enquête) (EN, montage des clips du 22/12) | accepted | Welockin : TikTok + YouTube 25/12 17:00 |  |
-| 187 | v1 | Focus League (le match) (EN, montage des clips du 22/12) | accepted | Welockin2 : Instagram + TikTok + YouTube 26/12 21:00 |  |
-| 188 | v1 | Did you check this new app? (la fiche App Store) (EN, montage des clips du 22/12) | accepted | Welockin3 : Instagram + TikTok + YouTube 26/12 19:00 |  |
-| 189 | v1 | Campus rivalry (EN, Codex, clip de la 158) | accepted | Welockin : TikTok + YouTube 26/12 09:00 |  |
-| 190 | v1 | Lock in together (EN, Codex, clip de la 159) | accepted | Welockin2 : Instagram + TikTok + YouTube 27/12 13:00 |  |
-| 191 | v1 | Study plan (EN, Codex, clip de la 156) | accepted | Welockin3 : Instagram + TikTok + YouTube 27/12 03:00 |  |
-| 192 | v1 | Temps d'écran (FR, Codex, clip de la 154) | accepted | Welockin4 : Instagram + TikTok 26/12 09:00 |  |
-| 193 | v1 | Stop scrolling (EN, Codex, clip de la 155) | accepted | Welockin : TikTok + YouTube 26/12 01:00 |  |
-| 194 | v1 | Break the habit (EN, Codex, clip de la 157) | accepted | Welockin2 : Instagram + TikTok + YouTube 27/12 05:00 | sujet sensible (paris) |
+| 186 | v1 | Who stole my semester? (l'enquête) (EN, montage des clips du 22/12) | accepted | Welockin : Instagram + Facebook + TikTok + YouTube 06/01 10:00 |  |
+| 187 | v1 | Focus League (le match) (EN, montage des clips du 22/12) | accepted | Welockin2 : Instagram + TikTok + YouTube 30/12 10:00 |  |
+| 188 | v1 | Did you check this new app? (la fiche App Store) (EN, montage des clips du 22/12) | accepted | Welockin3 : Instagram + TikTok + YouTube 30/12 10:00 |  |
+| 189 | v1 | Campus rivalry (EN, Codex, clip de la 158) | accepted | Welockin : Instagram + Facebook + TikTok + YouTube 12/01 10:00 |  |
+| 190 | v1 | Lock in together (EN, Codex, clip de la 159) | accepted | Welockin2 : Instagram + TikTok + YouTube 01/01 10:00 |  |
+| 191 | v1 | Study plan (EN, Codex, clip de la 156) | accepted | Welockin3 : Instagram + TikTok + YouTube 31/12 10:00 |  |
+| 192 | v1 | Temps d'écran (FR, Codex, clip de la 154) | accepted | Welockin4 : Instagram 28/12 10:00 |  |
+| 193 | v1 | Stop scrolling (EN, Codex, clip de la 155) | accepted | Welockin : Instagram + Facebook + TikTok + YouTube 09/01 10:00 |  |
+| 194 | v1 | Break the habit (EN, Codex, clip de la 157) | accepted | Welockin2 : Instagram + TikTok + YouTube 31/12 10:00 | sujet sensible (paris) |
 | 195 | v1a | Screen time > study time (EN, vidéo du client) : « my screen time > my study time » | pas accepté | non | même montage, seul le titre change ; à choisir par le client |
 | 195 | v1b | Screen time > study time (EN, vidéo du client) : « finals in January and you're still scrolling? » | pas accepté | non | même montage, seul le titre change ; à choisir par le client |
 | 195 | v1c | Screen time > study time (EN, vidéo du client) : « how I stop scrolling before finals » | pas accepté | non | même montage, seul le titre change ; à choisir par le client |

@@ -4,6 +4,7 @@ L'usine à contenu de [WeLockIn](https://welock.in) : des agents (Claude Code, C
 les publient sur 4 marques après l'accord du client, les mesurent, et préparent les pubs Meta.
 
 - **Commencer ici : [`docs/usine.md`](docs/usine.md)** (la carte, les règles et les comptes du jour, où vit chaque donnée)
+- **Tableau de bord** : https://gamenotcreator.github.io/video-design-ai-environnement/ ([comment il se met à jour](docs/dashboard.md))
 - Règles et pipeline : [`AGENTS.md`](AGENTS.md) (lu par Codex ; `CLAUDE.md` l'importe pour Claude Code)
 - Vidéos : [`video/`](video/), une par dossier `video-N/`, livrables dans `video-N/output/` ; catalogue : [`docs/registre.csv`](docs/registre.csv)
 - Statuts : [`docs/validation.md`](docs/validation.md) · posts : [`docs/posting-log.md`](docs/posting-log.md) · stats et règles : [`docs/performance-notes.md`](docs/performance-notes.md)

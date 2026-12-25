@@ -1,0 +1,50 @@
+{
+  "slug": "kitchen-table",
+  "hook": [
+    "HOME FOR",
+    "|CHRISTMAS.|",
+    "|JANUARY EXAMS|",
+    "IN YOUR BAG."
+  ],
+  "guide": "|BEFORE| THE HOUSE WAKES",
+  "steps": [
+    [
+      "Pick a quiet half hour",
+      "Ask when the kitchen table is yours.",
+      "Leave a past paper there tonight."
+    ],
+    [
+      "Take the first 20 mins",
+      "Choose one question. Write your",
+      "answer with your notes shut."
+    ],
+    [
+      "Save ten for marking",
+      "Check your answer. Circle one thing",
+      "to revisit, then join the family."
+    ]
+  ],
+  "end": [
+    "|30 MINUTES.|",
+    "THEN BREAKFAST."
+  ],
+  "body": [
+    "Schedule a morning session in WeLockIn.",
+    "Block your socials while you revise."
+  ],
+  "art": [
+    "30:00",
+    "BEFORE BREAKFAST",
+    "Write",
+    "Mark",
+    "Eat"
+  ],
+  "style": "timer",
+  "detail": 0.53,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ]
+}

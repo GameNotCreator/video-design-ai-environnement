@@ -1,0 +1,20 @@
+{
+  "id": "C019",
+  "brand": "Welockin4",
+  "version": 1,
+  "date": "2026-12-24",
+  "topic": "Médecine",
+  "title": "PASSMED SAYS YOU GOT IT RIGHT. YOU GUESSED.",
+  "status": "rejected",
+  "images": [
+    "carousels/2026-12-24/C019/01.jpg",
+    "carousels/2026-12-24/C019/02.jpg",
+    "carousels/2026-12-24/C019/03.jpg"
+  ],
+  "aiGenerated": true,
+  "decision": {
+    "source": "chat",
+    "date": "2026-12-24",
+    "version": 1
+  }
+}

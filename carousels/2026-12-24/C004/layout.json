@@ -1,0 +1,43 @@
+{
+  "slug": "exam-time",
+  "hook": [
+    "|10 MARKS LEFT.|",
+    "|2 MINUTES|",
+    "ON THE CLOCK."
+  ],
+  "guide": "|TIME| A PAST PAPER",
+  "steps": [
+    [
+      "Find your writing time",
+      "For a 90-minute paper, try saving",
+      "ten minutes to read and check."
+    ],
+    [
+      "Divide by the marks",
+      "80 minutes for 40 marks gives you",
+      "two minutes per mark."
+    ],
+    [
+      "Practise moving on",
+      "Try a ten-mark question in 20 mins.",
+      "Flag any gaps and come back later."
+    ]
+  ],
+  "end": [
+    "|20 MINUTES.|",
+    "TEN MARKS."
+  ],
+  "body": [
+    "Set up a 20-minute session in WeLockIn",
+    "and block your socials while you work."
+  ],
+  "art": [
+    "20:00",
+    "TIMED QUESTION",
+    "10 marks",
+    "2 min each",
+    "20 mins"
+  ],
+  "style": "timer",
+  "detail": 0.48
+}

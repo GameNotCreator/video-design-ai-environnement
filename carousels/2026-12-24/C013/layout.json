@@ -1,0 +1,43 @@
+{
+  "slug": "debug-by-hand",
+  "hook": [
+    "YOUR CODE RUNS.",
+    "SO WHY IS THE",
+    "|ANSWER WRONG?|"
+  ],
+  "guide": "TRY A |TINY TEST|",
+  "steps": [
+    [
+      "Shrink the input",
+      "Testing a function that finds a mean?",
+      "Try it with just 2, 4 and 9."
+    ],
+    [
+      "Work it out on paper",
+      "The total is 15. Divide by three.",
+      "You should get 5."
+    ],
+    [
+      "Trace the running total",
+      "Print the total after each step.",
+      "Do you get 2, then 6, then 15?"
+    ]
+  ],
+  "end": [
+    "|KEEP YOUR CODE|",
+    "ON SCREEN."
+  ],
+  "body": [
+    "WeLockIn blocks the feeds you pick on",
+    "your iPhone and laptop in one session."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.52,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ]
+}

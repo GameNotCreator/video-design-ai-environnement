@@ -12,7 +12,8 @@
 - Agent : se déclarer `claude` dans `tools/new-video.sh`.
 - Pubs Meta : `docs/meta-ads.md` avant tout skill `meta-ads-*`, `facebook-ads` ou `marketing-engineering` ; jamais de dépense sans oui écrit.
 - Pinterest : serveur MCP `pinterest` (`.mcp.json`, chargé au démarrage de la session) ; règles : `docs/pinterest.md`.
-- `python3 tools/usine.py` avant chaque push de données : il doit finir sur PASS.
+- `python3 tools/usine.py` avant chaque push de données : il doit finir sur PASS. Metricool lu dans la session : `python3 tools/metricool_save.py` juste avant
+  (tableau de bord du client : `docs/dashboard.md`). Travailler et pousser dans `main`.
 - Outils du 19/12 : `yt-dlp` (sur le PATH après `. tools/env.sh`) et AutoClip (`sh tools/autoclip.sh`, skill `autoclip`) : `docs/autoclip.md`.
 - Livraison : envoyer `output/video-N_vK.mp4` et `output/video-N_vK_tiktok.md` avec `SendUserFile`, et coller la
   description dans la réponse, prête à copier. La vidéo entre en « pas accepté » (`docs/validation.md`) jusqu'au oui du client.

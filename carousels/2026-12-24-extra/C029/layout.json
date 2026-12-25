@@ -1,0 +1,51 @@
+{
+  "slug": "library-shelf",
+  "hook": [
+    "ONE BOOK.",
+    "|THREE HOURS|",
+    "TO FIND A",
+    "|USEFUL QUOTE?|"
+  ],
+  "guide": "READ THE |INDEX|",
+  "steps": [
+    [
+      "Pick a search term",
+      "Take a key word from your essay title.",
+      "Find it in the index at the back."
+    ],
+    [
+      "Check the busy pages",
+      "A run of page numbers is a good place",
+      "to look for a longer discussion."
+    ],
+    [
+      "Save the context",
+      "Note the author, edition and page.",
+      "Add the point the author was making."
+    ]
+  ],
+  "end": [
+    "|KEEP THE PAGE.|",
+    "LOSE THE FEED."
+  ],
+  "body": [
+    "Keep the library catalogue available.",
+    "Block distracting sites with WeLockIn."
+  ],
+  "art": [
+    "devices",
+    "Library",
+    "Look up",
+    "Read",
+    "Save"
+  ],
+  "style": "devices",
+  "detail": 0.57,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "campus.png"
+}

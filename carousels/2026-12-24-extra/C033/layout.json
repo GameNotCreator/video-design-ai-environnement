@@ -1,0 +1,51 @@
+{
+  "slug": "talk-rehearsal",
+  "hook": [
+    "TAKE AWAY",
+    "THE |SLIDES.|",
+    "CAN YOU STILL",
+    "|GIVE THE TALK?|"
+  ],
+  "guide": "A |NO-SLIDES| REHEARSAL",
+  "steps": [
+    [
+      "Write three cue words",
+      "Choose one for the problem, one for",
+      "the example and one for your point."
+    ],
+    [
+      "Face away from the screen",
+      "Explain the three ideas out loud.",
+      "Draw a line where you get stuck."
+    ],
+    [
+      "Practise just that link",
+      "Write a sentence joining those ideas.",
+      "Try the awkward bit again without it."
+    ]
+  ],
+  "end": [
+    "|LAPTOP SHUT.|",
+    "SAY IT ALOUD."
+  ],
+  "body": [
+    "Block the apps you reach for between",
+    "practice runs with WeLockIn."
+  ],
+  "art": [
+    "10:00",
+    "REHEARSAL",
+    "Plan",
+    "Talk",
+    "Retry"
+  ],
+  "style": "timer",
+  "detail": 0.36,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "planche-03.png"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "feedback-verb",
+  "hook": [
+    "YOUR TUTOR",
+    "WROTE |‘WHY?’|",
+    "IN THE MARGIN."
+  ],
+  "guide": "ANSWER THE |‘WHY?’|",
+  "steps": [
+    [
+      "Find the claim",
+      "Copy the sentence next to the note.",
+      "Underline what you’re trying to prove."
+    ],
+    [
+      "Add one piece of evidence",
+      "Choose a passage or a result that",
+      "supports those exact words."
+    ],
+    [
+      "Spell out the link",
+      "Write one sentence explaining how",
+      "the evidence backs up your claim."
+    ]
+  ],
+  "end": [
+    "|ONE COMMENT.|",
+    "ONE REWRITE."
+  ],
+  "body": [
+    "Start a short WeLockIn session and",
+    "block the apps you keep checking."
+  ],
+  "art": [
+    "10:00",
+    "TUTOR FEEDBACK",
+    "Claim",
+    "Proof",
+    "Link"
+  ],
+  "style": "timer",
+  "detail": 0.58,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "planche-01.png"
+}

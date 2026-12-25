@@ -1,0 +1,51 @@
+{
+  "slug": "lecture-photo-album",
+  "hook": [
+    "LOOKING FOR",
+    "|A DIAGRAM.|",
+    "FOUND EVERY",
+    "|DOG PHOTO.|"
+  ],
+  "guide": "FIND THE |RIGHT PHOTO|",
+  "steps": [
+    [
+      "Check your timetable",
+      "Find the week you covered the topic.",
+      "Which month was that lecture in?"
+    ],
+    [
+      "Search Photos on iPhone",
+      "Type the month and year into Search.",
+      "Find the whiteboard shot."
+    ],
+    [
+      "Make a module album",
+      "Add the photo to an album named",
+      "after the module. Start there next time."
+    ]
+  ],
+  "end": [
+    "|KEEP PHOTOS.|",
+    "SKIP THE FEED."
+  ],
+  "body": [
+    "Leave Photos off your WeLockIn list.",
+    "Block the apps you drift into next."
+  ],
+  "art": [
+    "list",
+    "Lecture notes",
+    "Instagram",
+    "Snapchat",
+    "TikTok"
+  ],
+  "style": "list",
+  "detail": 0.51,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "digital.png"
+}

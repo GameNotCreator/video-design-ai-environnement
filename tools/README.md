@@ -10,6 +10,8 @@ Tout se lance depuis la racine du dépôt. `sh tools/setup.sh` une fois par sess
 | `usine.py` | contrôler toutes les données et refaire `docs/registre.csv` ; à lancer avant chaque push (`docs/usine.md` §8) |
 | `new-video.sh <claude\|codex> "<titre>"` | réserver le prochain numéro sur toutes les branches |
 | `check_spacing.py --hours 8 --per-day 3 <json>` | vérifier l'écart entre les posts d'une marque avant de programmer (`docs/posting.md`) |
+| `metricool_save.py` | ranger ce que Metricool vient de répondre dans la session : planning, chiffres de chaque post, abonnés (`docs/dashboard.md`) |
+| `dashboard.py` | refaire les données du tableau de bord public ; lancé par `usine.py` |
 | `compress.sh <master> <sortie> [crf]` | le MP4 à livrer ; ne recompresse pas un son déjà masterisé |
 | `ad24/finish.py` | version pub Meta d'une vidéo existante : coupes, son sans musique commerciale, encodage (155 v6, 162 v2, 168 v3 ; images : `remotion/src/ad24`) |
 | `stats.py`, `windsor_merge.py` | stats publiques ; fusion des relevés Windsor (`docs/stats/windsor.md`) |

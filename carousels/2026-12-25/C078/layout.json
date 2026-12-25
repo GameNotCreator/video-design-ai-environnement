@@ -1,0 +1,51 @@
+{
+  "slug": "binary-search-books",
+  "hook": [
+    "7 BOOKS.",
+    "CAN YOU FIND",
+    "|VOLUME 30|",
+    "|IN 3 CHECKS?|"
+  ],
+  "guide": "TRY |BINARY SEARCH|",
+  "steps": [
+    [
+      "Start with a sorted shelf",
+      "The spines read 11, 14, 19, 26, 30, 41, 53.",
+      "Check the middle book first. It’s 26."
+    ],
+    [
+      "Keep the right half",
+      "30 is bigger than 26. That leaves",
+      "30, 41 and 53. Check the middle, 41."
+    ],
+    [
+      "Look left of 41",
+      "30 is smaller than 41. Only one book",
+      "remains. Check the spine. It’s 30."
+    ]
+  ],
+  "end": [
+    "NEXT ROUND.",
+    "|FIND 19.|"
+  ],
+  "body": [
+    "Use a shared WeLockIn timer and take",
+    "turns picking a book for your mate."
+  ],
+  "art": [
+    "02:00",
+    "BINARY SEARCH",
+    "Compare",
+    "Halve",
+    "Repeat"
+  ],
+  "style": "timer",
+  "detail": 0.44,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "mix.png"
+}

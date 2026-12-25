@@ -1,0 +1,51 @@
+{
+  "slug": "heel-bone-spotter",
+  "hook": [
+    "|TALUS| OR",
+    "|CALCANEUS?|",
+    "WHICH FORMS",
+    "THE HEEL?"
+  ],
+  "guide": "WORK |FROM THE HEEL|",
+  "steps": [
+    [
+      "Look at a foot from the side",
+      "Find the bone at the back that forms",
+      "the heel. That’s the calcaneus."
+    ],
+    [
+      "Move up one bone",
+      "The talus sits on the calcaneus.",
+      "It meets both leg bones at the ankle."
+    ],
+    [
+      "Try it in reverse",
+      "Trace the bones down from the shin.",
+      "Tibia, then talus, then calcaneus."
+    ]
+  ],
+  "end": [
+    "|HIDE THE NAMES.|",
+    "TRY AGAIN."
+  ],
+  "body": [
+    "Use a WeLockIn blocklist to keep feeds",
+    "off your phone during spotter practice."
+  ],
+  "art": [
+    "list",
+    "Foot anatomy",
+    "Reddit",
+    "Instagram",
+    "TikTok"
+  ],
+  "style": "list",
+  "detail": 0.53,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "medical.png"
+}

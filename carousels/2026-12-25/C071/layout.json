@@ -1,0 +1,50 @@
+{
+  "slug": "colour-picker",
+  "hook": [
+    "WHICH |SHADE|",
+    "|OF PINK| IS ON",
+    "THE SYLLABUS?"
+  ],
+  "guide": "|ONE COLOUR| RULE",
+  "steps": [
+    [
+      "Close the colour picker",
+      "Write in black until you finish",
+      "one section of your notes."
+    ],
+    [
+      "Give pink one job",
+      "Use it for a term you couldn’t",
+      "explain to a coursemate."
+    ],
+    [
+      "Add a real example",
+      "Write one beside the term. If it",
+      "makes sense now, remove the pink."
+    ]
+  ],
+  "end": [
+    "|ONE SHADE.|",
+    "ONE JOB."
+  ],
+  "body": [
+    "Block design feeds with WeLockIn.",
+    "Keep your notes app open on your iPad."
+  ],
+  "art": [
+    "list",
+    "Note taking",
+    "Pinterest",
+    "Instagram",
+    "TikTok"
+  ],
+  "style": "list",
+  "detail": 0.5,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "digital.png"
+}

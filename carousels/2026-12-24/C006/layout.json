@@ -1,0 +1,50 @@
+{
+  "slug": "group-chat",
+  "hook": [
+    "|84 MESSAGES| IN",
+    "THE GROUP CHAT.",
+    "|12 WORDS| IN",
+    "YOUR ESSAY."
+  ],
+  "guide": "|ONE PARAGRAPH| FIRST",
+  "steps": [
+    [
+      "Tell your mates",
+      "‘Back in half an hour. Save me",
+      "a slice of pizza.’"
+    ],
+    [
+      "Get one point down",
+      "Make a claim, give an example and",
+      "explain why it backs you up."
+    ],
+    [
+      "Check in after 30 mins",
+      "Read your paragraph back once.",
+      "Then catch up on the group chat."
+    ]
+  ],
+  "end": [
+    "|30 MINUTES|",
+    "TO WRITE."
+  ],
+  "body": [
+    "Use WeLockIn to block WhatsApp and",
+    "WhatsApp Web while you write."
+  ],
+  "art": [
+    "list",
+    "Essay time",
+    "WhatsApp",
+    "WhatsApp Web",
+    "Instagram"
+  ],
+  "style": "list",
+  "detail": 0.58,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ]
+}

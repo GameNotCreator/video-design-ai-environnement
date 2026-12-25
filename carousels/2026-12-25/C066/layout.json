@@ -1,0 +1,51 @@
+{
+  "slug": "paired-comparison",
+  "hook": [
+    "IT SAID",
+    "|COMPARE.|",
+    "YOU WROTE",
+    "|TWO ESSAYS.|"
+  ],
+  "guide": "PAIR THE |EVIDENCE|",
+  "steps": [
+    [
+      "Choose one feature",
+      "Try entrances. How do you get",
+      "inside each building?"
+    ],
+    [
+      "Put the examples together",
+      "The Parthenon has a colonnade.",
+      "The Colosseum has rows of arches."
+    ],
+    [
+      "Explain the difference",
+      "How did the arches help a crowd",
+      "get to its seats?"
+    ]
+  ],
+  "end": [
+    "|ONE POINT.|",
+    "BOTH EXAMPLES."
+  ],
+  "body": [
+    "Set a WeLockIn timer and draft your",
+    "first comparison in ten minutes."
+  ],
+  "art": [
+    "10:00",
+    "ONE PARAGRAPH",
+    "Pair",
+    "Link",
+    "Write"
+  ],
+  "style": "timer",
+  "detail": 0.47,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "official.png"
+}

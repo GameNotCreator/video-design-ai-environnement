@@ -1,0 +1,50 @@
+{
+  "slug": "knee-articulations",
+  "hook": [
+    "DOES THE",
+    "|FIBULA| MEET",
+    "THE |FEMUR?|"
+  ],
+  "guide": "MAP THE |KNEE JOINT|",
+  "steps": [
+    [
+      "Find the two leg bones",
+      "On a knee model, look for the broad",
+      "top of the tibia beside the fibula."
+    ],
+    [
+      "Follow the joint line",
+      "The femur meets the tibia. The head",
+      "of the fibula meets the tibia too."
+    ],
+    [
+      "Add the kneecap",
+      "The patella meets the femur at the",
+      "front. The fibula never meets it."
+    ]
+  ],
+  "end": [
+    "|KNEE QUIZ|",
+    "WITH A MATE."
+  ],
+  "body": [
+    "Start a group session in WeLockIn.",
+    "You both revise on the same timer."
+  ],
+  "art": [
+    "05:00",
+    "KNEE QUIZ",
+    "Point",
+    "Name",
+    "Swap"
+  ],
+  "style": "timer",
+  "detail": 0.34,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "planche-09.png"
+}

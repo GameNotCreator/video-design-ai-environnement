@@ -1,0 +1,51 @@
+{
+  "slug": "sensitivity-denominator",
+  "hook": [
+    "18 DETECTED.",
+    "|2 MISSED.|",
+    "WHAT’S THE",
+    "|SENSITIVITY?|"
+  ],
+  "guide": "COUNT |EVERY CASE|",
+  "steps": [
+    [
+      "Start with a mock question",
+      "A test picks up 18 cases and misses",
+      "two. How many cases were there?"
+    ],
+    [
+      "Count the missed cases too",
+      "Add the 18 true positives and the",
+      "two false negatives. That gives 20."
+    ],
+    [
+      "Calculate sensitivity",
+      "Divide the number detected by the",
+      "total number of cases. 18/20 = 90%."
+    ]
+  ],
+  "end": [
+    "|NOW TRY|",
+    "16 OUT OF 20."
+  ],
+  "body": [
+    "Set a timer in WeLockIn to block your",
+    "socials while you try the next question."
+  ],
+  "art": [
+    "05:00",
+    "MEDICAL STATS",
+    "Count",
+    "Divide",
+    "Check"
+  ],
+  "style": "timer",
+  "detail": 0.51,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "mix.png"
+}

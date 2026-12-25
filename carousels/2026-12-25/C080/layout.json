@@ -1,0 +1,50 @@
+{
+  "slug": "atlas-axis-dens",
+  "hook": [
+    "|ATLAS OR AXIS?|",
+    "WHICH ONE",
+    "HAS THE |DENS?|"
+  ],
+  "guide": "THE |RING AND PEG|",
+  "steps": [
+    [
+      "Find the ring",
+      "Look just below the skull on a spine",
+      "diagram. The ring is the atlas, C1."
+    ],
+    [
+      "Look one level down",
+      "The axis, C2, has a peg that sticks",
+      "up into the ring. That’s the dens."
+    ],
+    [
+      "Explain the pivot",
+      "Which bone turns around the peg?",
+      "The atlas rotates around the dens."
+    ]
+  ],
+  "end": [
+    "|TWO BONES.|",
+    "SWAP ROLES."
+  ],
+  "body": [
+    "Share a WeLockIn timer with a mate.",
+    "Point to a bone and let them name it."
+  ],
+  "art": [
+    "03:00",
+    "SPINE SPOTTER",
+    "Point",
+    "Name",
+    "Swap"
+  ],
+  "style": "timer",
+  "detail": 0.42,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "medical.png"
+}

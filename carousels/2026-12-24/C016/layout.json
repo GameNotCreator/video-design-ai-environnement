@@ -1,0 +1,49 @@
+{
+  "slug": "osce-bell",
+  "hook": [
+    "THE |OSCE BELL|",
+    "GOES. YOU’RE",
+    "|MID-SENTENCE.|"
+  ],
+  "guide": "|BEAT| THE OSCE BELL",
+  "steps": [
+    [
+      "Time one station",
+      "Use your med school’s time limit.",
+      "Ask a mate to play the patient."
+    ],
+    [
+      "Find the hold-up",
+      "Ask your mate to note when you",
+      "started to repeat yourself."
+    ],
+    [
+      "Try that bit again",
+      "Cut the repeated question. Can you",
+      "fit in your summary this time?"
+    ]
+  ],
+  "end": [
+    "|TWO ATTEMPTS.|",
+    "ONE TEA BREAK."
+  ],
+  "body": [
+    "Set a timed break in WeLockIn. Your social",
+    "apps stay blocked during both attempts."
+  ],
+  "art": [
+    "list",
+    "OSCE practice",
+    "WhatsApp",
+    "Instagram",
+    "TikTok"
+  ],
+  "style": "list",
+  "detail": 0.39,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ]
+}

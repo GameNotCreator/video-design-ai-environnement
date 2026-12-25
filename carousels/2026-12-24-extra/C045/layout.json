@@ -1,0 +1,45 @@
+{
+  "slug": "chain-drive",
+  "hook": [
+    "ONE TURN OF",
+    "THE PEDALS.",
+    "|HOW MANY AT|",
+    "|THE BACK?|"
+  ],
+  "guide": "FOLLOW |THE CHAIN|",
+  "steps": [
+    [
+      "Pick a gear on paper",
+      "Try 42 teeth on the front chainring",
+      "and 14 on the rear sprocket."
+    ],
+    [
+      "Turn the pedals once",
+      "In one full turn, 42 links pass",
+      "a fixed point on the chain guard."
+    ],
+    [
+      "Count the turns at the back",
+      "Each rear turn takes 14 links.",
+      "Divide 42 by 14 for three full turns."
+    ]
+  ],
+  "end": [
+    "|SWAP TO 21|",
+    "AT THE BACK."
+  ],
+  "body": [
+    "Keep the diagram open. Use WeLockIn to",
+    "block feeds on your phone and laptop."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.43,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "planche-05.png"
+}
