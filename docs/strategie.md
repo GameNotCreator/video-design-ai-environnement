@@ -6,6 +6,7 @@ demande la plus récente l'emporte sur les plus anciennes.
 
 | § | Demande | État au 24/12/2026 |
 |---|---|---|
+| 0t | slideshows TikTok : une musique tendance StudyTok, choisie selon les vues (25/12) | **en vigueur** |
 | 0s | compte principal : les deux slideshows de la campagne d'abord, puis un par jour à 18:00 ; popcorn brain le 26/12 au matin (25/12) | **en vigueur** |
 | 0q | une vidéo par jour à 10:00 sur Welockin2, 3 et 4 ; Welockin une tous les 3 jours à 10:00, Instagram et Facebook officiels compris ; plus de TikTok « Germany » ni « Italy » (24/12, soir) | **en vigueur** |
 | 0p | 18:00 réservé au diaporama du jour : les vidéos s'en écartent de 3 h, idéalement 4 (24/12, soir) | **en vigueur** ; ses horaires proposés sont remplacés par 0q |
@@ -26,6 +27,15 @@ demande la plus récente l'emporte sur les plus anciennes.
 | 0b | 3 vidéos FR par jour au maximum, 08:00, 14:00, 21:00 (09/12) | remplacée par 0i |
 | 1, 1b, 2, 3 | demandes des 01 et 07/12, calendrier, comptes | historique, sauf « jamais les comptes perso » et « jamais nommer un concurrent » |
 | 4 à 7 | Metricool Starter, concurrents, mesure, LinkedIn | méthode toujours utile ; heures et comptes : `docs/usine.md` |
+
+## 0t. Demande du 25/12 (18:30) : une musique tendance sur chaque slideshow
+
+> « Chaque slideshow, j'aimerais qu'il puisse choisir une musique avec Metricool. En fonction des musiques virales. Et je veux que tu prennes des musiques de la
+> niche des étudiants. […] En fonction du nombre de vues, il préférera les musiques à d'autres. Enfin, je veux que ça soit stratégique. »
+
+- Prompt pour ChatGPT, méthode de classement et vérifications : `docs/prompts/musique-slideshows.md`.
+- **TikTok** : chanson choisie à la main sur le site de Metricool ; le connecteur ne met qu'une musique au hasard, gardée en secours.
+- **Instagram** : impossible sur un slideshow programmé, donc sans musique.
 
 ## 0s. Demande du 25/12 (18:10) : un slideshow par jour sur le compte principal
 
