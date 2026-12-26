@@ -1210,10 +1210,14 @@ Le compte officiel reste en lecture seule. Les quatre réservations du 26 au 29 
 
 | Date à Zurich | Marque | Carrousel | Réseau | Identifiant Metricool | État lors du contrôle |
 |---|---|---|---|---|---|
-| 26/12/2026 18:00 | Welockin2 | C035 v1 | Instagram | [486432208](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-2726098515136592274) | Programmé |
-| 26/12/2026 18:00 | Welockin2 | C035 v1 | TikTok | [486432208](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-2726098515136592274) | Programmé |
-| 26/12/2026 18:00 | Welockin3 | C045 v1 | Instagram | [486432385](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=2087167605642579616) | Programmé |
-| 26/12/2026 18:00 | Welockin3 | C045 v1 | TikTok | [486432385](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=2087167605642579616) | Programmé |
-| 26/12/2026 18:00 | Welockin4 | C055 v1 | Instagram | [486432477](https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=-6575839015363853927) | Programmé |
+| 26/12/2026 18:00 | Welockin2 | C035 v1 | Instagram | [486599002](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-2726098515136592274) | Programmé |
+| 26/12/2026 18:00 | Welockin2 | C035 v1 | TikTok | [486599002](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-2726098515136592274) | Programmé |
+| 26/12/2026 18:00 | Welockin3 | C045 v1 | Instagram | [486599089](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=2087167605642579616) | Programmé |
+| 26/12/2026 18:00 | Welockin3 | C045 v1 | TikTok | [486599089](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=2087167605642579616) | Programmé |
+| 26/12/2026 18:00 | Welockin4 | C055 v1 | Instagram | [486598816](https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=-6575839015363853927) | Programmé |
 
 La relecture confirme les dates, les trois médias ordonnés et les légendes. Sur TikTok, les contrôles avant création et après relecture confirment `autoAddMusic=true` et `autoPublish=true` pour C035 et C045. Le navigateur n’étant pas disponible, le mode reste automatique. Ambiances recherchées pour la lecture de C035 et le quiz de C045, respectivement calme et rythmée. Les morceaux réellement utilisés restent à identifier après diffusion. L’accès aux métadonnées publiques de TikTok pour le 25 a renvoyé HTTP 403. Les diaporamas du 25 sortis sans l’option restent exclus du bilan.
+
+### 26/12/2026 · Crédit des diaporamas photo
+
+Le crédit « AI-generated images. » figure en fin de légende. Le label facultatif est désactivé dans Metricool. Les images, les réseaux, les heures et la musique automatique sur TikTok ont été vérifiés après modification. Les liens de calendrier restent valables. Metricool a remplacé les identifiants de Welockin2 de 486432208 à 486599002, Welockin3 de 486432385 à 486599089 et Welockin4 de 486432477 à 486598816.

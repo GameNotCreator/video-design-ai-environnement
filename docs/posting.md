@@ -5,6 +5,12 @@ Les demandes du client qui ont mené là (26/11 au 24/12) sont dans `docs/strate
 
 ## Carrousels UK
 
+**Crédit des photos générées par IA, consigne du 26/12/2026.** Pour ces seuls diaporamas, laisser la case IA facultative de Metricool désactivée. Utiliser `instagramData.isAiGenerated=false` pour une publication photo et omettre le champ vidéo `tiktokData.isAigc`. Sur Facebook, ne pas demander de label facultatif. Ajouter une seule fois la ligne « AI-generated images. » dans un paragraphe séparé tout à la fin de la légende de diffusion, après les hashtags. Respecter les mentions natives obligatoires et les labels automatiques de la plateforme. Conserver la déclaration de promotion de la marque.
+
+Garder les fichiers de création, les décisions et la provenance `aiGenerated` du registre. Pour détecter les doublons, comparer aussi la légende sans ce seul paragraphe final. À la relecture, contrôler le crédit, les options des réseaux et la musique. Les vidéos gardent leurs propres règles.
+
+Voir [les formats pris en charge par Metricool](https://help.metricool.com/how-to-label-ai-generated-content-for-eu-ai-act-compliance-8a1j8) et [les mentions admises par TikTok](https://support.tiktok.com/fr/using-tiktok/creating-videos/ai-generated-content).
+
 Suivre les [contrôles de musique TikTok](musiques-slideshows.md) avant et après chaque programmation. Après confirmation d’une chanson choisie, aucune réécriture par le connecteur. Les quatre créneaux officiels du 26 au 29 décembre 2026 restent en lecture seule.
 
 1. Lire `carousels/**/proposal.json` et écarter toute version `rejected`. Sur Welockin, vérifier l’accord explicite `accepted` pour cette marque, cet identifiant et cette version. Sur Welockin2, Welockin3 et Welockin4, seuls les nouveaux carrousels marqués `"distribution": "automatic"` peuvent partir sans décision individuelle. Laisser leur statut à `pending` en l’absence de réponse.
@@ -30,7 +36,7 @@ Suivre les [contrôles de musique TikTok](musiques-slideshows.md) avant et aprè
   `https://raw.githubusercontent.com/GameNotCreator/video-design-ai-environnement/<sha>/video/video-N/output/video-N_vK.mp4`
   (vérifier `curl -sI` → 200 avant).
 - TikTok : `tiktokData` avec **`title` obligatoire** (la première ligne de la légende), `privacyOption`
-  PUBLIC_TO_EVERYONE, `disableDuet`/`disableStitch` true, `commercialContentOwnBrand` true, `isAigc` true dès qu'un visage ou une voix est généré,
+  PUBLIC_TO_EVERYONE, `disableDuet`/`disableStitch` true, `commercialContentOwnBrand` true, `isAigc` true pour les **vidéos** dès qu'un visage ou une voix est généré,
   `videoCoverMilliseconds` = instant de la couverture. Carrousel photo : **`autoAddMusic: true`, toujours** (25/12, `docs/prompts/musique-slideshows.md`) ; images en **JPEG ou WebP**, TikTok refuse le PNG (erreur du 23/12).
 - Facebook et Instagram officiels de Welockin restent interdits pour les vidéos. La seule exception concerne les carrousels UK approuvés.
 - Vidéos : jamais à moins de 3 h de 18:00, l'heure du diaporama du jour (viser 4 h) ; `tools/check_spacing.py` le contrôle par défaut (24/12, `docs/strategie.md` §0p).
