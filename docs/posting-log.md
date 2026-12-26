@@ -1217,3 +1217,9 @@ Le compte officiel reste en lecture seule. Les quatre réservations du 26 au 29 
 | 26/12/2026 18:00 | Welockin4 | C055 v1 | Instagram | [486432477](https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=-6575839015363853927) | Programmé |
 
 La relecture confirme les dates, les trois médias ordonnés et les légendes. Sur TikTok, les contrôles avant création et après relecture confirment `autoAddMusic=true` et `autoPublish=true` pour C035 et C045. Le navigateur n’étant pas disponible, le mode reste automatique. Ambiances recherchées pour la lecture de C035 et le quiz de C045, respectivement calme et rythmée. Les morceaux réellement utilisés restent à identifier après diffusion. L’accès aux métadonnées publiques de TikTok pour le 25 a renvoyé HTTP 403. Les diaporamas du 25 sortis sans l’option restent exclus du bilan.
+
+### 26/12/2026 (10:20) · video-168 publiée sur le compte principal
+
+- Instagram : https://www.instagram.com/reel/DhZ_GlYRcCN/ · Facebook : https://facebook.com/reel/4575979289308699
+- TikTok : https://www.tiktok.com/@welockin.study/video/7723535764184780071 · YouTube : https://www.youtube.com/shorts/s8zsDy2gtbM
+- Diaporamas de 18:00 relus : C021 (Welockin), C035 (Welockin2) et C045 (Welockin3) programmés, `autoAddMusic=true` ; C055 (Welockin4), Instagram seul.

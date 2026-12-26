@@ -29,7 +29,7 @@ contredisent cette page, cette page gagne.
   (Apple efface `pt` et `ct` quand un iPhone arrive par une redirection, testé le 24/12). À faire par le client dans Meta : cet objectif, et Instagram seul, sans Facebook.
 - **Campagne en cours depuis le 25/12 (nuit)** : `WL_TEST_CLICS_UK_EN_20261225`, ensemble `UK_18-28_iPhone_Insta_clics` (clics sur un lien, Instagram seul, Angleterre,
   18-28 ans, iPhone, fin le 31/12 à 09:00), 4 pubs : 195 (le vrai réel du compte), 162, carrousels UK 01 et 02. La 168 devait s'ajouter depuis son réel, dont la
-  légende crédite les photos ; il sort le 26/12 à 10:00, et peut ensuite servir de publication existante. L'ancienne `WL_TEST_LEADS_UK_EN_20261224` doit être éteinte : à confirmer par le client. Appris en route : l'objectif de performance se
+  légende crédite les photos ; il est publié depuis le 26/12 à 10:00 (https://www.instagram.com/reel/DhZ_GlYRcCN/) et peut servir de publication existante. L'ancienne `WL_TEST_LEADS_UK_EN_20261224` doit être éteinte : à confirmer par le client. Appris en route : l'objectif de performance se
   verrouille à la publication, et tous les ensembles d'une campagne à budget partagé doivent avoir le même (erreur 1885760) : dupliquer la campagne entière.
 - **Compteur (25/12 à 13:52, Zurich)** : la console admin, bloc « Where they came from », compte les clics redirigés vers l'App Store (source `meta-ads`). Des clics, pas des
   personnes ni des téléchargements ; robots connus exclus. Le premier est un test. Serveur `4e38ffa`, admin `88438ba`, site `6be10e3`.

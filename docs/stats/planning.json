@@ -1,9 +1,9 @@
 {
  "read_at": {
-  "Welockin": "2026-12-26T08:04",
-  "Welockin4": "2026-12-26T08:07",
-  "Welockin2": "2026-12-26T08:07",
-  "Welockin3": "2026-12-26T08:07"
+  "Welockin": "2026-12-26T10:20",
+  "Welockin4": "2026-12-26T10:20",
+  "Welockin2": "2026-12-26T10:20",
+  "Welockin3": "2026-12-26T10:20"
  },
  "posts": [
   {
@@ -3209,19 +3209,23 @@
    "networks": [
     {
      "network": "facebook",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://facebook.com/reel/4575979289308699"
     },
     {
      "network": "instagram",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/reel/DhZ_GlYRcCN/"
     },
     {
      "network": "tiktok",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.tiktok.com/@welockin.study/video/7723535764184780071"
     },
     {
      "network": "youtube",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.youtube.com/shorts/s8zsDy2gtbM"
     }
    ],
    "title": "Do you have popcorn brain?",
@@ -3237,15 +3241,17 @@
    "networks": [
     {
      "network": "instagram",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/reel/DhZ_AL1hdf0/"
     },
     {
      "network": "tiktok",
-     "status": "PENDING"
+     "status": "AWAITING_CONFIRMATION"
     },
     {
      "network": "youtube",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.youtube.com/shorts/l4vnSoPe6D0"
     }
    ],
    "title": "Deleting the apps won't save you",
@@ -3261,15 +3267,17 @@
    "networks": [
     {
      "network": "instagram",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/reel/DhZ_ARZBcCz/"
     },
     {
      "network": "tiktok",
-     "status": "PENDING"
+     "status": "AWAITING_CONFIRMATION"
     },
     {
      "network": "youtube",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.youtube.com/shorts/jig7WveZIZ8"
     }
    ],
    "title": "Doomscrolling is cooking your brain",
@@ -3285,7 +3293,8 @@
    "networks": [
     {
      "network": "instagram",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/reel/DhZ_cTdxB2Z/"
     }
    ],
    "title": "",
