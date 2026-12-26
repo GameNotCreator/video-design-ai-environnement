@@ -5,9 +5,9 @@ Les demandes du client qui ont mené là (26/11 au 24/12) sont dans `docs/strate
 
 ## Carrousels UK
 
-**Crédit des photos générées par IA, consigne du 26/12/2026.** Pour ces seuls diaporamas, laisser la case IA facultative de Metricool désactivée. Utiliser `instagramData.isAiGenerated=false` pour une publication photo et omettre le champ vidéo `tiktokData.isAigc`. Sur Facebook, ne pas demander de label facultatif. Ajouter une seule fois la ligne « AI-generated images. » dans un paragraphe séparé tout à la fin de la légende de diffusion, après les hashtags. Respecter les mentions natives obligatoires et les labels automatiques de la plateforme. Conserver la déclaration de promotion de la marque.
+**Crédit des photos générées par IA, consigne du 26/12/2026.** Pour ces seuls diaporamas, laisser la case IA facultative de Metricool désactivée. Utiliser `instagramData.isAiGenerated=false` pour une publication photo et omettre le champ vidéo `tiktokData.isAigc`. Sur Facebook, ne pas demander de label facultatif. Publier le texte source sans ajouter de ligne de crédit ni de hashtag IA dans la description. Respecter les mentions natives obligatoires et les labels automatiques de la plateforme. Conserver la déclaration de promotion de la marque.
 
-Garder les fichiers de création, les décisions et la provenance `aiGenerated` du registre. Pour détecter les doublons, comparer aussi la légende sans ce seul paragraphe final. À la relecture, contrôler le crédit, les options des réseaux et la musique. Les vidéos gardent leurs propres règles.
+Garder les fichiers de création, les décisions et la provenance `aiGenerated` du registre. Pour détecter les doublons, tenir compte des anciennes légendes avec crédit. À la relecture, contrôler la correspondance avec le texte source, les options des réseaux et la musique. Les vidéos gardent leurs propres règles.
 
 Voir [les formats pris en charge par Metricool](https://help.metricool.com/how-to-label-ai-generated-content-for-eu-ai-act-compliance-8a1j8) et [les mentions admises par TikTok](https://support.tiktok.com/fr/using-tiktok/creating-videos/ai-generated-content).
 
