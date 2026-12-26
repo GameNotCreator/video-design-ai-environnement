@@ -1,0 +1,50 @@
+{
+  "slug": "first-food-shop",
+  "hook": [
+    "BACK IN HALLS.",
+    "|WHAT’S IN|",
+    "|THE CUPBOARD?|"
+  ],
+  "guide": "PLAN THE |FIRST SHOP|",
+  "steps": [
+    [
+      "Check your shelf first",
+      "Still got pasta, a tin of tomatoes",
+      "and some dried herbs? Start there."
+    ],
+    [
+      "Pick two dinners",
+      "Add lentils for a pasta sauce. Use",
+      "the rest in a jacket potato filling."
+    ],
+    [
+      "Write the gaps down",
+      "Check your list against your budget",
+      "before you head to the shops."
+    ]
+  ],
+  "end": [
+    "|ONE LIST.|",
+    "TWO DINNERS."
+  ],
+  "body": [
+    "Set a short timer in WeLockIn to plan",
+    "your first food shop back at uni."
+  ],
+  "art": [
+    "10:00",
+    "FOOD SHOP",
+    "Check",
+    "Plan",
+    "List"
+  ],
+  "style": "timer",
+  "detail": 0.48,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "mix.png"
+}

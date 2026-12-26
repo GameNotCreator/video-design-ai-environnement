@@ -1,0 +1,50 @@
+{
+  "slug": "pick-two",
+  "hook": [
+    "|ANSWER TWO|",
+    "OUT OF FIVE.",
+    "WHICH TWO?"
+  ],
+  "guide": "TEST EACH |CHOICE|",
+  "steps": [
+    [
+      "Read the rules first",
+      "Can you pick any two? Check whether",
+      "you need one from each section."
+    ],
+    [
+      "Try a tiny plan",
+      "For each possible question, jot down",
+      "a claim and a specific example."
+    ],
+    [
+      "Check the wording",
+      "Can you defend the claim if it says",
+      "‘evaluate’? Pick your strongest pair."
+    ]
+  ],
+  "end": [
+    "|PICK TWO.|",
+    "THEN WRITE."
+  ],
+  "body": [
+    "Set a five-minute WeLockIn timer",
+    "to practise choosing on a past paper."
+  ],
+  "art": [
+    "05:00",
+    "QUESTION CHOICE",
+    "Read",
+    "Plan",
+    "Pick"
+  ],
+  "style": "timer",
+  "detail": 0.43,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "official.png"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "C100",
+  "brand": "Welockin4",
+  "version": 1,
+  "date": "2026-12-26",
+  "topic": "Médecine",
+  "title": "ONE MANDIBLE. HOW MANY JAW JOINTS?",
+  "status": "pending",
+  "images": [
+    "carousels/2026-12-26/C100/01.jpg",
+    "carousels/2026-12-26/C100/02.jpg",
+    "carousels/2026-12-26/C100/03.jpg"
+  ],
+  "aiGenerated": true,
+  "distribution": "automatic"
+}

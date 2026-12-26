@@ -1,0 +1,51 @@
+{
+  "slug": "desk-clock",
+  "hook": [
+    "WHAT TIME",
+    "IS IT?",
+    "YOU |JUST|",
+    "|CHECKED.|"
+  ],
+  "guide": "TIME A |MOCK EXAM|",
+  "steps": [
+    [
+      "Borrow the kitchen clock",
+      "Put it just beyond your paper. Turn",
+      "your phone face down out of reach."
+    ],
+    [
+      "Write the finish time",
+      "Starting at 7.10 for 30 minutes?",
+      "Write ‘7.40’ beside the first question."
+    ],
+    [
+      "Set one halfway check",
+      "At 7.25, compare what’s left with",
+      "the time you’ve got. Adjust your pace."
+    ]
+  ],
+  "end": [
+    "|CLOCK IN VIEW.|",
+    "PHONE AWAY."
+  ],
+  "body": [
+    "Set a 30-minute WeLockIn session",
+    "to block social apps during your mock."
+  ],
+  "art": [
+    "30:00",
+    "MOCK EXAM",
+    "Start",
+    "Halfway",
+    "Finish"
+  ],
+  "style": "timer",
+  "detail": 0.53,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "digital.png"
+}

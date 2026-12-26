@@ -1,0 +1,51 @@
+{
+  "slug": "door-handle-arc",
+  "hook": [
+    "OPEN A DOOR",
+    "BY 90°.",
+    "|HOW FAR DOES|",
+    "|THE HANDLE GO?|"
+  ],
+  "guide": "TRACE |THE ARC|",
+  "steps": [
+    [
+      "Look down from above",
+      "Mark a point on the handle 80 cm",
+      "from the hinge axis. That’s the radius."
+    ],
+    [
+      "Imagine a full turn",
+      "For a complete circle, multiply",
+      "80 cm by 2 and then by pi."
+    ],
+    [
+      "Take a quarter",
+      "A 90° swing covers a quarter of that",
+      "circle. The point travels about 126 cm."
+    ]
+  ],
+  "end": [
+    "YOUR TURN.",
+    "|TRY 45°.|"
+  ],
+  "body": [
+    "Block your feeds in WeLockIn and leave",
+    "the calculator open for a second go."
+  ],
+  "art": [
+    "02:00",
+    "DOOR SWING",
+    "Sketch",
+    "Divide",
+    "Check"
+  ],
+  "style": "timer",
+  "detail": 0.48,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "science.png"
+}

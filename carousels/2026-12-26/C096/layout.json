@@ -1,0 +1,51 @@
+{
+  "slug": "guitar-octave",
+  "hook": [
+    "HALVE THE",
+    "STRING LENGTH.",
+    "|WHAT HAPPENS|",
+    "|TO THE PITCH?|"
+  ],
+  "guide": "HEAR |THE OCTAVE|",
+  "steps": [
+    [
+      "Start with a low note",
+      "Take an open guitar string with",
+      "a fundamental frequency of 110 Hz."
+    ],
+    [
+      "Halve the vibrating length",
+      "On the same uniform string, keep the",
+      "tension fixed. Wave speed stays constant."
+    ],
+    [
+      "Double the frequency",
+      "The fundamental wavelength halves.",
+      "The note rises an octave to 220 Hz."
+    ]
+  ],
+  "end": [
+    "|TRY 440 Hz.|",
+    "HOW SHORT?"
+  ],
+  "body": [
+    "Set a WeLockIn timer. Sketch the string",
+    "each time you go up an octave."
+  ],
+  "art": [
+    "03:00",
+    "STRING LENGTH",
+    "Full",
+    "Half",
+    "Quarter"
+  ],
+  "style": "timer",
+  "detail": 0.56,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "science.png"
+}

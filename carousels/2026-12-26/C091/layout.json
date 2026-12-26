@@ -1,0 +1,45 @@
+{
+  "slug": "penguin-detour",
+  "hook": [
+    "I LOOKED UP",
+    "|GLACIERS.|",
+    "NOW I’M ON",
+    "|PENGUINS.|"
+  ],
+  "guide": "DODGE THE |DETOUR|",
+  "steps": [
+    [
+      "Write the exact question",
+      "Try ‘What is a moraine?’ Keep it",
+      "beside your keyboard as you read."
+    ],
+    [
+      "Go straight to the term",
+      "In Safari on Mac, press Command + F.",
+      "Type ‘moraine’ to search the page."
+    ],
+    [
+      "Leave the penguins for later",
+      "Write the answer and its source.",
+      "Save any other links for after tea."
+    ]
+  ],
+  "end": [
+    "|FIND THE TERM.|",
+    "SKIP THE CLIPS."
+  ],
+  "body": [
+    "Use WeLockIn to block video sites",
+    "while keeping your sources open."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.47,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "digital.png"
+}

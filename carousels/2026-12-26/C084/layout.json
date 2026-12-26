@@ -1,0 +1,50 @@
+{
+  "slug": "spare-room",
+  "hook": [
+    "YOUR |STUDY|",
+    "|SPACE| IS NOW",
+    "THE SPARE ROOM."
+  ],
+  "guide": "PACK A |STUDY BAG|",
+  "steps": [
+    [
+      "Pack for one topic",
+      "Take a pen, one set of notes and",
+      "a sheet of questions. Leave the rest."
+    ],
+    [
+      "Find a temporary desk",
+      "Ask when the dining room is quiet.",
+      "Agree a time to clear your things."
+    ],
+    [
+      "Leave yourself a clue",
+      "Before you pack up, clip a note to",
+      "the next question you want to try."
+    ]
+  ],
+  "end": [
+    "|NEW ROOM.|",
+    "SAME ROUTINE."
+  ],
+  "body": [
+    "Save a study blocklist in WeLockIn.",
+    "Use it wherever you find a seat."
+  ],
+  "art": [
+    "list",
+    "Study bag",
+    "Instagram",
+    "TikTok",
+    "Reddit"
+  ],
+  "style": "list",
+  "detail": 0.42,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "official.png"
+}

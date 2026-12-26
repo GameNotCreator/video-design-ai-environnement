@@ -1,0 +1,45 @@
+{
+  "slug": "stack-plate-trace",
+  "hook": [
+    "STACK QUIZ.",
+    "TWO POPS.",
+    "|WHICH PLATE|",
+    "|IS LEFT?|"
+  ],
+  "guide": "TRACE |THE STACK|",
+  "steps": [
+    [
+      "Push two plates",
+      "Start with an empty stack. Put a blue",
+      "plate down, then a red one on top."
+    ],
+    [
+      "Pop once, then push",
+      "Pop removes the top plate. Red goes.",
+      "Now push a yellow plate onto blue."
+    ],
+    [
+      "Pop a second time",
+      "Yellow was the last one in, so it comes",
+      "off first. Only the blue plate remains."
+    ]
+  ],
+  "end": [
+    "|PUSH. POP.|",
+    "SWAP ROLES."
+  ],
+  "body": [
+    "Start a shared timer in WeLockIn. One of",
+    "you calls the moves, the other draws."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.5,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "science.png"
+}

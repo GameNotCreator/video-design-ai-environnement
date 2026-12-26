@@ -1,0 +1,44 @@
+{
+  "slug": "bile-production-storage",
+  "hook": [
+    "DOES YOUR",
+    "|GALLBLADDER|",
+    "MAKE |BILE?|"
+  ],
+  "guide": "WHO DOES |WHAT?|",
+  "steps": [
+    [
+      "Find the liver",
+      "Label it ‘makes bile’. Bile helps",
+      "with the digestion of fats."
+    ],
+    [
+      "Look underneath",
+      "The gallbladder is the small sac",
+      "that stores and concentrates bile."
+    ],
+    [
+      "Trace the route after a meal",
+      "The gallbladder releases bile into",
+      "the small intestine via the bile ducts."
+    ]
+  ],
+  "end": [
+    "NOW HIDE",
+    "|THE VERBS.|"
+  ],
+  "body": [
+    "Use WeLockIn to block distracting sites",
+    "while you test yourself on the diagram."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.48,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "medical.png"
+}

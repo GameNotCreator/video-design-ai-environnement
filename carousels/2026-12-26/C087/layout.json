@@ -1,0 +1,47 @@
+{
+  "slug": "old-syllabus",
+  "hook": [
+    "LAST YEAR’S",
+    "|PAPER.|",
+    "THIS YEAR’S",
+    "|MODULE?|"
+  ],
+  "guide": "CHECK THE |MATCH|",
+  "steps": [
+    [
+      "Start with this year",
+      "Open the current module guide.",
+      "Find the topics and exam format."
+    ],
+    [
+      "Check one old question",
+      "Which learning outcome does it test?",
+      "Flag anything you can’t match."
+    ],
+    [
+      "Ask before you rule it out",
+      "Check the assessment brief or ask",
+      "your tutor about the flagged topic."
+    ]
+  ],
+  "end": [
+    "|RIGHT TOPIC.|",
+    "FRESH ATTEMPT."
+  ],
+  "body": [
+    "Start a session in WeLockIn and block",
+    "your feeds while you tackle the question."
+  ],
+  "art": [
+    "devices"
+  ],
+  "style": "devices",
+  "detail": 0.43,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "official.png"
+}

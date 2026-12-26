@@ -1,0 +1,50 @@
+{
+  "slug": "gift-box-scale",
+  "hook": [
+    "TWICE AS WIDE.",
+    "|TWICE AS MUCH|",
+    "|SPACE INSIDE?|"
+  ],
+  "guide": "PACK |THE CUBE|",
+  "steps": [
+    [
+      "Check all three dimensions",
+      "Measure two boxes from the inside.",
+      "One is a 10 cm cube, the other 20 cm."
+    ],
+    [
+      "Fill the bottom layer",
+      "How many 10 cm cubes fit on the base",
+      "of the larger box? Two rows of two."
+    ],
+    [
+      "Stack another layer",
+      "There’s room for two layers of four.",
+      "That’s eight times the space."
+    ]
+  ],
+  "end": [
+    "NOW TRY A",
+    "|30 cm BOX.|"
+  ],
+  "body": [
+    "Save a maths blocklist in WeLockIn.",
+    "Keep your diagram handy for the next box."
+  ],
+  "art": [
+    "list",
+    "MATHS PRACTICE",
+    "Group chats",
+    "Short videos",
+    "Games"
+  ],
+  "style": "list",
+  "detail": 0.51,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "science.png"
+}

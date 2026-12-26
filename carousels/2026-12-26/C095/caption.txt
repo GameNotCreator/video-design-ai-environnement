@@ -1,0 +1,7 @@
+Apparently the washing-up counts as computer science revision now.
+
+Try this with three colours on scrap paper. Push blue, push red, pop, push yellow, pop. Write down what comes off each time. If you got red then yellow, you’ve just traced a last-in, first-out stack.
+
+Run a round with a mate using WeLockIn at welock.in
+
+#ComputerScience #DataStructures #StudyTok

@@ -1,0 +1,51 @@
+{
+  "slug": "takeaway-tracker",
+  "hook": [
+    "WILL STARING",
+    "AT THE |MAP|",
+    "GET YOUR CHIPS",
+    "HERE |FASTER?|"
+  ],
+  "guide": "WHILE YOU |WAIT|",
+  "steps": [
+    [
+      "Check the arrival window",
+      "Close the map. Keep your ringer on",
+      "in case the rider needs directions."
+    ],
+    [
+      "Pick a job you can drop",
+      "Grab your reading list. Tick off",
+      "anything you’ve already read."
+    ],
+    [
+      "When the doorbell goes",
+      "Put a star by the next article.",
+      "Close the book and eat while it’s hot."
+    ]
+  ],
+  "end": [
+    "|MAP CLOSED.|",
+    "RINGER ON."
+  ],
+  "body": [
+    "Block your socials with WeLockIn.",
+    "Leave calls and the delivery app on."
+  ],
+  "art": [
+    "list",
+    "Before tea",
+    "Instagram",
+    "Reddit",
+    "TikTok"
+  ],
+  "style": "list",
+  "detail": 0.54,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "mix.png"
+}

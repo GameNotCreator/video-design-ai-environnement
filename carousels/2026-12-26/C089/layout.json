@@ -1,0 +1,50 @@
+{
+  "slug": "home-screen-swap",
+  "hook": [
+    "|NEW PHONE.|",
+    "SAME THUMB.",
+    "|SAME SCROLL?|"
+  ],
+  "guide": "SWAP |ONE ICON|",
+  "steps": [
+    [
+      "Follow your thumb",
+      "Unlock your iPhone. Which app do you",
+      "tap before you’ve even thought?"
+    ],
+    [
+      "Move it off the Home Screen",
+      "Press and hold it. Tap Remove App,",
+      "then Remove from Home Screen."
+    ],
+    [
+      "Give Notes that spot",
+      "Move Notes into the gap. Pin your",
+      "first revision question in the app."
+    ]
+  ],
+  "end": [
+    "|FIRST TAP.|",
+    "FIRST QUESTION."
+  ],
+  "body": [
+    "The app’s still in your App Library.",
+    "Block it during revision with WeLockIn."
+  ],
+  "art": [
+    "list",
+    "Study time",
+    "TikTok",
+    "Instagram",
+    "Snapchat"
+  ],
+  "style": "list",
+  "detail": 0.55,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "digital.png"
+}

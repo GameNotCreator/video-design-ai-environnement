@@ -1,0 +1,50 @@
+{
+  "slug": "study-with-me-retakes",
+  "hook": [
+    "STUDY WITH ME.",
+    "|TAKE SIX.|",
+    "PAGE ONE."
+  ],
+  "guide": "FILM IT |ONCE|",
+  "steps": [
+    [
+      "Frame just the notebook",
+      "Set the tripod once. Keep names,",
+      "faces and screens out of shot."
+    ],
+    [
+      "Start a time-lapse",
+      "On iPhone, choose Time-Lapse in",
+      "Camera. Hit record and start writing."
+    ],
+    [
+      "Finish before you watch",
+      "Fill the page before you play it back.",
+      "Leave the editing until tomorrow."
+    ]
+  ],
+  "end": [
+    "|ONE TAKE.|",
+    "ONE FULL PAGE."
+  ],
+  "body": [
+    "Leave Camera off your WeLockIn list.",
+    "Block the apps you use to post clips."
+  ],
+  "art": [
+    "list",
+    "Filming time",
+    "TikTok",
+    "Instagram",
+    "YouTube"
+  ],
+  "style": "list",
+  "detail": 0.53,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "digital.png"
+}

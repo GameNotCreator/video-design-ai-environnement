@@ -1,5 +1,340 @@
 window.WLI_CAROUSELS = [
   {
+    "id": "C084",
+    "version": 1,
+    "date": "2026-12-26",
+    "brand": "Welockin",
+    "topic": "Réviser chez ses proches",
+    "title": "YOUR STUDY SPACE IS NOW THE SPARE ROOM.",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-26/C084/01.jpg",
+      "carousels/2026-12-26/C084/02.jpg",
+      "carousels/2026-12-26/C084/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "Your auntie’s sleeping in the room you usually revise in. Half your notes are under a suitcase.\n\nPack a bag you can take from room to room. I’d put the question sheet on top with a clip next to the one you’re doing next. That way you can start as soon as someone moves the mince pies.\n\nKeep the same blocklist on your phone and laptop with WeLockIn at welock.in\n\n#HomeForChristmas #RevisionTips #UniLife"
+  },
+  {
+    "id": "C085",
+    "version": 1,
+    "date": "2026-12-26",
+    "brand": "Welockin",
+    "topic": "Choisir ses sujets d’examen",
+    "title": "ANSWER TWO OUT OF FIVE. WHICH TWO?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-26/C085/01.jpg",
+      "carousels/2026-12-26/C085/02.jpg",
+      "carousels/2026-12-26/C085/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "The question on your favourite topic asks you to evaluate a theory. You’ve memorised the definition. Can you think of a criticism?\n\nGive yourself five minutes with an old paper. For each option, see what you could actually argue. A question you can back up with evidence might beat the one you recognised first.\n\nTime the choice with WeLockIn at welock.in\n\n#EssayExams #JanuaryExams #ExamTechnique"
+  },
+  {
+    "id": "C086",
+    "version": 1,
+    "date": "2026-12-26",
+    "brand": "Welockin",
+    "topic": "Réduire un devoir trop long",
+    "title": "200 WORDS OVER. WHAT GOES FIRST?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-26/C086/01.jpg",
+      "carousels/2026-12-26/C086/02.jpg",
+      "carousels/2026-12-26/C086/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "You’ve cut “very” twice. Only 198 words to go.\n\nStart with the two paragraphs that both explain the history of the debate. Can one sentence do the job of that second introduction? Save a copy of the full draft before you start cutting.\n\nBlock social sites during your edit with WeLockIn at welock.in\n\n#EssayDeadline #AcademicWriting #UniTips"
+  },
+  {
+    "id": "C087",
+    "version": 1,
+    "date": "2026-12-26",
+    "brand": "Welockin",
+    "topic": "Vérifier la pertinence des annales",
+    "title": "LAST YEAR’S PAPER. THIS YEAR’S MODULE?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-26/C087/01.jpg",
+      "carousels/2026-12-26/C087/02.jpg",
+      "carousels/2026-12-26/C087/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "You’ve found an old paper full of multiple choice questions. Your lecturer wants short answers this year.\n\nIf the topic still fits the module, cover the options and write the answer in your own words. Check the current assessment brief before you use the old paper as a timed mock.\n\nSet up your next practice session in WeLockIn at welock.in\n\n#PastPapers #ExamPrep #UKUni"
+  },
+  {
+    "id": "C088",
+    "version": 1,
+    "date": "2026-12-26",
+    "brand": "Welockin",
+    "topic": "Retour en résidence et courses",
+    "title": "BACK IN HALLS. WHAT’S IN THE CUPBOARD?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-26/C088/01.jpg",
+      "carousels/2026-12-26/C088/02.jpg",
+      "carousels/2026-12-26/C088/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "First trip back to the supermarket after Christmas. Be honest, how many bags of pasta are already in your cupboard?\n\nBuild a couple of meals around one tin of lentils. Try a tomato and lentil sauce with pasta, then a jacket potato with a lentil filling. Cross off what you already own before you leave halls.\n\nGive the list ten minutes with WeLockIn at welock.in\n\n#StudentBudget #UniMeals #BackToUni"
+  },
+  {
+    "id": "C089",
+    "version": 1,
+    "date": "2026-12-26",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "NEW PHONE. SAME THUMB. SAME SCROLL?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-26/C089/01.jpg",
+      "carousels/2026-12-26/C089/02.jpg",
+      "carousels/2026-12-26/C089/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "New iPhone? Bet your thumb’s already found the old route to TikTok.\n\nPress and hold the app, tap Remove App, then Remove from Home Screen. It stays in your App Library. Put Notes in the gap. Write a question for your first January exam, then swipe right on it in the notes list and tap the pin.\n\nIf you still find yourself searching for TikTok, block it while you revise with WeLockIn at welock.in\n\n#DigitalHabits #iPhoneTips #JanuaryExams"
+  },
+  {
+    "id": "C090",
+    "version": 1,
+    "date": "2026-12-26",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "WHAT TIME IS IT? YOU JUST CHECKED.",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-26/C090/01.jpg",
+      "carousels/2026-12-26/C090/02.jpg",
+      "carousels/2026-12-26/C090/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "You lit up your phone to check the time, read a notification and put it down. What time was it?\n\nTry a desk clock for your next practice paper. If you start a half-hour section at 7.10, jot down 7.25 for a quick progress check and 7.40 for pens down.\n\nSet a matching WeLockIn session at welock.in to keep your socials out of the mock.\n\n#MockExams #RevisionTips #ScreenTime"
+  },
+  {
+    "id": "C091",
+    "version": 1,
+    "date": "2026-12-26",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "I LOOKED UP GLACIERS. NOW I’M ON PENGUINS.",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-26/C091/01.jpg",
+      "carousels/2026-12-26/C091/02.jpg",
+      "carousels/2026-12-26/C091/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "I’m meant to be revising glacial landforms. I now have a favourite species of penguin.\n\nGive your next search a finish line. Write down the exact question, find the key term on the page and stop when you’ve got an answer and a source. On a Mac, Command + F searches the page in Safari.\n\nIf the wildlife clips are calling, block video sites with WeLockIn at welock.in\n\n#GeographyRevision #StudyTok #MacTips"
+  },
+  {
+    "id": "C092",
+    "version": 1,
+    "date": "2026-12-26",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "STUDY WITH ME. TAKE SIX. PAGE ONE.",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-26/C092/01.jpg",
+      "carousels/2026-12-26/C092/02.jpg",
+      "carousels/2026-12-26/C092/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "The lamp’s moved twice, the mug’s had a refill and you’re still filming the bit where you open the notebook.\n\nTry a single time-lapse. Frame the page, keep personal details out of shot and let the camera run while you write. The edit can wait till tomorrow.\n\nKeep Camera off your WeLockIn blocklist and save the upload for later. Set it up at welock.in\n\n#StudyWithMe #StudyVlog #UniLife"
+  },
+  {
+    "id": "C093",
+    "version": 1,
+    "date": "2026-12-26",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "WILL STARING AT THE MAP GET YOUR CHIPS HERE FASTER?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-26/C093/01.jpg",
+      "carousels/2026-12-26/C093/02.jpg",
+      "carousels/2026-12-26/C093/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "You’ve watched a tiny bike go round the same roundabout twice. Your chips will get here when they get here.\n\nClose the map and keep your ringer on. Grab your reading list and tick off the articles you’ve read. When the doorbell goes, put a star next to the one you’ll tackle next. That’s your starting point after tea.\n\nLeave calls and the delivery app off your list when you block socials with WeLockIn at welock.in\n\n#StudentLife #TakeawayNight #StudyTips"
+  },
+  {
+    "id": "C094",
+    "version": 1,
+    "date": "2026-12-26",
+    "brand": "Welockin3",
+    "topic": "Géométrie · Longueur d’arc",
+    "title": "OPEN A DOOR BY 90°. HOW FAR DOES THE HANDLE GO?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-26/C094/01.jpg",
+      "carousels/2026-12-26/C094/02.jpg",
+      "carousels/2026-12-26/C094/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Could your hand travel over a metre just opening the library door?\n\nPicture the door from above. A point 80 cm from the hinge follows a circle with a circumference of about 503 cm. A quarter turn takes you roughly 126 cm along that curve.\n\nWhat distance would your hand cover if the door opened just 45°? Give yourself two minutes with WeLockIn at welock.in\n\n#EngineeringMaths #Geometry #UniRevision"
+  },
+  {
+    "id": "C095",
+    "version": 1,
+    "date": "2026-12-26",
+    "brand": "Welockin3",
+    "topic": "Informatique · Pile LIFO",
+    "title": "STACK QUIZ. TWO POPS. WHICH PLATE IS LEFT?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-26/C095/01.jpg",
+      "carousels/2026-12-26/C095/02.jpg",
+      "carousels/2026-12-26/C095/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Apparently the washing-up counts as computer science revision now.\n\nTry this with three colours on scrap paper. Push blue, push red, pop, push yellow, pop. Write down what comes off each time. If you got red then yellow, you’ve just traced a last-in, first-out stack.\n\nRun a round with a mate using WeLockIn at welock.in\n\n#ComputerScience #DataStructures #StudyTok"
+  },
+  {
+    "id": "C096",
+    "version": 1,
+    "date": "2026-12-26",
+    "brand": "Welockin3",
+    "topic": "Physique · Corde vibrante",
+    "title": "HALVE THE STRING LENGTH. WHAT HAPPENS TO THE PITCH?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-26/C096/01.jpg",
+      "carousels/2026-12-26/C096/02.jpg",
+      "carousels/2026-12-26/C096/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "The 12th fret is the halfway point on an ideal guitar string. Why does the note sound higher there?\n\nKeep the tension and mass per metre constant. The wave speed stays the same, so halving the vibrating length doubles the fundamental frequency. Start at 110 Hz and you get 220 Hz. Halve the length again for 440 Hz.\n\nBlock your social apps while you draw the three waves with WeLockIn at welock.in\n\n#PhysicsRevision #Waves #Guitar"
+  },
+  {
+    "id": "C097",
+    "version": 1,
+    "date": "2026-12-26",
+    "brand": "Welockin3",
+    "topic": "Maths · Agrandissement et volume",
+    "title": "TWICE AS WIDE. TWICE AS MUCH SPACE INSIDE?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-26/C097/01.jpg",
+      "carousels/2026-12-26/C097/02.jpg",
+      "carousels/2026-12-26/C097/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "A puzzle for whoever’s flattening all those boxes for the recycling.\n\nTwo cube-shaped boxes measure 10 cm and 20 cm along each inside edge. Double the width, depth and height and you get 2 × 2 × 2 times the volume. That’s 8,000 cm³ in the larger box.\n\nHow many 10 cm cubes fit inside one measuring 30 cm each way? Sketch the layers with your feeds blocked in WeLockIn at welock.in\n\n#MathsRevision #EngineeringStudent #Geometry"
+  },
+  {
+    "id": "C098",
+    "version": 1,
+    "date": "2026-12-26",
+    "brand": "Welockin3",
+    "topic": "Cinématique · Vitesse moyenne",
+    "title": "90 MPH OUT. 45 MPH BACK. IS THE AVERAGE 67.5 MPH?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-26/C098/01.jpg",
+      "carousels/2026-12-26/C098/02.jpg",
+      "carousels/2026-12-26/C098/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "The stopping service home takes twice as long as the express. That’s why the slower train gets more say in your average speed.\n\nEven with the same mileage each way, you spend two of the three hours travelling at the lower average speed. Add up the miles and divide by the hours on board.\n\nTry a return speed of 30 mph instead. Block your usual train distractions with WeLockIn at welock.in\n\n#PhysicsStudent #MathsPuzzle #TrainJourney"
+  },
+  {
+    "id": "C099",
+    "version": 1,
+    "date": "2026-12-26",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "WHAT’S THE POINT OF YOUR ELBOW CALLED?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-26/C099/01.jpg",
+      "carousels/2026-12-26/C099/02.jpg",
+      "carousels/2026-12-26/C099/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Two exam questions can use exactly the same arrow.\n\nIf it points to the tip of the elbow, ‘name the bone’ gives you the ulna. ‘Name the bony landmark’ gives you the olecranon. Write both prompts next to the same sketch and cover the answers with your sleeve.\n\nSet up a blocklist for anatomy revision with WeLockIn at welock.in.\n\n#UpperLimbAnatomy #MedSchoolUK #AnatomySpotter"
+  },
+  {
+    "id": "C100",
+    "version": 1,
+    "date": "2026-12-26",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "ONE MANDIBLE. HOW MANY JAW JOINTS?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-26/C100/01.jpg",
+      "carousels/2026-12-26/C100/02.jpg",
+      "carousels/2026-12-26/C100/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Can you hear the names of both bones in ‘temporomandibular’?\n\nThe temporal bone and mandible form the temporomandibular joint, or TMJ. A side view of the skull shows you one of the pair. There’s a matching joint just in front of the other ear.\n\nTry a three-minute skull quiz with a coursemate and a shared WeLockIn timer at welock.in.\n\n#HeadAndNeck #AnatomyRevision #MedStudent #StudyBuddy"
+  },
+  {
+    "id": "C101",
+    "version": 1,
+    "date": "2026-12-26",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "DOES YOUR GALLBLADDER MAKE BILE?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-26/C101/01.jpg",
+      "carousels/2026-12-26/C101/02.jpg",
+      "carousels/2026-12-26/C101/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "‘Makes’ or ‘stores’? One word changes the answer to this physiology question.\n\nDraw the liver on one side of a flashcard and the gallbladder on the other. Add a verb to each drawing. The liver makes bile. The gallbladder stores it, concentrates it and releases it during digestion.\n\nKeep the diagram open and block your usual feeds with WeLockIn at welock.in.\n\n#Physiology #DigestiveSystem #MedSchoolUK #Flashcards"
+  },
+  {
+    "id": "C102",
+    "version": 1,
+    "date": "2026-12-26",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "DO RED BLOOD CELLS HAVE A NUCLEUS?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-26/C102/01.jpg",
+      "carousels/2026-12-26/C102/02.jpg",
+      "carousels/2026-12-26/C102/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "You’re drawing a mature human red blood cell from memory. What would you leave out?\n\nThe nucleus. A red blood cell loses it as it matures. Try sketching the cell from the side to show both dips, then draw a white blood cell alongside it and label its nucleus.\n\nBlock your social feeds on both screens with WeLockIn at welock.in.\n\n#Haematology #Histology #MedStudent #RevisionTips"
+  },
+  {
+    "id": "C103",
+    "version": 1,
+    "date": "2026-12-26",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "ON PLACEMENT. ‘WELL DONE.’ WHAT NEXT?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-26/C103/01.jpg",
+      "carousels/2026-12-26/C103/02.jpg",
+      "carousels/2026-12-26/C103/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "‘Well done’ feels lovely on placement. It can be tricky to work out what to repeat.\n\nAfter a practice handover, ask your tutor which detail helped them follow your opening and which one you could cut. Jot down the skill to practise, leaving out any personal details. At home, try the shorter version with a fictional scenario from your course.\n\nSet a five-minute practice timer with WeLockIn at welock.in.\n\n#ClinicalPlacement #MedSchoolUK #Handover #MedicalEducation"
+  },
+  {
     "id": "C064",
     "version": 1,
     "date": "2026-12-25",

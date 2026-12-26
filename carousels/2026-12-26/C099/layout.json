@@ -1,0 +1,51 @@
+{
+  "slug": "olecranon-landmark",
+  "hook": [
+    "WHAT’S THE",
+    "|POINT| OF",
+    "YOUR |ELBOW|",
+    "CALLED?"
+  ],
+  "guide": "BONE OR |LANDMARK?|",
+  "steps": [
+    [
+      "Find the point",
+      "On a side view of a bent elbow, find",
+      "the bony tip at the back."
+    ],
+    [
+      "Follow the outline",
+      "Trace the bone towards the wrist.",
+      "It’s part of the ulna."
+    ],
+    [
+      "Read the question again",
+      "Which bone? The ulna. Which part of",
+      "that bone? The olecranon."
+    ]
+  ],
+  "end": [
+    "|ONE ARROW.|",
+    "TWO QUESTIONS."
+  ],
+  "body": [
+    "Block social apps with WeLockIn while",
+    "you turn a diagram into a quiz."
+  ],
+  "art": [
+    "list",
+    "Elbow quiz",
+    "TikTok",
+    "WhatsApp",
+    "Instagram"
+  ],
+  "style": "list",
+  "detail": 0.49,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "medical.png"
+}

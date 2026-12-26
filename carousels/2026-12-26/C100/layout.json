@@ -1,0 +1,50 @@
+{
+  "slug": "two-jaw-joints",
+  "hook": [
+    "ONE |MANDIBLE.|",
+    "HOW MANY",
+    "|JAW JOINTS?|"
+  ],
+  "guide": "LOOK ON |BOTH SIDES|",
+  "steps": [
+    [
+      "Start at the chin",
+      "Trace the lower jaw, or mandible,",
+      "back on a side view of the skull."
+    ],
+    [
+      "Find the first joint",
+      "Just in front of the ear, the jaw",
+      "meets the temporal bone."
+    ],
+    [
+      "Turn the skull round",
+      "There’s another joint on the other",
+      "side. One mandible, two jaw joints."
+    ]
+  ],
+  "end": [
+    "WHAT DOES",
+    "|TMJ| STAND FOR?"
+  ],
+  "body": [
+    "Start a WeLockIn timer with a mate.",
+    "Take turns naming the bones involved."
+  ],
+  "art": [
+    "03:00",
+    "SKULL QUIZ",
+    "Trace",
+    "Turn",
+    "Name"
+  ],
+  "style": "timer",
+  "detail": 0.45,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "medical.png"
+}

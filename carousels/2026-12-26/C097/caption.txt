@@ -1,0 +1,7 @@
+A puzzle for whoever’s flattening all those boxes for the recycling.
+
+Two cube-shaped boxes measure 10 cm and 20 cm along each inside edge. Double the width, depth and height and you get 2 × 2 × 2 times the volume. That’s 8,000 cm³ in the larger box.
+
+How many 10 cm cubes fit inside one measuring 30 cm each way? Sketch the layers with your feeds blocked in WeLockIn at welock.in
+
+#MathsRevision #EngineeringStudent #Geometry

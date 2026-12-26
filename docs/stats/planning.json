@@ -1,9 +1,9 @@
 {
  "read_at": {
-  "Welockin": "2026-12-25T18:18",
-  "Welockin4": "2026-12-25T18:07",
-  "Welockin2": "2026-12-25T18:07",
-  "Welockin3": "2026-12-25T18:07"
+  "Welockin": "2026-12-26T08:04",
+  "Welockin4": "2026-12-26T08:07",
+  "Welockin2": "2026-12-26T08:07",
+  "Welockin3": "2026-12-26T08:07"
  },
  "posts": [
   {
@@ -2979,22 +2979,6 @@
    "text": "Top or bottom? Tag the one who was in the stands for you.\n\nHis dad, a goalkeeper for 25 years, plays his last game and asks him to come. Upstairs, he scrolls on the bench and misses all three saves. Downstairs, he locked his phone, cheered every save and his dad gave him his gloves. WeLockIn blocks the apps that distract you, and nothing turns it off before the timer ends. Built by students, for students. iOS, Windows and macOS at welock.in\n\n#studytok #college #soccer #dad #lockin"
   },
   {
-   "id": 484711164,
-   "brand": "Welockin",
-   "time": "2026-12-25T09:00",
-   "created": "2026-12-24T20:40",
-   "draft": true,
-   "kind": "photo",
-   "networks": [
-    {
-     "network": "instagram",
-     "status": "PENDING"
-    }
-   ],
-   "title": "",
-   "text": "Save this for your first exam in January.\n\nOne past paper, one question, 25 minutes. WeLockIn blocks the apps you pick while you work on it. Free to download: welock.in\n\n#studytok #exams #revision #studytips #lockin"
-  },
-  {
    "id": 484724595,
    "brand": "Welockin2",
    "time": "2026-12-25T10:00",
@@ -3121,7 +3105,8 @@
    "networks": [
     {
      "network": "tiktok",
-     "status": "AWAITING_CONFIRMATION"
+     "status": "PUBLISHED",
+     "url": "https://www.tiktok.com/@welockin.korea/video/7723289360115764488"
     }
    ],
    "title": "",
@@ -3142,7 +3127,8 @@
     },
     {
      "network": "tiktok",
-     "status": "AWAITING_CONFIRMATION"
+     "status": "PUBLISHED",
+     "url": "https://www.tiktok.com/@study_lock.in/video/7723288509468986632"
     }
    ],
    "title": "",
@@ -3164,30 +3150,6 @@
    ],
    "title": "",
    "text": "If you counted three bones in the thumb, did you include the first metacarpal?\n\nCover the labels on a hand diagram and work back from the tip. The thumb has two phalanges. Each of the other fingers has three. Now see if you can name the extra one without looking.\n\nMake a revision blocklist with WeLockIn at welock.in.\n\n#Anatomy #MedSchoolUK #HandAnatomy #StudyTok"
-  },
-  {
-   "id": 484726707,
-   "brand": "Welockin",
-   "time": "2026-12-25T21:00",
-   "created": "2026-12-24T20:53",
-   "draft": true,
-   "kind": "photo",
-   "networks": [
-    {
-     "network": "facebook",
-     "status": "PENDING"
-    },
-    {
-     "network": "instagram",
-     "status": "PENDING"
-    },
-    {
-     "network": "tiktok",
-     "status": "PENDING"
-    }
-   ],
-   "title": "",
-   "text": "Save this for tonight: 50 minutes, one past paper.\n\n25 to have a go, 5 off, 20 to mark it. Your apps stay blocked until the break, then again when it ends. Free to download: welock.in\n\n#studytok #exams #pastpapers #studytips #lockin"
   },
   {
    "id": 464969923,
@@ -3352,6 +3314,62 @@
    ],
    "title": "",
    "text": "Save this for your first exam in January.\n\nOne past paper, one question, 25 minutes. WeLockIn blocks the apps you pick while you work on it. Free to download: welock.in\n\n#studytok #exams #revision #studytips #lockin"
+  },
+  {
+   "id": 486432208,
+   "brand": "Welockin2",
+   "time": "2026-12-26T18:00",
+   "created": "2026-12-26T08:07",
+   "draft": false,
+   "kind": "photo",
+   "networks": [
+    {
+     "network": "instagram",
+     "status": "PENDING"
+    },
+    {
+     "network": "tiktok",
+     "status": "PENDING"
+    }
+   ],
+   "title": "",
+   "text": "Your phone’s on silent. Your wrist, on the other hand, has an opinion on every message.\n\nSwitch on Do Not Disturb on the watch itself. Keep a spare index card under the line you’re reading so you can find your place if you get interrupted.\n\nChoose which apps to block on your iPhone with WeLockIn at welock.in\n\n#Smartwatch #StudyHabits #StudentLife"
+  },
+  {
+   "id": 486432385,
+   "brand": "Welockin3",
+   "time": "2026-12-26T18:00",
+   "created": "2026-12-26T08:07",
+   "draft": false,
+   "kind": "photo",
+   "networks": [
+    {
+     "network": "instagram",
+     "status": "PENDING"
+    },
+    {
+     "network": "tiktok",
+     "status": "PENDING"
+    }
+   ],
+   "title": "",
+   "text": "The first hill on the way to uni is a good place to notice gear ratios.\n\nOn paper, keep the 42-tooth chainring and swap the rear sprocket from 14 teeth to 21. How many times does the rear sprocket turn for each full turn of the pedals?\n\nTwo. You’ve changed the gearing without touching the front.\n\nTry another pair with WeLockIn at welock.in\n\n#MechanicalEngineering #Cycling #EngineeringStudent #StudyTok"
+  },
+  {
+   "id": 486432477,
+   "brand": "Welockin4",
+   "time": "2026-12-26T18:00",
+   "created": "2026-12-26T08:07",
+   "draft": false,
+   "kind": "photo",
+   "networks": [
+    {
+     "network": "instagram",
+     "status": "PENDING"
+    }
+   ],
+   "title": "",
+   "text": "You’ve got the trachea and both main bronchi. What would you call the ridge between the two openings?\n\nIt’s the carina. Try drawing the fork on the back of a flashcard. On the front, draw the same fork with an arrow pointing to the ridge. Ask a coursemate to name it.\n\nGet five quiet minutes to sketch with WeLockIn at welock.in.\n\n#RespiratoryAnatomy #MedStudent #ActiveRecall"
   },
   {
    "id": 470308456,

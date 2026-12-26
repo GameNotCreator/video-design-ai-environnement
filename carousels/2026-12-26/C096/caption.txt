@@ -1,0 +1,7 @@
+The 12th fret is the halfway point on an ideal guitar string. Why does the note sound higher there?
+
+Keep the tension and mass per metre constant. The wave speed stays the same, so halving the vibrating length doubles the fundamental frequency. Start at 110 Hz and you get 220 Hz. Halve the length again for 440 Hz.
+
+Block your social apps while you draw the three waves with WeLockIn at welock.in
+
+#PhysicsRevision #Waves #Guitar

@@ -1,0 +1,14 @@
+# WeLockIn UK · 26 décembre 2026
+
+C084 à C103 forment le lot du samedi. Les cinq propositions du compte officiel attendent une décision. Chaque marque secondaire reçoit cinq propositions de diffusion automatique. Les réservations du soir sont consignées séparément dans le [journal de diffusion](../../docs/posting-log.md).
+
+Les vingt photographies sont des scènes originales générées par IA. Les cinq planches sources restent en dehors du dépôt. Aucune donnée de patient, aucune image de Pinterest. Les illustrations des modèles anatomiques servent de décor. Les minuteurs et listes illustrent les exercices. La mascotte et les appareils sont fournis par WeLockIn. Le studio inclut Figtree et sa licence OFL.
+
+Le serveur Pinterest a démarré après installation. Deux séries de recherches, y compris avec téléchargement, ont renvoyé des listes vides. Les quatre hôtes de Pinterest ont répondu HTTP 403 depuis le réseau de production.
+
+## Repères pour les textes
+
+- **C084 à C088** · [Open University, entraînement aux examens](https://help.open.ac.uk/index.php/preparing-for-revision/rehearsing-exam-answers), [Sheffield Hallam, réduction d’un texte](https://libguides.shu.ac.uk/editing/word-count), [Nottingham, courses et budget étudiant](https://www.nottingham.ac.uk/studentservices/support/financialsupport/managingyourmoney/food-on-a-student-budget.aspx).
+- **C089 à C093** · Apple sur [l’écran d’accueil](https://support.apple.com/en-gb/108324), [Notes](https://support.apple.com/en-gb/118442), [la recherche dans Safari](https://support.apple.com/en-gb/guide/safari/cpsh003/mac) et [la prise de vues en accéléré](https://support.apple.com/en-gb/guide/iphone/iph61f49e4bb/ios), [contact lors d’une livraison](https://help.uber.com/en-GB/ubereats/stores/article/contact-the-delivery-person?nodeId=1a7a354e-f31c-407b-b64f-cc94023c8151).
+- **C094 à C098** · [Longueur d’arc](https://clp.math.uky.edu/clp1/app_rad_arc_sec.html), [pile en informatique](https://xlinux.nist.gov/dads/HTML/stack.html), [cordes vibrantes](https://www.phys.unsw.edu.au/jw/strings.html) et [hauteur des notes](https://www.phys.unsw.edu.au/jw/notes.html), [géométrie](https://www.open.edu/openlearn/science-maths-technology/mathematics-statistics/geometry/content-section-3.3), [vitesse moyenne](https://math.utoledo.edu/~gaiello/Quiz_3_Solutions.pdf#page=3).
+- **C099 à C103** · [Olécrane](https://www.cuh.nhs.uk/patient-information/olecranon-fractures/), [articulation temporo-mandibulaire](https://www.ulh.nhs.uk/patients/patient-information-library/temporomandibular-joint-information-and-advice-for-patients/), [bile](https://www.cuh.nhs.uk/patient-information/dietary-advice-for-patients-with-gallstones/), [globules rouges](https://histology.leeds.ac.uk/home/blood/blood_rbc/), [globules blancs](https://histology.leeds.ac.uk/home/blood/blood_wbc/), [retour du tuteur en stage](https://meded.ekhuft.nhs.uk/trainer-resources/effective-feedback/).

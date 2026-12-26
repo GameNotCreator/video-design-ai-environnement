@@ -1,0 +1,50 @@
+{
+  "slug": "trim-essay",
+  "hook": [
+    "|200 WORDS|",
+    "OVER. WHAT",
+    "GOES FIRST?"
+  ],
+  "guide": "TRIM THE |DRAFT|",
+  "steps": [
+    [
+      "Label each paragraph",
+      "Write its job in the margin. If two",
+      "do the same job, try merging them."
+    ],
+    [
+      "Find a long phrase",
+      "Swap ‘due to the fact that’ for",
+      "‘because’. Look for a few more."
+    ],
+    [
+      "Read the shorter version",
+      "Can you still follow the argument?",
+      "Keep the evidence and its citation."
+    ]
+  ],
+  "end": [
+    "|KEEP THE POINT.|",
+    "LOSE THE FLUFF."
+  ],
+  "body": [
+    "Block social sites with WeLockIn",
+    "while you edit one paragraph at a time."
+  ],
+  "art": [
+    "list",
+    "Essay edit",
+    "Reddit",
+    "Instagram",
+    "YouTube"
+  ],
+  "style": "list",
+  "detail": 0.46,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "official.png"
+}

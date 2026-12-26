@@ -1203,3 +1203,17 @@ Publiés aujourd'hui, aucune erreur :
 C034 v1 sur Welockin2 (TikTok 484697312) et C044 v1 sur Welockin3 (485237399) sont publiés. Le champ `autoAddMusic` est absent des deux réponses. Le propriétaire signale qu’ils sont partis sans musique. L’accès aux métadonnées publiques de TikTok a renvoyé HTTP 403 lors de ce contrôle. Ces deux publications restent hors comparaison des modes musicaux.
 
 Les quatre diaporamas officiels du tableau précédent ont tous `autoPublish=true` et `tiktokData.autoAddMusic=true` selon la relecture de Metricool. Les quatre créneaux sont protégés. Aucun changement effectué. Le [journal musical](stats/musiques-slideshows.csv) distingue le mode demandé du morceau identifié après publication.
+
+### 26/12/2026 · Diaporamas de 18 h à Zurich
+
+Le compte officiel reste en lecture seule. Les quatre réservations du 26 au 29 sont inchangées. Les trois autres marques utilisent des versions inédites de la réserve du 24 décembre, avec les JPEG du commit `839ccf2de862b5118af7d083eda81d32bd7950c9`. Les vidéos du jour sont à 10 h. Les deux réseaux d’une même marque partagent un seul envoi.
+
+| Date à Zurich | Marque | Carrousel | Réseau | Identifiant Metricool | État lors du contrôle |
+|---|---|---|---|---|---|
+| 26/12/2026 18:00 | Welockin2 | C035 v1 | Instagram | [486432208](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-2726098515136592274) | Programmé |
+| 26/12/2026 18:00 | Welockin2 | C035 v1 | TikTok | [486432208](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-2726098515136592274) | Programmé |
+| 26/12/2026 18:00 | Welockin3 | C045 v1 | Instagram | [486432385](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=2087167605642579616) | Programmé |
+| 26/12/2026 18:00 | Welockin3 | C045 v1 | TikTok | [486432385](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=2087167605642579616) | Programmé |
+| 26/12/2026 18:00 | Welockin4 | C055 v1 | Instagram | [486432477](https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=-6575839015363853927) | Programmé |
+
+La relecture confirme les dates, les trois médias ordonnés et les légendes. Sur TikTok, les contrôles avant création et après relecture confirment `autoAddMusic=true` et `autoPublish=true` pour C035 et C045. Le navigateur n’étant pas disponible, le mode reste automatique. Ambiances recherchées pour la lecture de C035 et le quiz de C045, respectivement calme et rythmée. Les morceaux réellement utilisés restent à identifier après diffusion. L’accès aux métadonnées publiques de TikTok pour le 25 a renvoyé HTTP 403. Les diaporamas du 25 sortis sans l’option restent exclus du bilan.

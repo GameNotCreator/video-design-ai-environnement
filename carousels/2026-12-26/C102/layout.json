@@ -1,0 +1,44 @@
+{
+  "slug": "blood-cell-nucleus",
+  "hook": [
+    "DO |RED BLOOD|",
+    "|CELLS| HAVE",
+    "A NUCLEUS?"
+  ],
+  "guide": "SPOT THE |NUCLEUS|",
+  "steps": [
+    [
+      "Start with a blood film",
+      "Find a white blood cell on a stained",
+      "human blood film. Look for its nucleus."
+    ],
+    [
+      "Compare a red cell",
+      "A mature human red blood cell has",
+      "lost its nucleus."
+    ],
+    [
+      "Sketch it from the side",
+      "Draw a disc with a dip on each face.",
+      "That shape is called biconcave."
+    ]
+  ],
+  "end": [
+    "|TWO CELLS.|",
+    "ONE NUCLEUS."
+  ],
+  "body": [
+    "Block social feeds on your iPhone and",
+    "laptop with WeLockIn while you sketch."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.49,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "medical.png"
+}

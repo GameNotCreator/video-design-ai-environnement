@@ -1,0 +1,50 @@
+{
+  "slug": "placement-specific-feedback",
+  "hook": [
+    "ON |PLACEMENT.|",
+    "‘WELL DONE.’",
+    "|WHAT NEXT?|"
+  ],
+  "guide": "ASK FOR |AN EXAMPLE|",
+  "steps": [
+    [
+      "Pick a skill",
+      "After a practice handover, ask your",
+      "tutor for a minute somewhere quiet."
+    ],
+    [
+      "Get specific",
+      "‘Which bit of my opening made the",
+      "main point clear?’"
+    ],
+    [
+      "Choose one change",
+      "‘What could I leave out next time?’",
+      "Try their suggestion in a mock run."
+    ]
+  ],
+  "end": [
+    "|REHEARSE IT|",
+    "AT HOME."
+  ],
+  "body": [
+    "Give yourself five minutes in WeLockIn",
+    "to practise with a fictional scenario."
+  ],
+  "art": [
+    "05:00",
+    "HANDOVER PRACTICE",
+    "Plan",
+    "Speak",
+    "Review"
+  ],
+  "style": "timer",
+  "detail": 0.44,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "mix.png"
+}

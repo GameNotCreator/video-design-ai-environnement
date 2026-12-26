@@ -1,0 +1,45 @@
+{
+  "slug": "train-return-average",
+  "hook": [
+    "90 MPH OUT.",
+    "45 MPH BACK.",
+    "|IS THE AVERAGE|",
+    "|67.5 MPH?|"
+  ],
+  "guide": "TIME |BOTH TRAINS|",
+  "steps": [
+    [
+      "Take the fast train",
+      "Travel 90 miles at an average of",
+      "90 mph. That takes one hour."
+    ],
+    [
+      "Come back on the slow one",
+      "Allow two hours for 90 miles at 45 mph.",
+      "Leave out the wait between trains."
+    ],
+    [
+      "Divide miles by hours",
+      "You’ve covered 180 miles in three",
+      "hours. Your average speed is 60 mph."
+    ]
+  ],
+  "end": [
+    "|SAME ROUTE.|",
+    "MORE TIME."
+  ],
+  "body": [
+    "Use WeLockIn to block feeds on your",
+    "phone and laptop for the journey."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.43,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "mix.png"
+}
