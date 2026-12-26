@@ -1,9 +1,9 @@
 {
  "read_at": {
-  "Welockin": "2026-12-26T08:04",
-  "Welockin4": "2026-12-26T11:52",
-  "Welockin2": "2026-12-26T11:52",
-  "Welockin3": "2026-12-26T11:52"
+  "Welockin": "2026-12-26T12:53",
+  "Welockin4": "2026-12-26T12:53",
+  "Welockin2": "2026-12-26T12:53",
+  "Welockin3": "2026-12-26T12:53"
  },
  "posts": [
   {
@@ -3209,19 +3209,23 @@
    "networks": [
     {
      "network": "facebook",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://facebook.com/reel/4575979289308699"
     },
     {
      "network": "instagram",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/reel/DhZ_GlYRcCN/"
     },
     {
      "network": "tiktok",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.tiktok.com/@welockin.study/video/7723535764184780071"
     },
     {
      "network": "youtube",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.youtube.com/shorts/s8zsDy2gtbM"
     }
    ],
    "title": "Do you have popcorn brain?",
