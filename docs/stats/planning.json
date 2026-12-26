@@ -1,9 +1,9 @@
 {
  "read_at": {
-  "Welockin": "2026-12-26T10:20",
-  "Welockin4": "2026-12-26T10:20",
-  "Welockin2": "2026-12-26T10:20",
-  "Welockin3": "2026-12-26T10:20"
+  "Welockin": "2026-12-26T18:25",
+  "Welockin4": "2026-12-26T18:25",
+  "Welockin2": "2026-12-26T18:25",
+  "Welockin3": "2026-12-26T18:25"
  },
  "posts": [
   {
@@ -3272,7 +3272,8 @@
     },
     {
      "network": "tiktok",
-     "status": "AWAITING_CONFIRMATION"
+     "status": "PUBLISHED",
+     "url": "https://www.tiktok.com/@study_lock.in/video/7723535469232803080"
     },
     {
      "network": "youtube",
@@ -3310,71 +3311,77 @@
    "networks": [
     {
      "network": "facebook",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://facebook.com/122110966431549635/posts/122123960661549635"
     },
     {
      "network": "instagram",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/p/Dha2Zzrjhgx/"
     },
     {
      "network": "tiktok",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.tiktok.com/@welockin.study/video/7723660291078098209"
     }
    ],
    "title": "",
    "text": "Save this for your first exam in January.\n\nOne past paper, one question, 25 minutes. WeLockIn blocks the apps you pick while you work on it. Free to download: welock.in\n\n#studytok #exams #revision #studytips #lockin"
   },
   {
-   "id": 486432208,
+   "id": 486602869,
    "brand": "Welockin2",
    "time": "2026-12-26T18:00",
-   "created": "2026-12-26T08:07",
+   "created": "2026-12-26T11:51",
    "draft": false,
    "kind": "photo",
    "networks": [
     {
      "network": "instagram",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/p/Dha21w6l5ss/"
     },
     {
      "network": "tiktok",
-     "status": "PENDING"
+     "status": "AWAITING_CONFIRMATION"
     }
    ],
    "title": "",
    "text": "Your phone’s on silent. Your wrist, on the other hand, has an opinion on every message.\n\nSwitch on Do Not Disturb on the watch itself. Keep a spare index card under the line you’re reading so you can find your place if you get interrupted.\n\nChoose which apps to block on your iPhone with WeLockIn at welock.in\n\n#Smartwatch #StudyHabits #StudentLife"
   },
   {
-   "id": 486432385,
+   "id": 486602928,
    "brand": "Welockin3",
    "time": "2026-12-26T18:00",
-   "created": "2026-12-26T08:07",
+   "created": "2026-12-26T11:51",
    "draft": false,
    "kind": "photo",
    "networks": [
     {
      "network": "instagram",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/p/Dha22_CiAeJ/"
     },
     {
      "network": "tiktok",
-     "status": "PENDING"
+     "status": "AWAITING_CONFIRMATION"
     }
    ],
    "title": "",
    "text": "The first hill on the way to uni is a good place to notice gear ratios.\n\nOn paper, keep the 42-tooth chainring and swap the rear sprocket from 14 teeth to 21. How many times does the rear sprocket turn for each full turn of the pedals?\n\nTwo. You’ve changed the gearing without touching the front.\n\nTry another pair with WeLockIn at welock.in\n\n#MechanicalEngineering #Cycling #EngineeringStudent #StudyTok"
   },
   {
-   "id": 486432477,
+   "id": 486602713,
    "brand": "Welockin4",
    "time": "2026-12-26T18:00",
-   "created": "2026-12-26T08:07",
+   "created": "2026-12-26T11:51",
    "draft": false,
    "kind": "photo",
    "networks": [
     {
      "network": "instagram",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/p/Dha212fDjKS/"
     }
    ],
    "title": "",

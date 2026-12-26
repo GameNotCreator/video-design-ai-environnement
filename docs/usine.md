@@ -60,6 +60,7 @@ Quand deux textes se contredisent, le premier de la liste gagne :
 | Création de carrousels UK | Chaque matin, préparer **20 nouveautés**, 5 par marque, 3 images chacune. Choisir des sujets et des textes propres à chaque marque. Déposer le lot sur `main`. Les 40 hors-série du 24/12 (C024 à C063, 10 par marque) s’ajoutent à ce quota. | 24/12 | `docs/strategie.md` §0o |
 | Horaire des carrousels | **Un seul diaporama par marque et par jour, strictement à 18 h dans le fuseau Europe/Zurich**, été comme hiver. Aucun rattrapage à une autre heure. Garder au moins 3 h avec les publications voisines sur chaque compte, viser 4 h. Si une vidéo bloque 18 h, la signaler au responsable des vidéos et attendre sa reprogrammation. Ne pas décaler le diaporama. | 24/12 | §0o |
 | Carrousels Welockin | **Un par jour à 18:00 depuis le 26/12**, sur Instagram, Facebook et TikTok officiels, avec l'accord explicite du client pour cet identifiant et cette version. Programmés : C021 v1 (26/12), C022 v2 (27/12), C002 v1 (28/12), C005 v1 (29/12). Sans accord pour la suite, passer le créneau et le lui demander. | 24/12, 25/12 | §0o, §0s |
+| Crédit des photos IA | Laisser la case IA facultative de Metricool désactivée pour les diaporamas. Publier la légende source sans ajouter de crédit IA dans la description. Garder la provenance au registre, la déclaration commerciale et les mentions obligatoires. | 26/12 | [Procédure](posting.md#carrousels-uk) |
 | Musique des carrousels TikTok | **`autoAddMusic: true` sur chaque carrousel**, vérifié après programmation. L'agent choisit et s'améliore seul ([consigne](prompts/musique-slideshows.md), [contrôles et journal](musiques-slideshows.md)). Le client ne valide aucune musique. Instagram et Facebook : sans musique. | 25/12 | §0t |
 | Carrousels Welockin2, Welockin3 et Welockin4 | Welockin2 et Welockin3 diffusent sur Instagram et TikTok de leur marque. Welockin4 diffuse sur Instagram seul. Seules les nouvelles versions marquées `"distribution": "automatic"` sont dispensées de validation individuelle. Elles restent `pending` sans décision du client. | 24/12 | §0o |
 | Diffusion des carrousels | Exclure tout refus. Vérifier Metricool et `docs/posting-log.md`. Toute autre photo nécessite un accord précis. | 24/12 | §0m et §0o |
@@ -85,12 +86,13 @@ Lu dans Metricool (`getBrandSettings`) le 23/12/2026. Fuseau : Europe/Zurich. Le
 
 | Marque Metricool | blogId | TikTok | YouTube | Instagram | Autres |
 |---|---|---|---|---|---|
-| **Welockin** | 8360223 | @welockin.study | @welockin-students (`UCESYUmes8WTPj_a0-2hPmYw`) | welock.in (vidéos du compte principal depuis le 27/12, et carrousels UK approuvés) | Facebook 1426570190546010 (idem) · LinkedIn, page WeLockIn (`urn:li:organization:146995699`) : permis, rien publié depuis le 15/12 |
+| **Welockin** | 8360223 | @welock.in (ex-@welockin.study, nom vu le 26/12) | @welockin-students (`UCESYUmes8WTPj_a0-2hPmYw`) | welock.in (vidéos du compte principal depuis le 27/12, et carrousels UK approuvés) | Facebook 1426570190546010 (idem) · LinkedIn, page WeLockIn (`urn:li:organization:146995699`) : permis, rien publié depuis le 15/12 |
 | **Welockin2** | 8497660 | @welockin.korea | `UCpZ6rMCtIjkvEBMBrAxe12A` (« Hedi Fourati », gardée à la demande du client ; **1 à 6 vues par Short depuis le 07/12**, sauf un à 1 311 le 15/12 : à vérifier dans YouTube Studio) | thestudystack1 | – |
 | **Welockin3** | 8650494 | @study_lock.in | `UCTfh9F_XTrBTDltXp8s69-g` | mystudy.skills | – |
 | **Welockin4** | 8942506 | ~~@mystudyskills.ita~~ **ne sert plus** (0 vue depuis le 16/12 ; le client le supprime, 24/12) | `UC7Qol6CoI6gJ0HwY0-FkRxQ` | game_notcreator | – |
 
-Autres outils : **Windsor.ai** (stats privées, 30 derniers jours ; comptes publicitaires Meta reliés, aucune diffusion sur ces 30 jours), App Store
+Autres outils : **Windsor.ai** (stats privées, 30 derniers jours ; comptes publicitaires Meta reliés, aucune diffusion sur ces 30 jours ; **lectures en pause depuis le 26/12** : l'essai est fini, le plan gratuit permet un
+compte relié et 14 le sont), App Store
 (id 6796330736), site welock.in.
 
 **File au 25/12 (18:07)** : Welockin (compte principal) jusqu'au 15/01 (7 vidéos : 26/12, 31/12, 03/01, 06/01, 09/01, 12/01, 15/01), Welockin2 jusqu'au

@@ -1,6 +1,6 @@
 # Product Marketing Context
 
-**Document version:** v8
+**Document version:** v9
 **Last updated:** 2026-12-23
 
 Read by the `marketingskills` skills (`.claude/skills/<name>/`) before they ask anything. Sources: `brand/welockin/facts.md`
@@ -105,6 +105,7 @@ B2C, one persona: the university student who loses evenings to the phone. Englis
 *Decisions and tested lessons. Newest first. Keep it to about 20 active entries. Full log: `docs/performance-notes.md`.*
 | Date | Learning | Evidence | Applies to | Status |
 |------|----------|----------|------------|--------|
+| 2026-12-26 | On TikTok @welock.in (renamed from @welockin.study), French and English posts get the same views (~700). | video-154 (FR) 713 and the 22/12 21:00 French post 718, both past 48 h, vs 661–765 for English posts of 21–24/12 | French videos on the main TikTok | Active |
 | 2026-12-20 | Judge a script on YouTube @welockin-students and TikTok @study_lock.in, not on TikTok @welockin.study: since 15/12 that account gives every post ~250 views whatever the video. | video-109 266 views at 51 h with 8 s average watch and 9.8 % likes, video-108 260 (2 s), video-104 227 (2 s); the same three on YouTube: 1,102 / 278 / 813. | analysis, script tests | retired 2026-12-23 |
 | 2026-12-23 | Paid ads: the creative does the targeting; broad audience, very specific creative; native look; start from organic winners; ad and page say the same thing. Claims of two outside videos, not measured here yet. | Client documents of 23/12, `docs/meta-ads.md`. | ads, hooks | to test |
 | 2026-12-23 | Retired: "judge scripts away from @welockin.study". The ~250-view cap of 15–19/12 is gone: judge a script on every account again, YouTube included. | video-133 728 views at 76 h, video-139 804 at 64 h, video-135 660 at 52 h (10 posts of 15–19/12: 176–267). | analysis, script tests | active |
@@ -125,6 +126,7 @@ B2C, one persona: the university student who loses evenings to the phone. Englis
 
 ## Changelog
 *Newest first. One line per revision: what changed and why.*
+- v9 (2026-12-26) — Daily analysis: language makes no difference on TikTok @welock.in (renamed from @welockin.study).
 - v8 (2026-12-23, evening) — App now has paid plans (founder); personas and conversion chain updated; paid ads method in docs/meta-ads.md.
 - v7 (2026-12-23) — Daily analysis: rule "judge scripts away from @welockin.study" retired (its ~250-view cap ended on 20/12).
 - v6 (2026-12-20) — Daily analyses 19–20/12: YouTube day slots beat the 02:00/05:00 nights; judge scripts on YouTube and @study_lock.in, not on @welockin.study (capped ~250 views whatever the video).

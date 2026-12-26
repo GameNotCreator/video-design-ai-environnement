@@ -12,7 +12,7 @@ Network: the environment must allow www.youtube.com, i.ytimg.com and www.tiktok.
 import csv, datetime, json, os, subprocess, sys, urllib.request, xml.etree.ElementTree as ET
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
-ACCOUNTS = {'youtube': 'https://www.youtube.com/@welockin-students/shorts', 'tiktok': 'https://www.tiktok.com/@welockin.study',
+ACCOUNTS = {'youtube': 'https://www.youtube.com/@welockin-students/shorts', 'tiktok': 'https://www.tiktok.com/@welock.in',  # @welockin.study until ~25/12
             'tiktok_study_lock': 'https://www.tiktok.com/@study_lock.in'}   # Metricool posted here 26/11–01/12; since 01/12 it posts to @welockin.study again
 OUT = os.path.join(ROOT, 'docs', 'stats', datetime.date.today().isoformat())
 

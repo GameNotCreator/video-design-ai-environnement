@@ -1210,16 +1210,57 @@ Le compte officiel reste en lecture seule. Les quatre réservations du 26 au 29 
 
 | Date à Zurich | Marque | Carrousel | Réseau | Identifiant Metricool | État lors du contrôle |
 |---|---|---|---|---|---|
-| 26/12/2026 18:00 | Welockin2 | C035 v1 | Instagram | [486432208](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-2726098515136592274) | Programmé |
-| 26/12/2026 18:00 | Welockin2 | C035 v1 | TikTok | [486432208](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-2726098515136592274) | Programmé |
-| 26/12/2026 18:00 | Welockin3 | C045 v1 | Instagram | [486432385](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=2087167605642579616) | Programmé |
-| 26/12/2026 18:00 | Welockin3 | C045 v1 | TikTok | [486432385](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=2087167605642579616) | Programmé |
-| 26/12/2026 18:00 | Welockin4 | C055 v1 | Instagram | [486432477](https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=-6575839015363853927) | Programmé |
+| 26/12/2026 18:00 | Welockin2 | C035 v1 | Instagram | [486602869](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-2726098515136592274) | Programmé |
+| 26/12/2026 18:00 | Welockin2 | C035 v1 | TikTok | [486602869](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-2726098515136592274) | Programmé |
+| 26/12/2026 18:00 | Welockin3 | C045 v1 | Instagram | [486602928](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=2087167605642579616) | Programmé |
+| 26/12/2026 18:00 | Welockin3 | C045 v1 | TikTok | [486602928](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=2087167605642579616) | Programmé |
+| 26/12/2026 18:00 | Welockin4 | C055 v1 | Instagram | [486602713](https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=-6575839015363853927) | Programmé |
 
 La relecture confirme les dates, les trois médias ordonnés et les légendes. Sur TikTok, les contrôles avant création et après relecture confirment `autoAddMusic=true` et `autoPublish=true` pour C035 et C045. Le navigateur n’étant pas disponible, le mode reste automatique. Ambiances recherchées pour la lecture de C035 et le quiz de C045, respectivement calme et rythmée. Les morceaux réellement utilisés restent à identifier après diffusion. L’accès aux métadonnées publiques de TikTok pour le 25 a renvoyé HTTP 403. Les diaporamas du 25 sortis sans l’option restent exclus du bilan.
+
+### 26/12/2026 · Crédit des diaporamas photo
+
+Le crédit « AI-generated images. » figure en fin de légende. Le label facultatif est désactivé dans Metricool. Les images, les réseaux, les heures et la musique automatique sur TikTok ont été vérifiés après modification. Les liens de calendrier restent valables. Metricool a remplacé les identifiants de Welockin2 de 486432208 à 486599002, Welockin3 de 486432385 à 486599089 et Welockin4 de 486432477 à 486598816.
+
+### 26/12/2026 · Légendes originales rétablies
+
+À la demande du propriétaire, la ligne ajoutée en fin de légende a été retirée. Les trois descriptions correspondent aux fichiers source. Les images, les réseaux, la promotion de la marque, les horaires et la musique automatique sur les deux TikTok sont inchangés. Les quatre réservations du compte officiel restent intactes. Les identifiants du tableau ont été actualisés.
+
+- C035 v1 · 486599002 → 486602869
+- C045 v1 · 486599089 → 486602928
+- C055 v1 · 486598816 → 486602713
+
+### 26/12 (12:50) : publiés depuis le 24/12 au soir (analyse quotidienne)
+
+Les posts du 25/12 sont dans la section « 25/12 (18:07) » ci-dessus.
+
+| Heure (Zurich) | Marque | Post | Liens |
+|---|---|---|---|
+| 24/12 17:00 | Welockin | video-153 v3 (FR) | https://www.tiktok.com/@welock.in/video/7722903152831384871 |
+| 24/12 17:00 | Welockin4 | video-158 v3 | https://www.instagram.com/reel/DhVmOJwipYF/ , TikTok 7722903131985579286 (compte Italy, plus utilisé depuis) , https://www.youtube.com/shorts/6oWcJ91xqMM |
+| 24/12 19:00 | Welockin3 | video-176 v1 | https://www.instagram.com/reel/DhVzmiQhBLt/ , https://www.tiktok.com/@study_lock.in/video/7722933555604606214 , https://www.youtube.com/shorts/FjXHRja_1Hw |
+| 26/12 10:00 | Welockin | video-168 v2 | https://www.instagram.com/reel/DhZ_GlYRcCN/ , https://facebook.com/reel/4575979289308699 , https://www.tiktok.com/@welock.in/video/7723535764184780071 , https://www.youtube.com/shorts/s8zsDy2gtbM |
+| 26/12 10:00 | Welockin2 | video-179 v1 | https://www.instagram.com/reel/DhZ_AL1hdf0/ , https://www.tiktok.com/@welockin.korea/video/7723535455064460564 (Metricool : confirmation de TikTok en attente) , https://www.youtube.com/shorts/l4vnSoPe6D0 |
+| 26/12 10:00 | Welockin3 | video-180 v1 | https://www.instagram.com/reel/DhZ_ARZBcCz/ , https://www.tiktok.com/@study_lock.in/video/7723535469232803080 , https://www.youtube.com/shorts/jig7WveZIZ8 |
+| 26/12 10:00 | Welockin4 | video-154 v3 (FR) | https://www.instagram.com/reel/DhZ_cTdxB2Z/ |
+
+- video-160 (24/12 09:00, TikTok 7722777980581252391) et video-166 (25/12 10:00, TikTok 7723164630012546310) ne sont plus dans la liste
+  publique de leur compte TikTok ni dans les stats de Metricool, qui les dit pourtant publiés : à vérifier dans l'appli.
+- Le TikTok de Welockin s'appelle maintenant @welock.in (vu le 26/12).
 
 ### 26/12/2026 (10:20) · video-168 publiée sur le compte principal
 
 - Instagram : https://www.instagram.com/reel/DhZ_GlYRcCN/ · Facebook : https://facebook.com/reel/4575979289308699
 - TikTok : https://www.tiktok.com/@welockin.study/video/7723535764184780071 · YouTube : https://www.youtube.com/shorts/s8zsDy2gtbM
 - Diaporamas de 18:00 relus : C021 (Welockin), C035 (Welockin2) et C045 (Welockin3) programmés, `autoAddMusic=true` ; C055 (Welockin4), Instagram seul.
+
+### 26/12/2026 (18:25) · Diaporamas de 18:00 publiés, musique lue sur TikTok
+
+| Marque | Carrousel | Publié sur | Son lu sur TikTok (yt-dlp, liste du compte) |
+|---|---|---|---|
+| Welockin | C021 v1 | https://www.instagram.com/p/Dha2Zzrjhgx/ , https://facebook.com/122110966431549635/posts/122123960661549635 , https://www.tiktok.com/@welock.in/video/7723660291078098209 | « FACES IN THE CROWD », Scalladosis |
+| Welockin2 | C035 v1 | https://www.instagram.com/p/Dha21w6l5ss/ , https://www.tiktok.com/@welockin.korea/video/7723661160377011463 | « original sound - ⚡Thunder⚡ », le son d'un autre créateur |
+| Welockin3 | C045 v1 | https://www.instagram.com/p/Dha22_CiAeJ/ , https://www.tiktok.com/@study_lock.in/video/7723661231847968007 | « WASSGOOD », PlanBee3 |
+| Welockin4 | C055 v1 | https://www.instagram.com/p/Dha212fDjKS/ | pas de TikTok |
+
+- `autoAddMusic` fonctionne : les diaporamas du 25/12, sans ce champ, n'ont ni artiste ni durée dans la même liste. Lire la liste du compte, pas la page du post (bloquée).
