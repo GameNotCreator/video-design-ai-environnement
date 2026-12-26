@@ -1229,3 +1229,21 @@ Le crédit « AI-generated images. » figure en fin de légende. Le label facult
 - C035 v1 · 486599002 → 486602869
 - C045 v1 · 486599089 → 486602928
 - C055 v1 · 486598816 → 486602713
+
+### 26/12 (12:50) : publiés depuis le 24/12 au soir (analyse quotidienne)
+
+Les posts du 25/12 sont dans la section « 25/12 (18:07) » ci-dessus.
+
+| Heure (Zurich) | Marque | Post | Liens |
+|---|---|---|---|
+| 24/12 17:00 | Welockin | video-153 v3 (FR) | https://www.tiktok.com/@welock.in/video/7722903152831384871 |
+| 24/12 17:00 | Welockin4 | video-158 v3 | https://www.instagram.com/reel/DhVmOJwipYF/ , TikTok 7722903131985579286 (compte Italy, plus utilisé depuis) , https://www.youtube.com/shorts/6oWcJ91xqMM |
+| 24/12 19:00 | Welockin3 | video-176 v1 | https://www.instagram.com/reel/DhVzmiQhBLt/ , https://www.tiktok.com/@study_lock.in/video/7722933555604606214 , https://www.youtube.com/shorts/FjXHRja_1Hw |
+| 26/12 10:00 | Welockin | video-168 v2 | https://www.instagram.com/reel/DhZ_GlYRcCN/ , https://facebook.com/reel/4575979289308699 , https://www.tiktok.com/@welock.in/video/7723535764184780071 , https://www.youtube.com/shorts/s8zsDy2gtbM |
+| 26/12 10:00 | Welockin2 | video-179 v1 | https://www.instagram.com/reel/DhZ_AL1hdf0/ , https://www.tiktok.com/@welockin.korea/video/7723535455064460564 (Metricool : confirmation de TikTok en attente) , https://www.youtube.com/shorts/l4vnSoPe6D0 |
+| 26/12 10:00 | Welockin3 | video-180 v1 | https://www.instagram.com/reel/DhZ_ARZBcCz/ , https://www.tiktok.com/@study_lock.in/video/7723535469232803080 , https://www.youtube.com/shorts/jig7WveZIZ8 |
+| 26/12 10:00 | Welockin4 | video-154 v3 (FR) | https://www.instagram.com/reel/DhZ_cTdxB2Z/ |
+
+- video-160 (24/12 09:00, TikTok 7722777980581252391) et video-166 (25/12 10:00, TikTok 7723164630012546310) ne sont plus dans la liste
+  publique de leur compte TikTok ni dans les stats de Metricool, qui les dit pourtant publiés : à vérifier dans l'appli.
+- Le TikTok de Welockin s'appelle maintenant @welock.in (vu le 26/12).

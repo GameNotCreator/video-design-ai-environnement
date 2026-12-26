@@ -86,12 +86,13 @@ Lu dans Metricool (`getBrandSettings`) le 23/12/2026. Fuseau : Europe/Zurich. Le
 
 | Marque Metricool | blogId | TikTok | YouTube | Instagram | Autres |
 |---|---|---|---|---|---|
-| **Welockin** | 8360223 | @welockin.study | @welockin-students (`UCESYUmes8WTPj_a0-2hPmYw`) | welock.in (vidéos du compte principal depuis le 27/12, et carrousels UK approuvés) | Facebook 1426570190546010 (idem) · LinkedIn, page WeLockIn (`urn:li:organization:146995699`) : permis, rien publié depuis le 15/12 |
+| **Welockin** | 8360223 | @welock.in (ex-@welockin.study, nom vu le 26/12) | @welockin-students (`UCESYUmes8WTPj_a0-2hPmYw`) | welock.in (vidéos du compte principal depuis le 27/12, et carrousels UK approuvés) | Facebook 1426570190546010 (idem) · LinkedIn, page WeLockIn (`urn:li:organization:146995699`) : permis, rien publié depuis le 15/12 |
 | **Welockin2** | 8497660 | @welockin.korea | `UCpZ6rMCtIjkvEBMBrAxe12A` (« Hedi Fourati », gardée à la demande du client ; **1 à 6 vues par Short depuis le 07/12**, sauf un à 1 311 le 15/12 : à vérifier dans YouTube Studio) | thestudystack1 | – |
 | **Welockin3** | 8650494 | @study_lock.in | `UCTfh9F_XTrBTDltXp8s69-g` | mystudy.skills | – |
 | **Welockin4** | 8942506 | ~~@mystudyskills.ita~~ **ne sert plus** (0 vue depuis le 16/12 ; le client le supprime, 24/12) | `UC7Qol6CoI6gJ0HwY0-FkRxQ` | game_notcreator | – |
 
-Autres outils : **Windsor.ai** (stats privées, 30 derniers jours ; comptes publicitaires Meta reliés, aucune diffusion sur ces 30 jours), App Store
+Autres outils : **Windsor.ai** (stats privées, 30 derniers jours ; comptes publicitaires Meta reliés, aucune diffusion sur ces 30 jours ; **lectures en pause depuis le 26/12** : l'essai est fini, le plan gratuit permet un
+compte relié et 14 le sont), App Store
 (id 6796330736), site welock.in.
 
 **File au 25/12 (18:07)** : Welockin (compte principal) jusqu'au 15/01 (7 vidéos : 26/12, 31/12, 03/01, 06/01, 09/01, 12/01, 15/01), Welockin2 jusqu'au

@@ -1,6 +1,6 @@
 # Ce qui marche — stats réelles et règles qui en découlent
 
-Mise à jour : **2026-12-24** (analyse du jour ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
+Mise à jour : **2026-12-26** (analyse du jour ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
 - **stats privées Windsor.ai** (TikTok Studio + YouTube Studio : rétention seconde par seconde, pays, sources de
   trafic) → `docs/stats/2026-11-25/windsor_*.csv`, procédure `docs/stats/windsor.md` ;
 - stats publiques (`python3 tools/stats.py`) → `docs/stats/2026-11-25/youtube.csv`, `tiktok.csv`.
@@ -11,6 +11,33 @@ Instagram `mystudy.skills`, Facebook `Welockin` (Instagram et Facebook : reliés
 Limites : petits volumes (quelques centaines de vues), une vidéo par concept. Ce sont des tendances à confirmer, pas
 des lois. Une vidéo de moins de 48 h n'est pas encore jugée (video-17, video-22 au 25/11). Les chiffres YouTube de
 Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
+
+## Analyse du 26/12 (12:50) : la video-195 fait 11 190 vues sur l'Instagram officiel ; sur YouTube, la chaîne compte plus que le format
+
+Couvre aussi le 25/12 : l'analyse prévue ce jour-là n'est arrivée que le 26/12.
+
+- **Instagram officiel (welock.in)** : video-195 v3a (24/12 12:20, la vidéo de la campagne Meta, aussi publiée en organique) **11 190 vues à
+  48 h**, 62 partages, 21 enregistrements, 17 commentaires ; **+49 abonnés** le 25/12 (977 → 1 026). Mais 75,8 % de zappeurs, loin des
+  percées organiques (36 % ou moins) : elle est très probablement portée par la campagne Meta (à confirmer dans le gestionnaire de pubs).
+  Ailleurs : TikTok 765 (16 partages), YouTube 1 000, Facebook 246.
+- **TikTok @welock.in** (nouveau nom de @welockin.study, vu le 26/12) : toujours ~700 par vidéo, en français comme en anglais. Deux vidéos
+  françaises de plus de 48 h (video-154 713, « Ton téléphone a mangé quelle matière ? » 718) contre 661 à 765 en anglais (21–24/12) :
+  **règle** « sur ce compte, la langue ne change rien » (voir « Règles »). Temps moyen 1 à 2 s pour 20 à 42 s : le compte reste au premier lot.
+- **Deux TikToks invisibles** : video-160 (Welockin, 24/12 09:00 ; YouTube 343) et video-166 (Welockin2, 25/12 10:00) manquent dans les stats
+  de Metricool et dans la liste publique de leur compte, alors que Metricool les dit publiés ; leur adresse ne s'ouvre pas d'ici. Même cas que
+  video-137 le 22/12 : à vérifier dans l'appli TikTok (retrait ou restriction).
+- **YouTube** : le format B fait **1 032 à 1 611 vues sur les chaînes de Welockin3 et Welockin4** (video-134, 138, 150 v2, 132, 137 ; 21–23/12,
+  toutes à plus de 48 h) contre **99 à 233 sur la chaîne principale** les mêmes jours (video-130, 144, 135). C'est la chaîne qui fait la
+  différence, pas le format. Les chiffres YouTube de Metricool ont environ 3 jours de retard (rien après le 23/12).
+- **Nouveau rythme** (une vidéo par jour à 10:00 depuis le 25/12) : pas encore jugé (moins de 48 h). À 27 h, video-170 (Welockin3, TikTok)
+  395 et video-181 (Welockin4, Instagram) 127 sont dans la moyenne des jours d'avant ; video-166 (Welockin2) fait 25 sur Instagram. À relire demain.
+- **Diaporamas de 18:00** (Codex, 25/12) : sur TikTok à 19 h, 164 (Welockin3) et 27 (Welockin2), contre 350 à 440 pour les vidéos des mêmes
+  comptes. Instagram sans chiffres : Metricool ne lit pas les carrousels avec les métriques des Reels.
+- **Instagram de Welockin2** : trois Reels publiés sont à 0 vue (22/12 21:00, 23/12 21:00, video-185 le 24/12 13:00) : à vérifier dans l'appli.
+- **Outils** : Windsor est en pause (fin de l'essai : le plan gratuit permet 1 compte relié, 14 le sont), donc pas de rétention seconde par
+  seconde aujourd'hui. `tools/stats.py` suit le nouveau nom @welock.in.
+- **Planning** : conforme sur les 4 marques (`check_spacing.py --per-day 1`, Welockin `--hours 60` : 0 alerte ; diaporamas de 18:00 intacts).
+  Backlog : 27 idées « à faire », ordre inchangé.
 
 ## Analyse du 24/12 (12:50) : ~700 sur @welockin.study, en français comme en anglais ; YouTube refuse les envois de nuit
 
@@ -618,6 +645,8 @@ Historique (20/11) : le pixel 2.5D écrase le motion design plat (48 vues contre
 - **Langue par plateforme** : le client a demandé des vidéos en français le 25/11 (video-31, video-33). Premier relevé
   (26/11) : sur YouTube, le français fait 2 à 3 fois moins de vues au même âge → publier une version anglaise sur
   YouTube. Sur TikTok, pas encore de différence de vues ; à juger à 48 h.
+  **TikTok @welock.in (règle du 26/12)** : le français fait autant que l'anglais, ~700 vues (video-154 713 et « Ton téléphone a mangé quelle
+  matière ? » 718 à plus de 48 h, contre 661 à 765 en anglais du 21 au 24/12) : on peut y garder le français.
 - **Première image : un visage proche** (Mirror, 74 % à 1 s) plutôt qu'une scène à plusieurs personnages vue de loin
   (Premiers pas, 61 %). L'enjeu peut être à côté, mais le visage et le téléphone doivent se lire en une demi-seconde.
 - **Frame 0 = le téléphone ET la victime/l'enjeu dans la même image**, plus le hook écrit. Pas de plan d'ambiance
