@@ -1,0 +1,45 @@
+{
+  "slug": "sciatic-nerve-branches",
+  "hook": [
+    "THE |SCIATIC|",
+    "|NERVE| SPLITS.",
+    "CAN YOU NAME",
+    "BOTH BRANCHES?"
+  ],
+  "guide": "LABEL THE |FORK|",
+  "steps": [
+    [
+      "Start at the pelvis",
+      "On a diagram, trace the sciatic nerve",
+      "down the back of the thigh."
+    ],
+    [
+      "Follow the split",
+      "Label the two branches ‘tibial’",
+      "and ‘common fibular’."
+    ],
+    [
+      "Spot the synonym",
+      "Your book might say ‘common peroneal’.",
+      "That’s the common fibular nerve."
+    ]
+  ],
+  "end": [
+    "|TWO BRANCHES.|",
+    "THREE LABELS."
+  ],
+  "body": [
+    "Keep your anatomy atlas open. Use",
+    "WeLockIn to block social apps and sites."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.46,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "medical.png"
+}

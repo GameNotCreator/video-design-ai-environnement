@@ -1,0 +1,7 @@
+If you’ve ever sorted a hand of cards between rounds, you might already know insertion sort.
+
+After slotting in the 5, your row reads 3, 5, 6, 8, 9. Draw a 7. Starting on the right, you compare it with 9, 8 and 6. Only 9 and 8 need to move.
+
+Try tracing the same steps in your code editor. Block the sites you keep checking with WeLockIn at welock.in
+
+#ComputerScience #Algorithms #CodingPractice

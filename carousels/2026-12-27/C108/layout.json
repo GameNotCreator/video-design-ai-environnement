@@ -1,0 +1,51 @@
+{
+  "slug": "rail-replacement",
+  "hook": [
+    "BACK TO UNI",
+    "|BY TRAIN?|",
+    "WHY IS THERE",
+    "|A BUS ICON?|"
+  ],
+  "guide": "CHECK |EVERY LEG|",
+  "steps": [
+    [
+      "Look up your travel date",
+      "Check the full route for engineering",
+      "works, even on your usual line."
+    ],
+    [
+      "Find the bus stop",
+      "If there’s a rail replacement bus,",
+      "check where it leaves the station."
+    ],
+    [
+      "Check the last connection",
+      "Allow time to change. Look up a",
+      "later route in case you miss it."
+    ]
+  ],
+  "end": [
+    "|ROUTE SORTED.|",
+    "TIME TO PACK."
+  ],
+  "body": [
+    "Block social apps in WeLockIn while",
+    "you check your journey back to uni."
+  ],
+  "art": [
+    "list",
+    "Travel prep",
+    "TikTok",
+    "Snapchat",
+    "Instagram"
+  ],
+  "style": "list",
+  "detail": 0.47,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "mix.png"
+}

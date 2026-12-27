@@ -1,0 +1,51 @@
+{
+  "slug": "calendar-drag",
+  "hook": [
+    "HOW MANY TIMES",
+    "HAVE YOU MOVED",
+    "|‘REVISE’| TO",
+    "|TOMORROW?|"
+  ],
+  "guide": "|SHRINK| THE TASK",
+  "steps": [
+    [
+      "Open your calendar",
+      "Find the block you keep dragging",
+      "to the next day. Leave it where it is."
+    ],
+    [
+      "Give it a finish line",
+      "Change ‘Revise history’ to ‘List two",
+      "causes of the 1926 General Strike’."
+    ],
+    [
+      "Shut the calendar",
+      "Give it ten minutes on paper. Check",
+      "both causes against your notes."
+    ]
+  ],
+  "end": [
+    "|TEN MINUTES.|",
+    "TWO CAUSES."
+  ],
+  "body": [
+    "Use WeLockIn to block your feeds",
+    "while you tackle that calendar entry."
+  ],
+  "art": [
+    "10:00",
+    "HISTORY REVISION",
+    "Recall",
+    "Write",
+    "Check"
+  ],
+  "style": "timer",
+  "detail": 0.52,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "digital.png"
+}

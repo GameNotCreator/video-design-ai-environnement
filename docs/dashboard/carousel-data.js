@@ -1,5 +1,340 @@
 window.WLI_CAROUSELS = [
   {
+    "id": "C104",
+    "version": 1,
+    "date": "2026-12-27",
+    "brand": "Welockin",
+    "topic": "Repérer un exemple en examen à livre ouvert",
+    "title": "OPEN BOOK. WHERE’S THAT CASE STUDY?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-27/C104/01.jpg",
+      "carousels/2026-12-27/C104/02.jpg",
+      "carousels/2026-12-27/C104/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "You know the case study. You even remember the coffee stain on the page. Where is it?\n\nIf your exam allows your own notes, try a one-page index. Add the topic, the case and the page number. Then test it on a question that asks you to argue the other side. Would you still use the same example?\n\nTime a practice run with WeLockIn at welock.in\n\n#OpenBookExam #JanuaryExams #RevisionTips"
+  },
+  {
+    "id": "C105",
+    "version": 1,
+    "date": "2026-12-27",
+    "brand": "Welockin",
+    "topic": "Vérifier la copie déposée en ligne",
+    "title": "FINAL.PDF OR FINAL2.PDF? WHICH ONE GOES IN?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-27/C105/01.jpg",
+      "carousels/2026-12-27/C105/02.jpg",
+      "carousels/2026-12-27/C105/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "Both files have today’s date. Only one has the bibliography.\n\nOpen the copy you’re about to submit and check the last page. If the portal gives you a preview, make sure the page is there too. Leave time to contact your uni if something looks wrong.\n\nKeep the submission page open and block your feeds with WeLockIn at welock.in\n\n#Coursework #EssayDeadline #UniTips"
+  },
+  {
+    "id": "C106",
+    "version": 1,
+    "date": "2026-12-27",
+    "brand": "Welockin",
+    "topic": "Préparer une question de séminaire",
+    "title": "DID THE READING. WHAT DO I SAY IN THE SEMINAR?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-27/C106/01.jpg",
+      "carousels/2026-12-27/C106/02.jpg",
+      "carousels/2026-12-27/C106/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "“Any thoughts on the reading?” And suddenly the only thing you remember is the colour of the cover.\n\nFind a sentence you’d like to argue with. If a paper makes a claim about all students but only asked first years, bring that page along. What might change once people have had a few years at uni?\n\nSet a ten-minute reading timer with WeLockIn at welock.in\n\n#SeminarPrep #CriticalReading #UKUni"
+  },
+  {
+    "id": "C107",
+    "version": 1,
+    "date": "2026-12-27",
+    "brand": "Welockin",
+    "topic": "Espacer les rappels avant janvier",
+    "title": "GOT IT RIGHT TODAY. WILL IT STICK TILL FRIDAY?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-27/C107/01.jpg",
+      "carousels/2026-12-27/C107/02.jpg",
+      "carousels/2026-12-27/C107/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "Sunday, Tuesday, Friday. One topic gets three goes before the weekend.\n\nOn Sunday, try naming three causes of inflation. On Tuesday, give an example of each. By Friday, mix the topic in with something else so the heading on your notes can’t give the answer away. Check your answers each time.\n\nSchedule the next two sessions in WeLockIn at welock.in\n\n#SpacedPractice #EconomicsStudent #JanuaryRevision"
+  },
+  {
+    "id": "C108",
+    "version": 1,
+    "date": "2026-12-27",
+    "brand": "Welockin",
+    "topic": "Prévoir le trajet de retour à la fac",
+    "title": "BACK TO UNI BY TRAIN? WHY IS THERE A BUS ICON?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-27/C108/01.jpg",
+      "carousels/2026-12-27/C108/02.jpg",
+      "carousels/2026-12-27/C108/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "One train home in December. Two trains and a replacement bus back in January?\n\nCheck your date on National Rail before you pack. If there’s a coach or bus on the route, look up the pick-up point and check how much time you’ve got to change. Have another look on the day you travel.\n\nKeep travel apps handy and block your feeds with WeLockIn at welock.in\n\n#BackToUni #StudentTravel #UniLife"
+  },
+  {
+    "id": "C109",
+    "version": 1,
+    "date": "2026-12-27",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "HOW MANY TIMES HAVE YOU MOVED ‘REVISE’ TO TOMORROW?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-27/C109/01.jpg",
+      "carousels/2026-12-27/C109/02.jpg",
+      "carousels/2026-12-27/C109/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "That revision block has travelled all the way from Monday to Sunday without you opening the book.\n\nBefore you drag it into next week, give it a job you can finish tonight. Try writing down two causes of the 1926 General Strike. Check them against your notes, then tick it off.\n\nTake ten minutes away from your feeds with WeLockIn at welock.in\n\n#SundayReset #RevisionTimetable #JanuaryExams"
+  },
+  {
+    "id": "C110",
+    "version": 1,
+    "date": "2026-12-27",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "YOU ASKED AI FOR A HINT. IT DID THE WHOLE SUM.",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-27/C110/01.jpg",
+      "carousels/2026-12-27/C110/02.jpg",
+      "carousels/2026-12-27/C110/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "It’s easy to follow a solution on screen. Could you do the next one with the chat closed?\n\nFor private practice, if your course allows AI, make up a similar problem and try it on paper first. Ask for one guiding question if you get stuck. Check your working against your course notes, as the chatbot can get it wrong.\n\nBlock the chat site for the next 15 minutes with WeLockIn at welock.in\n\n#MathsRevision #StudySkills #IndependentLearning"
+  },
+  {
+    "id": "C111",
+    "version": 1,
+    "date": "2026-12-27",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "STREAK SAVED. CAN YOU ORDER BREAKFAST IN FRENCH?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-27/C111/01.jpg",
+      "carousels/2026-12-27/C111/02.jpg",
+      "carousels/2026-12-27/C111/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "You’ve kept the little flame going all through Christmas. Now the café’s run out of croissants. What do you say?\n\nTry ordering breakfast in French with your phone face down. Change one item halfway through and see which words you have to look up afterwards.\n\nKeep your dictionary handy and block your socials with WeLockIn at welock.in\n\n#LearnFrench #SpeakingPractice #LanguageLearning"
+  },
+  {
+    "id": "C112",
+    "version": 1,
+    "date": "2026-12-27",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "YOU SOLVED THE TV MURDER. WHAT DID YOU JUST READ?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-27/C112/01.jpg",
+      "carousels/2026-12-27/C112/02.jpg",
+      "carousels/2026-12-27/C112/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "You know the gardener had an alibi. You’ve got no idea what the author of the article was getting at.\n\nIf everyone’s watching telly in the only room with a table, ask for 15 minutes with subtitles on and the volume down. Turn your chair round and try explaining one paragraph in your own words.\n\nKeep the other screen quiet too. Block your socials with WeLockIn at welock.in\n\n#ChristmasBreak #StudyAtHome #UniversityLife"
+  },
+  {
+    "id": "C113",
+    "version": 1,
+    "date": "2026-12-27",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "WHY DOES CHROME KEEP OPENING THAT CAT VIDEO?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-27/C113/01.jpg",
+      "carousels/2026-12-27/C113/02.jpg",
+      "carousels/2026-12-27/C113/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "You came for the reading list. Chrome’s picked up where you left off with a cat trying to get out of a cardboard box.\n\nOn your own computer, go to Chrome Settings and choose On startup. Set it to open a specific page, then add the link to your course. Give it a test next time you launch Chrome.\n\nKeep the reading list open and block video sites across your devices with WeLockIn at welock.in\n\n#ChromeTips #StudySetup #DigitalDistractions"
+  },
+  {
+    "id": "C114",
+    "version": 1,
+    "date": "2026-12-27",
+    "brand": "Welockin3",
+    "topic": "Physique · Transfert thermique",
+    "title": "BOTH SPOONS ARE AT 18°C. WHY DOES STEEL FEEL COLDER?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-27/C114/01.jpg",
+      "carousels/2026-12-27/C114/02.jpg",
+      "carousels/2026-12-27/C114/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Standing barefoot on the kitchen tiles this morning probably told you more about heat transfer than you bargained for.\n\nA rug and a tile can both be at 18°C. The tile draws heat from your warmer feet faster, so it feels colder. Same reason you’d pick the wooden spoon over the steel one in a chilly drawer.\n\nGive a mate one minute to explain it over breakfast with WeLockIn at welock.in\n\n#PhysicsRevision #HeatTransfer #UniLife"
+  },
+  {
+    "id": "C115",
+    "version": 1,
+    "date": "2026-12-27",
+    "brand": "Welockin3",
+    "topic": "Informatique · Tri par insertion",
+    "title": "3, 6, 8, 9. YOU DRAW A 5. HOW MANY SHIFT RIGHT?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-27/C115/01.jpg",
+      "carousels/2026-12-27/C115/02.jpg",
+      "carousels/2026-12-27/C115/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "If you’ve ever sorted a hand of cards between rounds, you might already know insertion sort.\n\nAfter slotting in the 5, your row reads 3, 5, 6, 8, 9. Draw a 7. Starting on the right, you compare it with 9, 8 and 6. Only 9 and 8 need to move.\n\nTry tracing the same steps in your code editor. Block the sites you keep checking with WeLockIn at welock.in\n\n#ComputerScience #Algorithms #CodingPractice"
+  },
+  {
+    "id": "C116",
+    "version": 1,
+    "date": "2026-12-27",
+    "brand": "Welockin3",
+    "topic": "Génie mécanique · Poulie fixe",
+    "title": "ONE PULLEY. HALF THE PULL? LOOK AGAIN.",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-27/C116/01.jpg",
+      "carousels/2026-12-27/C116/02.jpg",
+      "carousels/2026-12-27/C116/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "There are two lengths of rope in the photo. Only one of them holds up the weight.\n\nA single fixed pulley lets you pull down to lift something up. In an ideal system, lifting a 20 N load by 30 cm at steady speed takes a 20 N pull over 30 cm. That’s 6 joules of work.\n\nDraw a second pulley that moves with the load. Can you get two strands to support it? Block your usual distractions with WeLockIn at welock.in\n\n#MechanicalEngineering #PhysicsRevision #SimpleMachines"
+  },
+  {
+    "id": "C117",
+    "version": 1,
+    "date": "2026-12-27",
+    "brand": "Welockin3",
+    "topic": "Maths · Dénombrement",
+    "title": "6 MATES. ONE HANDSHAKE PER PAIR. 15 OR 30?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-27/C117/01.jpg",
+      "carousels/2026-12-27/C117/02.jpg",
+      "carousels/2026-12-27/C117/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Six mates from school meet up over the holidays. Everyone shakes hands once with everyone else. Then the one who missed the bus turns up.\n\nThe first six made 15 pairs. The new arrival adds six handshakes, one with each person already there. That brings you to 21.\n\nTry it with eight people before the WeLockIn timer runs out. Set yours at welock.in\n\n#DiscreteMaths #Combinatorics #MathsPuzzle"
+  },
+  {
+    "id": "C118",
+    "version": 1,
+    "date": "2026-12-27",
+    "brand": "Welockin3",
+    "topic": "Physique · Pendule simple",
+    "title": "A HEAVIER PENDULUM BOB. WILL IT SWING FASTER?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-27/C118/01.jpg",
+      "carousels/2026-12-27/C118/02.jpg",
+      "carousels/2026-12-27/C118/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "A heavier bob gets a stronger pull from gravity. It also takes more force to accelerate. In a simple pendulum those two effects cancel.\n\nTo double the time for one small swing out and back, try four times the length. Measure from the pivot to the centre of the bob. A 25 cm pendulum takes roughly a second per cycle. A metre takes about two.\n\nRun the comparison with your feeds blocked in WeLockIn at welock.in\n\n#PhysicsStudent #Oscillations #LabSkills"
+  },
+  {
+    "id": "C119",
+    "version": 1,
+    "date": "2026-12-27",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "PULL DOWN. WHY DO THE BALLOONS INFLATE?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-27/C119/01.jpg",
+      "carousels/2026-12-27/C119/02.jpg",
+      "carousels/2026-12-27/C119/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Where does the air inside the balloons come from?\n\nTrace the tube to the outside of the jar. Pulling the rubber sheet down lowers the pressure around the balloons, so air flows into them through the tube. Push the sheet back up and air flows out again.\n\nTry explaining both directions to a coursemate on a shared WeLockIn timer at welock.in.\n\n#RespiratoryPhysiology #MedSchoolUK #StudyBuddy"
+  },
+  {
+    "id": "C120",
+    "version": 1,
+    "date": "2026-12-27",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "THE SCIATIC NERVE SPLITS. CAN YOU NAME BOTH BRANCHES?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-27/C120/01.jpg",
+      "carousels/2026-12-27/C120/02.jpg",
+      "carousels/2026-12-27/C120/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Your lecturer says ‘common fibular’. Your flashcard says ‘common peroneal’. Have you missed a branch?\n\nThose are two names for the same nerve. Draw a fork with the sciatic nerve at the top. Put both names on one branch and the tibial nerve on the other.\n\nBlock your feeds on your iPhone and laptop with WeLockIn at welock.in.\n\n#Neuroanatomy #LowerLimb #MedStudent #AnatomyRevision"
+  },
+  {
+    "id": "C121",
+    "version": 1,
+    "date": "2026-12-27",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "NO BLOOD VESSELS. WHAT FEEDS THE EPIDERMIS?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-27/C121/01.jpg",
+      "carousels/2026-12-27/C121/02.jpg",
+      "carousels/2026-12-27/C121/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "How far up your skin diagram should the capillary go?\n\nStop at the boundary between the dermis and the epidermis. Draw the capillary on the dermal side, then use a dotted arrow to show nutrients diffusing across to the living cells above.\n\nChoose which apps to block while you sketch with WeLockIn at welock.in.\n\n#SkinHistology #Anatomy #MedSchoolUK"
+  },
+  {
+    "id": "C122",
+    "version": 1,
+    "date": "2026-12-27",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "RISK FALLS FROM 9% TO 8%. IS THAT A 1% DROP?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-27/C122/01.jpg",
+      "carousels/2026-12-27/C122/02.jpg",
+      "carousels/2026-12-27/C122/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "One percentage point or about 11%? Both describe the same change.\n\nImagine a trial with 100 people in each group. Each counter represents one person who had the outcome. Nine in one group, eight in the other. The absolute difference is one in 100. Relative to the first group, that’s one in nine.\n\nNow try 4% to 2%. The absolute drop is two percentage points and the relative drop is 50%.\n\nKeep your calculator handy and block distracting sites with WeLockIn at welock.in.\n\n#MedicalStatistics #EvidenceBasedMedicine #MedStudent"
+  },
+  {
+    "id": "C123",
+    "version": 1,
+    "date": "2026-12-27",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "NO NAMES IN YOUR PLACEMENT REFLECTION. ENOUGH?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-27/C123/01.jpg",
+      "carousels/2026-12-27/C123/02.jpg",
+      "carousels/2026-12-27/C123/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "On the train home from placement, the only line you need in your notebook is a question. “What would I do differently?” Save your answer for somewhere private.\n\nLeaving out names is a start. Could someone still work out who you mean from a combination of details? Keep the focus on what you learnt and what you’ll do next.\n\nSchedule a quiet five minutes at home with WeLockIn at welock.in.\n\n#ClinicalPlacement #ReflectivePractice #MedSchoolUK #MedicalEducation"
+  },
+  {
     "id": "C084",
     "version": 1,
     "date": "2026-12-26",

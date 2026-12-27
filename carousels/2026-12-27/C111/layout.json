@@ -1,0 +1,51 @@
+{
+  "slug": "streak-to-speech",
+  "hook": [
+    "|STREAK SAVED.|",
+    "CAN YOU ORDER",
+    "|BREAKFAST|",
+    "IN FRENCH?"
+  ],
+  "guide": "SAY IT |OFF SCREEN|",
+  "steps": [
+    [
+      "Pick a phrase",
+      "Find ‘I’d like’ in your French notes.",
+      "Say it with your usual breakfast."
+    ],
+    [
+      "Turn the phone over",
+      "Picture the café counter. Order a",
+      "croissant and a hot chocolate aloud."
+    ],
+    [
+      "They’re out of croissants",
+      "Ask for toast instead. Check the",
+      "words you needed in your phrasebook."
+    ]
+  ],
+  "end": [
+    "|SCREEN DOWN.|",
+    "SPEAK UP."
+  ],
+  "body": [
+    "Block your socials with WeLockIn",
+    "while you practise ordering aloud."
+  ],
+  "art": [
+    "list",
+    "Speaking time",
+    "Instagram",
+    "Snapchat",
+    "TikTok"
+  ],
+  "style": "list",
+  "detail": 0.51,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "digital.png"
+}

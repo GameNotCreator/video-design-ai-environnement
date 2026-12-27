@@ -1,0 +1,51 @@
+{
+  "slug": "steel-wood-spoons",
+  "hook": [
+    "BOTH SPOONS",
+    "ARE AT 18°C.",
+    "|WHY DOES STEEL|",
+    "|FEEL COLDER?|"
+  ],
+  "guide": "FOLLOW |THE HEAT|",
+  "steps": [
+    [
+      "Start at room temperature",
+      "A steel spoon and a wooden spoon",
+      "have sat in the same drawer all night."
+    ],
+    [
+      "Trace the heat flow",
+      "Your fingers are warmer than 18°C.",
+      "Heat flows from your skin into each spoon."
+    ],
+    [
+      "Compare the rates",
+      "Steel draws heat away faster than wood.",
+      "Your skin cools faster, so it feels colder."
+    ]
+  ],
+  "end": [
+    "NOW TRY",
+    "|TILE AND RUG.|"
+  ],
+  "body": [
+    "Start a shared WeLockIn session. Give",
+    "a mate a minute to explain the difference."
+  ],
+  "art": [
+    "01:00",
+    "KITCHEN PHYSICS",
+    "Predict",
+    "Touch",
+    "Explain"
+  ],
+  "style": "timer",
+  "detail": 0.65,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "science.png"
+}

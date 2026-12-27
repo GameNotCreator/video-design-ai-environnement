@@ -1,0 +1,50 @@
+{
+  "slug": "fixed-pulley-tension",
+  "hook": [
+    "ONE PULLEY.",
+    "|HALF THE PULL?|",
+    "LOOK AGAIN."
+  ],
+  "guide": "CHECK |THE SUPPORT|",
+  "steps": [
+    [
+      "Find the axle",
+      "The wheel turns but its axle stays",
+      "fixed to the stand. It’s a fixed pulley."
+    ],
+    [
+      "Count the strands",
+      "Only one strand supports the load.",
+      "Imagine a 20 N weight hanging at rest."
+    ],
+    [
+      "Balance the forces",
+      "An ideal pulley keeps the tension equal",
+      "on both sides. You still need a 20 N pull."
+    ]
+  ],
+  "end": [
+    "|PULL DOWN.|",
+    "LOAD GOES UP."
+  ],
+  "body": [
+    "Save a mechanics blocklist in WeLockIn",
+    "and sketch the forces on the load."
+  ],
+  "art": [
+    "list",
+    "PULLEY PRACTICE",
+    "Social feeds",
+    "Games",
+    "Group chats"
+  ],
+  "style": "list",
+  "detail": 0.45,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "science.png"
+}

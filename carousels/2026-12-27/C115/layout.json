@@ -1,0 +1,45 @@
+{
+  "slug": "insertion-sort-cards",
+  "hook": [
+    "3, 6, 8, 9.",
+    "YOU DRAW A 5.",
+    "|HOW MANY|",
+    "|SHIFT RIGHT?|"
+  ],
+  "guide": "TRY |INSERTION SORT|",
+  "steps": [
+    [
+      "Lay out the sorted row",
+      "Put 3, 6, 8 and 9 in order. Leave",
+      "one empty space to the right of 9."
+    ],
+    [
+      "Compare from the right",
+      "Move 9 one place right. Now shift 8",
+      "and then 6. All three are bigger than 5."
+    ],
+    [
+      "Stop when you reach 3",
+      "Slip 5 into the gap after 3. You made",
+      "four comparisons and three shifts."
+    ]
+  ],
+  "end": [
+    "|DRAW A 7.|",
+    "HOW MANY NOW?"
+  ],
+  "body": [
+    "Keep your code editor open. WeLockIn",
+    "can block feeds on your phone and laptop."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.5,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "science.png"
+}

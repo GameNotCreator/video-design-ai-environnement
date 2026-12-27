@@ -1,0 +1,45 @@
+{
+  "slug": "pendulum-bob-mass",
+  "hook": [
+    "A HEAVIER",
+    "|PENDULUM BOB.|",
+    "WILL IT SWING",
+    "|FASTER?|"
+  ],
+  "guide": "TIME |TEN SWINGS|",
+  "steps": [
+    [
+      "Start with a 50 g bob",
+      "Use a simple pendulum. Release it",
+      "from 5° and time ten full cycles."
+    ],
+    [
+      "Swap it for 100 g",
+      "Keep the same angle and the same",
+      "distance from pivot to bob centre."
+    ],
+    [
+      "Compare the times",
+      "Expect almost identical times. In the",
+      "ideal model, the bob’s mass cancels out."
+    ]
+  ],
+  "end": [
+    "|WHAT IF|",
+    "IT’S LONGER?"
+  ],
+  "body": [
+    "Block social apps in WeLockIn. Keep",
+    "your stopwatch handy for round two."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.56,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "mix.png"
+}

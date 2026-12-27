@@ -1,0 +1,50 @@
+{
+  "slug": "open-book-index",
+  "hook": [
+    "|OPEN BOOK.|",
+    "WHERE’S THAT",
+    "|CASE STUDY?|"
+  ],
+  "guide": "BUILD A |QUICK INDEX|",
+  "steps": [
+    [
+      "Check what you can take",
+      "Read the exam rules. Are your own",
+      "notes and a paper index allowed?"
+    ],
+    [
+      "Give each example a label",
+      "Try ‘Rent controls, Berlin, page 14’.",
+      "Keep the list at the front."
+    ],
+    [
+      "Put it to the test",
+      "Pick a practice question. Can you",
+      "find a case and explain why it fits?"
+    ]
+  ],
+  "end": [
+    "|FIND THE CASE.|",
+    "MAKE YOUR POINT."
+  ],
+  "body": [
+    "Set a timer in WeLockIn and practise",
+    "using your index on a past paper."
+  ],
+  "art": [
+    "10:00",
+    "OPEN BOOK",
+    "Find",
+    "Read",
+    "Apply"
+  ],
+  "style": "timer",
+  "detail": 0.48,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "official.png"
+}

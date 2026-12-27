@@ -1,0 +1,50 @@
+{
+  "slug": "seminar-question",
+  "hook": [
+    "DID THE READING.",
+    "|WHAT DO I SAY|",
+    "|IN THE SEMINAR?|"
+  ],
+  "guide": "BRING |ONE QUESTION|",
+  "steps": [
+    [
+      "Pick a claim you doubt",
+      "What does the author think the",
+      "study tells us about students?"
+    ],
+    [
+      "Check who took part",
+      "Did they only ask first years?",
+      "Mark the page with the sample."
+    ],
+    [
+      "Ask about the gap",
+      "‘Would we get the same answer",
+      "from students in their final year?’"
+    ]
+  ],
+  "end": [
+    "|ONE PAGE.|",
+    "ONE QUESTION."
+  ],
+  "body": [
+    "Give yourself ten minutes in WeLockIn",
+    "to turn a doubt into a talking point."
+  ],
+  "art": [
+    "10:00",
+    "SEMINAR PREP",
+    "Read",
+    "Check",
+    "Ask"
+  ],
+  "style": "timer",
+  "detail": 0.38,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "official.png"
+}

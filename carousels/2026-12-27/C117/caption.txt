@@ -1,0 +1,7 @@
+Six mates from school meet up over the holidays. Everyone shakes hands once with everyone else. Then the one who missed the bus turns up.
+
+The first six made 15 pairs. The new arrival adds six handshakes, one with each person already there. That brings you to 21.
+
+Try it with eight people before the WeLockIn timer runs out. Set yours at welock.in
+
+#DiscreteMaths #Combinatorics #MathsPuzzle

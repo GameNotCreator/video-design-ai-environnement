@@ -1,0 +1,7 @@
+A heavier bob gets a stronger pull from gravity. It also takes more force to accelerate. In a simple pendulum those two effects cancel.
+
+To double the time for one small swing out and back, try four times the length. Measure from the pivot to the centre of the bob. A 25 cm pendulum takes roughly a second per cycle. A metre takes about two.
+
+Run the comparison with your feeds blocked in WeLockIn at welock.in
+
+#PhysicsStudent #Oscillations #LabSkills

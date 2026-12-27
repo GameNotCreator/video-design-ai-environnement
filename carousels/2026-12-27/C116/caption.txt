@@ -1,0 +1,7 @@
+There are two lengths of rope in the photo. Only one of them holds up the weight.
+
+A single fixed pulley lets you pull down to lift something up. In an ideal system, lifting a 20 N load by 30 cm at steady speed takes a 20 N pull over 30 cm. That’s 6 joules of work.
+
+Draw a second pulley that moves with the load. Can you get two strands to support it? Block your usual distractions with WeLockIn at welock.in
+
+#MechanicalEngineering #PhysicsRevision #SimpleMachines

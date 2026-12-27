@@ -1,0 +1,47 @@
+{
+  "slug": "space-recall",
+  "hook": [
+    "GOT IT RIGHT",
+    "|TODAY.|",
+    "WILL IT STICK",
+    "|TILL FRIDAY?|"
+  ],
+  "guide": "SPACE OUT |THE TESTS|",
+  "steps": [
+    [
+      "Start on Sunday",
+      "Close your notes. Name three causes",
+      "of inflation, then check each one."
+    ],
+    [
+      "Try again on Tuesday",
+      "Can you give a different example",
+      "for each cause without looking?"
+    ],
+    [
+      "Keep Friday for a mix",
+      "Add a question on unemployment.",
+      "Bring back any causes you missed."
+    ]
+  ],
+  "end": [
+    "|SAME TOPIC.|",
+    "A FEW DAYS ON."
+  ],
+  "body": [
+    "Schedule short sessions in WeLockIn",
+    "to come back to the tricky bits."
+  ],
+  "art": [
+    "devices"
+  ],
+  "style": "devices",
+  "detail": 0.27,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "official.png"
+}

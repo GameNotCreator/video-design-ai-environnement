@@ -1,0 +1,51 @@
+{
+  "slug": "bell-jar-ventilation",
+  "hook": [
+    "|PULL DOWN.|",
+    "WHY DO THE",
+    "|BALLOONS|",
+    "INFLATE?"
+  ],
+  "guide": "INSIDE THE |LUNG MODEL|",
+  "steps": [
+    [
+      "Find the diaphragm",
+      "In the bell jar model, the rubber",
+      "sheet at the base plays this part."
+    ],
+    [
+      "Pull the sheet down",
+      "That gives the air around the balloons",
+      "more space. Its pressure falls."
+    ],
+    [
+      "Follow the air",
+      "Air flows in through the tube and",
+      "the balloons expand."
+    ]
+  ],
+  "end": [
+    "|PUSH IT UP.|",
+    "WHAT CHANGES?"
+  ],
+  "body": [
+    "Share a WeLockIn timer with a mate.",
+    "Take turns explaining each movement."
+  ],
+  "art": [
+    "03:00",
+    "BREATHING MODEL",
+    "Predict",
+    "Watch",
+    "Explain"
+  ],
+  "style": "timer",
+  "detail": 0.44,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "medical.png"
+}

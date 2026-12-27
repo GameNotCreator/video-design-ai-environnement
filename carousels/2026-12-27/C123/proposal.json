@@ -1,0 +1,16 @@
+{
+  "id": "C123",
+  "brand": "Welockin4",
+  "version": 1,
+  "date": "2026-12-27",
+  "topic": "Médecine",
+  "title": "NO NAMES IN YOUR PLACEMENT REFLECTION. ENOUGH?",
+  "status": "pending",
+  "images": [
+    "carousels/2026-12-27/C123/01.jpg",
+    "carousels/2026-12-27/C123/02.jpg",
+    "carousels/2026-12-27/C123/03.jpg"
+  ],
+  "aiGenerated": true,
+  "distribution": "automatic"
+}

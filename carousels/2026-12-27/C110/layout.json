@@ -1,0 +1,51 @@
+{
+  "slug": "one-hint-only",
+  "hook": [
+    "YOU ASKED AI",
+    "FOR |A HINT.|",
+    "IT DID THE",
+    "|WHOLE SUM.|"
+  ],
+  "guide": "ASK FOR |ONE CLUE|",
+  "steps": [
+    [
+      "Have a go on paper",
+      "Make up a practice sum. Circle the",
+      "step where you get stuck."
+    ],
+    [
+      "Ask for a question",
+      "If your course allows AI, try ‘Ask me",
+      "one guiding question, then stop.’"
+    ],
+    [
+      "Close the chat",
+      "Finish on paper. Check your method",
+      "against an example from your notes."
+    ]
+  ],
+  "end": [
+    "|ONE CLUE.|",
+    "YOUR WORKING."
+  ],
+  "body": [
+    "Block the chatbot site with WeLockIn",
+    "while you try the next sum on your own."
+  ],
+  "art": [
+    "15:00",
+    "SOLO PRACTICE",
+    "Try",
+    "Solve",
+    "Check"
+  ],
+  "style": "timer",
+  "detail": 0.49,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "digital.png"
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "epidermis-diffusion",
+  "hook": [
+    "NO BLOOD",
+    "VESSELS.",
+    "|WHAT FEEDS|",
+    "|THE EPIDERMIS?|"
+  ],
+  "guide": "DRAW THE |BOUNDARY|",
+  "steps": [
+    [
+      "Start with two layers",
+      "Draw a wavy line. Put ‘epidermis’",
+      "above it and ‘dermis’ below it."
+    ],
+    [
+      "Place a capillary",
+      "Draw it in the dermis. The epidermis",
+      "has no blood vessels of its own."
+    ],
+    [
+      "Add an arrow upwards",
+      "Nutrients reach living cells in the",
+      "epidermis by diffusion from below."
+    ]
+  ],
+  "end": [
+    "|HIDE THE KEY.|",
+    "DRAW IT AGAIN."
+  ],
+  "body": [
+    "Save a WeLockIn blocklist for the apps",
+    "you check between revision sketches."
+  ],
+  "art": [
+    "list",
+    "Skin histology",
+    "Instagram",
+    "Snapchat",
+    "Reddit"
+  ],
+  "style": "list",
+  "detail": 0.43,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "medical.png"
+}

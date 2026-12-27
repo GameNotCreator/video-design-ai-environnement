@@ -1,0 +1,51 @@
+{
+  "slug": "submission-copy",
+  "hook": [
+    "|FINAL.PDF|",
+    "OR |FINAL2.PDF?|",
+    "WHICH ONE",
+    "GOES IN?"
+  ],
+  "guide": "CHECK THE |UPLOAD|",
+  "steps": [
+    [
+      "Open the file you picked",
+      "Look for the last edit you made.",
+      "Is the new conclusion there?"
+    ],
+    [
+      "Check the submission page",
+      "Match the module and assignment.",
+      "Check the file type and deadline."
+    ],
+    [
+      "Get confirmation",
+      "Submit early. Save your receipt and",
+      "check the uploaded copy if you can."
+    ]
+  ],
+  "end": [
+    "|RIGHT FILE.|",
+    "RECEIPT SAVED."
+  ],
+  "body": [
+    "Block your feeds with WeLockIn while",
+    "you check the file and submit it."
+  ],
+  "art": [
+    "list",
+    "Hand-in",
+    "Instagram",
+    "Reddit",
+    "TikTok"
+  ],
+  "style": "list",
+  "detail": 0.41,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "official.png"
+}

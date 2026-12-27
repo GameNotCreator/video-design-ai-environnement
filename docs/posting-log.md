@@ -1247,3 +1247,35 @@ Les posts du 25/12 sont dans la section « 25/12 (18:07) » ci-dessus.
 - video-160 (24/12 09:00, TikTok 7722777980581252391) et video-166 (25/12 10:00, TikTok 7723164630012546310) ne sont plus dans la liste
   publique de leur compte TikTok ni dans les stats de Metricool, qui les dit pourtant publiés : à vérifier dans l'appli.
 - Le TikTok de Welockin s'appelle maintenant @welock.in (vu le 26/12).
+
+### 27/12/2026 · Diaporamas de 18 h
+
+Les trois nouveaux envois utilisent les JPEG ordonnés du commit `839ccf2de862b5118af7d083eda81d32bd7950c9`. C036, C046 et C056 v1 sont des créations de la réserve du 24, en diffusion automatique et sans décision individuelle. Les vingt nouveautés C104 à C123 constituent le lot du 27. Aucun nouveau ticket de validation.
+
+Les lignes Welockin ci-dessous identifient dans le calendrier les quatre réservations du 25 décembre, relues sans aucune intervention. Les deux premières conservent leurs légendes historiques. Le refus de C022 v1 reste en vigueur.
+
+| Date à Zurich | Marque | Carrousel | Réseau | Identifiant Metricool | État lors du contrôle |
+|---|---|---|---|---|---|
+| 26/12/2026 18:00 | Welockin | C021 v1 | Facebook | [485769698](https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8139544462109029319) | Publié |
+| 26/12/2026 18:00 | Welockin | C021 v1 | Instagram | [485769698](https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8139544462109029319) | Publié |
+| 26/12/2026 18:00 | Welockin | C021 v1 | TikTok | [485769698](https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8139544462109029319) | Publié |
+| 27/12/2026 18:00 | Welockin | C022 v2 | Facebook | [485769751](https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=5694616264314867504) | Déjà programmé, protégé |
+| 27/12/2026 18:00 | Welockin | C022 v2 | Instagram | [485769751](https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=5694616264314867504) | Déjà programmé, protégé |
+| 27/12/2026 18:00 | Welockin | C022 v2 | TikTok | [485769751](https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=5694616264314867504) | Déjà programmé, protégé |
+| 27/12/2026 18:00 | Welockin2 | C036 v1 | Instagram | [487819505](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=5344524976177693748) | Programmé |
+| 27/12/2026 18:00 | Welockin2 | C036 v1 | TikTok | [487819505](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=5344524976177693748) | Programmé |
+| 27/12/2026 18:00 | Welockin3 | C046 v1 | Instagram | [487819797](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=1539676360113671684) | Programmé |
+| 27/12/2026 18:00 | Welockin3 | C046 v1 | TikTok | [487819797](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=1539676360113671684) | Programmé |
+| 27/12/2026 18:00 | Welockin4 | C056 v1 | Instagram | [487819930](https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=-2948105278225824283) | Programmé |
+| 28/12/2026 18:00 | Welockin | C002 v1 | Facebook | [485770288](https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8622434627142138134) | Déjà programmé, protégé |
+| 28/12/2026 18:00 | Welockin | C002 v1 | Instagram | [485770288](https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8622434627142138134) | Déjà programmé, protégé |
+| 28/12/2026 18:00 | Welockin | C002 v1 | TikTok | [485770288](https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8622434627142138134) | Déjà programmé, protégé |
+| 29/12/2026 18:00 | Welockin | C005 v1 | Facebook | [485770365](https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-5636491013005229266) | Déjà programmé, protégé |
+| 29/12/2026 18:00 | Welockin | C005 v1 | Instagram | [485770365](https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-5636491013005229266) | Déjà programmé, protégé |
+| 29/12/2026 18:00 | Welockin | C005 v1 | TikTok | [485770365](https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-5636491013005229266) | Déjà programmé, protégé |
+
+Le contrôle des envois du jour confirme un diaporama par marque sur huit destinations. Les vidéos des comptes secondaires sont prévues à 10 h les 27 et 28. Le 28 à 18 h, seul le compte officiel est déjà réservé. Aucun déplacement ni rattrapage.
+
+Pour les trois nouveaux envois, les légendes relues correspondent au texte source et le label Instagram facultatif reste désactivé. Sur C036 et C046, les contrôles avant et après envoi confirment la promotion de la marque, `autoPublish=true` et `autoAddMusic=true`. Ambiances recherchées pour la lecture, réveil en douceur sur C036 et rythme discret sur C046. Navigateur indisponible, musique en mode automatique. C022 v2 conserve aussi la musique automatique.
+
+Le 26 à 18 h, Metricool indique une publication sur les huit destinations pour C021 v1, C035 v1, C045 v1 et C055 v1. Les trois publications TikTok ont les identifiants publics 7723660291078098209, 7723661160377011463 et 7723661231847968007. Le proxy a refusé l’accès aux métadonnées publiques des comptes (HTTP 403). Les titres, artistes et ambiances restent non vérifiés.

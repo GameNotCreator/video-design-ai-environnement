@@ -1,0 +1,51 @@
+{
+  "slug": "anonymous-reflection",
+  "hook": [
+    "|NO NAMES| IN",
+    "YOUR PLACEMENT",
+    "REFLECTION.",
+    "|ENOUGH?|"
+  ],
+  "guide": "CHECK FOR |CLUES|",
+  "steps": [
+    [
+      "Think beyond names",
+      "An exact date, a ward and a rare",
+      "detail could identify someone."
+    ],
+    [
+      "Focus on your own learning",
+      "Try a line about your own habits.",
+      "‘I rushed through my introduction.’"
+    ],
+    [
+      "Plan one change",
+      "‘Next time I’ll pause after saying",
+      "who I am and why I’m there.’"
+    ]
+  ],
+  "end": [
+    "|HOME NOW?|",
+    "WRITE IN PEACE."
+  ],
+  "body": [
+    "Set aside five minutes in WeLockIn.",
+    "Block social apps while you reflect."
+  ],
+  "art": [
+    "05:00",
+    "REFLECTION",
+    "Think",
+    "Write",
+    "Review"
+  ],
+  "style": "timer",
+  "detail": 0.42,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "mix.png"
+}

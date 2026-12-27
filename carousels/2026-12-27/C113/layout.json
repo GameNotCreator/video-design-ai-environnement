@@ -1,0 +1,45 @@
+{
+  "slug": "chrome-startup",
+  "hook": [
+    "WHY DOES",
+    "|CHROME| KEEP",
+    "OPENING THAT",
+    "|CAT VIDEO?|"
+  ],
+  "guide": "CHOOSE |PAGE ONE|",
+  "steps": [
+    [
+      "Open Chrome on a computer",
+      "In your own profile, click the three",
+      "dots, then Settings."
+    ],
+    [
+      "Find On startup",
+      "Choose ‘Open a specific page or set",
+      "of pages’. Click ‘Add a new page’."
+    ],
+    [
+      "Add your course page",
+      "Paste the link and click Add. Quit",
+      "Chrome and reopen it to check."
+    ]
+  ],
+  "end": [
+    "|COURSE FIRST.|",
+    "CATS LATER."
+  ],
+  "body": [
+    "Use WeLockIn to block video sites",
+    "on your computer and iPhone."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.52,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "mix.png"
+}

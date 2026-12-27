@@ -1,0 +1,51 @@
+{
+  "slug": "count-handshake-pairs",
+  "hook": [
+    "6 MATES.",
+    "ONE HANDSHAKE",
+    "PER PAIR.",
+    "|15 OR 30?|"
+  ],
+  "guide": "COUNT |EACH PAIR ONCE|",
+  "steps": [
+    [
+      "Draw six dots",
+      "Each dot is one person. Connect the",
+      "first person to the other five."
+    ],
+    [
+      "Move to the next dot",
+      "One line is already there. Add four",
+      "new lines, then three, then two, then one."
+    ],
+    [
+      "Check your total",
+      "5 + 4 + 3 + 2 + 1 makes 15. Counting",
+      "six lots of five counts each pair twice."
+    ]
+  ],
+  "end": [
+    "ONE MATE",
+    "|ARRIVES LATE.|"
+  ],
+  "body": [
+    "Set a two-minute timer in WeLockIn.",
+    "How many extra lines will you need?"
+  ],
+  "art": [
+    "02:00",
+    "SEVEN FRIENDS",
+    "Draw",
+    "Join",
+    "Count"
+  ],
+  "style": "timer",
+  "detail": 0.43,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "science.png"
+}

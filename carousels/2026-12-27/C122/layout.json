@@ -1,0 +1,45 @@
+{
+  "slug": "absolute-relative-risk",
+  "hook": [
+    "RISK FALLS",
+    "FROM |9% TO 8%.|",
+    "IS THAT A",
+    "|1% DROP?|"
+  ],
+  "guide": "ONE DROP, |TWO ANSWERS|",
+  "steps": [
+    [
+      "Count the events",
+      "Each group has 100 people. Count",
+      "nine red counters and eight white."
+    ],
+    [
+      "Find the absolute drop",
+      "Take 8% away from 9%. The gap",
+      "is one percentage point."
+    ],
+    [
+      "Find the relative drop",
+      "Divide the drop by the starting risk.",
+      "One ninth is about 11%."
+    ]
+  ],
+  "end": [
+    "|TRY 4% TO 2%.|",
+    "SAME METHOD."
+  ],
+  "body": [
+    "Block distracting sites with WeLockIn",
+    "while you work out both figures."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.6,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "medical.png"
+}
