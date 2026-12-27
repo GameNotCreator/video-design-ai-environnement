@@ -12,6 +12,15 @@ Limites : petits volumes (quelques centaines de vues), une vidéo par concept. C
 des lois. Une vidéo de moins de 48 h n'est pas encore jugée (video-17, video-22 au 25/11). Les chiffres YouTube de
 Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
 
+## Bilan de la semaine du 21 au 27/12 (rapport : `docs/reports/2026-12-27-semaine.md`)
+
+- TikTok @welock.in : 10 vidéos, médiane 724 (249 la semaine d'avant) ; le diaporama C021 fait 774.
+- Percées organiques, toutes du format B et sur les marques secondaires : video-134 1 611, video-117 1 396, video-115 1 370, video-138 1 296,
+  video-137 1 032.
+- video-195 (campagne Meta) : 11 245 vues sur Instagram et +52 abonnés, portée surtout par la pub (75,8 % de zappeurs).
+- Cadence : à 48 h, une vidéo par jour ne donne pas plus de vues par vidéo (video-170, video-181) ; à trancher au 31/12 avec 5 jours de données.
+- 7 scripts ajoutés au backlog (n° 126 à 132), format B d'abord pour Welockin4.
+
 ## Analyse du 27/12 (12:50) : à 48 h, poster moins ne donne pas plus de vues par vidéo ; le premier diaporama du compte principal fait autant qu'une vidéo
 
 - **Rythme d'une vidéo par jour** (depuis le 25/12) : à 48 h, les deux premières vidéos jugées font comme celles du rythme à trois par jour.
