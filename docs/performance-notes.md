@@ -1,6 +1,6 @@
 # Ce qui marche — stats réelles et règles qui en découlent
 
-Mise à jour : **2026-12-26** (analyse du jour ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
+Mise à jour : **2026-12-27** (analyse du jour ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
 - **stats privées Windsor.ai** (TikTok Studio + YouTube Studio : rétention seconde par seconde, pays, sources de
   trafic) → `docs/stats/2026-11-25/windsor_*.csv`, procédure `docs/stats/windsor.md` ;
 - stats publiques (`python3 tools/stats.py`) → `docs/stats/2026-11-25/youtube.csv`, `tiktok.csv`.
@@ -11,6 +11,24 @@ Instagram `mystudy.skills`, Facebook `Welockin` (Instagram et Facebook : reliés
 Limites : petits volumes (quelques centaines de vues), une vidéo par concept. Ce sont des tendances à confirmer, pas
 des lois. Une vidéo de moins de 48 h n'est pas encore jugée (video-17, video-22 au 25/11). Les chiffres YouTube de
 Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
+
+## Analyse du 27/12 (12:50) : à 48 h, poster moins ne donne pas plus de vues par vidéo ; le premier diaporama du compte principal fait autant qu'une vidéo
+
+- **Rythme d'une vidéo par jour** (depuis le 25/12) : à 48 h, les deux premières vidéos jugées font comme celles du rythme à trois par jour.
+  video-170 (Welockin3, TikTok) 397 à 51 h, contre 338 à 462 pour les vidéos des 23–24/12 ; video-181 (Welockin4, Instagram) 130, contre
+  101 à 130. Moins de posts ne donne donc pas, pour l'instant, plus de vues par post : chaque marque secondaire fait environ trois fois moins
+  de vues par jour. Welockin2 : video-166 fait 29 sur Instagram (contre 112 à 117) et reste absente de TikTok. À confirmer demain avec les
+  vidéos du 26/12 (video-179, video-180, video-154 v3).
+- **Compte principal** : video-168 (26/12 10:00) 791 vues sur TikTok à 27 h, en haut de la fourchette des vidéos des 21–24/12 (661 à 768) ;
+  Instagram officiel 156 (76 % de zappeurs), YouTube 19, Facebook 2. La video-195 plafonne à 11 245 sur Instagram (+55 en 24 h) : la
+  poussée est finie.
+- **Diaporamas** : le premier du compte principal (C021, 26/12 18:00) fait 778 vues sur TikTok en 19 h, avec 14 likes et 3 enregistrements,
+  autant qu'une vidéo de ce compte. Comptes secondaires : C044 (Welockin3) 295 à 43 h, C034 (Welockin2) 28 ; ceux du 26/12, 104 chacun à 19 h.
+  Instagram et Facebook sans chiffres (Metricool ne lit pas les carrousels avec les métriques des Reels).
+- **TikTok** : video-160 (Welockin) et video-166 (Welockin2) toujours invisibles.
+- **Outils** : Windsor toujours en pause (fin de l'essai). Les chiffres YouTube de Metricool ont 3 à 4 jours de retard.
+- **Planning** : conforme sur les 4 marques (0 alerte ; diaporamas de 18:00 intacts). Règles d'écriture inchangées : le rythme de publication
+  est une décision du client.
 
 ## Analyse du 26/12 (12:50) : la video-195 fait 11 190 vues sur l'Instagram officiel ; sur YouTube, la chaîne compte plus que le format
 
