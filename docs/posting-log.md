@@ -1279,3 +1279,12 @@ Le contrôle des envois du jour confirme un diaporama par marque sur huit destin
 Pour les trois nouveaux envois, les légendes relues correspondent au texte source et le label Instagram facultatif reste désactivé. Sur C036 et C046, les contrôles avant et après envoi confirment la promotion de la marque, `autoPublish=true` et `autoAddMusic=true`. Ambiances recherchées pour la lecture, réveil en douceur sur C036 et rythme discret sur C046. Navigateur indisponible, musique en mode automatique. C022 v2 conserve aussi la musique automatique.
 
 Le 26 à 18 h, Metricool indique une publication sur les huit destinations pour C021 v1, C035 v1, C045 v1 et C055 v1. Les trois publications TikTok ont les identifiants publics 7723660291078098209, 7723661160377011463 et 7723661231847968007. Le proxy a refusé l’accès aux métadonnées publiques des comptes (HTTP 403). Les titres, artistes et ambiances restent non vérifiés.
+
+### 27/12 (12:50) : publiés depuis l'analyse d'hier
+
+| Heure (Zurich) | Marque | Post | Liens |
+|---|---|---|---|
+| 26/12 18:00 | Welockin | diaporama C021 v1 | https://www.instagram.com/p/Dha2Zzrjhgx/ , https://facebook.com/122110966431549635/posts/122123960661549635 , https://www.tiktok.com/@welock.in/video/7723660291078098209 |
+| 27/12 10:00 | Welockin2 | video-169 v1 | https://www.instagram.com/reel/Dhcj5Gcu3Xo/ , https://www.tiktok.com/@welockin.korea/video/7723906745772379413 , https://www.youtube.com/shorts/Vzq4q5sgjek |
+| 27/12 10:00 | Welockin3 | video-157 v3 | https://www.instagram.com/reel/Dhcj5AAhXhU/ , https://www.tiktok.com/@study_lock.in/video/7723906773580532999 , https://www.youtube.com/shorts/JrPBMzsx56U |
+| 27/12 10:00 | Welockin4 | video-175 v1 | https://www.instagram.com/reel/Dhcj_fNBeJB/ , https://www.youtube.com/shorts/-Gs8jpSJzTk |
