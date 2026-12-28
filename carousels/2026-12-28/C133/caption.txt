@@ -1,0 +1,7 @@
+If your design brief lives somewhere behind a video call, a group chat and a flat hunt, try giving it a Windows desktop of its own.
+
+Press Windows key + Ctrl + D to create a desktop. Open your brief and project file there. Windows key + Tab lets you choose which desktop to go back to.
+
+Your other apps can still send alerts. Block the distracting ones during studio time with WeLockIn at welock.in
+
+#WindowsTips #DesignStudent #StudySetup

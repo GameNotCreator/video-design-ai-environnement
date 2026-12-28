@@ -1288,3 +1288,27 @@ Le 26 à 18 h, Metricool indique une publication sur les huit destinations pour 
 | 27/12 10:00 | Welockin2 | video-169 v1 | https://www.instagram.com/reel/Dhcj5Gcu3Xo/ , https://www.tiktok.com/@welockin.korea/video/7723906745772379413 , https://www.youtube.com/shorts/Vzq4q5sgjek |
 | 27/12 10:00 | Welockin3 | video-157 v3 | https://www.instagram.com/reel/Dhcj5AAhXhU/ , https://www.tiktok.com/@study_lock.in/video/7723906773580532999 , https://www.youtube.com/shorts/JrPBMzsx56U |
 | 27/12 10:00 | Welockin4 | video-175 v1 | https://www.instagram.com/reel/Dhcj_fNBeJB/ , https://www.youtube.com/shorts/-Gs8jpSJzTk |
+
+### 28/12/2026 · Diaporamas de 18 h
+
+Le lot du lundi comprend C124 à C143. Les trois créations retenues pour ce soir proviennent de la réserve du 24, avec les trois JPEG de chaque version épinglés dans l’ordre sur `839ccf2de862b5118af7d083eda81d32bd7950c9`. Elles restent en attente de décision individuelle avec diffusion automatique. Aucun nouveau ticket de validation.
+
+| Date à Zurich | Marque | Carrousel | Réseau | Identifiant Metricool | État lors du contrôle |
+|---|---|---|---|---|---|
+| 28/12/2026 18:00 | Welockin2 | C037 v1 | Instagram | [489431586](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-2854560658189106693) | Programmé |
+| 28/12/2026 18:00 | Welockin2 | C037 v1 | TikTok | [489431586](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-2854560658189106693) | Programmé |
+| 28/12/2026 18:00 | Welockin3 | C047 v1 | Instagram | [489431886](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-8333617193327835046) | Programmé |
+| 28/12/2026 18:00 | Welockin3 | C047 v1 | TikTok | [489431886](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=-8333617193327835046) | Programmé |
+| 28/12/2026 18:00 | Welockin4 | C057 v1 | Instagram | [489432325](https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=-3827761422357412080) | Programmé |
+
+Sur le compte officiel, C002 v1 (485770288) le 28 et C005 v1 (485770365) le 29 sont déjà programmés à 18 h sur Instagram, Facebook et TikTok avec musique automatique sur TikTok. Lecture seule sur les créneaux protégés. Aucun changement de vidéo, d’horaire ou de décision. Les trois vidéos secondaires du jour précèdent les diaporamas de huit heures. Aucun autre diaporama secondaire le 29 au moment du contrôle.
+
+Les cinq destinations des trois nouveaux envois ont été relues. Les textes sont identiques aux légendes sources, les trois médias de chaque envoi restent dans l’ordre et le label Instagram facultatif est désactivé. Pour C037 et C047, la déclaration commerciale est active et les contrôles de musique avant et après envoi confirment `autoAddMusic=true` et `autoPublish=true`. Le rythme recherché pour le quiz entre amis est enjoué et celui de l’exercice de tableur est calme.
+
+Le 27 à 18 h, Metricool indique huit publications sur les quatre marques. Les identifiants publics TikTok sont 7724032408634379553 pour C022 v2, 7724032461042240776 pour C036 v1 et 7724032547918777652 pour C046 v1. Le proxy a refusé l’accès aux métadonnées des comptes (HTTP 403). Les titres des 26 et 27 restent non vérifiés.
+
+#### Bilan musical du lundi
+
+- Les trois TikTok du 28 ont l’option musique automatique.
+- Le journal ne contient encore aucune mesure à sept jours. Aucune ambiance ne peut être classée.
+- Maintien du mode automatique. Le navigateur indisponible empêche la sélection d’un titre précis, donc la recherche hebdomadaire est suspendue pour cette séance.

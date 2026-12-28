@@ -1,0 +1,51 @@
+{
+  "slug": "spot-the-slip",
+  "hook": [
+    "TWO TRUTHS.",
+    "|ONE LIE.|",
+    "TRY IT WITH",
+    "|YOUR NOTES.|"
+  ],
+  "guide": "CATCH THE |SLIP|",
+  "steps": [
+    [
+      "Pick a topic you both know",
+      "Try the water cycle. Write three",
+      "short facts and check them first."
+    ],
+    [
+      "Change one detail",
+      "Slip in ‘Condensation turns liquid",
+      "water into vapour.’ Read all three."
+    ],
+    [
+      "Get your mate to fix it",
+      "Ask them to name that process. It’s",
+      "evaporation. Correct the card now."
+    ]
+  ],
+  "end": [
+    "|SWAP ROLES.|",
+    "CATCH THE NEXT."
+  ],
+  "body": [
+    "Start a shared timer in WeLockIn.",
+    "Take turns explaining the corrections."
+  ],
+  "art": [
+    "03:00",
+    "SPOT THE SLIP",
+    "Write",
+    "Spot",
+    "Fix"
+  ],
+  "style": "timer",
+  "detail": 0.45,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "official.png"
+}

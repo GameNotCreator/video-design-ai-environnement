@@ -1,0 +1,45 @@
+{
+  "slug": "bus-wait-median",
+  "hook": [
+    "BUS WAITS.",
+    "|MEAN OF 10.|",
+    "|MEDIAN OF 5.|",
+    "HOW?"
+  ],
+  "guide": "CHECK |THE MEDIAN|",
+  "steps": [
+    [
+      "List five bus waits",
+      "Put the times in order, in minutes.",
+      "You get 4, 5, 5, 6 and 30."
+    ],
+    [
+      "Take the middle value",
+      "Cross off 4 and 30, then 5 and 6.",
+      "The median is the 5 left in the middle."
+    ],
+    [
+      "Work out the mean",
+      "Add all five waits. That’s 50 minutes.",
+      "Divide by five and you get 10 minutes."
+    ]
+  ],
+  "end": [
+    "|WHAT IF 30|",
+    "BECOMES 60?"
+  ],
+  "body": [
+    "Use WeLockIn to block your feeds and",
+    "leave your bus app open for the journey."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.47,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "mix.png"
+}

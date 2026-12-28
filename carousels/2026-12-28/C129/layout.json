@@ -1,0 +1,51 @@
+{
+  "slug": "screen-time-guess",
+  "hook": [
+    "GUESS YOUR",
+    "|MOST-USED APP|",
+    "BEFORE YOU",
+    "|CHECK.|"
+  ],
+  "guide": "WERE YOU |RIGHT?|",
+  "steps": [
+    [
+      "Make a prediction",
+      "Write down the app you think took",
+      "up most of your time last week."
+    ],
+    [
+      "Open Settings on iPhone",
+      "Tap Screen Time, then See All App",
+      "& Website Activity. Choose Week."
+    ],
+    [
+      "Look back one week",
+      "Check your guess. Which of the apps",
+      "at the top got in the way of revision?"
+    ]
+  ],
+  "end": [
+    "|ONE APP.|",
+    "HALF AN HOUR."
+  ],
+  "body": [
+    "Pick that app in WeLockIn. Block it",
+    "for your next 30 minutes of revision."
+  ],
+  "art": [
+    "30:00",
+    "WEEKLY CHECK",
+    "Choose",
+    "Block",
+    "Revise"
+  ],
+  "style": "timer",
+  "detail": 0.53,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "digital.png"
+}

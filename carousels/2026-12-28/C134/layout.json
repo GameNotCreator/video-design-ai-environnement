@@ -1,0 +1,51 @@
+{
+  "slug": "pizza-night-area",
+  "hook": [
+    "ONE 14-INCH",
+    "PIZZA OR TWO",
+    "|10-INCH ONES?|",
+    "WHICH WINS?"
+  ],
+  "guide": "COMPARE |THE AREAS|",
+  "steps": [
+    [
+      "Halve the diameters",
+      "The large pizza has a radius of 7 inches.",
+      "Each small one has a radius of 5 inches."
+    ],
+    [
+      "Square each radius",
+      "Area is pi times radius squared.",
+      "That gives 49 times pi for the large one."
+    ],
+    [
+      "Add the two small ones",
+      "Two lots of 25 times pi make 50 times pi.",
+      "The pair wins by about 3 square inches."
+    ]
+  ],
+  "end": [
+    "|TRY TWO|",
+    "9-INCH PIZZAS."
+  ],
+  "body": [
+    "Set a shared timer in WeLockIn. Race",
+    "your flatmate to the answer."
+  ],
+  "art": [
+    "01:00",
+    "PIZZA NIGHT",
+    "Halve",
+    "Square",
+    "Add"
+  ],
+  "style": "timer",
+  "detail": 0.47,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "science.png"
+}

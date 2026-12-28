@@ -1,9 +1,9 @@
 {
  "read_at": {
-  "Welockin": "2026-12-27T12:50",
-  "Welockin4": "2026-12-27T12:50",
-  "Welockin2": "2026-12-27T12:50",
-  "Welockin3": "2026-12-27T12:50"
+  "Welockin": "2026-12-28T08:05",
+  "Welockin4": "2026-12-28T08:06",
+  "Welockin2": "2026-12-28T08:05",
+  "Welockin3": "2026-12-28T08:05"
  },
  "posts": [
   {
@@ -3508,15 +3508,18 @@
    "networks": [
     {
      "network": "facebook",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://facebook.com/122110966431549635/posts/122124228867549635"
     },
     {
      "network": "instagram",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/p/DhdbqQXiLrw/"
     },
     {
      "network": "tiktok",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.tiktok.com/@welockin.study/video/7724032408634379553"
     }
    ],
    "title": "",
@@ -3532,11 +3535,13 @@
    "networks": [
     {
      "network": "instagram",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/p/Dhdbt91joTQ/"
     },
     {
      "network": "tiktok",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.tiktok.com/@welockin.korea/video/7724032461042240776"
     }
    ],
    "title": "",
@@ -3552,11 +3557,13 @@
    "networks": [
     {
      "network": "instagram",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/p/DhdbwEPCPmU/"
     },
     {
      "network": "tiktok",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.tiktok.com/@study_lock.in/video/7724032547918777652"
     }
    ],
    "title": "",
@@ -3572,7 +3579,8 @@
    "networks": [
     {
      "network": "instagram",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/p/DhdbwSLCKgc/"
     }
    ],
    "title": "",
@@ -3697,6 +3705,62 @@
    ],
    "title": "",
    "text": "You’ve found a socket, got a coffee and lined up the highlighters. The page is still blank.\n\nBefore you open the slides, try writing down what you know about one topic. Fill the gaps in another colour. You’ve just worked out where to start.\n\nGive yourself ten minutes with your socials blocked on both screens. Set it up at welock.in.\n\n#JanuaryExams #UniLife #StudyTips"
+  },
+  {
+   "id": 489431586,
+   "brand": "Welockin2",
+   "time": "2026-12-28T18:00",
+   "created": "2026-12-28T08:05",
+   "draft": false,
+   "kind": "photo",
+   "networks": [
+    {
+     "network": "instagram",
+     "status": "PENDING"
+    },
+    {
+     "network": "tiktok",
+     "status": "PENDING"
+    }
+   ],
+   "title": "",
+   "text": "The problem with revising next to your funniest mate is that they know exactly which Reel you’ll laugh at.\n\nGive them your worst topic. Take theirs. You’ve got ten minutes to write each other three questions, then swap and have a go.\n\nStart a group session on your iPhones with WeLockIn at welock.in\n\n#StudyBuddy #UniLibrary #ActiveRecall"
+  },
+  {
+   "id": 489431886,
+   "brand": "Welockin3",
+   "time": "2026-12-28T18:00",
+   "created": "2026-12-28T08:05",
+   "draft": false,
+   "kind": "photo",
+   "networks": [
+    {
+     "network": "instagram",
+     "status": "PENDING"
+    },
+    {
+     "network": "tiktok",
+     "status": "PENDING"
+    }
+   ],
+   "title": "",
+   "text": "Your first calculation is spot on. You drag it down the spreadsheet and every other row throws an error.\n\nClick the first broken cell. Did the reference to your divisor move when you copied the formula? Try $B$1 to hold both the column and the row in place.\n\nUse WeLockIn at welock.in to keep your feeds out of the way while you check the sheet.\n\n#ExcelTips #DataAnalysis #UniLife"
+  },
+  {
+   "id": 489432325,
+   "brand": "Welockin4",
+   "time": "2026-12-28T18:00",
+   "created": "2026-12-28T08:05",
+   "draft": false,
+   "kind": "photo",
+   "networks": [
+    {
+     "network": "instagram",
+     "status": "PENDING"
+    }
+   ],
+   "title": "",
+   "text": "‘It’s round’ is a risky answer in a histology spotter.\n\nPut a muscular artery and its companion vein side by side. The artery usually has a much thicker tunica media, the middle layer of the wall. Cover the labels and see if you can point to that layer before you name the vessel.\n\nSet up a histology blocklist in WeLockIn at welock.in.\n\n#Histology #MedSchoolUK #AnatomySpotter"
   },
   {
    "id": 470308543,

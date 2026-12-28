@@ -1,5 +1,340 @@
 window.WLI_CAROUSELS = [
   {
+    "id": "C124",
+    "version": 1,
+    "date": "2026-12-28",
+    "brand": "Welockin",
+    "topic": "Vérifier le matériel autorisé",
+    "title": "YOUR CALCULATOR WORKS. IS IT ALLOWED?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-28/C124/01.jpg",
+      "carousels/2026-12-28/C124/02.jpg",
+      "carousels/2026-12-28/C124/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "The calculator you’ve used all term might have to stay in your bag in January.\n\nCheck the instructions for each paper. Some allow specific models, others supply one on the day. If you’re unsure, ask the exams team before you travel. It’s worth finding the fractions key before the clock starts.\n\nTime a practice question with WeLockIn at welock.in\n\n#JanuaryExams #ExamPrep #UniLife"
+  },
+  {
+    "id": "C125",
+    "version": 1,
+    "date": "2026-12-28",
+    "brand": "Welockin",
+    "topic": "Retrouver une source manquante",
+    "title": "12 SOURCES. 11 REFERENCES. WHICH ONE’S MISSING?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-28/C125/01.jpg",
+      "carousels/2026-12-28/C125/02.jpg",
+      "carousels/2026-12-28/C125/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "You rewrote the introduction over Christmas. Did the article you added make it into the reference list?\n\nWork through each distinct source in the essay. If your course uses author and date, match both. Two papers by the same author in the same year? See how your style guide distinguishes them.\n\nKeep your library search open and block your feeds with WeLockIn at welock.in\n\n#Referencing #EssayWriting #Coursework"
+  },
+  {
+    "id": "C126",
+    "version": 1,
+    "date": "2026-12-28",
+    "brand": "Welockin",
+    "topic": "Apprendre en corrigeant une erreur",
+    "title": "TWO TRUTHS. ONE LIE. TRY IT WITH YOUR NOTES.",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-28/C126/01.jpg",
+      "carousels/2026-12-28/C126/02.jpg",
+      "carousels/2026-12-28/C126/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "Can your flatmate catch a wrong answer when you say it with complete confidence?\n\nTry two truths and a lie with your revision notes. Pick two terms you mix up, like evaporation and condensation. To score the point, your mate has to fix the sentence and explain the difference. Cross out the mistake before you swap.\n\nStart a group session on your iPhones with WeLockIn at welock.in\n\n#StudyGames #RevisionIdeas #GeographyRevision"
+  },
+  {
+    "id": "C127",
+    "version": 1,
+    "date": "2026-12-28",
+    "brand": "Welockin",
+    "topic": "Budget de rentrée en résidence",
+    "title": "LOAN DUE IN. RENT DUE OUT. WHAT’S LEFT EACH WEEK?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-28/C127/01.jpg",
+      "carousels/2026-12-28/C127/02.jpg",
+      "carousels/2026-12-28/C127/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "Your bank balance can look very different the day after the rent goes out.\n\nBefore your next maintenance loan instalment arrives, check how long it needs to last. Count any weeks you’ll be away from campus too. If the weekly figure won’t cover essentials, your uni’s money advice team can help you look at the options.\n\nSet aside a planning session with WeLockIn at welock.in\n\n#StudentBudget #MaintenanceLoan #StudentFinance"
+  },
+  {
+    "id": "C128",
+    "version": 1,
+    "date": "2026-12-28",
+    "brand": "Welockin",
+    "topic": "Faire le point avant le Nouvel An",
+    "title": "NEW YEAR. SAME BLANK PAGE? DRAW 3 BRANCHES.",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-28/C128/01.jpg",
+      "carousels/2026-12-28/C128/02.jpg",
+      "carousels/2026-12-28/C128/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "If “revise geography” is still sitting on your New Year list, put a blank sheet of paper next to it.\n\nGive yourself five minutes to map one topic. Can you name a city where the changes you’ve just drawn actually happened? An empty case study branch gives you a specific job for tomorrow.\n\nTry a five-minute session in WeLockIn at welock.in\n\n#MindMaps #NewYearGoals #ExamRevision"
+  },
+  {
+    "id": "C129",
+    "version": 1,
+    "date": "2026-12-28",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "GUESS YOUR MOST-USED APP BEFORE YOU CHECK.",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-28/C129/01.jpg",
+      "carousels/2026-12-28/C129/02.jpg",
+      "carousels/2026-12-28/C129/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Quick quiz. Which app got the most time on your phone last week? Write down your guess before you look.\n\nIf Screen Time was on, open its weekly report on your iPhone and check last week. Maps might have earned every minute of that journey home. Which app would you actually like to use less?\n\nTry blocking just that one for half an hour with WeLockIn at welock.in\n\n#ScreenTime #StudyHabits #JanuaryExams"
+  },
+  {
+    "id": "C130",
+    "version": 1,
+    "date": "2026-12-28",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "ADS. A QUIZ. WHERE’S THE ARTICLE?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-28/C130/01.jpg",
+      "carousels/2026-12-28/C130/02.jpg",
+      "carousels/2026-12-28/C130/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Halfway through an article on housing policy, you’ve been invited to find out which biscuit you are.\n\nOn iPad, open the Page Menu in Safari and tap Show Reader if it’s available. You can switch back with Hide Reader to check the byline and publication date for your references.\n\nKeep the source open and block the sites you tend to wander off to with WeLockIn at welock.in\n\n#iPadTips #AcademicReading #EssaySeason"
+  },
+  {
+    "id": "C131",
+    "version": 1,
+    "date": "2026-12-28",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "SPIN CYCLE. SCROLL CYCLE. FANCY A QUIZ?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-28/C131/01.jpg",
+      "carousels/2026-12-28/C131/02.jpg",
+      "carousels/2026-12-28/C131/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "You’ve got a load of washing on and a choice between the spin cycle and the scroll cycle.\n\nBefore you head down to the launderette, record three questions in your own voice. Leave a pause after each one, then read out the answer. Pop your headphones on and see if you can beat yourself to it.\n\nKeep Voice Memos handy and block social apps with WeLockIn at welock.in\n\n#StudentHalls #ActiveRecall #LaundryDay"
+  },
+  {
+    "id": "C132",
+    "version": 1,
+    "date": "2026-12-28",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "THREE GUITAR TUTORIALS. HAVE YOU PLAYED YET?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-28/C132/01.jpg",
+      "carousels/2026-12-28/C132/02.jpg",
+      "carousels/2026-12-28/C132/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "You’ve watched three people nail that chord change. Your guitar’s still in its case.\n\nTake the tricky bit on its own. Set the metronome to a pace you can actually play at, then edge it up once the change feels steady.\n\nGive yourself ten minutes with the metronome and block the tutorials with WeLockIn at welock.in\n\n#GuitarPractice #MusicStudent #PracticeTips"
+  },
+  {
+    "id": "C133",
+    "version": 1,
+    "date": "2026-12-28",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "ONE LAPTOP. TWO DESKTOPS. TRIED IT YET?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-28/C133/01.jpg",
+      "carousels/2026-12-28/C133/02.jpg",
+      "carousels/2026-12-28/C133/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "If your design brief lives somewhere behind a video call, a group chat and a flat hunt, try giving it a Windows desktop of its own.\n\nPress Windows key + Ctrl + D to create a desktop. Open your brief and project file there. Windows key + Tab lets you choose which desktop to go back to.\n\nYour other apps can still send alerts. Block the distracting ones during studio time with WeLockIn at welock.in\n\n#WindowsTips #DesignStudent #StudySetup"
+  },
+  {
+    "id": "C134",
+    "version": 1,
+    "date": "2026-12-28",
+    "brand": "Welockin3",
+    "topic": "Maths · Aire des disques",
+    "title": "ONE 14-INCH PIZZA OR TWO 10-INCH ONES? WHICH WINS?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-28/C134/01.jpg",
+      "carousels/2026-12-28/C134/02.jpg",
+      "carousels/2026-12-28/C134/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "The flat group chat is split over tonight’s takeaway. Do you get more pizza with one 14-inch or two 10-inch pizzas?\n\nAssume the bases are the same thickness. Two 10-inch pizzas beat the big one by just over three square inches. Swap them for two 9-inch pizzas and the result flips.\n\nSet a one-minute timer with your flatmate in WeLockIn at welock.in and try the second round.\n\n#MathsPuzzle #Geometry #UniLife"
+  },
+  {
+    "id": "C135",
+    "version": 1,
+    "date": "2026-12-28",
+    "brand": "Welockin3",
+    "topic": "Informatique · Compression par répétitions",
+    "title": "CAN YOU FIT 12 ROWS OF KNITTING IN 6 SYMBOLS?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-28/C135/01.jpg",
+      "carousels/2026-12-28/C135/02.jpg",
+      "carousels/2026-12-28/C135/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "A striped scarf makes a handy computer science question. When does compression actually make a pattern longer?\n\nTry recording each colour followed by its run length. RRRRRCCCRRRR becomes R5C3R4. Switch colours every row and RCRCRC becomes R1C1R1C1R1C1. You’ve doubled the character count.\n\nTry coding both examples with your distracting sites blocked in WeLockIn at welock.in\n\n#ComputerScience #DataCompression #CodingPractice"
+  },
+  {
+    "id": "C136",
+    "version": 1,
+    "date": "2026-12-28",
+    "brand": "Welockin3",
+    "topic": "Mécanique · Loi de Hooke",
+    "title": "DOUBLE THE LOAD. DOES A SPRING DOUBLE IN LENGTH?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-28/C136/01.jpg",
+      "carousels/2026-12-28/C136/02.jpg",
+      "carousels/2026-12-28/C136/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Got 30 cm when you doubled the load? Check which length you doubled.\n\nThe first 12 cm of that spring were there before you hung anything on it. In the range where Hooke’s law applies, doubling the load only doubles the extra stretch.\n\nTry the same spring with 9 N. Give yourself a quiet minute with WeLockIn at welock.in\n\n#EngineeringStudent #HookesLaw #Mechanics"
+  },
+  {
+    "id": "C137",
+    "version": 1,
+    "date": "2026-12-28",
+    "brand": "Welockin3",
+    "topic": "Optique · Miroir plan",
+    "title": "MIRROR QUIZ. ONE 40 cm STEP. 80 cm CLOSER?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-28/C137/01.jpg",
+      "carousels/2026-12-28/C137/02.jpg",
+      "carousels/2026-12-28/C137/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "The mirror at the end of the corridor makes a good optics quiz on the way back to your room.\n\nTake a step straight towards it. Your image moves the same distance towards you, so the gap closes by twice the length of your step. What happens if you step 25 cm back instead?\n\nCompare sketches with a coursemate in a shared WeLockIn session at welock.in\n\n#PhysicsRevision #Optics #StudentLife"
+  },
+  {
+    "id": "C138",
+    "version": 1,
+    "date": "2026-12-28",
+    "brand": "Welockin3",
+    "topic": "Statistiques · Médiane et moyenne",
+    "title": "BUS WAITS. MEAN OF 10. MEDIAN OF 5. HOW?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-28/C138/01.jpg",
+      "carousels/2026-12-28/C138/02.jpg",
+      "carousels/2026-12-28/C138/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Four buses turned up within six minutes. One left you standing in the rain for half an hour.\n\nFor waits of 4, 5, 5, 6 and 30 minutes, the median is five and the mean is ten. Change that last wait to an hour and the mean climbs to 16 minutes. The median stays at five.\n\nTry it with your own journey times. Keep the bus app open and block your social feeds with WeLockIn at welock.in\n\n#Statistics #MathsRevision #StudentCommute"
+  },
+  {
+    "id": "C139",
+    "version": 1,
+    "date": "2026-12-28",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "ENAMEL. THEN PULP? YOU SKIPPED A LAYER.",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-28/C139/01.jpg",
+      "carousels/2026-12-28/C139/02.jpg",
+      "carousels/2026-12-28/C139/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Could you label a tooth from the inside out?\n\nStart in the pulp, where the nerves and blood vessels are. Draw a line out towards the chewing surface. You’ll pass through dentine before you reach the enamel.\n\nBlock social apps on your iPhone and laptop while you sketch with WeLockIn at welock.in.\n\n#DentalAnatomy #MedSchoolUK #Histology"
+  },
+  {
+    "id": "C140",
+    "version": 1,
+    "date": "2026-12-28",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "BITTER. ROASTED. WHICH IS A BASIC TASTE?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-28/C140/01.jpg",
+      "carousels/2026-12-28/C140/02.jpg",
+      "carousels/2026-12-28/C140/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "You’ve got three words to describe your coffee. Would you put ‘bitter’, ‘roasted’ and ‘silky’ in the same column?\n\nBitter is a basic taste. Roasted describes an aroma here, and silky describes texture. For a cheese toastie, you might pick salty, toasted and crunchy. What would your coursemate choose?\n\nStart a shared quiz timer with WeLockIn at welock.in.\n\n#Physiology #MedicalStudent #SensoryScience #StudyBuddy"
+  },
+  {
+    "id": "C141",
+    "version": 1,
+    "date": "2026-12-28",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "BICEPS QUIZ. ELBOW FLEXION AND WHAT ELSE?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-28/C141/01.jpg",
+      "carousels/2026-12-28/C141/02.jpg",
+      "carousels/2026-12-28/C141/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Your flashcard says ‘elbow flexion’. Can you add another action of biceps brachii?\n\nImagine holding a bowl of soup in your palm with your elbow bent. Turning the forearm to bring the palm upwards is supination. Draw a curved arrow for that turn and a separate one for elbow flexion.\n\nMake a blocklist for your next set of anatomy cards with WeLockIn at welock.in.\n\n#FunctionalAnatomy #UpperLimb #MedStudent #Flashcards"
+  },
+  {
+    "id": "C142",
+    "version": 1,
+    "date": "2026-12-28",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "ARE FLOATING RIBS ATTACHED TO ANYTHING?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-28/C142/01.jpg",
+      "carousels/2026-12-28/C142/02.jpg",
+      "carousels/2026-12-28/C142/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "If you only look at the front of the rib cage, ‘floating’ makes sense. Turn the model round and you’ll find the other end is firmly attached.\n\nRibs 11 and 12 are the classic floating ribs. Both join the spine at the back. Neither reaches the sternum at the front.\n\nKeep your online atlas handy and block social sites with WeLockIn at welock.in.\n\n#ThoracicAnatomy #MedSchoolUK #AnatomySpotter"
+  },
+  {
+    "id": "C143",
+    "version": 1,
+    "date": "2026-12-28",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "WHY WOULD AN OT ASK ABOUT YOUR SOCKS?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-28/C143/01.jpg",
+      "carousels/2026-12-28/C143/02.jpg",
+      "carousels/2026-12-28/C143/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "You’re shadowing an occupational therapist on placement. What would you ask about a pair of socks?\n\nThink of the steps involved in getting dressed, from reaching your feet to gripping the fabric. Ask the OT how they work out which step is difficult and what might help someone manage it independently.\n\nBlock your socials for five minutes of placement prep with WeLockIn at welock.in.\n\n#OccupationalTherapy #ClinicalPlacement #MedSchoolUK #Teamwork"
+  },
+  {
     "id": "C104",
     "version": 1,
     "date": "2026-12-27",

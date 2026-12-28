@@ -1,0 +1,50 @@
+{
+  "slug": "biceps-two-actions",
+  "hook": [
+    "|BICEPS| QUIZ.",
+    "ELBOW FLEXION",
+    "AND |WHAT ELSE?|"
+  ],
+  "guide": "TWO |BICEPS| ACTIONS",
+  "steps": [
+    [
+      "Picture a curl",
+      "As the weight comes up, the elbow",
+      "bends. The term for that is flexion."
+    ],
+    [
+      "Now picture a turn",
+      "With the elbow bent, the forearm",
+      "turns palm up. That’s supination."
+    ],
+    [
+      "Link it to the bone",
+      "The biceps helps with both actions.",
+      "Its distal tendon joins the radius."
+    ]
+  ],
+  "end": [
+    "|TWO ARROWS.|",
+    "ONE MUSCLE."
+  ],
+  "body": [
+    "Use WeLockIn to block video apps while",
+    "you draw each movement from memory."
+  ],
+  "art": [
+    "list",
+    "Muscle actions",
+    "YouTube",
+    "Instagram",
+    "TikTok"
+  ],
+  "style": "list",
+  "detail": 0.49,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "medical.png"
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "coffee-basic-taste",
+  "hook": [
+    "BITTER.",
+    "|ROASTED.|",
+    "WHICH IS A",
+    "|BASIC TASTE?|"
+  ],
+  "guide": "DESCRIBE A |COFFEE|",
+  "steps": [
+    [
+      "Start with bitterness",
+      "Bitter is a basic taste. So is the",
+      "sweetness of sugar in your coffee."
+    ],
+    [
+      "Pick out the aroma",
+      "You can smell the roasted beans",
+      "before you’ve even taken a sip."
+    ],
+    [
+      "Add the texture",
+      "Milk foam can feel silky. Taste,",
+      "smell and texture all shape flavour."
+    ]
+  ],
+  "end": [
+    "|YOUR TURN.|",
+    "TRY A TOASTIE."
+  ],
+  "body": [
+    "Set a WeLockIn timer with a mate and",
+    "compare your three words for lunch."
+  ],
+  "art": [
+    "03:00",
+    "SENSORY QUIZ",
+    "Taste",
+    "Smell",
+    "Texture"
+  ],
+  "style": "timer",
+  "detail": 0.37,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "medical.png"
+}

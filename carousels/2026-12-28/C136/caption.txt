@@ -1,0 +1,7 @@
+Got 30 cm when you doubled the load? Check which length you doubled.
+
+The first 12 cm of that spring were there before you hung anything on it. In the range where Hooke’s law applies, doubling the load only doubles the extra stretch.
+
+Try the same spring with 9 N. Give yourself a quiet minute with WeLockIn at welock.in
+
+#EngineeringStudent #HookesLaw #Mechanics

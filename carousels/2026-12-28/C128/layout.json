@@ -1,0 +1,50 @@
+{
+  "slug": "new-year-map",
+  "hook": [
+    "|NEW YEAR.|",
+    "SAME BLANK PAGE?",
+    "DRAW |3 BRANCHES.|"
+  ],
+  "guide": "MAP IT |FROM MEMORY|",
+  "steps": [
+    [
+      "Start with one idea",
+      "Write ‘urban growth’ in the middle",
+      "of a blank page. Shut your notes."
+    ],
+    [
+      "Draw three branches",
+      "Label them causes, effects and",
+      "case studies. Add one idea to each."
+    ],
+    [
+      "Find the empty branch",
+      "Check your notes in a second colour.",
+      "Start your next session with the gap."
+    ]
+  ],
+  "end": [
+    "|THREE BRANCHES.|",
+    "ONE NEXT STEP."
+  ],
+  "body": [
+    "Set a five-minute timer in WeLockIn.",
+    "See how much you can map from memory."
+  ],
+  "art": [
+    "05:00",
+    "MEMORY MAP",
+    "Draw",
+    "Fill",
+    "Check"
+  ],
+  "style": "timer",
+  "detail": 0.54,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "mix.png"
+}

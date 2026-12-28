@@ -1,0 +1,45 @@
+{
+  "slug": "scarf-run-length",
+  "hook": [
+    "CAN YOU FIT",
+    "|12 ROWS OF|",
+    "|KNITTING|",
+    "IN 6 SYMBOLS?"
+  ],
+  "guide": "TRY |RUN-LENGTH ENCODING|",
+  "steps": [
+    [
+      "Write one letter per row",
+      "Use R for red and C for cream.",
+      "Write down RRRRRCCCRRRR."
+    ],
+    [
+      "Group matching neighbours",
+      "Count consecutive rows of one colour.",
+      "Five red, three cream, then four red."
+    ],
+    [
+      "Write each colour and count",
+      "R5C3R4 uses just six symbols. Read it",
+      "back to recover all twelve rows."
+    ]
+  ],
+  "end": [
+    "NOW TRY",
+    "|RCRCRC.|"
+  ],
+  "body": [
+    "Keep your editor open. Use WeLockIn",
+    "to block feeds while you test your code."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.53,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "science.png"
+}

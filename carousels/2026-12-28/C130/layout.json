@@ -1,0 +1,44 @@
+{
+  "slug": "safari-reader",
+  "hook": [
+    "ADS. A QUIZ.",
+    "WHERE’S THE",
+    "|ARTICLE?|"
+  ],
+  "guide": "USE |SAFARI READER|",
+  "steps": [
+    [
+      "Open the link on iPad",
+      "In Safari, go to the article on your",
+      "reading list. Tap the Page Menu."
+    ],
+    [
+      "Look for Show Reader",
+      "Tap it to simplify the page. Some",
+      "sites don’t offer this option."
+    ],
+    [
+      "Keep a note of the source",
+      "Write down the author and title.",
+      "Tap Hide Reader to see the full page."
+    ]
+  ],
+  "end": [
+    "|ONE ARTICLE.|",
+    "FEWER DETOURS."
+  ],
+  "body": [
+    "Use WeLockIn to block tempting sites.",
+    "Keep the ones on your reading list open."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.48,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "digital.png"
+}

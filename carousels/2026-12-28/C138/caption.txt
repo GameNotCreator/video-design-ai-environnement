@@ -1,0 +1,7 @@
+Four buses turned up within six minutes. One left you standing in the rain for half an hour.
+
+For waits of 4, 5, 5, 6 and 30 minutes, the median is five and the mean is ten. Change that last wait to an hour and the mean climbs to 16 minutes. The median stays at five.
+
+Try it with your own journey times. Keep the bus app open and block your social feeds with WeLockIn at welock.in
+
+#Statistics #MathsRevision #StudentCommute

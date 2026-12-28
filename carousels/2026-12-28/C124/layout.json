@@ -1,0 +1,50 @@
+{
+  "slug": "calculator-check",
+  "hook": [
+    "YOUR CALCULATOR",
+    "|WORKS.|",
+    "IS IT |ALLOWED?|"
+  ],
+  "guide": "CHECK THE |MODEL|",
+  "steps": [
+    [
+      "Find the exam instructions",
+      "Check the rules for this paper. Can",
+      "you take a calculator in at all?"
+    ],
+    [
+      "Read the small print",
+      "Match the full model number to the",
+      "approved list if your uni has one."
+    ],
+    [
+      "Try it on a question",
+      "Practise on the model you’ll use.",
+      "Pack it with your permitted kit."
+    ]
+  ],
+  "end": [
+    "|KIT CHECKED.|",
+    "TRY A QUESTION."
+  ],
+  "body": [
+    "Set ten minutes in WeLockIn to practise",
+    "with the calculator you’ll take in."
+  ],
+  "art": [
+    "10:00",
+    "EXAM KIT",
+    "Check",
+    "Try",
+    "Pack"
+  ],
+  "style": "timer",
+  "detail": 0.47,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "official.png"
+}

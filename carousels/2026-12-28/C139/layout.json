@@ -1,0 +1,45 @@
+{
+  "slug": "molar-missing-layer",
+  "hook": [
+    "|ENAMEL.|",
+    "THEN PULP?",
+    "YOU SKIPPED",
+    "|A LAYER.|"
+  ],
+  "guide": "INSIDE A |MOLAR|",
+  "steps": [
+    [
+      "Start at the crown",
+      "On a cutaway of a tooth, trace the",
+      "hard outer layer. That’s enamel."
+    ],
+    [
+      "Find the centre",
+      "The soft pulp contains nerves and",
+      "blood vessels. Mark it with a dot."
+    ],
+    [
+      "Fill the gap",
+      "What sits between enamel and pulp?",
+      "Shade that layer and label it dentine."
+    ]
+  ],
+  "end": [
+    "|NOW TRY IT|",
+    "INSIDE OUT."
+  ],
+  "body": [
+    "Keep your atlas open and block social",
+    "apps on your devices with WeLockIn."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.42,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "medical.png"
+}

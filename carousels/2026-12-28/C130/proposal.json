@@ -1,0 +1,16 @@
+{
+  "id": "C130",
+  "brand": "Welockin2",
+  "version": 1,
+  "date": "2026-12-28",
+  "topic": "Distractions numériques",
+  "title": "ADS. A QUIZ. WHERE’S THE ARTICLE?",
+  "status": "pending",
+  "images": [
+    "carousels/2026-12-28/C130/01.jpg",
+    "carousels/2026-12-28/C130/02.jpg",
+    "carousels/2026-12-28/C130/03.jpg"
+  ],
+  "aiGenerated": true,
+  "distribution": "automatic"
+}

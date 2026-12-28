@@ -1,0 +1,7 @@
+A striped scarf makes a handy computer science question. When does compression actually make a pattern longer?
+
+Try recording each colour followed by its run length. RRRRRCCCRRRR becomes R5C3R4. Switch colours every row and RCRCRC becomes R1C1R1C1R1C1. You’ve doubled the character count.
+
+Try coding both examples with your distracting sites blocked in WeLockIn at welock.in
+
+#ComputerScience #DataCompression #CodingPractice

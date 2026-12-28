@@ -1,0 +1,38 @@
+{
+  "slug": "flat-mirror-gap",
+  "hook": [
+    "MIRROR QUIZ.",
+    "ONE 40 cm STEP.",
+    "|80 cm CLOSER?|"
+  ],
+  "guide": "TRACK |BOTH SIDES|",
+  "steps": [
+    [
+      "Start a metre away",
+      "Your nose is 1 m from a flat mirror.",
+      "Its image is 1 m behind the glass."
+    ],
+    [
+      "Step 40 cm closer",
+      "Your nose is now 60 cm from the mirror.",
+      "Its image is 60 cm behind it."
+    ],
+    [
+      "Compare the two gaps",
+      "You started 2 m from your image.",
+      "Now it’s 1.2 m away. That’s 80 cm closer."
+    ]
+  ],
+  "end": [
+    "STEP BACK",
+    "|25 cm.|"
+  ],
+  "body": [
+    "Sketch both positions with a mate.",
+    "Start a shared focus session in WeLockIn."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.205,
+  "sourceSheet": "mirror.png"
+}

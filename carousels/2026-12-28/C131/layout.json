@@ -1,0 +1,50 @@
+{
+  "slug": "launderette-quiz",
+  "hook": [
+    "|SPIN CYCLE.|",
+    "|SCROLL CYCLE.|",
+    "FANCY A QUIZ?"
+  ],
+  "guide": "MAKE A |VOICE QUIZ|",
+  "steps": [
+    [
+      "Record it in your room",
+      "Read a question from your notes.",
+      "Leave a gap, then say the answer."
+    ],
+    [
+      "Take it to the launderette",
+      "Put your headphones on. Play the",
+      "recording as the washing goes round."
+    ],
+    [
+      "Beat your own voice",
+      "Can you answer before you hear it?",
+      "Jot down any bits you missed."
+    ]
+  ],
+  "end": [
+    "|QUIZ ON.|",
+    "FEEDS OFF."
+  ],
+  "body": [
+    "Keep Voice Memos open. Use WeLockIn",
+    "to block social apps while you listen."
+  ],
+  "art": [
+    "list",
+    "Laundry day",
+    "TikTok",
+    "Instagram",
+    "Reddit"
+  ],
+  "style": "list",
+  "detail": 0.52,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "digital.png"
+}

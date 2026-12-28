@@ -1,0 +1,51 @@
+{
+  "slug": "metronome-only",
+  "hook": [
+    "THREE GUITAR",
+    "|TUTORIALS.|",
+    "HAVE YOU",
+    "|PLAYED YET?|"
+  ],
+  "guide": "KEEP THE |CLICK|",
+  "steps": [
+    [
+      "Pick the awkward bit",
+      "Find the chord change you keep",
+      "glossing over. Close the video."
+    ],
+    [
+      "Set a gentle pace",
+      "Start your metronome slowly enough",
+      "to land the change on the beat."
+    ],
+    [
+      "Listen for the slip",
+      "If you rush, slow the click down.",
+      "Speed up only when it feels steady."
+    ]
+  ],
+  "end": [
+    "|TEN MINUTES.|",
+    "GUITAR IN HAND."
+  ],
+  "body": [
+    "Block video apps with WeLockIn.",
+    "Keep your metronome app available."
+  ],
+  "art": [
+    "10:00",
+    "GUITAR PRACTICE",
+    "Listen",
+    "Play",
+    "Repeat"
+  ],
+  "style": "timer",
+  "detail": 0.5,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "digital.png"
+}

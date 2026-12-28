@@ -1,0 +1,51 @@
+{
+  "slug": "spring-extension",
+  "hook": [
+    "DOUBLE THE",
+    "LOAD. DOES A",
+    "|SPRING DOUBLE|",
+    "|IN LENGTH?|"
+  ],
+  "guide": "TEST |HOOKE’S LAW|",
+  "steps": [
+    [
+      "Find the extension",
+      "A 6 N load stretches an ideal spring",
+      "from 12 cm to 15 cm. It grew by 3 cm."
+    ],
+    [
+      "Double the load",
+      "With 12 N, the extension doubles",
+      "from 3 cm to 6 cm."
+    ],
+    [
+      "Add the original length",
+      "The spring started at 12 cm. Add 6 cm",
+      "of stretch and it now measures 18 cm."
+    ]
+  ],
+  "end": [
+    "|TRY 9 N.|",
+    "HOW LONG NOW?"
+  ],
+  "body": [
+    "Save a mechanics blocklist in WeLockIn.",
+    "Keep your calculator handy for round two."
+  ],
+  "art": [
+    "list",
+    "MECHANICS",
+    "Short videos",
+    "Group chats",
+    "Games"
+  ],
+  "style": "list",
+  "detail": 0.45,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "science.png"
+}

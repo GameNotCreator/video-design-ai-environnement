@@ -1,0 +1,44 @@
+{
+  "slug": "floating-ribs-back",
+  "hook": [
+    "ARE |FLOATING|",
+    "|RIBS| ATTACHED",
+    "TO ANYTHING?"
+  ],
+  "guide": "TRACE |RIB 12|",
+  "steps": [
+    [
+      "Start at the spine",
+      "Find the lowest rib on a standard",
+      "rib cage. It meets a vertebra here."
+    ],
+    [
+      "Follow it forwards",
+      "Rib 12 has no connection to the",
+      "sternum, the breastbone at the front."
+    ],
+    [
+      "Compare it with rib 1",
+      "Rib 1 reaches the sternum through",
+      "its own strip of costal cartilage."
+    ]
+  ],
+  "end": [
+    "|WHAT ABOUT|",
+    "RIB 11?"
+  ],
+  "body": [
+    "Block social sites with WeLockIn while",
+    "you check both ends in your atlas."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.5,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "medical.png"
+}

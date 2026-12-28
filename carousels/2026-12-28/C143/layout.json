@@ -1,0 +1,51 @@
+{
+  "slug": "occupational-therapy-dressing",
+  "hook": [
+    "WHY WOULD",
+    "AN |OT| ASK",
+    "ABOUT YOUR",
+    "|SOCKS?|"
+  ],
+  "guide": "SHADOWING |AN OT|",
+  "steps": [
+    [
+      "Think beyond paid work",
+      "Occupational therapists help people",
+      "with everyday tasks like dressing."
+    ],
+    [
+      "Break the task down",
+      "Take putting on socks. Is the tricky",
+      "bit reaching the foot or gripping?"
+    ],
+    [
+      "Ask about the options",
+      "‘How would you decide between a new",
+      "technique and a dressing aid?’"
+    ]
+  ],
+  "end": [
+    "|ONE TASK.|",
+    "ONE QUESTION."
+  ],
+  "body": [
+    "Set aside five minutes in WeLockIn to",
+    "prepare a question before placement."
+  ],
+  "art": [
+    "05:00",
+    "PLACEMENT PREP",
+    "Pick",
+    "Think",
+    "Ask"
+  ],
+  "style": "timer",
+  "detail": 0.38,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "mix.png"
+}

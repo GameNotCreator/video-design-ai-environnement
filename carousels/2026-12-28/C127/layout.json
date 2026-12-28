@@ -1,0 +1,47 @@
+{
+  "slug": "loan-week",
+  "hook": [
+    "|LOAN DUE IN.|",
+    "RENT DUE OUT.",
+    "WHAT’S LEFT",
+    "|EACH WEEK?|"
+  ],
+  "guide": "PLAN |PAST RENT DAY|",
+  "steps": [
+    [
+      "Count the weeks",
+      "Check when your next two payments",
+      "are due. Count the weeks in between."
+    ],
+    [
+      "Set the big costs aside",
+      "Take rent, bills and your travel pass",
+      "off the money you’ll have for term."
+    ],
+    [
+      "Work out a weekly figure",
+      "Divide what’s left by those weeks.",
+      "Will it cover food and essentials?"
+    ]
+  ],
+  "end": [
+    "|TERM MONEY.|",
+    "WEEKLY PLAN."
+  ],
+  "body": [
+    "Block distracting sites on your laptop",
+    "and phone while you plan with WeLockIn."
+  ],
+  "art": [
+    "devices"
+  ],
+  "style": "devices",
+  "detail": 0.55,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "official.png"
+}

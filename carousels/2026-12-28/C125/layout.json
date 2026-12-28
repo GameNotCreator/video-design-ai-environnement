@@ -1,0 +1,51 @@
+{
+  "slug": "citation-pairs",
+  "hook": [
+    "12 SOURCES.",
+    "|11 REFERENCES.|",
+    "WHICH ONE’S",
+    "|MISSING?|"
+  ],
+  "guide": "MATCH |EACH SOURCE|",
+  "steps": [
+    [
+      "Start with the essay",
+      "Using author and date? Highlight",
+      "the first mention of each source."
+    ],
+    [
+      "Tick off each match",
+      "Find the same author and year in",
+      "your reference list. Tick both."
+    ],
+    [
+      "Check the odd one out",
+      "Open the original source. Copy the",
+      "details in the style your uni asks for."
+    ]
+  ],
+  "end": [
+    "|ONE LAST PASS.|",
+    "EVERY PAIR."
+  ],
+  "body": [
+    "Block your usual feeds in WeLockIn.",
+    "Keep your library catalogue open."
+  ],
+  "art": [
+    "list",
+    "References",
+    "TikTok",
+    "Instagram",
+    "Reddit"
+  ],
+  "style": "list",
+  "detail": 0.55,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "official.png"
+}

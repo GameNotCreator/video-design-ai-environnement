@@ -1,0 +1,44 @@
+{
+  "slug": "windows-desktops",
+  "hook": [
+    "ONE LAPTOP.",
+    "|TWO DESKTOPS.|",
+    "TRIED IT YET?"
+  ],
+  "guide": "|SPLIT| YOUR DESKTOPS",
+  "steps": [
+    [
+      "Leave your chats open",
+      "Press Windows key + Ctrl + D to",
+      "create another desktop."
+    ],
+    [
+      "Set up the new desktop",
+      "Open just your project brief and",
+      "the file you need to work on."
+    ],
+    [
+      "Switch back when you finish",
+      "Press Windows key + Tab.",
+      "Pick the desktop with your chats."
+    ]
+  ],
+  "end": [
+    "|TWO DESKTOPS.|",
+    "ONE DEADLINE."
+  ],
+  "body": [
+    "A separate desktop won’t mute chats.",
+    "Use WeLockIn to block distracting apps."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.46,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "mix.png"
+}
