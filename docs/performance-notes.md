@@ -1,6 +1,6 @@
 # Ce qui marche — stats réelles et règles qui en découlent
 
-Mise à jour : **2026-12-27** (analyse du jour ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
+Mise à jour : **2026-12-28** (analyse du jour ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
 - **stats privées Windsor.ai** (TikTok Studio + YouTube Studio : rétention seconde par seconde, pays, sources de
   trafic) → `docs/stats/2026-11-25/windsor_*.csv`, procédure `docs/stats/windsor.md` ;
 - stats publiques (`python3 tools/stats.py`) → `docs/stats/2026-11-25/youtube.csv`, `tiktok.csv`.
@@ -11,6 +11,24 @@ Instagram `mystudy.skills`, Facebook `Welockin` (Instagram et Facebook : reliés
 Limites : petits volumes (quelques centaines de vues), une vidéo par concept. Ce sont des tendances à confirmer, pas
 des lois. Une vidéo de moins de 48 h n'est pas encore jugée (video-17, video-22 au 25/11). Les chiffres YouTube de
 Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
+
+## Analyse du 28/12 (12:50) : rythme d'une vidéo par jour, deuxième relevé à 48 h partagé ; Welockin4 n'a plus de vidéo à partir du 29/12
+
+- **Vidéos du 26/12 à 48 h** : plus haut sur TikTok pour Welockin3 (video-180 464, contre 338 à 462 les 23–24/12) et pour le compte principal
+  (video-168 792, contre 661 à 769) ; plus bas pour Welockin2 (video-179 290 sur TikTok contre 385 à 397, et 24 sur Instagram contre 112 à 117)
+  et pour la vidéo française de Welockin4 sur Instagram (video-154 v3 : 20, 89 % de zappeurs). Avec le relevé d'hier (video-170 397, video-181
+  130) : pas de hausse nette par vidéo, et Welockin2 baisse.
+- **Instagram de Welockin2** : un quatrième Reel à 0 vue (video-169, 27/12), après ceux des 22, 23 et 24/12 ; les autres font 21 à 29. Le compte
+  ne semble plus distribuer : à vérifier dans l'appli (restriction possible).
+- **YouTube Welockin4** : le format B fait 1 215 à 1 611 vues (video-150 v2, 138, 134, 132), contre 92 à 384 pour l'UGC et les mèmes des jours
+  suivants (video-157 v2 384, video-181 144, video-158 v3 92). Sur Welockin3, c'est partagé (UGC : video-155 v2 665, video-159 v2 655 ; format B :
+  video-137 1 032 mais video-149 58). Pas de règle générale, mais le format B reste le meilleur pari pour Welockin4.
+- **Diaporamas du compte principal** : C022 v2 (27/12) fait 771 vues sur TikTok en 19 h, après C021 (778) : deux de suite au niveau des vidéos
+  du compte. Welockin2 et Welockin3 : 178 et 235 à 19 h ; ceux du 26/12, 275 et 222 à 43 h.
+- **video-195** : 11 290 sur Instagram, 327 sur Facebook ; elle ne monte presque plus. **TikTok** : video-160 et video-166 toujours invisibles.
+  **Outils** : Windsor toujours en pause.
+- **Planning** : conforme sur les 4 marques (0 alerte, diaporamas intacts). **Welockin4 n'a plus de vidéo à partir du 29/12** (la dernière,
+  video-192, est sortie ce matin) : il faut des vidéos acceptées, ou produire les scripts 126 et 127 du backlog après l'accord du client.
 
 ## Bilan de la semaine du 21 au 27/12 (rapport : `docs/reports/2026-12-27-semaine.md`)
 

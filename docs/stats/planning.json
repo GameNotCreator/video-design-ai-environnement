@@ -1,9 +1,9 @@
 {
  "read_at": {
-  "Welockin": "2026-12-28T08:05",
-  "Welockin4": "2026-12-28T08:06",
-  "Welockin2": "2026-12-28T08:05",
-  "Welockin3": "2026-12-28T08:05"
+  "Welockin": "2026-12-28T12:50",
+  "Welockin4": "2026-12-28T12:50",
+  "Welockin2": "2026-12-28T12:50",
+  "Welockin3": "2026-12-28T12:50"
  },
  "posts": [
   {
@@ -3628,15 +3628,18 @@
    "networks": [
     {
      "network": "instagram",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/reel/DhfI5JoTwcN/"
     },
     {
      "network": "tiktok",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.tiktok.com/@welockin.korea/video/7724278371860892934"
     },
     {
      "network": "youtube",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.youtube.com/shorts/8gbMOBndXhU"
     }
    ],
    "title": "Do you have popcorn brain?",
@@ -3652,15 +3655,18 @@
    "networks": [
     {
      "network": "instagram",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/reel/DhfI48DzLhZ/"
     },
     {
      "network": "tiktok",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.tiktok.com/@study_lock.in/video/7724278296967564564"
     },
     {
      "network": "youtube",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.youtube.com/shorts/yEH60d2woBo"
     }
    ],
    "title": "This app won't let you doomscroll",
@@ -3676,7 +3682,8 @@
    "networks": [
     {
      "network": "instagram",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/reel/DhfI5NCsSqA/"
     }
    ],
    "title": "",

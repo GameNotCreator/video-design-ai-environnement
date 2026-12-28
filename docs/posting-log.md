@@ -1312,3 +1312,14 @@ Le 27 à 18 h, Metricool indique huit publications sur les quatre marques. Les i
 - Les trois TikTok du 28 ont l’option musique automatique.
 - Le journal ne contient encore aucune mesure à sept jours. Aucune ambiance ne peut être classée.
 - Maintien du mode automatique. Le navigateur indisponible empêche la sélection d’un titre précis, donc la recherche hebdomadaire est suspendue pour cette séance.
+
+### 28/12 (12:50) : publiés depuis l'analyse d'hier
+
+| Heure (Zurich) | Marque | Post | Liens |
+|---|---|---|---|
+| 27/12 18:00 | Welockin | diaporama C022 v2 | https://www.instagram.com/p/DhdbqQXiLrw/ , https://facebook.com/122110966431549635/posts/122124228867549635 , https://www.tiktok.com/@welock.in/video/7724032408634379553 |
+| 28/12 10:00 | Welockin2 | video-183 v1 | https://www.instagram.com/reel/DhfI5JoTwcN/ , https://www.tiktok.com/@welockin.korea/video/7724278371860892934 , https://www.youtube.com/shorts/8gbMOBndXhU |
+| 28/12 10:00 | Welockin3 | video-182 v1 | https://www.instagram.com/reel/DhfI48DzLhZ/ , https://www.tiktok.com/@study_lock.in/video/7724278296967564564 , https://www.youtube.com/shorts/yEH60d2woBo |
+| 28/12 10:00 | Welockin4 | video-192 v1 (FR) | https://www.instagram.com/reel/DhfI5NCsSqA/ |
+
+- Welockin4 n'a plus de vidéo programmée après celle-ci (diaporamas de 18:00 seulement).
