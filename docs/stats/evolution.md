@@ -419,3 +419,22 @@ Metricool ; Instagram et Facebook = Metricool ; YouTube = stats publiques + Wind
 | 27/12 12:50 | diaporama C034 v1 (Codex) | TikTok @welockin.korea | EN | 25/12 18:00 | 43 | 28 | 2 | 0 | 0 | 0 | Pour toi 85 % | 1 s |
 | 27/12 12:50 | diaporamas du 26/12 (Codex) | TikTok @welockin.korea ; @study_lock.in | EN | 26/12 18:00 | 19 | 104 ; 104 | 2 ; 1 | 0 | 0 | 0 | – | – |
 | 27/12 12:50 | video-160 (Welockin) et video-166 (Welockin2) toujours absentes de TikTok. Files du 26 au 29/12 : `check_spacing.py --per-day 1` (Welockin `--hours 60`) → 0 alerte, diaporamas intacts. Windsor en pause | – | – | – | – | – | – | – | – | – | – | – |
+| 28/12 12:50 | video-180 | TikTok @study_lock.in | EN | 26/12 10:00 | 51 | 464 | 6 | 0 | 0 | – | – | – |
+| 28/12 12:50 | video-168 v2 | TikTok @welock.in | EN | 26/12 10:00 | 51 | 792 | 12 | 0 | 0 | 1 | Pour toi 99,4 % | 2 s |
+| 28/12 12:50 | video-168 v2 | Instagram officiel welock.in | EN | 26/12 10:00 | 51 | 168 | 11 | 0 | 0 | 1 | zappeurs 72,6 % | 9,0 s |
+| 28/12 12:50 | video-168 v2 | YouTube @welockin-students (public) | EN | 26/12 10:00 | 51 | 21 | – | – | – | – | – | – |
+| 28/12 12:50 | video-179 | TikTok @welockin.korea | EN | 26/12 10:00 | 51 | 290 | 6 | 0 | 0 | 0 | Pour toi 98,9 % | 1 s |
+| 28/12 12:50 | video-179 | Instagram thestudystack1 | EN | 26/12 10:00 | 51 | 24 | 0 | 0 | 0 | 0 | zappeurs 86,4 % | 3,1 s |
+| 28/12 12:50 | video-154 v3 | Instagram game_notcreator | FR | 26/12 10:00 | 51 | 20 | 2 | 0 | 0 | 0 | zappeurs 88,9 % | 3,2 s |
+| 28/12 12:50 | video-169 | TikTok @welockin.korea | EN | 27/12 10:00 | 27 | 372 | 0 | 0 | 0 | 0 | Pour toi 100 % | 1 s |
+| 28/12 12:50 | video-169 | Instagram thestudystack1 | EN | 27/12 10:00 | 27 | 0 (publié, aucune vue) | 0 | 0 | 0 | 0 | – | – |
+| 28/12 12:50 | video-157 v3 | TikTok @study_lock.in | EN | 27/12 10:00 | 27 | 413 | 7 | 0 | 0 | – | – | – |
+| 28/12 12:50 | video-157 v3 | Instagram mystudy.skills | EN | 27/12 10:00 | 27 | 126 | 3 | 0 | 0 | 0 | zappeurs 42,3 % | 5,3 s |
+| 28/12 12:50 | video-175 | Instagram game_notcreator | EN | 27/12 10:00 | 27 | 122 | 1 | 0 | 0 | 1 | zappeurs 47,7 % | 5,1 s |
+| 28/12 12:50 | diaporama C022 v2 | TikTok @welock.in | EN | 27/12 18:00 | 19 | 762 (public 771) | 8 | 0 | 0 | 1 | Pour toi 99,9 % | 4 s |
+| 28/12 12:50 | diaporama C021 v1 | TikTok @welock.in | EN | 26/12 18:00 | 43 | 778 | 14 | 0 | 0 | 3 | Pour toi 99,4 % | 2 s |
+| 28/12 12:50 | diaporamas du 27/12 (Codex) | TikTok @welockin.korea ; @study_lock.in | EN | 27/12 18:00 | 19 | 178 ; 235 | 1 ; 2 | 0 | 0 | – | – | – |
+| 28/12 12:50 | diaporamas du 26/12 (Codex) | TikTok @welockin.korea ; @study_lock.in | EN | 26/12 18:00 | 43 | 275 ; 222 | 2 ; 3 | 0 | 0 | – | – | – |
+| 28/12 12:50 | YouTube Welockin4 (Metricool, 22–25/12) : format B video-150 v2 1 215, video-138 1 301 ; UGC et mèmes video-157 v2 384, video-181 144, video-158 v3 92 | YouTube | EN | 09:00 à 21:00 | 75 à 148 | – | – | – | – | – | – | 2 à 22 s |
+| 28/12 12:50 | video-195 v3a | Instagram officiel welock.in ; Facebook | EN | 24/12 12:20 | 96 | 11 290 ; 327 | 85 ; 6 | 17 | 62 | 22 | zappeurs 75,7 % | 5,5 s |
+| 28/12 12:50 | Files du 27 au 30/12 : `check_spacing.py --per-day 1` (Welockin `--hours 60`) → 0 alerte, diaporamas intacts. Welockin4 vide à partir du 29/12. video-160 et video-166 toujours absentes de TikTok. Windsor en pause | – | – | – | – | – | – | – | – | – | – | – |
