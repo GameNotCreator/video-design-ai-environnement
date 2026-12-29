@@ -1,6 +1,6 @@
 # Ce qui marche — stats réelles et règles qui en découlent
 
-Mise à jour : **2026-12-28** (analyse du jour ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
+Mise à jour : **2026-12-29** (analyse du jour ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
 - **stats privées Windsor.ai** (TikTok Studio + YouTube Studio : rétention seconde par seconde, pays, sources de
   trafic) → `docs/stats/2026-11-25/windsor_*.csv`, procédure `docs/stats/windsor.md` ;
 - stats publiques (`python3 tools/stats.py`) → `docs/stats/2026-11-25/youtube.csv`, `tiktok.csv`.
@@ -11,6 +11,22 @@ Instagram `mystudy.skills`, Facebook `Welockin` (Instagram et Facebook : reliés
 Limites : petits volumes (quelques centaines de vues), une vidéo par concept. Ce sont des tendances à confirmer, pas
 des lois. Une vidéo de moins de 48 h n'est pas encore jugée (video-17, video-22 au 25/11). Les chiffres YouTube de
 Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
+
+## Analyse du 29/12 (12:50) : troisième relevé à 48 h, une vidéo par jour fait autant qu'avant par vidéo ; les diaporamas montent
+
+- **Vidéos du 27/12 à 48 h** : video-169 (Welockin2) 574 sur TikTok, au-dessus des 385 à 397 du 24/12 ; video-157 v3 (Welockin3) 417, dans la
+  fourchette (338 à 462) ; video-175 (Welockin4) 123 sur Instagram, idem (101 à 130). Sur trois jours de relevés (25, 26 et 27/12), une vidéo
+  par jour fait autant par vidéo que trois par jour, sans hausse nette : chaque marque secondaire fait donc environ trois fois moins de vues
+  par jour. À trancher le 31/12.
+- **Diaporamas** : sur le TikTok principal, trois de suite au niveau des vidéos (C021 778 à 67 h, C022 771 à 43 h, C002 746 à 19 h). Sur
+  Welockin2 et Welockin3, ceux du 27/12 atteignent 564 et 433 à 43 h, autant que leurs vidéos. Demain, C022 aura 48 h : si elle tient, règle
+  « sur le TikTok principal, un diaporama fait autant qu'une vidéo ».
+- **Instagram de Welockin2** : il diffuse de nouveau (video-183 : 115 vues à 27 h, 47 % de zappeurs), mais video-169 reste à 0.
+  **Instagram de Welockin4** : les deux dernières vidéos françaises y font peu (video-154 v3 20 ; video-192 10 à 27 h, 88 % de zappeurs),
+  contre 122 à 130 pour les anglaises ; video-155 v4 (français, 24/12) avait fait 122. À juger demain.
+- **Welockin4** : aucune vidéo aujourd'hui, la file est vide ; seul le diaporama de 18:00 est programmé.
+- **Planning** : conforme sur les 4 marques (0 alerte, diaporamas intacts). **Outils** : Windsor pas relancé aujourd'hui (en pause depuis le
+  26/12, encore hier) ; video-160 toujours invisible sur TikTok.
 
 ## Analyse du 28/12 (12:50) : rythme d'une vidéo par jour, deuxième relevé à 48 h partagé ; Welockin4 n'a plus de vidéo à partir du 29/12
 
