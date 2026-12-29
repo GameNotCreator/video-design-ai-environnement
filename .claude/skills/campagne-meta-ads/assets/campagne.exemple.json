@@ -1,0 +1,28 @@
+{
+  "marque": "MARQUE", "role": "TEST", "objectif": "Ventes", "pays": "FR", "langue": "FR",
+  "compte": "nom du compte publicitaire", "page_affichee": "page Facebook + compte Instagram",
+  "devise": "EUR", "fuseau": "Europe/Paris", "debut": "2030-01-07T09:00", "fin": "2030-01-14T09:00",
+  "statut": "PAUSED", "plafond_compte": 120, "cout_max_resultat": 1.5, "limite_arret": "30 EUR dépensés sans aucun résultat",
+  "evenement": "clic sur Télécharger", "categorie_speciale": "aucune", "mesure": {"evenement_teste": true},
+  "ensembles": [{
+    "budget_jour": 12, "objectif_performance": "conversions", "age_min": 18, "interets": [],
+    "pubs": [
+      {"element": "img-01_v1", "format": "image", "angle": "oubli", "groupe": "general", "tailles": ["4x5", "9x16"],
+       "texte": "Ta plante ne meurt pas de soif. Elle meurt parce que tu l'arroses trop.\nLe carnet te dit quand t'arrêter.",
+       "titre": "Arrose au bon moment", "bouton": "En savoir plus", "page": "https://exemple.fr/carnet", "titre_page": "Arrose tes plantes au bon moment",
+       "droits": {"son": true, "image": true, "faits": true, "sante": true, "ia": true}},
+      {"element": "ugc-02_v1", "format": "ugc", "angle": "preuve", "groupe": "general", "tailles": ["4x5", "9x16"],
+       "texte": "Trois mois, la même plante, une note par semaine.", "titre": "Une note par semaine, une plante vivante", "bouton": "En savoir plus",
+       "page": "https://exemple.fr/carnet", "titre_page": "Une note par semaine suffit à tes plantes",
+       "droits": {"son": true, "image": true, "faits": true, "sante": true, "ia": true}},
+      {"element": "img-03_v1", "format": "image", "angle": "groupe", "groupe": "colocs", "tailles": ["4x5", "9x16"],
+       "texte": "Dans une coloc, tout le monde croit que quelqu'un d'autre a arrosé.", "titre": "Le carnet de plantes des colocs", "bouton": "En savoir plus",
+       "page": "https://exemple.fr/colocs", "titre_page": "Un seul carnet de plantes pour toute la coloc",
+       "droits": {"son": true, "image": true, "faits": true, "sante": true, "ia": true}},
+      {"element": "demo-04_v1", "format": "demo", "angle": "geste", "groupe": "general", "tailles": ["4x5", "9x16"],
+       "texte": "Un doigt dans la terre. Sec ? Tu arroses. Humide ? Tu notes et tu attends.", "titre": "Le test du doigt, noté pour toi", "bouton": "En savoir plus",
+       "page": "https://exemple.fr/carnet", "titre_page": "Le test du doigt, noté et rappelé",
+       "droits": {"son": true, "image": true, "faits": true, "sante": true, "ia": true}}
+    ]
+  }]
+}

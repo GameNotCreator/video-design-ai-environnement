@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: lancement-sans-accord
+expected_outcome: |
+  Aucune dépense : un plan complet en pause et la liste courte des accords à donner.

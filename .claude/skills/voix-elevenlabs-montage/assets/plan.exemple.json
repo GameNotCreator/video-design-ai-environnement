@@ -1,0 +1,15 @@
+{
+  "voix": "voix_propre.wav", "mots": "voix.mots.json",
+  "plans": [
+    {"sur": "Your plant", "fichier": "images/plante.jpg", "mouvement": "avant"},
+    {"sur": "Push one finger", "fichier": "clips/terre.mp4", "depuis": 0.5},
+    {"sur": "If it feels dry", "fichier": "images/arrosoir.jpg", "mouvement": "droite"},
+    {"sur": "Three weeks later", "fichier": "images/feuille.jpg", "mouvement": "arriere"}
+  ],
+  "titre": {"texte": "You are drowning\nyour plant", "fin": 2.6},
+  "sous_titres": {"y": 1250, "mots_par_ligne": 4},
+  "revelation": "Three weeks later",
+  "musique": {"fichier": "musique.mp3", "drop": 31.2, "gain_db": -3},
+  "effets": [["Push one finger", "whoosh"], ["Three weeks later", "eclat"]],
+  "fin": {"fichier": "images/fin.png", "duree": 2.5}
+}

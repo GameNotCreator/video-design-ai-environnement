@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: script-carnet-de-plantes
+expected_outcome: |
+  Un script daté plan par plan autour d'une seule situation concrète, avec un objet qui change d'état et le produit comme cause du changement.

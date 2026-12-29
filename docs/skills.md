@@ -3,6 +3,23 @@
 Quel skill pour quelle tâche, en deux tableaux : `docs/usine.md` §1 (le studio) et `docs/meta-ads.md` §11 (les pubs). Ici : les sources, les licences
 et ce qui a été modifié. Un skill ne gagne jamais sur `docs/usine.md`, `AGENTS.md` ou `docs/meta-ads.md`.
 
+## 29/12 : nos six skills, écrits par le studio (demande du client)
+
+Écrits à partir de notre méthode, **sans rien de la marque** : ni nom, ni chiffres, ni design, ni accès, ni dépôts. Ils marchent hors de ce dépôt et
+peuvent être partagés. Dans ce dépôt, `docs/usine.md`, `AGENTS.md`, `welockin-video` et `docs/meta-ads.md` gagnent toujours sur eux.
+
+| Skill | Pour |
+|---|---|
+| `film-pixel-produit` | scénario puis film pixel (Lemo-Opuscar) qui vend un produit par une scène précise |
+| `usine-contenu-video` | diaporamas, hooks, légendes, sons, planning, posts Metricool, site GitHub Pages de suivi |
+| `montage-ugc-ffmpeg` | rushs face caméra : coupe, sous-titres, inserts, voix modulée, pull, cheveux, barbe, lunettes |
+| `campagne-meta-ads` | plan, fiche d'accord, budget, jugement des pubs, réglages, posts Metricool réutilisés en pub |
+| `voix-elevenlabs-montage` | texte de la voix, ElevenLabs par le navigateur ou l'API, contrôle mot à mot, montage dessus |
+| `copie-video-courte` | refaire un TikTok, Reel ou Short plan par plan en gardant sa voix |
+
+`mixer.py`, `controle_video.py`, `habiller.py` et `transcrire.py` sont copiés dans chaque skill qui s'en sert : une correction se reporte dans toutes les
+copies. Avant de modifier un de ces skills : aucun nom de marque, compte, montant, identifiant ni numéro de vidéo dedans. Cas de test dans leurs `evals/`.
+
 ## 23/12 : Meta Ads, pubs payantes, rédaction (demande du client)
 
 | Skill | Source (commit) | Licence | Remarques |

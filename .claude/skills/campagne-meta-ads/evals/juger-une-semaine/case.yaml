@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: juger-une-semaine
+expected_outcome: |
+  A est gagnante, B est à couper, C est trop tôt ; pas de doublement mais +20 % au plus, avec accord, et du neuf.

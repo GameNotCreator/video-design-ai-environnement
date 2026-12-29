@@ -1,0 +1,9 @@
+{
+  "titre": "Suivi des publications",
+  "fuseau": "Europe/Paris",
+  "depot": "",
+  "approbateurs": [],
+  "marques": ["Marque A"],
+  "regles": { "ecart_h": 3, "max_par_jour": 2 },
+  "masquer": []
+}

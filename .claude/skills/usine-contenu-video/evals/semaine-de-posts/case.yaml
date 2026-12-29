@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: semaine-de-posts
+expected_outcome: |
+  Un planning avec fuseau, écarts suffisants, hooks différents et légendes courtes, sans aucune publication.

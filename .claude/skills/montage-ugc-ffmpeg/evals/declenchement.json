@@ -1,0 +1,54 @@
+[
+ {
+  "query": "voici 3 rushs où je parle à la caméra, coupe les blancs et mets des sous-titres mot à mot",
+  "should_trigger": true
+ },
+ {
+  "query": "mets un pull vert et des lunettes à l'avatar IA de prise2.mp4",
+  "should_trigger": true
+ },
+ {
+  "query": "rends la voix du témoignage plus grave et anonyme, elle me l'a demandé par écrit",
+  "should_trigger": true
+ },
+ {
+  "query": "turn this raw selfie clip into a 30s tiktok with captions and my app screen recording",
+  "should_trigger": true
+ },
+ {
+  "query": "fais une petite vidéo en pixel art qui montre pourquoi ma gourde connectée est utile, 20 s, format tiktok",
+  "should_trigger": false
+ },
+ {
+  "query": "fais moi un carrousel de 6 slides pour insta sur les erreurs de débutant en running",
+  "should_trigger": false
+ },
+ {
+  "query": "ma pub instagram coûte 4€ par inscription, je coupe ou je garde ?",
+  "should_trigger": false
+ },
+ {
+  "query": "prends le contrôle de mon navigateur, va sur elevenlabs et génère une voix pour ma vidéo sur le café",
+  "should_trigger": false
+ },
+ {
+  "query": "https://www.tiktok.com/@x/video/123 refais exactement la même mais en dessin et garde la voix",
+  "should_trigger": false
+ },
+ {
+  "query": "convertis cette vidéo mov en mp4",
+  "should_trigger": false
+ },
+ {
+  "query": "fais moi une campagne google ads search pour mon plombier",
+  "should_trigger": false
+ },
+ {
+  "query": "écris un article de blog sur les plantes d'intérieur",
+  "should_trigger": false
+ },
+ {
+  "query": "résume moi cette vidéo youtube d'une heure",
+  "should_trigger": false
+ }
+]

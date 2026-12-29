@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: script-pret-pour-la-voix
+expected_outcome: |
+  Un texte court écrit pour l'oreille, avec nombres et adresse en toutes lettres, une accroche brève et une phrase par idée.

@@ -1,0 +1,21 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>film</title>
+<style>
+@font-face{font-family:'Cinzel';src:url(fonts/Cinzel.ttf);font-weight:400 900;font-display:block}
+@font-face{font-family:'EB Garamond';src:url(fonts/EBGaramond-Italic.ttf);font-weight:400 800;font-style:italic;font-display:block}
+*{margin:0;box-sizing:border-box}html,body{width:100%;height:100%;overflow:hidden;background:#17131c}canvas{position:absolute;inset:0;width:100%;height:100%}
+#ui{position:absolute;inset:0;color:var(--papier);--u:calc(var(--k)*1px);font-family:'EB Garamond',Georgia,serif;font-style:italic}
+#ui::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 50%,rgba(10,6,16,.6) 100%)}
+/* effet maquette : le haut et le bas sont flous, la bande nette reste sur le héros */
+.flou{position:absolute;left:0;right:0;backdrop-filter:blur(calc(var(--k)*7px))}.haut{top:0;height:24%;mask:linear-gradient(#000 35%,transparent)}.bas{bottom:0;height:30%;mask:linear-gradient(transparent,#000 60%)}
+.t{position:absolute;left:calc(60*var(--u));width:calc(880*var(--u))}
+.hook{top:calc(300*var(--u));text-align:center;font-style:normal;font:700 calc(98*var(--u))/1.12 'Cinzel',Georgia,serif;white-space:pre-line;text-shadow:0 calc(4*var(--u)) calc(22*var(--u)) #0b0710,0 0 calc(6*var(--u)) #0b0710}
+.dialogue{top:calc(1130*var(--u));padding:calc(46*var(--u)) calc(48*var(--u)) calc(40*var(--u));min-height:calc(230*var(--u));background:rgba(20,14,26,.86);border:calc(4*var(--u)) solid var(--chaud);outline:calc(3*var(--u)) solid rgba(20,14,26,.9);font-size:calc(62*var(--u));line-height:1.22}
+.nom{position:absolute;top:calc(-34*var(--u));left:calc(36*var(--u));padding:calc(6*var(--u)) calc(26*var(--u));background:var(--chaud);color:var(--encre);font-weight:700;font-size:calc(42*var(--u))}
+.legende{top:calc(1220*var(--u));text-align:center;font-style:italic;font-size:calc(64*var(--u));line-height:1.2;padding:calc(20*var(--u));background:linear-gradient(90deg,transparent,rgba(16,10,22,.78) 18% 82%,transparent)}
+.carte{position:absolute;inset:0;background:var(--encre);display:flex;flex-direction:column;align-items:center;padding-top:calc(520*var(--u));text-align:center}
+.carte img{width:calc(320*var(--u));height:calc(320*var(--u));object-fit:contain}.carte b{font:700 calc(92*var(--u))/1.2 'Cinzel',Georgia,serif;margin-top:calc(40*var(--u))}
+.carte p{font-size:calc(58*var(--u));margin-top:calc(14*var(--u));opacity:.85}.carte span{margin-top:calc(60*var(--u));font-size:calc(66*var(--u));font-weight:700;padding:calc(22*var(--u)) calc(64*var(--u));background:var(--papier);color:var(--encre)}
+</style>
+<canvas id="gl"></canvas><div class="flou haut"></div><div class="flou bas"></div><div id="ui"></div>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<script type="module" src="film.js"></script></html>

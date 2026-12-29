@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: plan-de-montage
+expected_outcome: |
+  Un plan de montage avec coupe sur les mots, titre dès la première image, sous-titres hors de la bouche et notification masquée ou coupée.

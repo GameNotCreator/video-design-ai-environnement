@@ -1,0 +1,9 @@
+{
+  "id": "revision-soir", "version": "v1", "format": [1080, 1350],
+  "theme": { "fond": "#15120f", "texte": "#fffaf2", "accent": "#ffb35c", "police": "Georgia, serif" },
+  "slides": [
+    { "type": "couverture", "photo": "", "lignes": ["Tu relis le même", "paragraphe", "depuis 20 minutes ?"] },
+    { "type": "etapes", "titre": "Repars en 3 gestes", "etapes": [["Ferme le livre", "Écris de mémoire ce que tu as retenu."], ["Compare", "Souligne seulement ce qui manque."], ["Refais demain", "Deux minutes, sans rouvrir le cours."]] },
+    { "type": "fin", "logo": "", "titre": "Garde-le pour ce soir", "sous": "Une page, trois gestes.", "action": "Enregistrer" }
+  ]
+}
