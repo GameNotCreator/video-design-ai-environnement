@@ -1,0 +1,45 @@
+{
+  "slug": "render-caption",
+  "hook": [
+    "YOUR |RENDER|",
+    "FINISHED.",
+    "YOU’RE STILL",
+    "|ON SHORTS.|"
+  ],
+  "guide": "WHILE IT |RENDERS|",
+  "steps": [
+    [
+      "Pick a feature in the model",
+      "Find one decision you made, such as",
+      "moving the entrance round the corner."
+    ],
+    [
+      "Draft a caption on paper",
+      "Try ‘I moved the main entrance so",
+      "it faces the bus stop.’"
+    ],
+    [
+      "Check the finished image",
+      "Can you see the change from that",
+      "angle? If so, add your caption."
+    ]
+  ],
+  "end": [
+    "|ONE RENDER.|",
+    "ONE CAPTION."
+  ],
+  "body": [
+    "Use WeLockIn to block video feeds on",
+    "your laptop and iPhone during exports."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.52,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "digital.png"
+}

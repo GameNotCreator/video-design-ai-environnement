@@ -1,0 +1,51 @@
+{
+  "slug": "staircase-switch-logic",
+  "hook": [
+    "TWO SWITCHES.",
+    "ONE LIGHT.",
+    "|WHICH LOGIC|",
+    "|GATE FITS?|"
+  ],
+  "guide": "TEST |FOUR STATES|",
+  "steps": [
+    [
+      "Start with both down",
+      "Imagine a dark staircase. Write 0 for",
+      "down and 1 for up. At 00 the light is off."
+    ],
+    [
+      "Flip either switch",
+      "One switch up turns the light on.",
+      "Your two possible inputs are 01 and 10."
+    ],
+    [
+      "Flip the other one",
+      "At 11 the light goes off. Only different",
+      "inputs turn it on. That’s XOR."
+    ]
+  ],
+  "end": [
+    "NOW START",
+    "|WITH IT ON.|"
+  ],
+  "body": [
+    "Set a two-minute timer in WeLockIn.",
+    "Draw the new truth table on paper."
+  ],
+  "art": [
+    "02:00",
+    "LOGIC PRACTICE",
+    "Inputs",
+    "Output",
+    "Gate"
+  ],
+  "style": "timer",
+  "detail": 0.48,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "science.png"
+}

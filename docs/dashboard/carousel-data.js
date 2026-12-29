@@ -1,5 +1,340 @@
 window.WLI_CAROUSELS = [
   {
+    "id": "C144",
+    "version": 1,
+    "date": "2026-12-29",
+    "brand": "Welockin",
+    "topic": "Entraînement à l’épreuve manuscrite",
+    "title": "TYPED ALL TERM. JANUARY EXAM BY HAND?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-29/C144/01.jpg",
+      "carousels/2026-12-29/C144/02.jpg",
+      "carousels/2026-12-29/C144/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "When did you last write more than a shopping list by hand?\n\nIf your January paper is handwritten, try a question with a pen this week. Come back to it after tea. Can you still read the last few lines where you were racing the clock?\n\nTime your practice run with WeLockIn at welock.in\n\n#JanuaryExams #RevisionTips #UniLife"
+  },
+  {
+    "id": "C145",
+    "version": 1,
+    "date": "2026-12-29",
+    "brand": "Welockin",
+    "topic": "Distinguer l’heure locale de celle du dépôt",
+    "title": "ESSAY DUE AT NOON. WHOSE NOON?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-29/C145/01.jpg",
+      "carousels/2026-12-29/C145/02.jpg",
+      "carousels/2026-12-29/C145/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "At home abroad for the winter break? Check what “noon” means on your January coursework brief.\n\nIf it says noon UK time on 8 January, that’s 1 pm in Paris. A portal set to Paris time might already show 1 pm. If the two disagree, check with your module team before you set your reminder.\n\nMake time for a final read with WeLockIn at welock.in\n\n#InternationalStudents #Coursework #UKUni"
+  },
+  {
+    "id": "C146",
+    "version": 1,
+    "date": "2026-12-29",
+    "brand": "Welockin",
+    "topic": "Expliquer une pénurie à un proche",
+    "title": "CAN YOU TEACH YOUR MUM ECONOMICS OVER TEA?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-29/C146/01.jpg",
+      "carousels/2026-12-29/C146/02.jpg",
+      "carousels/2026-12-29/C146/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "“What are you actually studying?” is a decent revision question over tea.\n\nTry explaining a shortage with tickets to a gig. If 150 people each want a ticket at the going rate and only 100 are on sale, how many people miss out? Now mark the two quantities on your diagram and label the gap.\n\nPick a topic and start a five-minute session with WeLockIn at welock.in\n\n#EconomicsStudent #RevisionTips #StudentLife"
+  },
+  {
+    "id": "C147",
+    "version": 1,
+    "date": "2026-12-29",
+    "brand": "Welockin",
+    "topic": "Accès institutionnel à un article",
+    "title": "THE PERFECT PAPER. LOCKED PDF?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-29/C147/01.jpg",
+      "carousels/2026-12-29/C147/02.jpg",
+      "carousels/2026-12-29/C147/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "That journal wants your card details. Your uni might already have access.\n\nStart again from the library website and sign in. Search for the article by title or DOI. Check the journal coverage dates too. A subscription can cover this year’s papers and miss the very issue you need.\n\nBlock distractions while you read with WeLockIn at welock.in\n\n#Dissertation #UniLibrary #AcademicReading"
+  },
+  {
+    "id": "C148",
+    "version": 1,
+    "date": "2026-12-29",
+    "brand": "Welockin",
+    "topic": "Tester la sauvegarde du mémoire",
+    "title": "LAPTOP DIES. WHERE’S YOUR DISSERTATION?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-29/C148/01.jpg",
+      "carousels/2026-12-29/C148/02.jpg",
+      "carousels/2026-12-29/C148/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "If your laptop packed up tonight, could you get this afternoon’s dissertation edits back?\n\nTry restoring a saved copy to a different folder. Look for the last sentence you changed and check the figures still load. Follow your uni’s storage rules, especially for research data.\n\nGive your next edit ten minutes with WeLockIn at welock.in\n\n#DissertationTips #FinalYear #UKStudents"
+  },
+  {
+    "id": "C149",
+    "version": 1,
+    "date": "2026-12-29",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "SEEN EVERYONE ELSE’S 2026? HOW WAS YOURS?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-29/C149/01.jpg",
+      "carousels/2026-12-29/C149/02.jpg",
+      "carousels/2026-12-29/C149/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "You know where your flatmate went in August and what your old lab partner got up to in June. What did you get better at this year?\n\nFind an old sketch and draw the same thing again. Compare the two. Even getting the handle of a mug to join up properly counts.\n\nGive yourself ten minutes away from the end-of-year reels with WeLockIn at welock.in\n\n#2026Recap #ArtStudent #Sketchbook"
+  },
+  {
+    "id": "C150",
+    "version": 1,
+    "date": "2026-12-29",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "TYPO FIXED. WHAT WAS I SAYING?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-29/C150/01.jpg",
+      "carousels/2026-12-29/C150/02.jpg",
+      "carousels/2026-12-29/C150/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "You’ve fixed the spelling of ‘accommodation’. Now, what were you going to say about it?\n\nIn Word for Windows, open File, Options, then Proofing. Under Exceptions for, select your draft and tick ‘Hide spelling errors in this document only’. Untick it when you’re ready to proofread.\n\nBlock your usual online distractions while you write with WeLockIn at welock.in\n\n#EssayWriting #WordTips #StudentLife"
+  },
+  {
+    "id": "C151",
+    "version": 1,
+    "date": "2026-12-29",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "DID YOU LOG THAT SET OR JUST OPEN INSTAGRAM?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-29/C151/01.jpg",
+      "carousels/2026-12-29/C151/02.jpg",
+      "carousels/2026-12-29/C151/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "You opened your phone to log a set. By the time you’ve caught up on everyone’s stories, was that eight reps or ten?\n\nGive each set a line in a pocket notebook. Write down the weight and reps as you go, then put the numbers into your app after the session.\n\nBlock your socials with WeLockIn and keep your gym pass and timer handy. Set it up at welock.in\n\n#UniGym #TrainingLog #DigitalHabits"
+  },
+  {
+    "id": "C152",
+    "version": 1,
+    "date": "2026-12-29",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "YOUR RENDER FINISHED. YOU’RE STILL ON SHORTS.",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-29/C152/01.jpg",
+      "carousels/2026-12-29/C152/02.jpg",
+      "carousels/2026-12-29/C152/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "The progress bar vanished a while ago. You’re still watching someone build a tiny house out of lollipop sticks.\n\nNext time you set a render going, grab a pencil. Write one line explaining a design choice, then check whether your finished image actually shows it. That’s a caption for your portfolio.\n\nBlock video sites and apps while you wait with WeLockIn at welock.in\n\n#ArchitectureStudent #PortfolioTips #StudioLife"
+  },
+  {
+    "id": "C153",
+    "version": 1,
+    "date": "2026-12-29",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "ONE WORD. DO YOU NEED TO OPEN YOUR BROWSER?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-29/C153/01.jpg",
+      "carousels/2026-12-29/C153/02.jpg",
+      "carousels/2026-12-29/C153/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Does ‘novel’ mean a book or something new? The sentence usually gives you a clue.\n\nIn the Kindle app on your tablet, press and hold a word, then let go to see its definition. Try replacing it with a word you know and read the sentence again.\n\nLeave Kindle available and block the apps you’d normally drift into with WeLockIn at welock.in\n\n#KindleTips #AcademicReading #Vocabulary"
+  },
+  {
+    "id": "C154",
+    "version": 1,
+    "date": "2026-12-29",
+    "brand": "Welockin3",
+    "topic": "Physique · Vitesse du son",
+    "title": "FLASH. 3 SECONDS. BANG. HOW FAR AWAY?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-29/C154/01.jpg",
+      "carousels/2026-12-29/C154/02.jpg",
+      "carousels/2026-12-29/C154/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "A New Year’s Eve challenge for the mate who thinks the fireworks are coming from the next street.\n\nPick a single burst and count the seconds between seeing it and hearing it. Multiply by 340 for a rough distance in metres. The temperature of the air makes a small difference.\n\nTry the maths with your social apps blocked in WeLockIn at welock.in\n\n#PhysicsRevision #SoundWaves #NewYearsEve"
+  },
+  {
+    "id": "C155",
+    "version": 1,
+    "date": "2026-12-29",
+    "brand": "Welockin3",
+    "topic": "Informatique · Logique booléenne",
+    "title": "TWO SWITCHES. ONE LIGHT. WHICH LOGIC GATE FITS?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-29/C155/01.jpg",
+      "carousels/2026-12-29/C155/02.jpg",
+      "carousels/2026-12-29/C155/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Your flatmate flicks the downstairs switch. You flick the one on the landing. The stairs go dark again.\n\nIn this example, both switches down means off. Either one up means on. Both up means off. That’s exclusive OR. What would the truth table look like if the light started on instead?\n\nBlock your feeds for two minutes with WeLockIn at welock.in\n\n#ComputerScience #LogicGates #StudyTok"
+  },
+  {
+    "id": "C156",
+    "version": 1,
+    "date": "2026-12-29",
+    "brand": "Welockin3",
+    "topic": "Physique · Point de rosée",
+    "title": "WALK INTO A WARM CAFÉ. WHY DO YOUR SPECS MIST UP?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-29/C156/01.jpg",
+      "carousels/2026-12-29/C156/02.jpg",
+      "carousels/2026-12-29/C156/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "You get through the café door and suddenly you can’t read the menu.\n\nCold lenses cool the moist air right next to them. Below the dew point, water vapour turns into tiny droplets on the glass. As your specs warm up, those droplets evaporate and the menu comes back into focus.\n\nAsk a mate why a cold can of fizzy drink gets wet on the outside. Start a shared timer with WeLockIn at welock.in\n\n#PhysicsStudent #Condensation #EverydayScience"
+  },
+  {
+    "id": "C157",
+    "version": 1,
+    "date": "2026-12-29",
+    "brand": "Welockin3",
+    "topic": "Maths · Élimination directe",
+    "title": "23 PLAYERS. ONE TABLE. HOW MANY MATCHES?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-29/C157/01.jpg",
+      "carousels/2026-12-29/C157/02.jpg",
+      "carousels/2026-12-29/C157/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Everyone in halls wants a go at table tennis and you’ve only got one table. How long do you book it for?\n\nWith 23 players in a straight knockout, you need 22 matches to leave one winner. Allow ten minutes per match, including the changeover, and you’ll need three hours and forty minutes.\n\nTry the draw for 24 players with your group chats blocked in WeLockIn at welock.in\n\n#DiscreteMaths #TableTennis #UniLife"
+  },
+  {
+    "id": "C158",
+    "version": 1,
+    "date": "2026-12-29",
+    "brand": "Welockin3",
+    "topic": "Génie mécanique · Jeu diamétral",
+    "title": "WILL THE PIN ALWAYS FIT THE HOLE?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-29/C158/01.jpg",
+      "carousels/2026-12-29/C158/02.jpg",
+      "carousels/2026-12-29/C158/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "The sample on your bench fits perfectly. Would every pin in the batch fit every hole?\n\nAssume both parts are perfectly round and straight. The smallest hole minus the largest pin gives 0.02 mm of diametral clearance. For the loosest fit, take the largest hole and the smallest pin. That gives 0.08 mm.\n\nKeep the drawing open and block your feeds on both screens with WeLockIn at welock.in\n\n#MechanicalEngineering #EngineeringDrawing #Tolerances"
+  },
+  {
+    "id": "C159",
+    "version": 1,
+    "date": "2026-12-29",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "FROSTY WALK. WHAT WARMS THE AIR YOU BREATHE IN?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-29/C159/01.jpg",
+      "carousels/2026-12-29/C159/02.jpg",
+      "carousels/2026-12-29/C159/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "That icy walk to the library makes a good physiology question. How does your nose warm the air on its way in?\n\nFind the turbinates on a diagram. Their lining has a rich blood supply that helps warm incoming air. The moist lining also adds water vapour, so the air gets warmer and more humid.\n\nBlock distracting apps and sites while you trace the route with WeLockIn at welock.in.\n\n#RespiratoryPhysiology #MedSchoolUK #AnatomyRevision"
+  },
+  {
+    "id": "C160",
+    "version": 1,
+    "date": "2026-12-29",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "THE PUPIL GETS SMALLER. WHICH PART DOES THE WORK?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-29/C160/01.jpg",
+      "carousels/2026-12-29/C160/02.jpg",
+      "carousels/2026-12-29/C160/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Which pupil would you draw for a dark cinema and which for the street outside at midday?\n\nThe pupil is the opening. The muscles that control its size are in the iris. A larger opening lets more light in, so that’s the one for the cinema.\n\nSwap unlabelled sketches with a coursemate on a shared WeLockIn timer at welock.in.\n\n#EyeAnatomy #Physiology #MedStudent #StudyBuddy"
+  },
+  {
+    "id": "C161",
+    "version": 1,
+    "date": "2026-12-29",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "DOES LUNCH JUST FALL INTO YOUR STOMACH?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-29/C161/01.jpg",
+      "carousels/2026-12-29/C161/02.jpg",
+      "carousels/2026-12-29/C161/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Can you show which way the food is moving without drawing an arrow?\n\nSketch the muscle squeezing behind the bolus and relaxing ahead of it. Draw the same tube again with the squeeze and the bolus a little further along. That travelling wave is peristalsis.\n\nMake a blocklist for your next physiology session with WeLockIn at welock.in.\n\n#GastrointestinalPhysiology #MedSchoolUK #StudyTips"
+  },
+  {
+    "id": "C162",
+    "version": 1,
+    "date": "2026-12-29",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "IS YOUR FEMUR SOLID ALL THE WAY THROUGH?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-29/C162/01.jpg",
+      "carousels/2026-12-29/C162/02.jpg",
+      "carousels/2026-12-29/C162/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Two unlabelled cross-sections of an adult femur. How would you tell them apart?\n\nLook for a thick ring of compact bone around a marrow cavity in the shaft. Towards the ends you’ll see a lattice of spongy bone beneath a thinner shell. Try labelling the shaft ‘diaphysis’ and each end ‘epiphysis’.\n\nUse WeLockIn at welock.in to block your feeds while you check the diagrams.\n\n#BoneAnatomy #Histology #MedStudent #AnatomySpotter"
+  },
+  {
+    "id": "C163",
+    "version": 1,
+    "date": "2026-12-29",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "INTERPRETER IN THE ROOM. WHO DO YOU SPEAK TO?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-29/C163/01.jpg",
+      "carousels/2026-12-29/C163/02.jpg",
+      "carousels/2026-12-29/C163/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "‘Can you ask them what they’d like to discuss?’ How would you put that question directly to the patient?\n\nTry ‘What would you like to discuss?’ in a fictional role play. Pause after each short question so the interpreter can relay it. On placement, follow your team’s arrangements for a professional interpreter.\n\nJoin two coursemates on a shared timer with WeLockIn at welock.in.\n\n#ClinicalPlacement #MedSchoolUK #CommunicationSkills"
+  },
+  {
     "id": "C124",
     "version": 1,
     "date": "2026-12-28",

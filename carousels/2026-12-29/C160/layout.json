@@ -1,0 +1,51 @@
+{
+  "slug": "iris-pupil-aperture",
+  "hook": [
+    "THE |PUPIL|",
+    "GETS SMALLER.",
+    "|WHICH PART|",
+    "DOES THE WORK?"
+  ],
+  "guide": "DRAW |TWO EYES|",
+  "steps": [
+    [
+      "Sketch a pair of irises",
+      "Draw two circles the same size.",
+      "Label one ‘dim’ and one ‘bright’."
+    ],
+    [
+      "Add the pupils",
+      "The pupil is the opening in the iris.",
+      "Make it smaller in the bright sketch."
+    ],
+    [
+      "Name the moving part",
+      "Muscles in the coloured iris change",
+      "the size of the opening."
+    ]
+  ],
+  "end": [
+    "|DIM OR BRIGHT?|",
+    "SWAP SKETCHES."
+  ],
+  "body": [
+    "Share a timer in WeLockIn and ask a",
+    "mate to match each pupil to a scene."
+  ],
+  "art": [
+    "03:00",
+    "PUPIL QUIZ",
+    "Draw",
+    "Cover",
+    "Swap"
+  ],
+  "style": "timer",
+  "detail": 0.39,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "medical.png"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "adult-femur-shaft",
+  "hook": [
+    "IS YOUR",
+    "|FEMUR| SOLID",
+    "ALL THE WAY",
+    "|THROUGH?|"
+  ],
+  "guide": "INSIDE THE |FEMUR|",
+  "steps": [
+    [
+      "Sketch a cross-section",
+      "At the middle of the shaft, draw a",
+      "thick ring of compact bone."
+    ],
+    [
+      "Fill in the cavity",
+      "The medullary cavity in an adult",
+      "femur usually holds yellow marrow."
+    ],
+    [
+      "Compare the ends",
+      "At each end, a thin outer layer of",
+      "compact bone surrounds spongy bone."
+    ]
+  ],
+  "end": [
+    "|SHAFT OR END?|",
+    "SPOT THE CLUE."
+  ],
+  "body": [
+    "Block feeds on your laptop and iPhone",
+    "with WeLockIn while you compare views."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.44,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "medical.png"
+}

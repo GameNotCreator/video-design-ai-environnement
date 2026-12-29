@@ -1,0 +1,50 @@
+{
+  "slug": "handwritten-paper",
+  "hook": [
+    "TYPED ALL TERM.",
+    "JANUARY EXAM",
+    "|BY HAND?|"
+  ],
+  "guide": "WRITE |BY HAND|",
+  "steps": [
+    [
+      "Pick one past question",
+      "Work out how long you’d have for",
+      "that question in the exam."
+    ],
+    [
+      "Write against the clock",
+      "Use lined paper. Leave time for",
+      "your last point and an example."
+    ],
+    [
+      "Read the last paragraph",
+      "Circle any words you can’t read.",
+      "Try that bit again at a steadier pace."
+    ]
+  ],
+  "end": [
+    "|PENS OUT.|",
+    "TIMER ON."
+  ],
+  "body": [
+    "Set your own time in WeLockIn and",
+    "try a past question on paper."
+  ],
+  "art": [
+    "15:00",
+    "WRITING PRACTICE",
+    "Plan",
+    "Write",
+    "Read"
+  ],
+  "style": "timer",
+  "detail": 0.48,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "official.png"
+}

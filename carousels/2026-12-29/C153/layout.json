@@ -1,0 +1,51 @@
+{
+  "slug": "kindle-word-lookup",
+  "hook": [
+    "|ONE WORD.|",
+    "DO YOU NEED",
+    "TO OPEN YOUR",
+    "|BROWSER?|"
+  ],
+  "guide": "|STAY| IN THE BOOK",
+  "steps": [
+    [
+      "Find the word in Kindle",
+      "On your tablet, press and hold the",
+      "word, then lift your finger."
+    ],
+    [
+      "Read the definition",
+      "If the dictionary gives a few senses,",
+      "pick the one that fits the sentence."
+    ],
+    [
+      "Try a familiar word",
+      "Read the sentence again with your",
+      "own word in its place. Still clear?"
+    ]
+  ],
+  "end": [
+    "|CHECK A WORD.|",
+    "KEEP READING."
+  ],
+  "body": [
+    "Leave Kindle off your WeLockIn list.",
+    "Block social apps for the next chapter."
+  ],
+  "art": [
+    "list",
+    "Reading time",
+    "Reddit",
+    "TikTok",
+    "Instagram"
+  ],
+  "style": "list",
+  "detail": 0.48,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "mix.png"
+}

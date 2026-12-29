@@ -1,0 +1,50 @@
+{
+  "slug": "article-access",
+  "hook": [
+    "THE PERFECT",
+    "PAPER.",
+    "|LOCKED PDF?|"
+  ],
+  "guide": "FIND THE |FULL TEXT|",
+  "steps": [
+    [
+      "Copy the article title",
+      "Take the full title or the DOI from",
+      "the page with the abstract."
+    ],
+    [
+      "Go via your uni library",
+      "Sign in, search for the article and",
+      "check the full text links."
+    ],
+    [
+      "Still locked out?",
+      "Send the DOI to your librarian. Ask",
+      "about an interlibrary loan."
+    ]
+  ],
+  "end": [
+    "|PAPER OPEN?|",
+    "READ ON."
+  ],
+  "body": [
+    "Block the sites that pull you away",
+    "from the article with WeLockIn."
+  ],
+  "art": [
+    "list",
+    "Reading time",
+    "Instagram",
+    "Reddit",
+    "TikTok"
+  ],
+  "style": "list",
+  "detail": 0.47,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "official.png"
+}

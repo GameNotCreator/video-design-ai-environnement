@@ -1323,3 +1323,21 @@ Le 27 à 18 h, Metricool indique huit publications sur les quatre marques. Les i
 | 28/12 10:00 | Welockin4 | video-192 v1 (FR) | https://www.instagram.com/reel/DhfI5NCsSqA/ |
 
 - Welockin4 n'a plus de vidéo programmée après celle-ci (diaporamas de 18:00 seulement).
+
+### 29/12/2026 · Diaporamas de 18 h
+
+Les vingt nouveautés du mardi vont de C144 à C163. Aucun nouveau ticket de validation. Les trois envois secondaires du soir utilisent la réserve du 24 décembre. Chaque série de trois JPEG est épinglée dans l’ordre au commit `839ccf2de862b5118af7d083eda81d32bd7950c9`. Les versions restent en diffusion automatique, sans décision individuelle.
+
+| Date à Zurich | Marque | Carrousel | Réseau | Identifiant Metricool | État lors du contrôle |
+|---|---|---|---|---|---|
+| 29/12/2026 18:00 | Welockin2 | C038 v1 | Instagram | [491552828](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-7743879341560280388) | Programmé |
+| 29/12/2026 18:00 | Welockin2 | C038 v1 | TikTok | [491552828](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-7743879341560280388) | Programmé |
+| 29/12/2026 18:00 | Welockin3 | C048 v1 | Instagram | [491553156](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=285701887257102172) | Programmé |
+| 29/12/2026 18:00 | Welockin3 | C048 v1 | TikTok | [491553156](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=285701887257102172) | Programmé |
+| 29/12/2026 18:00 | Welockin4 | C058 v1 | Instagram | [491553432](https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=1635974384799335137) | Programmé |
+
+La réservation officielle C005 v1 (485770365) est toujours programmée à 18 h sur Instagram, Facebook et TikTok. Son option musique TikTok est active. La réservation a été consultée en lecture seule. Aucun diaporama n’est encore prévu le 30. C001 v1 reste en attente de confirmation pour le compte officiel. Les vidéos de Welockin2 et Welockin3 précèdent les diaporamas de huit heures. Aucun déplacement ni changement de décision.
+
+Après relecture des cinq nouvelles destinations, les légendes correspondent exactement aux sources et les trois médias de chaque envoi conservent leur ordre. Le label Instagram facultatif est désactivé. Les deux nouveaux TikTok ont la promotion de marque activée. Les contrôles avant et après programmation confirment `autoAddMusic=true` et `autoPublish=true`. Pour C038, une ambiance légère convient à la parenthèse shopping. Pour C048, un rythme enjoué laisse le temps de compter les paires de dés. Le navigateur étant indisponible, les deux envois restent en mode automatique.
+
+Metricool indique huit publications le 28 à 18 h. Les identifiants publics TikTok sont 7724401890368195879 pour C002 v1, 7724402324621380871 pour C037 v1 et 7724402352995732737 pour C047 v1. Le proxy a refusé l’accès aux métadonnées TikTok (HTTP 403). Les titres restent non vérifiés.

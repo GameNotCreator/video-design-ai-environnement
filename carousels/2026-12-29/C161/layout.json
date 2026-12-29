@@ -1,0 +1,51 @@
+{
+  "slug": "oesophageal-peristalsis",
+  "hook": [
+    "DOES |LUNCH|",
+    "JUST FALL",
+    "INTO YOUR",
+    "|STOMACH?|"
+  ],
+  "guide": "SKETCH |PERISTALSIS|",
+  "steps": [
+    [
+      "Draw the oesophagus",
+      "Sketch a tube with a small oval of",
+      "swallowed food inside. That’s a bolus."
+    ],
+    [
+      "Show the squeeze",
+      "Narrow the tube behind the bolus.",
+      "The muscle here contracts."
+    ],
+    [
+      "Show what happens ahead",
+      "Muscle ahead of the bolus relaxes.",
+      "The wave moves food to the stomach."
+    ]
+  ],
+  "end": [
+    "|DRAW THE|",
+    "NEXT FRAME."
+  ],
+  "body": [
+    "Choose which apps to block in WeLockIn",
+    "while you turn the wave into a cartoon."
+  ],
+  "art": [
+    "list",
+    "Gut physiology",
+    "Instagram",
+    "Reddit",
+    "TikTok"
+  ],
+  "style": "list",
+  "detail": 0.46,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "medical.png"
+}

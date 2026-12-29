@@ -1,0 +1,51 @@
+{
+  "slug": "interpreter-direct-speech",
+  "hook": [
+    "|INTERPRETER|",
+    "IN THE ROOM.",
+    "WHO DO YOU",
+    "|SPEAK TO?|"
+  ],
+  "guide": "PRACTISE |IN THREES|",
+  "steps": [
+    [
+      "Set up a mock consultation",
+      "Take the roles of medical student,",
+      "patient and professional interpreter."
+    ],
+    [
+      "Address the patient",
+      "Try ‘What would you like to discuss?’",
+      "Speak directly to the patient."
+    ],
+    [
+      "Leave a pause",
+      "Let the interpreter relay the question",
+      "and the reply before you carry on."
+    ]
+  ],
+  "end": [
+    "|SWAP ROLES.|",
+    "TRY AGAIN."
+  ],
+  "body": [
+    "Share a WeLockIn session code with two",
+    "coursemates for a timed practice round."
+  ],
+  "art": [
+    "05:00",
+    "ROLE PLAY",
+    "Ask",
+    "Pause",
+    "Swap"
+  ],
+  "style": "timer",
+  "detail": 0.39,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "mix.png"
+}

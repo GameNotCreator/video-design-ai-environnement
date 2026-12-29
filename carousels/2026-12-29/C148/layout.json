@@ -1,0 +1,50 @@
+{
+  "slug": "restore-a-copy",
+  "hook": [
+    "LAPTOP DIES.",
+    "|WHERE’S YOUR|",
+    "DISSERTATION?"
+  ],
+  "guide": "TEST A |BACKUP|",
+  "steps": [
+    [
+      "Date the latest draft",
+      "Save your chapter with today’s date.",
+      "Include the figures you used."
+    ],
+    [
+      "Keep a separate copy",
+      "Use a second location your uni",
+      "approves for this work."
+    ],
+    [
+      "Try restoring it",
+      "Restore to a new folder. Open the",
+      "file and find your last edit."
+    ]
+  ],
+  "end": [
+    "|DRAFT SAFE.|",
+    "BACK TO IT."
+  ],
+  "body": [
+    "Set a reminder in your diary. Use",
+    "WeLockIn to time the next edit."
+  ],
+  "art": [
+    "10:00",
+    "CHAPTER EDIT",
+    "Read",
+    "Edit",
+    "Save"
+  ],
+  "style": "timer",
+  "detail": 0.54,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "mix.png"
+}

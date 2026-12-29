@@ -1,0 +1,51 @@
+{
+  "slug": "paper-gym-log",
+  "hook": [
+    "DID YOU",
+    "|LOG THAT SET|",
+    "OR JUST OPEN",
+    "|INSTAGRAM?|"
+  ],
+  "guide": "A |POCKET| GYM LOG",
+  "steps": [
+    [
+      "Before you leave halls",
+      "Write each exercise in a notebook.",
+      "Leave a blank line for every set."
+    ],
+    [
+      "Keep the phone in your bag",
+      "After each set, jot down the weight",
+      "and the reps you actually did."
+    ],
+    [
+      "Update your app once",
+      "When you’re done, copy the figures",
+      "across in one go."
+    ]
+  ],
+  "end": [
+    "|LOG THE SET.|",
+    "SKIP THE FEED."
+  ],
+  "body": [
+    "Block social apps with WeLockIn.",
+    "Keep your gym pass and timer handy."
+  ],
+  "art": [
+    "list",
+    "Gym session",
+    "Instagram",
+    "TikTok",
+    "Snapchat"
+  ],
+  "style": "list",
+  "detail": 0.5,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "digital.png"
+}

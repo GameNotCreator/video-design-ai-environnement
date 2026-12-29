@@ -1,0 +1,45 @@
+{
+  "slug": "firework-flash-bang",
+  "hook": [
+    "FLASH.",
+    "3 SECONDS.",
+    "|BANG.|",
+    "HOW FAR AWAY?"
+  ],
+  "guide": "TIME |THE DELAY|",
+  "steps": [
+    [
+      "Pick one firework",
+      "Count from the flash to its bang.",
+      "Light takes barely any time to reach you."
+    ],
+    [
+      "Use the speed of sound",
+      "Sound travels about 340 metres",
+      "through the air each second."
+    ],
+    [
+      "Multiply by three",
+      "340 × 3 gives you 1,020 metres.",
+      "The burst was roughly a kilometre away."
+    ]
+  ],
+  "end": [
+    "WHAT ABOUT",
+    "|A 5-SECOND GAP?|"
+  ],
+  "body": [
+    "Leave your stopwatch handy. WeLockIn",
+    "can block social apps while you work it out."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.4,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "science.png"
+}

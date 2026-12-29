@@ -1,0 +1,7 @@
+Your flatmate flicks the downstairs switch. You flick the one on the landing. The stairs go dark again.
+
+In this example, both switches down means off. Either one up means on. Both up means off. That’s exclusive OR. What would the truth table look like if the light started on instead?
+
+Block your feeds for two minutes with WeLockIn at welock.in
+
+#ComputerScience #LogicGates #StudyTok

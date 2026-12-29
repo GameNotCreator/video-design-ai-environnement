@@ -1,0 +1,51 @@
+{
+  "slug": "kitchen-economics",
+  "hook": [
+    "CAN YOU TEACH",
+    "|YOUR MUM|",
+    "ECONOMICS",
+    "|OVER TEA?|"
+  ],
+  "guide": "LOSE THE |JARGON|",
+  "steps": [
+    [
+      "Start with a gig",
+      "The band puts 100 tickets on sale.",
+      "Fans want 150 at the going rate."
+    ],
+    [
+      "Ask what’s left",
+      "Can everyone get in? Ask Mum to",
+      "draw the gap on your graph."
+    ],
+    [
+      "Give the gap a name",
+      "At that price, demand exceeds",
+      "supply by 50 tickets. A shortage."
+    ]
+  ],
+  "end": [
+    "|YOUR TURN.|",
+    "TEACH A TOPIC."
+  ],
+  "body": [
+    "Set five minutes in WeLockIn. Explain",
+    "one idea to someone at home."
+  ],
+  "art": [
+    "05:00",
+    "KITCHEN TUTORIAL",
+    "Draw",
+    "Ask",
+    "Name"
+  ],
+  "style": "timer",
+  "detail": 0.46,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "official.png"
+}

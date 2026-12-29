@@ -1,0 +1,51 @@
+{
+  "slug": "misty-glasses",
+  "hook": [
+    "WALK INTO",
+    "A WARM CAFÉ.",
+    "|WHY DO YOUR|",
+    "|SPECS MIST UP?|"
+  ],
+  "guide": "FIND |THE DEW POINT|",
+  "steps": [
+    [
+      "Check the lenses",
+      "Say your glasses are still at 5°C",
+      "after the walk from halls."
+    ],
+    [
+      "Compare temperatures",
+      "The café air has a dew point of 12°C.",
+      "Your lenses are colder than that."
+    ],
+    [
+      "Watch the droplets form",
+      "The lenses cool the air touching them.",
+      "Water vapour condenses on the glass."
+    ]
+  ],
+  "end": [
+    "|SAME CAFÉ.|",
+    "LENSES AT 15°C?"
+  ],
+  "body": [
+    "Start a shared session in WeLockIn.",
+    "Give a mate a minute to explain the result."
+  ],
+  "art": [
+    "01:00",
+    "DEW POINT QUIZ",
+    "Lenses",
+    "Air",
+    "Compare"
+  ],
+  "style": "timer",
+  "detail": 0.38,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "science.png"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "nasal-turbinates-winter",
+  "hook": [
+    "FROSTY WALK.",
+    "|WHAT WARMS|",
+    "THE AIR YOU",
+    "|BREATHE IN?|"
+  ],
+  "guide": "INSIDE |YOUR NOSE|",
+  "steps": [
+    [
+      "Follow a breath in",
+      "Trace an arrow from a nostril into",
+      "the nasal cavity on a diagram."
+    ],
+    [
+      "Find the turbinates",
+      "These curved ridges increase the",
+      "surface area of the nasal lining."
+    ],
+    [
+      "Zoom in on the lining",
+      "Blood flowing through tiny vessels",
+      "warms the lining, which heats the air."
+    ]
+  ],
+  "end": [
+    "|WHAT ADDS|",
+    "MOISTURE?"
+  ],
+  "body": [
+    "Block social sites with WeLockIn and",
+    "keep your physiology notes open."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.36,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "medical.png"
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "shaft-hole-clearance",
+  "hook": [
+    "WILL THE PIN",
+    "|ALWAYS FIT|",
+    "THE HOLE?"
+  ],
+  "guide": "TRY |THE TIGHTEST FIT|",
+  "steps": [
+    [
+      "Pick the smallest hole",
+      "The drawing allows a hole diameter",
+      "from 12.00 to 12.04 mm. Use 12.00 mm."
+    ],
+    [
+      "Pick the largest pin",
+      "The pin diameter can range from",
+      "11.96 to 11.98 mm. Use 11.98 mm."
+    ],
+    [
+      "Subtract the diameters",
+      "12.00 minus 11.98 gives 0.02 mm.",
+      "Even this pair has clearance."
+    ]
+  ],
+  "end": [
+    "WHAT’S THE",
+    "|LOOSEST FIT?|"
+  ],
+  "body": [
+    "Keep the drawing open. Block social apps",
+    "on your phone and laptop with WeLockIn."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.52,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "mix.png"
+}

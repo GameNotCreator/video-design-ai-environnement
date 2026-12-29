@@ -1,0 +1,51 @@
+{
+  "slug": "sketchbook-recap",
+  "hook": [
+    "SEEN EVERYONE",
+    "ELSE’S |2026?|",
+    "HOW WAS",
+    "|YOURS?|"
+  ],
+  "guide": "YOUR |YEAR| ON PAPER",
+  "steps": [
+    [
+      "Close the recaps",
+      "Find a sketch you made at the start",
+      "of the year. What was tricky then?"
+    ],
+    [
+      "Draw the same thing again",
+      "Give it ten minutes. Put both pages",
+      "side by side and compare the details."
+    ],
+    [
+      "Name one change",
+      "Maybe the mug finally looks round.",
+      "Date the new sketch and keep both."
+    ]
+  ],
+  "end": [
+    "|TWO SKETCHES.|",
+    "ONE YEAR."
+  ],
+  "body": [
+    "Block social apps with WeLockIn",
+    "while you sketch your own 2026 recap."
+  ],
+  "art": [
+    "10:00",
+    "SKETCHBOOK RECAP",
+    "Pick",
+    "Draw",
+    "Compare"
+  ],
+  "style": "timer",
+  "detail": 0.53,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "digital.png"
+}

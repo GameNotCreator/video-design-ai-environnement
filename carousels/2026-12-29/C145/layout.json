@@ -1,0 +1,46 @@
+{
+  "slug": "local-deadline",
+  "hook": [
+    "ESSAY DUE",
+    "AT NOON.",
+    "|WHOSE NOON?|"
+  ],
+  "guide": "CHECK THE |CLOCK|",
+  "steps": [
+    [
+      "Find the time zone",
+      "Check the brief. Is the deadline in",
+      "UK time or your local time?"
+    ],
+    [
+      "Check the portal too",
+      "It may already show local time.",
+      "Only convert the deadline once."
+    ],
+    [
+      "Set an early reminder",
+      "Save the date and time where you’ll",
+      "be. Leave room for a slow upload."
+    ]
+  ],
+  "end": [
+    "|TIME SET.|",
+    "DRAFT OPEN."
+  ],
+  "body": [
+    "Keep your uni portal open and block",
+    "socials with WeLockIn as you work."
+  ],
+  "art": [
+    "devices"
+  ],
+  "style": "devices",
+  "detail": 0.49,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "official.png"
+}

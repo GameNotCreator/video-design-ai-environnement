@@ -1,0 +1,7 @@
+The sample on your bench fits perfectly. Would every pin in the batch fit every hole?
+
+Assume both parts are perfectly round and straight. The smallest hole minus the largest pin gives 0.02 mm of diametral clearance. For the loosest fit, take the largest hole and the smallest pin. That gives 0.08 mm.
+
+Keep the drawing open and block your feeds on both screens with WeLockIn at welock.in
+
+#MechanicalEngineering #EngineeringDrawing #Tolerances

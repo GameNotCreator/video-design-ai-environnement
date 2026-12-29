@@ -1,0 +1,7 @@
+A New Year’s Eve challenge for the mate who thinks the fireworks are coming from the next street.
+
+Pick a single burst and count the seconds between seeing it and hearing it. Multiply by 340 for a rough distance in metres. The temperature of the air makes a small difference.
+
+Try the maths with your social apps blocked in WeLockIn at welock.in
+
+#PhysicsRevision #SoundWaves #NewYearsEve

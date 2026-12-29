@@ -1,9 +1,9 @@
 {
  "read_at": {
-  "Welockin": "2026-12-28T12:50",
-  "Welockin4": "2026-12-28T12:50",
-  "Welockin2": "2026-12-28T12:50",
-  "Welockin3": "2026-12-28T12:50"
+  "Welockin": "2026-12-29T08:10",
+  "Welockin4": "2026-12-29T08:11",
+  "Welockin2": "2026-12-29T08:10",
+  "Welockin3": "2026-12-29T08:10"
  },
  "posts": [
   {
@@ -3699,15 +3699,18 @@
    "networks": [
     {
      "network": "facebook",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://facebook.com/122110966431549635/posts/122124626541549635"
     },
     {
      "network": "instagram",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/p/Dhf_uj3iEiq/"
     },
     {
      "network": "tiktok",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.tiktok.com/@welockin.study/video/7724401890368195879"
     }
    ],
    "title": "",
@@ -3723,11 +3726,13 @@
    "networks": [
     {
      "network": "instagram",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/p/Dhf_7lSDscI/"
     },
     {
      "network": "tiktok",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.tiktok.com/@welockin.korea/video/7724402324621380871"
     }
    ],
    "title": "",
@@ -3743,11 +3748,13 @@
    "networks": [
     {
      "network": "instagram",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/p/Dhf_9gIiGpQ/"
     },
     {
      "network": "tiktok",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.tiktok.com/@study_lock.in/video/7724402352995732737"
     }
    ],
    "title": "",
@@ -3763,7 +3770,8 @@
    "networks": [
     {
      "network": "instagram",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/p/Dhf_9enCC-F/"
     }
    ],
    "title": "",
@@ -3872,6 +3880,62 @@
    ],
    "title": "",
    "text": "The group chat’s just discovered a topic from week two. Before you open another set of slides, check tomorrow’s room, pack your student ID and decide what time to leave.\n\nWrite down one familiar question for the morning. That way you know exactly where to start.\n\nSchedule a break from the group chat with WeLockIn at welock.in.\n\n#JanuaryExams #UniLife #StudyTips"
+  },
+  {
+   "id": 491552828,
+   "brand": "Welockin2",
+   "time": "2026-12-29T18:00",
+   "created": "2026-12-29T08:10",
+   "draft": false,
+   "kind": "photo",
+   "networks": [
+    {
+     "network": "instagram",
+     "status": "PENDING"
+    },
+    {
+     "network": "tiktok",
+     "status": "PENDING"
+    }
+   ],
+   "title": "",
+   "text": "You’ve found the perfect navy jumper. You’re still looking for a way to connect two ideas in your essay.\n\nSave the shopping link for later. Read the two sentences out loud and tell yourself how they fit together. Write that bit down.\n\nBlock your usual shopping sites and apps with WeLockIn at welock.in\n\n#EssayWriting #StudentBudget #StudyTips"
+  },
+  {
+   "id": 491553156,
+   "brand": "Welockin3",
+   "time": "2026-12-29T18:00",
+   "created": "2026-12-29T08:10",
+   "draft": false,
+   "kind": "photo",
+   "networks": [
+    {
+     "network": "instagram",
+     "status": "PENDING"
+    },
+    {
+     "network": "tiktok",
+     "status": "PENDING"
+    }
+   ],
+   "title": "",
+   "text": "You and your flatmate get one guess each at the total. They’ve already called eight. What would you pick?\n\nFor two independent rolls of fair six-sided dice, each of the 36 ordered pairs is equally likely. Seven has six ways to land. Eight has five. Give each die a different colour and you’ll see why a red 3 with a blue 4 counts separately from a red 4 with a blue 3.\n\nTry a total of nine next. Give it three minutes with WeLockIn at welock.in\n\n#Probability #MathsStudent #Revision"
+  },
+  {
+   "id": 491553432,
+   "brand": "Welockin4",
+   "time": "2026-12-29T18:00",
+   "created": "2026-12-29T08:11",
+   "draft": false,
+   "kind": "photo",
+   "networks": [
+    {
+     "network": "instagram",
+     "status": "PENDING"
+    }
+   ],
+   "title": "",
+   "text": "You get the femur, tibia, fibula and patella on four scraps of paper. Which pairs form joints with each other?\n\nTry matching them up with a mate. The femur meets the tibia and the patella. The upper end of the fibula meets the tibia, so leave a gap between the fibula and the femur.\n\nStart a shared revision timer with WeLockIn at welock.in.\n\n#KneeAnatomy #MedStudent #AnatomyRevision #StudyBuddy"
   },
   {
    "id": 470308597,

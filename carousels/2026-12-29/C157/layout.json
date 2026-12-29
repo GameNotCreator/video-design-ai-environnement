@@ -1,0 +1,51 @@
+{
+  "slug": "table-tennis-knockout",
+  "hook": [
+    "23 PLAYERS.",
+    "ONE TABLE.",
+    "|HOW MANY|",
+    "|MATCHES?|"
+  ],
+  "guide": "COUNT |THE LOSSES|",
+  "steps": [
+    [
+      "Set the rules",
+      "It’s a singles knockout. Lose once and",
+      "you’re out. There’s no third-place match."
+    ],
+    [
+      "Work backwards",
+      "One player wins the tournament.",
+      "The other 22 must each lose once."
+    ],
+    [
+      "Count one loss per match",
+      "That makes 22 matches. A first-round",
+      "bye adds no match to the total."
+    ]
+  ],
+  "end": [
+    "|ONE MORE|",
+    "PLAYER JOINS."
+  ],
+  "body": [
+    "Use WeLockIn to block your group chats",
+    "while you sketch the draw for 24 players."
+  ],
+  "art": [
+    "list",
+    "MATHS PRACTICE",
+    "Group chats",
+    "Social feeds",
+    "Games"
+  ],
+  "style": "list",
+  "detail": 0.48,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "science.png"
+}
