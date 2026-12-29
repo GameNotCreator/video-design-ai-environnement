@@ -1341,3 +1341,13 @@ La réservation officielle C005 v1 (485770365) est toujours programmée à 18 h 
 Après relecture des cinq nouvelles destinations, les légendes correspondent exactement aux sources et les trois médias de chaque envoi conservent leur ordre. Le label Instagram facultatif est désactivé. Les deux nouveaux TikTok ont la promotion de marque activée. Les contrôles avant et après programmation confirment `autoAddMusic=true` et `autoPublish=true`. Pour C038, une ambiance légère convient à la parenthèse shopping. Pour C048, un rythme enjoué laisse le temps de compter les paires de dés. Le navigateur étant indisponible, les deux envois restent en mode automatique.
 
 Metricool indique huit publications le 28 à 18 h. Les identifiants publics TikTok sont 7724401890368195879 pour C002 v1, 7724402324621380871 pour C037 v1 et 7724402352995732737 pour C047 v1. Le proxy a refusé l’accès aux métadonnées TikTok (HTTP 403). Les titres restent non vérifiés.
+
+### 29/12 (12:50) : publiés depuis l'analyse d'hier
+
+| Heure (Zurich) | Marque | Post | Liens |
+|---|---|---|---|
+| 28/12 18:00 | Welockin | diaporama C002 v1 | https://www.tiktok.com/@welock.in/video/7724401890368195879 (Instagram et Facebook : voir Metricool) |
+| 29/12 10:00 | Welockin2 | video-156 v3 | https://www.instagram.com/reel/DhhtesJJy2w/ , https://www.tiktok.com/@welockin.korea/video/7724648853617757461 , https://www.youtube.com/shorts/qc5jCv47gzs |
+| 29/12 10:00 | Welockin3 | video-155 v3 | https://www.instagram.com/reel/Dhhtd59PrRg/ , https://www.tiktok.com/@study_lock.in/video/7724648889286135060 , https://www.youtube.com/shorts/3XFahR0yvRU |
+
+- Welockin4 : aucune vidéo le 29/12 (file vide), seulement le diaporama de 18:00.
