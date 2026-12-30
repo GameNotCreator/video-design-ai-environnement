@@ -95,7 +95,8 @@ Autres outils : **Windsor.ai** (stats privées, 30 derniers jours ; comptes publ
 compte relié et 14 le sont), App Store
 (id 6796330736), site welock.in.
 
-**File au 25/12 (18:07)** : Welockin (compte principal) jusqu'au 15/01 (7 vidéos : 26/12, 31/12, 03/01, 06/01, 09/01, 12/01, 15/01), Welockin2 jusqu'au
+**Au 30/12** : les vidéos du 30 et du 31/12 (Welockin2, Welockin3, et Welockin le 31/12) sont en brouillon depuis le 29/12 à 18:13,
+sans explication dans le dépôt ; seuls les diaporamas de 18:00 partent. Welockin4 n'a plus de vidéo depuis le 29/12. **File au 25/12 (18:07)** : Welockin (compte principal) jusqu'au 15/01 (7 vidéos : 26/12, 31/12, 03/01, 06/01, 09/01, 12/01, 15/01), Welockin2 jusqu'au
 01/01 (7), Welockin3 jusqu'au 31/12 (6), Welockin4 jusqu'au 28/12 (3). **Welockin4 est vide à partir du 29/12.** Diaporamas : Welockin jusqu'au 29/12 ;
 aucun après le 25/12 sur les trois autres marques. Il faut une vidéo acceptée par jour pour Welockin2 à 4, et une tous les 3 jours pour Welockin. Attendent une réponse du client : 195 (ses autres
 titres) et les versions françaises 155 v5, 156 à 159 v4 (leur image finale dit « gratuit » : à refaire avant de les programmer).
