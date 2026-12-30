@@ -1,6 +1,6 @@
 # Ce qui marche — stats réelles et règles qui en découlent
 
-Mise à jour : **2026-12-29** (analyse du jour ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
+Mise à jour : **2026-12-30** (analyse du jour ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
 - **stats privées Windsor.ai** (TikTok Studio + YouTube Studio : rétention seconde par seconde, pays, sources de
   trafic) → `docs/stats/2026-11-25/windsor_*.csv`, procédure `docs/stats/windsor.md` ;
 - stats publiques (`python3 tools/stats.py`) → `docs/stats/2026-11-25/youtube.csv`, `tiktok.csv`.
@@ -11,6 +11,21 @@ Instagram `mystudy.skills`, Facebook `Welockin` (Instagram et Facebook : reliés
 Limites : petits volumes (quelques centaines de vues), une vidéo par concept. Ce sont des tendances à confirmer, pas
 des lois. Une vidéo de moins de 48 h n'est pas encore jugée (video-17, video-22 au 25/11). Les chiffres YouTube de
 Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
+
+## Analyse du 30/12 (12:50) : les vidéos du 30 et du 31/12 sont en brouillon ; sur le TikTok principal, un diaporama vaut une vidéo
+
+- **Brouillons** : le 29/12 à 18:13, les vidéos programmées du 30 et du 31/12 sont passées en brouillon (Welockin2 : 492499280, 492499525 ;
+  Welockin3 : 492499601, 492499785 ; Welockin le 31/12 : 492499730). Ce n'est pas l'analyse, et rien dans le dépôt ne l'explique (peut-être
+  le client dans Metricool). Aucune vidéo n'est partie ce matin ; seuls les diaporamas de 18:00 continuent. Laissé tel quel, question posée
+  au client.
+- **Règle** (voir « Règles ») : sur le TikTok principal, un diaporama fait autant qu'une vidéo. C021 778 et C022 v2 772, tous deux à plus de
+  48 h, contre 792 pour video-168 et 661 à 769 pour les vidéos des 21–24/12. C002 747 à 43 h ; C005 512 à 19 h.
+- **Vidéos du 28/12 à 48 h** : video-183 (Welockin2) 415 sur TikTok, video-182 (Welockin3) 394, dans la fourchette ; Instagram 115 et 155.
+  Le rythme d'une vidéo par jour reste au même niveau par vidéo (quatre jours de relevés).
+- **Instagram de Welockin4** : deux vidéos françaises de plus de 48 h à 13 et 20 vues (88 à 90 % de zappeurs), contre 122 à 130 pour les
+  anglaises ; une vidéo française du 24/12 avait pourtant fait 122. Conseil au client : de l'anglais seulement sur ce compte.
+- **Welockin3** : video-155 v3 (29/12) 407 sur TikTok et 202 sur Instagram en 27 h, avec 38 % de zappeurs, le meilleur taux du compte cette semaine.
+- **Planning** : 0 alerte. Windsor pas relancé (en pause depuis le 26/12). La vidéo TikTok de Welockin2 du 29/12 n'est pas encore lisible.
 
 ## Analyse du 29/12 (12:50) : troisième relevé à 48 h, une vidéo par jour fait autant qu'avant par vidéo ; les diaporamas montent
 
@@ -708,6 +723,8 @@ Historique (20/11) : le pixel 2.5D écrase le motion design plat (48 vues contre
   YouTube. Sur TikTok, pas encore de différence de vues ; à juger à 48 h.
   **TikTok @welock.in (règle du 26/12)** : le français fait autant que l'anglais, ~700 vues (video-154 713 et « Ton téléphone a mangé quelle
   matière ? » 718 à plus de 48 h, contre 661 à 765 en anglais du 21 au 24/12) : on peut y garder le français.
+- **Diaporama = vidéo sur le TikTok principal (règle du 30/12)** : C021 778 et C022 v2 772 à plus de 48 h, contre 661 à 792 pour les
+  vidéos du compte (21–26/12). Un diaporama de 18:00 y apporte autant de vues qu'une vidéo, pour bien moins de travail.
 - **Première image : un visage proche** (Mirror, 74 % à 1 s) plutôt qu'une scène à plusieurs personnages vue de loin
   (Premiers pas, 61 %). L'enjeu peut être à côté, mais le visage et le téléphone doivent se lire en une demi-seconde.
 - **Frame 0 = le téléphone ET la victime/l'enjeu dans la même image**, plus le hook écrit. Pas de plan d'ambiance

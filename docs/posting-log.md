@@ -1371,3 +1371,13 @@ Les cinq destinations ont été relues dans Metricool. Les légendes corresponde
 Les deux envois TikTok déclarent la promotion de la marque. Les contrôles avant création et après relecture confirment `autoPublish=true` et `autoAddMusic=true`. Le ton recherché est calme pour la lecture au café et plus rythmé pour le défi du pont. Les deux envois restent en mode automatique.
 
 Le 29 à 18 h, les huit diffusions sont confirmées. Les identifiants publics TikTok sont 7724775412668140839 pour C005 v1, 7724773373481405702 pour C038 v1 et 7724773275473071368 pour C048 v1. Le proxy a refusé l’accès aux métadonnées TikTok (HTTP 403). Les titres et artistes restent non vérifiés.
+
+### 30/12 (12:50) : publiés depuis hier, et des vidéos passées en brouillon
+
+| Heure (Zurich) | Marque | Post | Liens |
+|---|---|---|---|
+| 29/12 18:00 | Welockin | diaporama C005 v1 | https://www.tiktok.com/@welock.in/video/7724775412668140839 (Instagram et Facebook : voir Metricool) |
+
+- **Passées en brouillon le 29/12 à 18:13**, sans trace dans le dépôt : Welockin2 30/12 10:00 (492499280) et 31/12 10:00 (492499525) ;
+  Welockin3 30/12 10:00 (492499601) et 31/12 10:00 (492499785) ; Welockin 31/12 10:00 (492499730, « 47 videos since last one »).
+  L'analyse n'y touche pas et pose la question au client. Rien n'est parti à 10:00 le 30/12 ; les diaporamas de 18:00 restent programmés.

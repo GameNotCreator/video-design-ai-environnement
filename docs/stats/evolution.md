@@ -453,3 +453,12 @@ Metricool ; Instagram et Facebook = Metricool ; YouTube = stats publiques + Wind
 | 29/12 12:50 | diaporamas du 27/12 (Codex) | TikTok @welockin.korea ; @study_lock.in | EN | 27/12 18:00 | 43 | 564 ; 433 | 1 ; 2 | 0 | 0 | – | – | – |
 | 29/12 12:50 | diaporamas du 28/12 (Codex) | TikTok @welockin.korea ; @study_lock.in | EN | 28/12 18:00 | 19 | 118 ; 184 | 0 ; 0 | 0 | 0 | – | – | – |
 | 29/12 12:50 | Files du 28 au 30/12 : `check_spacing.py --per-day 1` (Welockin `--hours 60`) → 0 alerte, diaporamas intacts. Welockin4 sans vidéo depuis le 29/12. video-160 toujours absente de TikTok | – | – | – | – | – | – | – | – | – | – | – |
+| 30/12 12:50 | diaporama C021 v1 ; C022 v2 (compte principal) | TikTok @welock.in | EN | 26/12 et 27/12 18:00 | 91 ; 67 | 778 ; 772 | 14 ; 8 | 0 | 0 | 3 ; 1 | Pour toi 99 % | 2 s ; 5 s |
+| 30/12 12:50 | diaporama C002 v1 ; C005 v1 | TikTok @welock.in | EN | 28/12 et 29/12 18:00 | 43 ; 19 | 747 ; 512 | 2 ; 4 | 0 | 0 | 0 ; 1 | Pour toi 100 % | 1 s ; 2 s |
+| 30/12 12:50 | video-183 | TikTok @welockin.korea ; Instagram thestudystack1 | EN | 28/12 10:00 | 51 | 415 ; 115 | 12 ; 0 | 0 | 0 | 0 ; 1 | zappeurs 47,1 % (IG) | 3 s ; 6,0 s |
+| 30/12 12:50 | video-182 | TikTok @study_lock.in ; Instagram mystudy.skills | EN | 28/12 10:00 | 51 | 394 ; 155 | 2 ; 4 | 0 | 1 ; 0 | – ; 1 | zappeurs 44,4 % (IG) | – ; 6,5 s |
+| 30/12 12:50 | video-192 | Instagram game_notcreator | FR | 28/12 10:00 | 51 | 13 | 0 | 0 | 0 | 0 | zappeurs 90 % | 1,7 s |
+| 30/12 12:50 | video-155 v3 | TikTok @study_lock.in ; Instagram mystudy.skills | EN | 29/12 10:00 | 27 | 407 ; 202 | 13 ; 3 | 0 | 1 ; 0 | – ; 0 | zappeurs 37,9 % (IG) | – ; 5,6 s |
+| 30/12 12:50 | video-156 v3 | Instagram thestudystack1 (TikTok pas encore lisible) | EN | 29/12 10:00 | 27 | 32 | 0 | 0 | 0 | 1 | zappeurs 63 % | 3,7 s |
+| 30/12 12:50 | diaporamas du 28/12 ; du 29/12 (Codex) | TikTok @welockin.korea ; @study_lock.in | EN | 18:00 | 43 ; 19 | 245 et 299 ; 84 et 108 | – | – | – | – | – | – |
+| 30/12 12:50 | Brouillons du 29/12 18:13 (pas faits par l'analyse) : vidéos du 30 et du 31/12 de Welockin2 et Welockin3, et du 31/12 de Welockin. Files : 0 alerte | – | – | – | – | – | – | – | – | – | – | – |
