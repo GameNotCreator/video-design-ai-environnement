@@ -1,0 +1,7 @@
+Start at 11 pm on New Year’s Eve. A day later it’s 11 pm on New Year’s Day. Another three hours takes you into 2 January.
+
+On a 24-hour clock the hour is the remainder after dividing 23 + 27 by 24. That’s modular arithmetic. The two whole days in 50 hours tell you how many midnights you crossed.
+
+Set a timer with WeLockIn at welock.in and try 53 hours from the same start.
+
+#DiscreteMaths #NewYearsEve #MathsRevision

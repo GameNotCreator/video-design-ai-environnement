@@ -1351,3 +1351,23 @@ Metricool indique huit publications le 28 à 18 h. Les identifiants publics TikT
 | 29/12 10:00 | Welockin3 | video-155 v3 | https://www.instagram.com/reel/Dhhtd59PrRg/ , https://www.tiktok.com/@study_lock.in/video/7724648889286135060 , https://www.youtube.com/shorts/3XFahR0yvRU |
 
 - Welockin4 : aucune vidéo le 29/12 (file vide), seulement le diaporama de 18:00.
+
+### 30/12/2026 · Diaporamas de 18 h
+
+Le lot quotidien comprend vingt nouveautés, C164 à C183. Les trois versions de ce soir proviennent de la réserve du 24 décembre. Leurs JPEG sont épinglés dans l’ordre au commit `839ccf2de862b5118af7d083eda81d32bd7950c9`. Leur statut reste `pending` et leur diffusion automatique.
+
+| Date à Zurich | Marque | Carrousel | Réseau | Identifiant Metricool | État lors du contrôle |
+|---|---|---|---|---|---|
+| 30/12/2026 18:00 | Welockin2 | C039 v1 | Instagram | [493601115](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=5649419472779166699) | Programmé |
+| 30/12/2026 18:00 | Welockin2 | C039 v1 | TikTok | [493601115](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=5649419472779166699) | Programmé |
+| 30/12/2026 18:00 | Welockin3 | C049 v1 | Instagram | [493601311](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=6837752815646425960) | Programmé |
+| 30/12/2026 18:00 | Welockin3 | C049 v1 | TikTok | [493601311](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=6837752815646425960) | Programmé |
+| 30/12/2026 18:00 | Welockin4 | C059 v1 | Instagram | [493601461](https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=-5365598918711754161) | Programmé |
+
+Aucun nouveau ticket de validation. Sur Welockin, C001 v1 reste en attente de confirmation et son accroche de Noël est datée. Les autres versions acceptées ont déjà été publiées. Le créneau officiel du 30 reste vide. Le contrôle du 31 n’a relevé aucun diaporama programmé. Les onze vidéos déprogrammées le 29 restent en brouillon. Aucune vidéo ni validation modifiée.
+
+Les cinq destinations ont été relues dans Metricool. Les légendes correspondent exactement aux sources, les trois photos de chaque envoi sont dans l’ordre et le label IA facultatif est désactivé. Le lieu EPFL n’a pas pu être vérifié dans Meta, le navigateur étant indisponible. Le champ reste vide. [Metricool ne permet pas la musique sur les carrousels Instagram en publication automatique](https://help.metricool.com/api-limitations-per-social-network-n7zlr).
+
+Les deux envois TikTok déclarent la promotion de la marque. Les contrôles avant création et après relecture confirment `autoPublish=true` et `autoAddMusic=true`. Le ton recherché est calme pour la lecture au café et plus rythmé pour le défi du pont. Les deux envois restent en mode automatique.
+
+Le 29 à 18 h, les huit diffusions sont confirmées. Les identifiants publics TikTok sont 7724775412668140839 pour C005 v1, 7724773373481405702 pour C038 v1 et 7724773275473071368 pour C048 v1. Le proxy a refusé l’accès aux métadonnées TikTok (HTTP 403). Les titres et artistes restent non vérifiés.

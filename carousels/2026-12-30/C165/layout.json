@@ -1,0 +1,50 @@
+{
+  "slug": "exam-entrance",
+  "hook": [
+    "EXAM IN THE",
+    "|SPORTS HALL.|",
+    "WHICH |DOOR?|"
+  ],
+  "guide": "WALK THE |ROUTE|",
+  "steps": [
+    [
+      "Check your own timetable",
+      "Copy the full venue name, room code",
+      "and campus. Note any seat number."
+    ],
+    [
+      "Find the exam entrance",
+      "Find the door on your exam map.",
+      "Is it the one you use for the gym?"
+    ],
+    [
+      "Time the walk",
+      "Start at your bus stop. Work back",
+      "from the arrival time your uni gives."
+    ]
+  ],
+  "end": [
+    "|ROUTE SORTED.|",
+    "TIME TO REVISE."
+  ],
+  "body": [
+    "Keep your map handy and block social",
+    "apps with WeLockIn when you sit down."
+  ],
+  "art": [
+    "list",
+    "Exam prep",
+    "TikTok",
+    "Instagram",
+    "Reddit"
+  ],
+  "style": "list",
+  "detail": 0.47,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "official.png"
+}

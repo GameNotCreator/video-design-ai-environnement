@@ -1,0 +1,51 @@
+{
+  "slug": "volcano-transcript",
+  "hook": [
+    "|AN HOUR|",
+    "OF VIDEO.",
+    "YOU NEED",
+    "|ONE DIAGRAM.|"
+  ],
+  "guide": "JUMP TO |THE LINE|",
+  "steps": [
+    [
+      "Open the transcript",
+      "On a captioned YouTube video, open",
+      "the description. Click Show transcript."
+    ],
+    [
+      "Find a clue in the words",
+      "Looking for a volcano diagram? Scan",
+      "for a phrase like “magma chamber”."
+    ],
+    [
+      "Click that line",
+      "The video jumps to that moment.",
+      "Find the diagram and note the time."
+    ]
+  ],
+  "end": [
+    "|CLIP FOUND.|",
+    "SKETCH IT."
+  ],
+  "body": [
+    "Keep YouTube available in WeLockIn.",
+    "Block social apps while you draw."
+  ],
+  "art": [
+    "03:00",
+    "GEOLOGY SKETCH",
+    "Find",
+    "Draw",
+    "Label"
+  ],
+  "style": "timer",
+  "detail": 0.48,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "digital.png"
+}

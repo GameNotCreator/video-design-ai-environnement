@@ -1,0 +1,45 @@
+{
+  "slug": "lung-middle-lobe",
+  "hook": [
+    "FIVE LOBES.",
+    "WHICH LUNG",
+    "HAS THE",
+    "|MIDDLE ONE?|"
+  ],
+  "guide": "SPOT THE |FISSURE|",
+  "steps": [
+    [
+      "Cover the labels",
+      "Find a side view of each lung in",
+      "your atlas. Trace the grooves."
+    ],
+    [
+      "Look for a horizontal line",
+      "On the right, the horizontal fissure",
+      "divides the upper and middle lobes."
+    ],
+    [
+      "Check the left lung",
+      "One oblique fissure separates the",
+      "upper and lower lobes on the left."
+    ]
+  ],
+  "end": [
+    "|FIVE LOBES.|",
+    "NAME THEM."
+  ],
+  "body": [
+    "Block feeds on your laptop and iPhone",
+    "with WeLockIn while you label both lungs."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.51,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "medical.png"
+}

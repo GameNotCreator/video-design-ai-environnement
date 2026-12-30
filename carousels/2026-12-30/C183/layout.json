@@ -1,0 +1,51 @@
+{
+  "slug": "placement-student-role",
+  "hook": [
+    "A PATIENT",
+    "CALLS YOU",
+    "|‘DOCTOR’.|",
+    "|WHAT NOW?|"
+  ],
+  "guide": "PRACTISE |YOUR REPLY|",
+  "steps": [
+    [
+      "Introduce yourself",
+      "Give your full name. Say you’re a",
+      "medical student and give your year."
+    ],
+    [
+      "Explain your role",
+      "Try ‘I’m here to observe the",
+      "consultation today.’"
+    ],
+    [
+      "Respect their choice",
+      "If they’d prefer you to leave, thank",
+      "them and step out."
+    ]
+  ],
+  "end": [
+    "|YOUR FIRST|",
+    "INTRODUCTION."
+  ],
+  "body": [
+    "Start a shared WeLockIn timer and",
+    "practise with a mate before placement."
+  ],
+  "art": [
+    "03:00",
+    "PLACEMENT PREP",
+    "Listen",
+    "Reply",
+    "Swap"
+  ],
+  "style": "timer",
+  "detail": 0.33,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "mix.png"
+}

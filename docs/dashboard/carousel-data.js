@@ -1,5 +1,340 @@
 window.WLI_CAROUSELS = [
   {
+    "id": "C164",
+    "version": 1,
+    "date": "2026-12-30",
+    "brand": "Welockin",
+    "topic": "Ancrer une révision dans la routine du matin",
+    "title": "NEW YEAR. NEW STUDY PLAN. SAME KETTLE?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-30/C164/01.jpg",
+      "carousels/2026-12-30/C164/02.jpg",
+      "carousels/2026-12-30/C164/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "“Revise at 8” lasted until the first lie-in. What happens every morning, whatever the time?\n\nTry this tomorrow. When I put the kettle on for my first cuppa, I’ll answer one question from yesterday’s lecture. Leave the card somewhere dry where you’ll see it.\n\nKeep your feeds blocked for a few more questions with WeLockIn at welock.in\n\n#NewYearHabits #JanuaryExams #UKStudents"
+  },
+  {
+    "id": "C165",
+    "version": 1,
+    "date": "2026-12-30",
+    "brand": "Welockin",
+    "topic": "Trouver la bonne entrée de la salle d’examen",
+    "title": "EXAM IN THE SPORTS HALL. WHICH DOOR?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-30/C165/01.jpg",
+      "carousels/2026-12-30/C165/02.jpg",
+      "carousels/2026-12-30/C165/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "Your mate’s heading to the main hall. Your timetable has a different room code.\n\nBefore the January rush, check the entrance on your own exam instructions. If you’re back on campus early, walk there from the bus stop. Include the time it takes to find the right door.\n\nPlan your next revision block with WeLockIn at welock.in\n\n#JanuaryExams #CampusLife #ExamPrep"
+  },
+  {
+    "id": "C166",
+    "version": 1,
+    "date": "2026-12-30",
+    "brand": "Welockin",
+    "topic": "Repérer l’analyse dans un commentaire littéraire",
+    "title": "‘TOO DESCRIPTIVE’ WHICH LINES NEED WORK?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-30/C166/01.jpg",
+      "carousels/2026-12-30/C166/02.jpg",
+      "carousels/2026-12-30/C166/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "Two highlighters can tell you where your essay turns into a plot summary.\n\nTry this on one paragraph. Mark the detail in yellow and your interpretation in blue. If the narrator starts saying “we”, could they be spreading the blame? Find another line that supports or challenges that reading.\n\nGive one paragraph your full attention with WeLockIn at welock.in\n\n#EnglishLit #EssayWriting #StudyTips"
+  },
+  {
+    "id": "C167",
+    "version": 1,
+    "date": "2026-12-30",
+    "brand": "Welockin",
+    "topic": "Préparer son retour en résidence",
+    "title": "BACK TO HALLS AT MIDNIGHT. GOT YOUR KEYS?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-30/C167/01.jpg",
+      "carousels/2026-12-30/C167/02.jpg",
+      "carousels/2026-12-30/C167/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "Your train gets in after reception shuts. Your room key is in the coat you left at home.\n\nBefore you set off, put your hand on the key. Check whether you also need a fob or student card. Save the number your halls give for late arrivals and lockouts.\n\nKeep travel apps handy and block your feeds with WeLockIn at welock.in\n\n#BackToUni #StudentHalls #UniLife"
+  },
+  {
+    "id": "C168",
+    "version": 1,
+    "date": "2026-12-30",
+    "brand": "Welockin",
+    "topic": "Retravailler un blanc à l’oral de langue",
+    "title": "ORAL EXAM. YOUR MIND GOES BLANK. NOW WHAT?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-30/C168/01.jpg",
+      "carousels/2026-12-30/C168/02.jpg",
+      "carousels/2026-12-30/C168/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "Halfway through a speaking exam, the word for suitcase disappears.\n\nTry recording a short answer about your trip home. Listen for the first place you get stuck. Describe the missing thing by what it looks like or what you use it for. Can a coursemate guess the word?\n\nStart a shared practice timer with WeLockIn at welock.in\n\n#LanguageLearning #SpeakingExam #ModernLanguages"
+  },
+  {
+    "id": "C169",
+    "version": 1,
+    "date": "2026-12-30",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "YOU’RE ASLEEP. YOUR PODCAST IS ON EPISODE SIX.",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-30/C169/01.jpg",
+      "carousels/2026-12-30/C169/02.jpg",
+      "carousels/2026-12-30/C169/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "The last thing you remember is the opening jingle. Your podcast app reckons you’ve finished the series.\n\nTry the Stop Playing option in your iPhone’s Clock app. Start the timer, play your episode and put the phone down. Check the sound setting before you use a timer for tomorrow’s pasta.\n\nSet a nightly block for your social apps with WeLockIn at welock.in\n\n#UniLife #iPhoneTips #BedtimeRoutine"
+  },
+  {
+    "id": "C170",
+    "version": 1,
+    "date": "2026-12-30",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "LOOKING FOR AN EXAM DATE. FOUND A PIZZA DEAL.",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-30/C170/01.jpg",
+      "carousels/2026-12-30/C170/02.jpg",
+      "carousels/2026-12-30/C170/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "You went looking for your January exam date. Now you know which pizza comes with garlic bread.\n\nPut a phrase in quotation marks in Outlook to find those words in that order. Check the current timetable on your uni portal before you put the date, time and venue in your diary.\n\nStart a revision session with WeLockIn at welock.in\n\n#JanuaryExams #OutlookTips #UKStudents"
+  },
+  {
+    "id": "C171",
+    "version": 1,
+    "date": "2026-12-30",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "DID THE WHOLE ROOM SEE THAT MESSAGE?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-30/C171/01.jpg",
+      "carousels/2026-12-30/C171/02.jpg",
+      "carousels/2026-12-30/C171/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Your graph fills the projector screen. So does a preview of your flatmate’s message about the bins.\n\nOn your Windows 11 laptop, set Do not disturb to come on when you duplicate the display. Check which apps can still interrupt you under Set priority notifications. Close private chats before you plug in.\n\nRehearse your talk with WeLockIn at welock.in\n\n#PresentationTips #Windows11 #UniLife"
+  },
+  {
+    "id": "C172",
+    "version": 1,
+    "date": "2026-12-30",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "AN HOUR OF VIDEO. YOU NEED ONE DIAGRAM.",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-30/C172/01.jpg",
+      "carousels/2026-12-30/C172/02.jpg",
+      "carousels/2026-12-30/C172/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "You can picture the volcano on the whiteboard. Was it near the start or forty minutes in?\n\nOn a captioned YouTube video, use the transcript to jump to the moment the speaker names the part you need. Jot the timestamp beside your sketch so you can go straight back to it.\n\nKeep your phone off the feeds with WeLockIn at welock.in\n\n#GeologyStudent #YouTubeTips #Revision"
+  },
+  {
+    "id": "C173",
+    "version": 1,
+    "date": "2026-12-30",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "PASTA’S READY. WHY’S EVERYONE SCROLLING?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-30/C173/01.jpg",
+      "carousels/2026-12-30/C173/02.jpg",
+      "carousels/2026-12-30/C173/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Who in your flat turned up to the right lecture on the wrong campus?\n\nGive everyone a scrap of paper at dinner. Write down a mishap from last term and see who can match each story to the right flatmate. Save the big reveal until everyone’s had a guess.\n\nShare a WeLockIn session code before you tuck in. Start at welock.in\n\n#Flatmates #StudentHalls #DigitalHabits"
+  },
+  {
+    "id": "C174",
+    "version": 1,
+    "date": "2026-12-30",
+    "brand": "Welockin3",
+    "topic": "Chimie · Abaissement du point de congélation",
+    "title": "IT’S −2°C. WHY IS THE GRITTED PATH STILL WET?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-30/C174/01.jpg",
+      "carousels/2026-12-30/C174/02.jpg",
+      "carousels/2026-12-30/C174/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "It’s below zero on the walk back to halls. Why are there puddles on the gritted path?\n\nRock salt dissolves in water and lowers its freezing point. Rain can dilute the brine or wash it away. The freezing point then rises towards 0°C, so the path can ice over again.\n\nTry explaining that to a mate in a minute with WeLockIn at welock.in\n\n#WinterScience #ChemistryRevision #UniLife"
+  },
+  {
+    "id": "C175",
+    "version": 1,
+    "date": "2026-12-30",
+    "brand": "Welockin3",
+    "topic": "Maths · Calcul modulaire",
+    "title": "11 PM ON 31 DECEMBER. WHAT TIME IS IT 27 HOURS ON?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-30/C175/01.jpg",
+      "carousels/2026-12-30/C175/02.jpg",
+      "carousels/2026-12-30/C175/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Start at 11 pm on New Year’s Eve. A day later it’s 11 pm on New Year’s Day. Another three hours takes you into 2 January.\n\nOn a 24-hour clock the hour is the remainder after dividing 23 + 27 by 24. That’s modular arithmetic. The two whole days in 50 hours tell you how many midnights you crossed.\n\nSet a timer with WeLockIn at welock.in and try 53 hours from the same start.\n\n#DiscreteMaths #NewYearsEve #MathsRevision"
+  },
+  {
+    "id": "C176",
+    "version": 1,
+    "date": "2026-12-30",
+    "brand": "Welockin3",
+    "topic": "Informatique · Tri des chaînes en Python",
+    "title": "WHY DID PYTHON PUT TRACK 10 BEFORE 2?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-30/C176/01.jpg",
+      "carousels/2026-12-30/C176/02.jpg",
+      "carousels/2026-12-30/C176/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Your tracks play in the order 1, 10, 2. Open the Python script that sorted the track numbers.\n\nWhen the numbers are strings, Python compares them character by character. With key=int it compares their integer values instead. The list you get back still contains strings.\n\nAdd \"11\" and predict both orders. Block your feeds while you test it with WeLockIn at welock.in\n\n#PythonTips #ComputerScience #CodingPractice"
+  },
+  {
+    "id": "C177",
+    "version": 1,
+    "date": "2026-12-30",
+    "brand": "Welockin3",
+    "topic": "Physique · Conservation du moment cinétique",
+    "title": "ARMS IN. FASTER SPIN. WHAT STAYS THE SAME?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-30/C177/01.jpg",
+      "carousels/2026-12-30/C177/02.jpg",
+      "carousels/2026-12-30/C177/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "At the winter rink, watch a skater pull their arms in during a spin. Which quantity stays the same?\n\nIf external torque is negligible, angular momentum stays constant. For a spin about a fixed axis, multiply the moment of inertia by the angular speed. Halve the first and the second doubles.\n\nSketch both poses with a mate in a shared WeLockIn session at welock.in\n\n#PhysicsRevision #IceSkating #AngularMomentum"
+  },
+  {
+    "id": "C178",
+    "version": 1,
+    "date": "2026-12-30",
+    "brand": "Welockin3",
+    "topic": "Mécanique · Moment d’une force",
+    "title": "ONE SPANNER. SAME FORCE. DOUBLE THE TORQUE?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-30/C178/01.jpg",
+      "carousels/2026-12-30/C178/02.jpg",
+      "carousels/2026-12-30/C178/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Your flatmate grips the spanner near the nut. You take the far end. Why does that help?\n\nDraw the line the force acts along. Measure the shortest distance from the centre of the nut to that line. A perpendicular pull of 30 N at 15 cm gives a turning moment of 4.5 newton metres.\n\nKeep distractions off your phone while you sketch with WeLockIn at welock.in\n\n#MechanicalEngineering #Moments #PhysicsTips"
+  },
+  {
+    "id": "C179",
+    "version": 1,
+    "date": "2026-12-30",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "YOU SHIVER. WHICH TYPE OF MUSCLE IS AT WORK?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-30/C179/01.jpg",
+      "carousels/2026-12-30/C179/02.jpg",
+      "carousels/2026-12-30/C179/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Waiting for the bus after a late library session, your shoulders start to shake. Can skeletal muscle do that without you deciding to move?\n\nYes. You can shrug on purpose, but the rapid contractions that make you shiver happen involuntarily. They generate heat when you’re cold.\n\nTry a one-minute physiology quiz with a mate on WeLockIn at welock.in.\n\n#MusclePhysiology #Thermoregulation #MedSchoolUK"
+  },
+  {
+    "id": "C180",
+    "version": 1,
+    "date": "2026-12-30",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "FEEL THE MUG. LIFT THE MUG. WHICH SIGNAL IS AFFERENT?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-30/C180/01.jpg",
+      "carousels/2026-12-30/C180/02.jpg",
+      "carousels/2026-12-30/C180/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "That cuppa on your desk is a neuro revision prompt. Which way does the signal travel when you feel the warmth?\n\nSensory information travels towards the central nervous system along afferent fibres. To lift the mug, motor signals travel out along efferent fibres to your muscles.\n\nKeep your anatomy atlas handy and block social apps with WeLockIn at welock.in.\n\n#Neuroanatomy #NervousSystem #MedicalStudent"
+  },
+  {
+    "id": "C181",
+    "version": 1,
+    "date": "2026-12-30",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "FIVE LOBES. WHICH LUNG HAS THE MIDDLE ONE?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-30/C181/01.jpg",
+      "carousels/2026-12-30/C181/02.jpg",
+      "carousels/2026-12-30/C181/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Two unlabelled lung diagrams in an anatomy spotter. What gives the right one away?\n\nLook for the horizontal fissure. Just below it sits the right middle lobe. Count the lobes to check your answer. The right lung usually has three and the left has two.\n\nBlock distractions across your devices with WeLockIn at welock.in.\n\n#ThoracicAnatomy #AnatomySpotter #MedSchoolUK"
+  },
+  {
+    "id": "C182",
+    "version": 1,
+    "date": "2026-12-30",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "UP ON TIPTOE. WHICH TENDON LIFTS YOUR HEEL?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-30/C182/01.jpg",
+      "carousels/2026-12-30/C182/02.jpg",
+      "carousels/2026-12-30/C182/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Reaching the top shelf on tiptoe counts as ankle revision if you can name the movement.\n\nIt’s plantar flexion. The gastrocnemius and soleus pull on the heel bone through the Achilles tendon. Try tracing the route backwards from the calcaneus on a diagram.\n\nStart a shared anatomy quiz with a WeLockIn timer at welock.in.\n\n#LowerLimbAnatomy #PhysiotherapyStudent #AnatomyRevision"
+  },
+  {
+    "id": "C183",
+    "version": 1,
+    "date": "2026-12-30",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "A PATIENT CALLS YOU ‘DOCTOR’. WHAT NOW?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-30/C183/01.jpg",
+      "carousels/2026-12-30/C183/02.jpg",
+      "carousels/2026-12-30/C183/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "‘Morning, doctor.’ How would you reply as a medical student on your first day back on placement?\n\nPractise with a coursemate. Give your full name, role and year of study, then explain what you’re there to do. On placement, check with your supervisor that the patient has agreed to your presence. They can decline without affecting their care.\n\nMake time for a practice run with WeLockIn at welock.in.\n\n#MedicalPlacement #ClinicalSkills #MedStudentUK"
+  },
+  {
     "id": "C144",
     "version": 1,
     "date": "2026-12-29",

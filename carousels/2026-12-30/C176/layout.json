@@ -1,0 +1,45 @@
+{
+  "slug": "track-number-sort",
+  "hook": [
+    "WHY DID",
+    "|PYTHON| PUT",
+    "|TRACK 10|",
+    "BEFORE 2?"
+  ],
+  "guide": "SORT |THE TRACKS|",
+  "steps": [
+    [
+      "Check the data type",
+      "Your track numbers are strings.",
+      "Try ids = [\"2\", \"10\", \"1\"] in Python."
+    ],
+    [
+      "Run sorted(ids)",
+      "You get [\"1\", \"10\", \"2\"]. The first",
+      "digit of \"10\" is smaller than \"2\"."
+    ],
+    [
+      "Sort by number",
+      "Run sorted(ids, key=int). Now the",
+      "order is [\"1\", \"2\", \"10\"]."
+    ]
+  ],
+  "end": [
+    "ADD |TRACK 11.|",
+    "WHAT MOVES?"
+  ],
+  "body": [
+    "Keep your editor open. Block social sites",
+    "on your laptop with WeLockIn."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.52,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "science.png"
+}

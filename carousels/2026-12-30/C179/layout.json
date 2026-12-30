@@ -1,0 +1,51 @@
+{
+  "slug": "shivering-muscle",
+  "hook": [
+    "YOU SHIVER.",
+    "|WHICH TYPE|",
+    "OF MUSCLE",
+    "|IS AT WORK?|"
+  ],
+  "guide": "EXPLAIN |A SHIVER|",
+  "steps": [
+    [
+      "Pick a muscle type",
+      "Smooth, cardiac or skeletal? Choose",
+      "one before you read on."
+    ],
+    [
+      "Compare two movements",
+      "Shrugging and shivering both use",
+      "skeletal muscle. You choose to shrug."
+    ],
+    [
+      "Explain the shaking",
+      "In the cold, rapid contractions can",
+      "happen involuntarily to produce heat."
+    ]
+  ],
+  "end": [
+    "|SHRUG OR|",
+    "SHIVER?"
+  ],
+  "body": [
+    "Set a minute in WeLockIn. Explain",
+    "the difference to a coursemate."
+  ],
+  "art": [
+    "01:00",
+    "MUSCLE QUIZ",
+    "Pick",
+    "Think",
+    "Explain"
+  ],
+  "style": "timer",
+  "detail": 0.37,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "medical.png"
+}

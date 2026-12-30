@@ -1,0 +1,50 @@
+{
+  "slug": "halls-keys",
+  "hook": [
+    "BACK TO HALLS",
+    "|AT MIDNIGHT.|",
+    "GOT YOUR |KEYS?|"
+  ],
+  "guide": "CHECK |BEFORE YOU GO|",
+  "steps": [
+    [
+      "Find the right key",
+      "Check for your room key and the fob",
+      "you use to get into the building."
+    ],
+    [
+      "Zip them away",
+      "Choose a pocket you can reach",
+      "before you unpack your suitcase."
+    ],
+    [
+      "Save the duty number",
+      "Look up the out-of-hours contact",
+      "for your halls in case you get stuck."
+    ]
+  ],
+  "end": [
+    "|BAGS PACKED.|",
+    "ONE LAST CHECK."
+  ],
+  "body": [
+    "Block social feeds with WeLockIn",
+    "while you finish your packing list."
+  ],
+  "art": [
+    "list",
+    "Travel prep",
+    "Instagram",
+    "Reddit",
+    "TikTok"
+  ],
+  "style": "list",
+  "detail": 0.48,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "official.png"
+}

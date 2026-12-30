@@ -1,0 +1,51 @@
+{
+  "slug": "afferent-efferent-mug",
+  "hook": [
+    "FEEL THE MUG.",
+    "|LIFT THE MUG.|",
+    "WHICH SIGNAL",
+    "|IS AFFERENT?|"
+  ],
+  "guide": "DRAW |TWO ARROWS|",
+  "steps": [
+    [
+      "Mark the centre",
+      "Draw a box for the brain and spinal",
+      "cord. Sketch a hand beside it."
+    ],
+    [
+      "Feel the warmth",
+      "Draw an arrow from the skin towards",
+      "the box. That signal is afferent."
+    ],
+    [
+      "Lift the mug",
+      "Draw an arrow from the box to the",
+      "arm muscles. That one is efferent."
+    ]
+  ],
+  "end": [
+    "|COVER BOTH|",
+    "LABELS."
+  ],
+  "body": [
+    "Use WeLockIn to block social apps",
+    "while you redraw the two arrows."
+  ],
+  "art": [
+    "list",
+    "Neuro revision",
+    "TikTok",
+    "Instagram",
+    "Reddit"
+  ],
+  "style": "list",
+  "detail": 0.39,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "medical.png"
+}

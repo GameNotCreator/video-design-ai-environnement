@@ -1,0 +1,46 @@
+{
+  "slug": "blue-ink",
+  "hook": [
+    "‘TOO DESCRIPTIVE’",
+    "|WHICH LINES|",
+    "NEED |WORK?|"
+  ],
+  "guide": "USE |TWO COLOURS|",
+  "steps": [
+    [
+      "Yellow for what happens",
+      "Highlight the detail you spotted.",
+      "The narrator shifts from ‘I’ to ‘we’."
+    ],
+    [
+      "Blue for what it suggests",
+      "Which line explains the effect?",
+      "Does the group now share the blame?"
+    ],
+    [
+      "Look for a gap",
+      "Find a patch of yellow with no blue.",
+      "Add your reading and defend it."
+    ]
+  ],
+  "end": [
+    "|FIND THE GAP.|",
+    "MAKE YOUR CASE."
+  ],
+  "body": [
+    "Block distracting sites in WeLockIn",
+    "while you revise one paragraph."
+  ],
+  "art": [
+    "devices"
+  ],
+  "style": "devices",
+  "detail": 0.48,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "official.png"
+}

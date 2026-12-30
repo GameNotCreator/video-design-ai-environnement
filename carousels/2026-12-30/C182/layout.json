@@ -1,0 +1,51 @@
+{
+  "slug": "achilles-calf",
+  "hook": [
+    "UP ON TIPTOE.",
+    "|WHICH TENDON|",
+    "LIFTS YOUR",
+    "|HEEL?|"
+  ],
+  "guide": "FOLLOW |THE PULL|",
+  "steps": [
+    [
+      "Start at the heel",
+      "Find the heel bone on a leg model.",
+      "Its name is the calcaneus."
+    ],
+    [
+      "Trace the Achilles tendon",
+      "Follow it up to two calf muscles,",
+      "gastrocnemius and soleus."
+    ],
+    [
+      "Picture the movement",
+      "As the muscles contract, the tendon",
+      "pulls on the heel, helping it rise."
+    ]
+  ],
+  "end": [
+    "|NAME THAT|",
+    "MOVEMENT."
+  ],
+  "body": [
+    "Set two minutes in WeLockIn and quiz",
+    "a mate on the ankle joint."
+  ],
+  "art": [
+    "02:00",
+    "ANKLE QUIZ",
+    "Point",
+    "Trace",
+    "Name"
+  ],
+  "style": "timer",
+  "detail": 0.52,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "medical.png"
+}

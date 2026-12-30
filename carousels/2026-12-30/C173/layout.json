@@ -1,0 +1,50 @@
+{
+  "slug": "flat-dinner-game",
+  "hook": [
+    "|PASTA’S READY.|",
+    "WHY’S EVERYONE",
+    "|SCROLLING?|"
+  ],
+  "guide": "|GUESS| THE FLATMATE",
+  "steps": [
+    [
+      "Give everyone a card",
+      "Write down one funny thing you did",
+      "last term. Leave your name off."
+    ],
+    [
+      "Put the phones aside",
+      "Fold the cards, mix them up and pick",
+      "someone to read each one aloud."
+    ],
+    [
+      "Guess who wrote it",
+      "Everyone gets a guess. Then let the",
+      "writer tell the rest of the story."
+    ]
+  ],
+  "end": [
+    "|PASS THE CARDS.|",
+    "AND THE PASTA."
+  ],
+  "body": [
+    "Start a shared timer in WeLockIn.",
+    "Each flatmate picks what to block."
+  ],
+  "art": [
+    "list",
+    "Flat dinner",
+    "Instagram",
+    "Snapchat",
+    "TikTok"
+  ],
+  "style": "list",
+  "detail": 0.53,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "mix.png"
+}

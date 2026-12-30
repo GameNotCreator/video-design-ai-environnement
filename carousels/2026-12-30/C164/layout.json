@@ -1,0 +1,50 @@
+{
+  "slug": "kettle-cue",
+  "hook": [
+    "NEW YEAR.",
+    "|NEW STUDY PLAN.|",
+    "SAME |KETTLE?|"
+  ],
+  "guide": "USE A |DAILY CUE|",
+  "steps": [
+    [
+      "Pick a reliable moment",
+      "What happens even on a lie-in?",
+      "You make your first cuppa."
+    ],
+    [
+      "Add one question",
+      "Leave a card by your mug. Try it",
+      "from memory while the kettle boils."
+    ],
+    [
+      "Set up tomorrow",
+      "Check your answer. Put the next",
+      "card by your mug for the morning."
+    ]
+  ],
+  "end": [
+    "|TEA BREWED.|",
+    "KEEP GOING."
+  ],
+  "body": [
+    "Start a short WeLockIn session while",
+    "you finish your tea and test yourself."
+  ],
+  "art": [
+    "05:00",
+    "MORNING RECALL",
+    "Read",
+    "Recall",
+    "Check"
+  ],
+  "style": "timer",
+  "detail": 0.52,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "official.png"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "exam-email",
+  "hook": [
+    "LOOKING FOR",
+    "AN |EXAM DATE.|",
+    "FOUND A",
+    "|PIZZA DEAL.|"
+  ],
+  "guide": "|SEARCH| THE INBOX",
+  "steps": [
+    [
+      "Go straight to search",
+      "In Outlook, type “exam timetable”",
+      "with the quotation marks."
+    ],
+    [
+      "Try a different phrase",
+      "No luck? Try “exam schedule” or",
+      "search for your module code."
+    ],
+    [
+      "Open the latest uni link",
+      "Check your slot on the official site.",
+      "Note the details and close Outlook."
+    ]
+  ],
+  "end": [
+    "|SLOT FOUND.|",
+    "INBOX SHUT."
+  ],
+  "body": [
+    "Use WeLockIn to block your webmail",
+    "while you tackle a past paper."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.51,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "digital.png"
+}

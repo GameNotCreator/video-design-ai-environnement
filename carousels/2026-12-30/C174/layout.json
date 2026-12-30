@@ -1,0 +1,51 @@
+{
+  "slug": "gritted-path",
+  "hook": [
+    "IT’S −2°C.",
+    "|WHY IS THE|",
+    "|GRITTED PATH|",
+    "STILL WET?"
+  ],
+  "guide": "FOLLOW |THE SALT|",
+  "steps": [
+    [
+      "Look at the grit",
+      "Those brown grains on the path",
+      "can be rock salt."
+    ],
+    [
+      "Add a little water",
+      "The salt dissolves in moisture on",
+      "the paving. That makes brine."
+    ],
+    [
+      "Compare freezing points",
+      "Brine freezes below 0°C. With enough",
+      "salt it can stay liquid at −2°C."
+    ]
+  ],
+  "end": [
+    "WHAT IF",
+    "|IT RAINS?|"
+  ],
+  "body": [
+    "Set a minute in WeLockIn. Explain",
+    "what dilution does to the brine."
+  ],
+  "art": [
+    "01:00",
+    "WINTER CHEMISTRY",
+    "Salt",
+    "Water",
+    "Brine"
+  ],
+  "style": "timer",
+  "detail": 0.52,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "science.png"
+}

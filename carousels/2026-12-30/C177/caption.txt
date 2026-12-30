@@ -1,0 +1,7 @@
+At the winter rink, watch a skater pull their arms in during a spin. Which quantity stays the same?
+
+If external torque is negligible, angular momentum stays constant. For a spin about a fixed axis, multiply the moment of inertia by the angular speed. Halve the first and the second doubles.
+
+Sketch both poses with a mate in a shared WeLockIn session at welock.in
+
+#PhysicsRevision #IceSkating #AngularMomentum

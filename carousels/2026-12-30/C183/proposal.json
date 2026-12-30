@@ -1,0 +1,16 @@
+{
+  "id": "C183",
+  "brand": "Welockin4",
+  "version": 1,
+  "date": "2026-12-30",
+  "topic": "Médecine",
+  "title": "A PATIENT CALLS YOU ‘DOCTOR’. WHAT NOW?",
+  "status": "pending",
+  "images": [
+    "carousels/2026-12-30/C183/01.jpg",
+    "carousels/2026-12-30/C183/02.jpg",
+    "carousels/2026-12-30/C183/03.jpg"
+  ],
+  "aiGenerated": true,
+  "distribution": "automatic"
+}

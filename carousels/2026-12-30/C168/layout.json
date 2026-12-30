@@ -1,0 +1,51 @@
+{
+  "slug": "oral-exam-pause",
+  "hook": [
+    "ORAL EXAM.",
+    "|YOUR MIND|",
+    "GOES |BLANK.|",
+    "NOW WHAT?|"
+  ],
+  "guide": "REPLAY |THE PAUSE|",
+  "steps": [
+    [
+      "Record a short answer",
+      "Describe your journey home in the",
+      "language you’re studying."
+    ],
+    [
+      "Find the first long pause",
+      "What were you trying to say? Maybe",
+      "you forgot the word for suitcase."
+    ],
+    [
+      "Talk round the word",
+      "Try “the bag I packed for the trip”",
+      "in that language. Record it again."
+    ]
+  ],
+  "end": [
+    "|NEW PROMPT.|",
+    "SAME TRICK."
+  ],
+  "body": [
+    "Set a timer in WeLockIn and practise",
+    "your next answer with a coursemate."
+  ],
+  "art": [
+    "03:00",
+    "SPEAKING PRACTICE",
+    "Speak",
+    "Listen",
+    "Retry"
+  ],
+  "style": "timer",
+  "detail": 0.47,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "mix.png"
+}

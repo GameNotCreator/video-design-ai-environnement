@@ -1,0 +1,51 @@
+{
+  "slug": "clock-remainder",
+  "hook": [
+    "11 PM ON",
+    "31 DECEMBER.",
+    "|WHAT TIME IS IT|",
+    "|27 HOURS ON?|"
+  ],
+  "guide": "WRAP |THE CLOCK|",
+  "steps": [
+    [
+      "Use a 24-hour clock",
+      "Start at 23. Add 27 hours.",
+      "Your running total is 50."
+    ],
+    [
+      "Take out whole days",
+      "Two lots of 24 make 48.",
+      "Subtract 48 from 50. You’ve got 2."
+    ],
+    [
+      "Check the date",
+      "Start on 31 December at 11 pm.",
+      "You land on 2 January at 2 am."
+    ]
+  ],
+  "end": [
+    "SAME START.",
+    "|53 HOURS ON?|"
+  ],
+  "body": [
+    "Give yourself two minutes in WeLockIn.",
+    "Work out the date and the hour."
+  ],
+  "art": [
+    "02:00",
+    "CLOCK MATHS",
+    "Add",
+    "Divide",
+    "Check"
+  ],
+  "style": "timer",
+  "detail": 0.35,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "science.png"
+}

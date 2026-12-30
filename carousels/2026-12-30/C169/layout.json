@@ -1,0 +1,51 @@
+{
+  "slug": "podcast-cutoff",
+  "hook": [
+    "YOU’RE |ASLEEP.|",
+    "YOUR |PODCAST|",
+    "IS ON EPISODE",
+    "|SIX.|"
+  ],
+  "guide": "STOP THE |PLAYBACK|",
+  "steps": [
+    [
+      "Pick a listening time",
+      "On your iPhone, open Clock. Tap",
+      "Timers and set the duration."
+    ],
+    [
+      "Change how it ends",
+      "Tap When Timer Ends. Scroll down,",
+      "choose Stop Playing and tap Set."
+    ],
+    [
+      "Start the timer",
+      "Put your podcast on. When you next",
+      "need a timer to ring, pick a sound."
+    ]
+  ],
+  "end": [
+    "|LIGHTS OUT.|",
+    "FEEDS OFF."
+  ],
+  "body": [
+    "Schedule an evening block in WeLockIn.",
+    "Keep your podcast app off the list."
+  ],
+  "art": [
+    "list",
+    "Bedtime",
+    "TikTok",
+    "Instagram",
+    "Reddit"
+  ],
+  "style": "list",
+  "detail": 0.48,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "digital.png"
+}

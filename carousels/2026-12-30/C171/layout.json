@@ -1,0 +1,51 @@
+{
+  "slug": "projector-alerts",
+  "hook": [
+    "DID THE",
+    "|WHOLE ROOM|",
+    "SEE THAT",
+    "|MESSAGE?|"
+  ],
+  "guide": "BEFORE YOU |PRESENT|",
+  "steps": [
+    [
+      "Open Windows 11 Settings",
+      "Go to System, then Notifications.",
+      "Expand the Do not disturb settings."
+    ],
+    [
+      "Tick the display option",
+      "Select the option for when you’re",
+      "duplicating your display."
+    ],
+    [
+      "Check priority alerts",
+      "Some apps can still show banners.",
+      "Quit chat apps before you connect."
+    ]
+  ],
+  "end": [
+    "|SLIDES READY.|",
+    "YOUR CUE."
+  ],
+  "body": [
+    "Time a rehearsal in WeLockIn and",
+    "block your feeds while you speak."
+  ],
+  "art": [
+    "05:00",
+    "PRACTICE TALK",
+    "Open",
+    "Explain",
+    "Close"
+  ],
+  "style": "timer",
+  "detail": 0.46,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "digital.png"
+}

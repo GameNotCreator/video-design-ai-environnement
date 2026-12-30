@@ -1,0 +1,51 @@
+{
+  "slug": "spanner-moment",
+  "hook": [
+    "ONE SPANNER.",
+    "|SAME FORCE.|",
+    "DOUBLE THE",
+    "TORQUE?"
+  ],
+  "guide": "MOVE |YOUR GRIP|",
+  "steps": [
+    [
+      "Mark two points",
+      "Measure 10 cm and 20 cm from the",
+      "centre of the nut along the handle."
+    ],
+    [
+      "Pull at right angles",
+      "A 30 N pull at the first mark gives",
+      "a torque of 30 × 0.10 = 3 N·m."
+    ],
+    [
+      "Try the second mark",
+      "At 20 cm, you get 30 × 0.20 = 6 N·m.",
+      "That’s twice the turning effect."
+    ]
+  ],
+  "end": [
+    "NOW TRY",
+    "|THE 15 CM MARK.|"
+  ],
+  "body": [
+    "Block your social apps with WeLockIn",
+    "while you draw the force arrow."
+  ],
+  "art": [
+    "list",
+    "Mechanics",
+    "Instagram",
+    "Snapchat",
+    "TikTok"
+  ],
+  "style": "list",
+  "detail": 0.5,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "mix.png"
+}

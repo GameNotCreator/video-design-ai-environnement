@@ -1,0 +1,51 @@
+{
+  "slug": "skater-spin",
+  "hook": [
+    "ARMS IN.",
+    "|FASTER SPIN.|",
+    "WHAT STAYS",
+    "THE SAME?"
+  ],
+  "guide": "WATCH |THE SPIN|",
+  "steps": [
+    [
+      "Start with arms out",
+      "Picture a skater spinning on the spot.",
+      "Assume no external torque."
+    ],
+    [
+      "Pull the arms in",
+      "Mass moves closer to the spin axis.",
+      "The moment of inertia falls."
+    ],
+    [
+      "Keep angular momentum fixed",
+      "Moment of inertia × angular speed",
+      "stays constant. The spin speeds up."
+    ]
+  ],
+  "end": [
+    "|ARMS OUT.|",
+    "NOW WHAT?"
+  ],
+  "body": [
+    "Share a WeLockIn timer with a mate.",
+    "Take turns explaining each change."
+  ],
+  "art": [
+    "03:00",
+    "RINK PHYSICS",
+    "Sketch",
+    "Predict",
+    "Swap"
+  ],
+  "style": "timer",
+  "detail": 0.45,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "science.png"
+}

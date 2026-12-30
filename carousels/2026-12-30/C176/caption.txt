@@ -1,0 +1,7 @@
+Your tracks play in the order 1, 10, 2. Open the Python script that sorted the track numbers.
+
+When the numbers are strings, Python compares them character by character. With key=int it compares their integer values instead. The list you get back still contains strings.
+
+Add "11" and predict both orders. Block your feeds while you test it with WeLockIn at welock.in
+
+#PythonTips #ComputerScience #CodingPractice
