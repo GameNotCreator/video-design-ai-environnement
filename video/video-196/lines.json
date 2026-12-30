@@ -1,0 +1,50 @@
+[
+ {
+  "id": "v1",
+  "text": "No camera. No actor. Just four sentences.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v2",
+  "text": "He scrolls in front of his mirror.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v3",
+  "text": "His reflection puts the phone down, and walks out.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v4",
+  "text": "It comes back with a medal, a diploma, a girlfriend.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v5",
+  "text": "He never moved.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v6",
+  "text": "The skill builds the room, the characters, the light, and the sound.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v7",
+  "text": "Change the sentences, get another film.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v8",
+  "text": "No-Camera Pixel Ads. Link in bio.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

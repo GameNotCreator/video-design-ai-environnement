@@ -1,0 +1,15 @@
+video-196 "4 sentences" — third-party material and licences
+
+Picture
+- Excerpts, picture only, of the studio's own films: video-7, 10, 15, 16, 20, 24, 26, 28, 30 (see their CREDITS). None of their sound is used.
+- passes/: video-26's scene code. px.js, kit.js, fx.js, post_ts.js: from Lemo-Opuscar by Lemomo (LemoLab), https://github.com/lemomo-ai/lemo-opuscar — MIT License,
+  Copyright (c) 2026 Lemomo (LemoLab). people.js, scene.js, story.js, main.js: written for this studio.
+- three.js r170 (MIT) and the lemo-opuscar core render tools (MIT), loaded from the library at render time.
+
+Fonts (SIL Open Font License 1.1, licence texts in fonts/)
+- Figtree — Erik Kennedy · JetBrains Mono — JetBrains. Source: https://github.com/google/fonts/tree/main/ofl
+
+Sound
+- Music: written and synthesised in mix.py for this video. No recording, no sample, no library track.
+- Effects: synthesised in mix.py (numpy, tools/mixkit.py, lemo-opuscar core/audio/sfx.py, MIT).
+- Voice: Kokoro (Apache-2.0), voice am_michael. AI-generated: switch on the platform's AI-content label.

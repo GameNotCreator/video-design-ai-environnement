@@ -185,6 +185,7 @@ Règles :
 | 195 | v4a | Screen time > study time (EN, version pub Meta, Royaume-Uni) : « how I stop scrolling before finals » | pas accepté | non | comme la v3a, titre plus bas : un seul fichier pour fils, Stories et Reels ; pour la pub seulement |
 | 195 | v4b | Screen time > study time (EN, version pub Meta, Royaume-Uni) : « you're not lazy. your phone is unlocked. » | pas accepté | non | comme la v3b, titre plus bas : un seul fichier pour fils, Stories et Reels ; pour la pub seulement |
 | 195 | v4c | Screen time > study time (EN, version pub Meta, Royaume-Uni) : « I can't open Instagram until the timer ends » | pas accepté | non | comme la v3c, titre plus bas : un seul fichier pour fils, Stories et Reels ; pour la pub seulement |
+| 196 | v1 | 4 sentences (promo du skill No-Camera Pixel Ads) | pas accepté | non | Vend un skill, pas WeLockIn : à publier hors des 4 marques WeLockIn, une fois la page du skill en ligne. Musique composée en code ; voix de synthèse, étiquette IA à activer |
 
 Refait le 23/12 à la fusion de toutes les branches : une seule ligne par version, d'après le choix du client du 23/12 et la
 file Metricool relue le même jour. Pour 104 à 127, la colonne « Programmée » dit ce qui est vraiment sorti ; les autres

@@ -46,6 +46,8 @@ def fmt(n):
         return "format B"
     if n in (167, 169, 170, 171) or 184 <= n <= 188:
         return "mix UGC"
+    if n == 196:
+        return "promo skill"
     return "UGC"
 
 
