@@ -1,6 +1,6 @@
 # Ce qui marche — stats réelles et règles qui en découlent
 
-Mise à jour : **2026-12-30** (analyse du jour ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
+Mise à jour : **2026-12-31** (analyse du jour ; relevé quotidien, `docs/analyse.md`). Au départ (25/11), Deux sources :
 - **stats privées Windsor.ai** (TikTok Studio + YouTube Studio : rétention seconde par seconde, pays, sources de
   trafic) → `docs/stats/2026-11-25/windsor_*.csv`, procédure `docs/stats/windsor.md` ;
 - stats publiques (`python3 tools/stats.py`) → `docs/stats/2026-11-25/youtube.csv`, `tiktok.csv`.
@@ -11,6 +11,22 @@ Instagram `mystudy.skills`, Facebook `Welockin` (Instagram et Facebook : reliés
 Limites : petits volumes (quelques centaines de vues), une vidéo par concept. Ce sont des tendances à confirmer, pas
 des lois. Une vidéo de moins de 48 h n'est pas encore jugée (video-17, video-22 au 25/11). Les chiffres YouTube de
 Windsor ont ~2 jours de retard (video-26 Mirror n'y a que 143 vues).
+
+## Analyse du 31/12 (12:50) : 5 jours d'une vidéo par jour, autant de vues par vidéo et trois fois moins par jour ; les vidéos restent en brouillon
+
+- **Bilan du rythme (vidéos des 25 au 29/12, à 48 h)** : TikTok de Welockin3 397, 464, 417, 394 et 424, contre 338 à 462 à trois par jour
+  (23–24/12) ; TikTok de Welockin2 290, 574 et 415, contre 385 à 761 ; Instagram de Welockin4 130 et 123 en anglais, contre 101 à 130 ;
+  Instagram de Welockin3 131, 155 et 210, contre 136 à 153 ; TikTok principal 792, contre 661 à 769. Par vidéo, c'est le même niveau (à 10 %
+  près), un peu mieux sur l'Instagram de Welockin3. Par jour, chaque marque secondaire fait donc environ trois fois moins de vues. La cadence
+  est la décision du client.
+- **Brouillons** : les vidéos du 31/12 (Welockin, Welockin2, Welockin3) et du 01/01 (Welockin2) restent en brouillon depuis le 29/12 à 18:13 ;
+  seuls les diaporamas de 18:00 partent. Pas de réponse du client à ce sujet.
+- **TikTok** : video-156 v3 (Welockin2, 29/12 10:00) est absente de la liste publique du compte : troisième vidéo invisible, après video-160
+  et video-166.
+- **Diaporamas** : sur le TikTok principal, C002 748 à 67 h et C005 746 à 43 h ; la règle du 30/12 se confirme. Welockin2 et Welockin3 :
+  102 à 331.
+- **Welockin3** : video-155 v3 fait 424 vues sur TikTok et 210 sur Instagram (38 % de zappeurs) à 51 h.
+- **Planning** : 0 alerte (aucune vidéo active, diaporamas intacts). Windsor pas relancé (en pause depuis le 26/12).
 
 ## Analyse du 30/12 (12:50) : les vidéos du 30 et du 31/12 sont en brouillon ; sur le TikTok principal, un diaporama vaut une vidéo
 
