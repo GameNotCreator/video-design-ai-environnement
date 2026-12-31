@@ -1,0 +1,51 @@
+{
+  "slug": "except-question",
+  "hook": [
+    "THREE ANSWERS",
+    "ARE |RIGHT.|",
+    "THEY WANT THE",
+    "|WRONG ONE.|"
+  ],
+  "guide": "SPOT THE |EXCEPT|",
+  "steps": [
+    [
+      "Read the whole question",
+      "“All of these are mammals except…”",
+      "Which word changes the task?"
+    ],
+    [
+      "Test each option",
+      "Whale, bat, seal or penguin? Mark",
+      "each one as a mammal or a bird."
+    ],
+    [
+      "Check the odd one out",
+      "A penguin is a bird. Read the question",
+      "again before you select it."
+    ]
+  ],
+  "end": [
+    "|ONE WORD.|",
+    "NEW QUESTION."
+  ],
+  "body": [
+    "Set a WeLockIn timer and try another",
+    "set of practice questions."
+  ],
+  "art": [
+    "05:00",
+    "MCQ PRACTICE",
+    "Read",
+    "Test",
+    "Check"
+  ],
+  "style": "timer",
+  "detail": 0.49,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "official.png"
+}

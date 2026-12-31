@@ -1,0 +1,50 @@
+{
+  "slug": "library-audio-note",
+  "hook": [
+    "|SILENT FLOOR.|",
+    "VOICE NOTE.",
+    "NO |EARPHONES.|"
+  ],
+  "guide": "READ THE |MESSAGE|",
+  "steps": [
+    [
+      "Keep the volume down",
+      "In Messages on iPhone, look for a",
+      "transcript with the audio message."
+    ],
+    [
+      "Check the key detail",
+      "Was that room B or room D? Ask",
+      "your mate to type the room code."
+    ],
+    [
+      "Close the conversation",
+      "Note the room beside the meeting",
+      "time. Go back to your reading."
+    ]
+  ],
+  "end": [
+    "|ROOM FOUND.|",
+    "BACK TO BOOKS."
+  ],
+  "body": [
+    "Set a reading timer in WeLockIn and",
+    "keep your social feeds out of reach."
+  ],
+  "art": [
+    "15:00",
+    "SILENT STUDY",
+    "Read",
+    "Note",
+    "Recap"
+  ],
+  "style": "timer",
+  "detail": 0.46,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "digital.png"
+}

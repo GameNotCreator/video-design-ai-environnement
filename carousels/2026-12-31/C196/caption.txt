@@ -1,0 +1,7 @@
+If a row of LEDs showed the year in binary, how many would change at midnight on 31 December 2026?
+
+Just one. The real puzzle is the move from 2027 to 2028. Start at the right, turn each trailing 1 into a 0, then flip the first 0 you reach. Check your answer in Python with bin(2027) and bin(2028).
+
+Block your feeds while you try a few more years with WeLockIn at welock.in
+
+#ComputerScience #BinaryNumbers #NewYear

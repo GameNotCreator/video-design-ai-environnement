@@ -1,0 +1,50 @@
+{
+  "slug": "clavicle-joints",
+  "hook": [
+    "ONE |CLAVICLE.|",
+    "TWO JOINTS.",
+    "|NAME BOTH.|"
+  ],
+  "guide": "TRACE |THE CLAVICLE|",
+  "steps": [
+    [
+      "Start at the breastbone",
+      "The medial end meets the manubrium",
+      "at the sternoclavicular joint."
+    ],
+    [
+      "Follow the curve",
+      "Trace the collarbone out towards",
+      "the point of the shoulder."
+    ],
+    [
+      "Find the acromion",
+      "Here the clavicle meets the scapula",
+      "at the acromioclavicular joint."
+    ]
+  ],
+  "end": [
+    "|START AT THE|",
+    "SHOULDER."
+  ],
+  "body": [
+    "Set two minutes in WeLockIn and name",
+    "both joints in reverse order."
+  ],
+  "art": [
+    "02:00",
+    "SHOULDER SPOTTER",
+    "Point",
+    "Name",
+    "Reverse"
+  ],
+  "style": "timer",
+  "detail": 0.47,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "medical.png"
+}

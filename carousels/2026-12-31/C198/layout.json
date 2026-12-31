@@ -1,0 +1,51 @@
+{
+  "slug": "tilt-test",
+  "hook": [
+    "THE BLOCK",
+    "|JUST SLIPPED.|",
+    "WHAT CAN YOU",
+    "MEASURE?"
+  ],
+  "guide": "TILT |THE RAMP|",
+  "steps": [
+    [
+      "Start flat",
+      "Set a small block on a board.",
+      "Raise one end very slowly."
+    ],
+    [
+      "Catch the first movement",
+      "Measure the angle from horizontal",
+      "as the block starts to slide."
+    ],
+    [
+      "Take the tangent",
+      "If it slips at 30°, tan(30°) gives a",
+      "static friction coefficient of about 0.58."
+    ]
+  ],
+  "end": [
+    "TRY A |NEW|",
+    "|SURFACE.|"
+  ],
+  "body": [
+    "Block social apps with WeLockIn as",
+    "you compare the two slip angles."
+  ],
+  "art": [
+    "list",
+    "Ramp test",
+    "TikTok",
+    "Snapchat",
+    "Instagram"
+  ],
+  "style": "list",
+  "detail": 0.53,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "mix.png"
+}

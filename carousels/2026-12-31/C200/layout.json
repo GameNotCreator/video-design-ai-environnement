@@ -1,0 +1,51 @@
+{
+  "slug": "cracker-amylase",
+  "hook": [
+    "WHY CAN A",
+    "|PLAIN CRACKER|",
+    "START TO",
+    "|TASTE SWEET?|"
+  ],
+  "guide": "FOLLOW |THE STARCH|",
+  "steps": [
+    [
+      "Start with the flour",
+      "Sketch a chain of glucose units.",
+      "That’s a simple model of starch."
+    ],
+    [
+      "Add saliva",
+      "Label the enzyme salivary amylase.",
+      "It cuts the chain into shorter pieces."
+    ],
+    [
+      "Find a pair",
+      "Circle two units still joined as",
+      "maltose. This sugar tastes sweet."
+    ]
+  ],
+  "end": [
+    "|HIDE THE|",
+    "ENZYME NAME."
+  ],
+  "body": [
+    "Block social feeds in WeLockIn and",
+    "label the chain again from memory."
+  ],
+  "art": [
+    "list",
+    "Digestion",
+    "Instagram",
+    "TikTok",
+    "Reddit"
+  ],
+  "style": "list",
+  "detail": 0.39,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "medical.png"
+}

@@ -1381,3 +1381,23 @@ Le 29 à 18 h, les huit diffusions sont confirmées. Les identifiants publics Ti
 - **Passées en brouillon le 29/12 à 18:13**, sans trace dans le dépôt : Welockin2 30/12 10:00 (492499280) et 31/12 10:00 (492499525) ;
   Welockin3 30/12 10:00 (492499601) et 31/12 10:00 (492499785) ; Welockin 31/12 10:00 (492499730, « 47 videos since last one »).
   L'analyse n'y touche pas et pose la question au client. Rien n'est parti à 10:00 le 30/12 ; les diaporamas de 18:00 restent programmés.
+
+### 31/12/2026 · Diaporamas de 18 h
+
+| Date à Zurich | Marque | Carrousel | Réseau | Identifiant Metricool | État lors du contrôle |
+|---|---|---|---|---|---|
+| 31/12/2026 18:00 | Welockin2 | C040 v1 | Instagram | [495651114](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=2230307405494832034) | Programmé |
+| 31/12/2026 18:00 | Welockin2 | C040 v1 | TikTok | [495651114](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=2230307405494832034) | Programmé |
+| 31/12/2026 18:00 | Welockin3 | C050 v1 | Instagram | [495651403](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=1860160065830011875) | Programmé |
+| 31/12/2026 18:00 | Welockin3 | C050 v1 | TikTok | [495651403](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=1860160065830011875) | Programmé |
+| 31/12/2026 18:00 | Welockin4 | C060 v1 | Instagram | [495651671](https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=7984538081692632018) | Programmé |
+
+Les trois carrousels proviennent de la [réserve du 24 décembre](https://github.com/GameNotCreator/video-design-ai-environnement/tree/839ccf2de862b5118af7d083eda81d32bd7950c9/carousels/2026-12-24). Aucun nouveau ticket de validation. C001 v1 reste en attente de confirmation et son accroche de Noël est datée. Les autres versions acceptées ont déjà servi. Le créneau officiel reste vide. Aucun conflit horaire ni carrousel déjà programmé le 1er janvier au moment du contrôle.
+
+Précision sur les brouillons signalés le 30 décembre. Le propriétaire a demandé le retrait des vidéos du planning le 29 décembre. Les onze vidéos restent en brouillon. Aucune vidéo ni validation modifiée.
+
+Sur les trois comptes Instagram, la relecture confirme les trois JPEG dans l’ordre, la légende source et le label IA facultatif désactivé. Le navigateur était indisponible et aucun lieu Meta vérifié pour le campus EPFL n’était accessible dans le connecteur. Le lieu reste vide. [La publication automatique des carrousels Instagram ne permet pas l’ajout de musique](https://help.metricool.com/api-limitations-per-social-network-n7zlr).
+
+Les deux TikTok utilisent les mêmes images et légendes que leurs publications Instagram respectives et déclarent la promotion de la marque. Les contrôles avant envoi et après relecture confirment `autoPublish=true` et `tiktokData.autoAddMusic=true`. Ambiance visée pour C040, énergique comme un soir de match. Pour C050, calme pour suivre le tracé des rayons. Les deux restent en mode auto.
+
+Les cinq diffusions du 30 décembre sont confirmées. Les identifiants publics TikTok sont 7725144829197323540 pour C039 v1 et 7725144747291053318 pour C049 v1. La lecture des métadonnées TikTok a échoué sur les trois comptes (proxy HTTP 403). Titres et artistes non vérifiés.

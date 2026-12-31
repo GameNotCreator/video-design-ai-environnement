@@ -1,0 +1,51 @@
+{
+  "slug": "rail-ticket-wallet",
+  "hook": [
+    "|BACK TO UNI.|",
+    "TRAIN TICKET",
+    "|BURIED| IN",
+    "YOUR INBOX?"
+  ],
+  "guide": "SKIP THE |INBOX|",
+  "steps": [
+    [
+      "Open your booking",
+      "Look for Add to Apple Wallet on",
+      "your train ticket or booking email."
+    ],
+    [
+      "Save it if you can",
+      "Tap the button and follow the steps.",
+      "Open Wallet to check the ticket."
+    ],
+    [
+      "Check the journey",
+      "Match the date and route. Keep your",
+      "Railcard handy if you used one."
+    ]
+  ],
+  "end": [
+    "|ALL ABOARD.|",
+    "FEEDS OFF."
+  ],
+  "body": [
+    "Leave travel apps available. Block",
+    "social apps for the ride with WeLockIn."
+  ],
+  "art": [
+    "list",
+    "Train ride",
+    "Instagram",
+    "TikTok",
+    "Reddit"
+  ],
+  "style": "list",
+  "detail": 0.51,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "digital.png"
+}

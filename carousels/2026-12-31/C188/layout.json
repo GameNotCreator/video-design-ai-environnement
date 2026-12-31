@@ -1,0 +1,51 @@
+{
+  "slug": "teaching-weeks",
+  "hook": [
+    "EVERY OTHER",
+    "|TUESDAY.|",
+    "WHICH ONE",
+    "|IS THAT?|"
+  ],
+  "guide": "FIND THE |FIRST DATE|",
+  "steps": [
+    [
+      "Check the teaching weeks",
+      "Find the first week listed for your",
+      "seminar on your personal timetable."
+    ],
+    [
+      "Match it to a date",
+      "Use your uni’s week guide. Week 1",
+      "might be months before January."
+    ],
+    [
+      "Check the next meeting",
+      "Look up the second date and any",
+      "gaps before you repeat the event."
+    ]
+  ],
+  "end": [
+    "|DATES IN.|",
+    "PLAN THE PREP."
+  ],
+  "body": [
+    "Use WeLockIn to schedule a reading",
+    "block before your next seminar."
+  ],
+  "art": [
+    "10:00",
+    "SEMINAR PREP",
+    "Read",
+    "Note",
+    "Ask"
+  ],
+  "style": "timer",
+  "detail": 0.49,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "mix.png"
+}

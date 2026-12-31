@@ -1,0 +1,7 @@
+Why can you fold an A4 handout into a little booklet and still get almost the same shape?
+
+A-series paper uses the square root of two as its ideal ratio of long side to short side. Fold the long side in half and the sides swap jobs. The ratio stays the same apart from rounding to whole millimetres.
+
+Try it with a spare handout and a WeLockIn timer at welock.in
+
+#Geometry #DesignStudent #MathsRevision

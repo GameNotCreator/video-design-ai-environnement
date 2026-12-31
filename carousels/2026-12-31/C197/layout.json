@@ -1,0 +1,51 @@
+{
+  "slug": "a4-fold",
+  "hook": [
+    "FOLD A4",
+    "|IN HALF.|",
+    "SAME SHAPE.",
+    "|WHY?|"
+  ],
+  "guide": "MEASURE |BOTH SIDES|",
+  "steps": [
+    [
+      "Start with a sheet of A4",
+      "Divide the long side by the short one.",
+      "297 mm ÷ 210 mm is about 1.41."
+    ],
+    [
+      "Bring the short edges together",
+      "The 297 mm side halves to 148.5 mm.",
+      "The 210 mm side is now the long one."
+    ],
+    [
+      "Divide again",
+      "210 ÷ 148.5 is about 1.41 too. Both",
+      "shapes have nearly the same ratio."
+    ]
+  ],
+  "end": [
+    "|FOLD AGAIN.|",
+    "TEST THE RATIO."
+  ],
+  "body": [
+    "Set a timer in WeLockIn and try the",
+    "same folds with a square of paper."
+  ],
+  "art": [
+    "03:00",
+    "PAPER GEOMETRY",
+    "Fold",
+    "Measure",
+    "Divide"
+  ],
+  "style": "timer",
+  "detail": 0.51,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "science.png"
+}

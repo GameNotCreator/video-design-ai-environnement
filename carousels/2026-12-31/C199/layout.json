@@ -1,0 +1,51 @@
+{
+  "slug": "new-year-pitch",
+  "hook": [
+    "SING A",
+    "|HIGHER NOTE.|",
+    "WHAT VIBRATES",
+    "|FASTER?|"
+  ],
+  "guide": "TRACE |THE SOUND|",
+  "steps": [
+    [
+      "Find the voice box",
+      "Look for the larynx at the top of",
+      "the windpipe on a neck diagram."
+    ],
+    [
+      "Follow the air",
+      "Air from your lungs sets the vocal",
+      "folds vibrating as you sing."
+    ],
+    [
+      "Compare two notes",
+      "For a higher note, the folds vibrate",
+      "more times each second."
+    ]
+  ],
+  "end": [
+    "|PITCH OR|",
+    "VOLUME?"
+  ],
+  "body": [
+    "Give a mate a minute to explain both",
+    "on a shared WeLockIn timer."
+  ],
+  "art": [
+    "01:00",
+    "VOICE QUIZ",
+    "Find",
+    "Trace",
+    "Explain"
+  ],
+  "style": "timer",
+  "detail": 0.35,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "medical.png"
+}

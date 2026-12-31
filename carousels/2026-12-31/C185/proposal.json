@@ -1,0 +1,15 @@
+{
+  "id": "C185",
+  "brand": "Welockin",
+  "version": 1,
+  "date": "2026-12-31",
+  "topic": "Repérer une négation dans un QCM",
+  "title": "THREE ANSWERS ARE RIGHT. THEY WANT THE WRONG ONE.",
+  "status": "pending",
+  "images": [
+    "carousels/2026-12-31/C185/01.jpg",
+    "carousels/2026-12-31/C185/02.jpg",
+    "carousels/2026-12-31/C185/03.jpg"
+  ],
+  "aiGenerated": true
+}

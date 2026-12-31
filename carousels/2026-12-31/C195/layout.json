@@ -1,0 +1,50 @@
+{
+  "slug": "balloon-volume",
+  "hook": [
+    "THE BALLOON",
+    "|SHRANK.|",
+    "DID IT |LEAK?|"
+  ],
+  "guide": "CHECK |THE GAS|",
+  "steps": [
+    [
+      "Imagine a sealed balloon",
+      "Start with 3 litres of gas at 300 K.",
+      "Assume the pressure stays constant."
+    ],
+    [
+      "Cool the gas to 270 K",
+      "Divide the new temperature by the",
+      "old one. That gives 270 ÷ 300 = 0.9."
+    ],
+    [
+      "Scale the volume",
+      "Multiply 3 litres by 0.9. You get",
+      "2.7 litres without losing any gas."
+    ]
+  ],
+  "end": [
+    "|WARM IT UP.|",
+    "WHAT CHANGES?"
+  ],
+  "body": [
+    "Block your feeds with WeLockIn while",
+    "you plot volume against temperature."
+  ],
+  "art": [
+    "list",
+    "Gas laws",
+    "Reddit",
+    "TikTok",
+    "Instagram"
+  ],
+  "style": "list",
+  "detail": 0.4,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "science.png"
+}

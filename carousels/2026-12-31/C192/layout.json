@@ -1,0 +1,51 @@
+{
+  "slug": "bee-side-by-side",
+  "hook": [
+    "READ A LINE.",
+    "|SWITCH APPS.|",
+    "LOSE YOUR",
+    "|PLACE?|"
+  ],
+  "guide": "MAKE |TWO WINDOWS|",
+  "steps": [
+    [
+      "Pick Windowed Apps",
+      "On iPadOS 26, open Settings. Go to",
+      "Multitasking & Gestures to select it."
+    ],
+    [
+      "Open the article full screen",
+      "Drag Notes from the Dock to the",
+      "right edge of the screen."
+    ],
+    [
+      "Give each side a job",
+      "Read how a bee carries pollen. Type",
+      "one sentence in your own words."
+    ]
+  ],
+  "end": [
+    "|TWO WINDOWS.|",
+    "ONE TASK."
+  ],
+  "body": [
+    "Block the apps that tempt you away",
+    "from your reading with WeLockIn."
+  ],
+  "art": [
+    "list",
+    "Study desk",
+    "YouTube",
+    "Reddit",
+    "Instagram"
+  ],
+  "style": "list",
+  "detail": 0.52,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "digital.png"
+}

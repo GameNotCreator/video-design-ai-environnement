@@ -1,5 +1,340 @@
 window.WLI_CAROUSELS = [
   {
+    "id": "C184",
+    "version": 1,
+    "date": "2026-12-31",
+    "brand": "Welockin",
+    "topic": "Préparer la reprise avant de sortir",
+    "title": "GOING OUT TONIGHT? LEAVE YOURSELF A CLUE.",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-31/C184/01.jpg",
+      "carousels/2026-12-31/C184/02.jpg",
+      "carousels/2026-12-31/C184/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "The first ten minutes back at your desk can feel like detective work. Leave yourself a clue before you go out.\n\n“Carry on with research methods” still leaves you guessing. Try “Page 12. Who was at work when the survey went round at noon?” That’s a question you can answer as soon as you sit down.\n\nSchedule your next block with WeLockIn at welock.in\n\n#NewYearsEve #JanuaryExams #RevisionTips"
+  },
+  {
+    "id": "C185",
+    "version": 1,
+    "date": "2026-12-31",
+    "brand": "Welockin",
+    "topic": "Repérer une négation dans un QCM",
+    "title": "THREE ANSWERS ARE RIGHT. THEY WANT THE WRONG ONE.",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-31/C185/01.jpg",
+      "carousels/2026-12-31/C185/02.jpg",
+      "carousels/2026-12-31/C185/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "You knew a whale was a mammal. That’s exactly why it was the wrong answer.\n\nOn a practice paper, circle words like “except”, “least” or “not” before you look at the options. Say what the question wants in your own words. Then check your choice against the original wording.\n\nTry a short round of MCQs with WeLockIn at welock.in\n\n#MultipleChoice #JanuaryExams #ExamTechnique"
+  },
+  {
+    "id": "C186",
+    "version": 1,
+    "date": "2026-12-31",
+    "brand": "Welockin",
+    "topic": "Négocier un moment calme en résidence",
+    "title": "YOUR FLATMATE HAS A SPEAKER. YOU HAVE AN EXAM.",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-31/C186/01.jpg",
+      "carousels/2026-12-31/C186/02.jpg",
+      "carousels/2026-12-31/C186/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "Your flatmate finished their exams on Tuesday. Yours haven’t even started.\n\nA specific request gives you both something to work with. Ask for headphones during your timed paper, and offer to keep the kitchen quiet for their early shift tomorrow.\n\nSet a matching block for your social apps with WeLockIn at welock.in\n\n#StudentHalls #Flatmates #ExamSeason"
+  },
+  {
+    "id": "C187",
+    "version": 1,
+    "date": "2026-12-31",
+    "brand": "Welockin",
+    "topic": "Décrire une compétence acquise au café",
+    "title": "‘TEAM PLAYER’ ON YOUR CV? SHOW ME ONE SHIFT.",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-31/C187/01.jpg",
+      "carousels/2026-12-31/C187/02.jpg",
+      "carousels/2026-12-31/C187/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "Your Saturday job belongs on that internship CV. Give the reader a moment they can picture.\n\nFor example, “Coordinated with the barista to set up a collection point so customers could pick up drinks without queuing twice.” Use your own experience and pick a skill the advert asks for.\n\nDraft your next bullet point with WeLockIn at welock.in\n\n#StudentJobs #InternshipApplications #CVTips"
+  },
+  {
+    "id": "C188",
+    "version": 1,
+    "date": "2026-12-31",
+    "brand": "Welockin",
+    "topic": "Placer un séminaire qui revient tous les quinze jours",
+    "title": "EVERY OTHER TUESDAY. WHICH ONE IS THAT?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-31/C188/01.jpg",
+      "carousels/2026-12-31/C188/02.jpg",
+      "carousels/2026-12-31/C188/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "Your seminar runs every other Tuesday. It’s surprisingly easy to spend the wrong Tuesday outside an empty room.\n\nCheck which dates your uni means by weeks 17 and 19. Look for breaks and room changes before you copy a repeating event into your calendar.\n\nSet aside time for the reading with WeLockIn at welock.in\n\n#UniTimetable #NewTerm #StudentOrganisation"
+  },
+  {
+    "id": "C189",
+    "version": 1,
+    "date": "2026-12-31",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "BACK TO UNI. TRAIN TICKET BURIED IN YOUR INBOX?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-31/C189/01.jpg",
+      "carousels/2026-12-31/C189/02.jpg",
+      "carousels/2026-12-31/C189/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "The barrier’s in front of you. The ticket’s somewhere under all the January sale emails.\n\nIf your booking offers Add to Apple Wallet, save the ticket before you leave. Check you can open the right barcode. If your ticket needs activating in the rail app, follow the instructions there instead.\n\nKeep the rail app handy and block your feeds with WeLockIn at welock.in\n\n#BackToUni #StudentTravel #iPhoneTips"
+  },
+  {
+    "id": "C190",
+    "version": 1,
+    "date": "2026-12-31",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "ESSAY DUE. WHY’S STEAM ALREADY OPEN?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-31/C190/01.jpg",
+      "carousels/2026-12-31/C190/02.jpg",
+      "carousels/2026-12-31/C190/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Steam has already shown you the winter sale. You haven’t even opened your essay yet.\n\nOn Windows 11, check the Startup list under Apps in Settings. If Steam is there, turn it off. You can still open it yourself when you fancy a game.\n\nBlock gaming sites during your writing session with WeLockIn at welock.in\n\n#Windows11 #StudentGaming #EssayWriting"
+  },
+  {
+    "id": "C191",
+    "version": 1,
+    "date": "2026-12-31",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "SILENT FLOOR. VOICE NOTE. NO EARPHONES.",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-31/C191/01.jpg",
+      "carousels/2026-12-31/C191/02.jpg",
+      "carousels/2026-12-31/C191/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Your mate’s sent the new meeting room in a voice note. You’re in the quietest bit of the library.\n\nIn Messages on iPhone, audio messages can come with a transcript in supported languages. If it’s missing or the room code looks odd, ask for the code in writing. Then you can put your phone away.\n\nStart a reading timer with WeLockIn at welock.in\n\n#LibraryLife #iPhoneTips #StudySession"
+  },
+  {
+    "id": "C192",
+    "version": 1,
+    "date": "2026-12-31",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "READ A LINE. SWITCH APPS. LOSE YOUR PLACE?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-31/C192/01.jpg",
+      "carousels/2026-12-31/C192/02.jpg",
+      "carousels/2026-12-31/C192/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "You switch from the article to your notes and spot a game in the Dock. There goes the thread.\n\nOn iPadOS 26, try Windowed Apps. With the article full screen, drag Notes from the Dock to one edge. Move the divider until the diagram and your explanation both fit.\n\nPick the distractions to block with WeLockIn at welock.in\n\n#iPadTips #BiologyStudent #NoteTaking"
+  },
+  {
+    "id": "C193",
+    "version": 1,
+    "date": "2026-12-31",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "SOUP RECIPE. THREE REELS. STILL NO SOUP.",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-31/C193/01.jpg",
+      "carousels/2026-12-31/C193/02.jpg",
+      "carousels/2026-12-31/C193/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "You went back to the recipe link to check how much stock goes in the soup. Now you’re watching someone make focaccia.\n\nIf the recipe has a web page, open it in Safari on your iPhone. Take a screenshot, choose Full Page and save the PDF to Files. Check you’ve got the whole method before you start chopping.\n\nBlock your feeds while you cook with WeLockIn at welock.in\n\n#StudentKitchen #TomatoSoup #DigitalHabits"
+  },
+  {
+    "id": "C194",
+    "version": 1,
+    "date": "2026-12-31",
+    "brand": "Welockin3",
+    "topic": "Astronomie · Périhélie et saisons",
+    "title": "CLOSER TO THE SUN IN JANUARY? WHY SO COLD?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-31/C194/01.jpg",
+      "carousels/2026-12-31/C194/02.jpg",
+      "carousels/2026-12-31/C194/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Earth gets closest to the Sun in early January. So why are you wearing gloves on the walk to lectures?\n\nIn UK winter, the northern hemisphere tilts away from the Sun. The days are shorter and sunlight falls at a shallower angle, spreading its energy over a larger area. Follow Australia round the globe and see what changes.\n\nTry the lamp demo with a mate on a shared WeLockIn timer at welock.in\n\n#EarthScience #Astronomy #WinterRevision"
+  },
+  {
+    "id": "C195",
+    "version": 1,
+    "date": "2026-12-31",
+    "brand": "Welockin3",
+    "topic": "Chimie · Loi de Charles",
+    "title": "THE BALLOON SHRANK. DID IT LEAK?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-31/C195/01.jpg",
+      "carousels/2026-12-31/C195/02.jpg",
+      "carousels/2026-12-31/C195/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "That party balloon looked a lot fuller before you took it outside.\n\nTry a simple model. For a fixed amount of ideal gas at constant pressure, volume is proportional to absolute temperature. Use kelvin for the ratio. If the balloon warms back up to 300 K under the same conditions, it’s back to 3 litres.\n\nGive the graph a go with your socials blocked in WeLockIn at welock.in\n\n#ChemistryRevision #GasLaws #PhysicsStudent"
+  },
+  {
+    "id": "C196",
+    "version": 1,
+    "date": "2026-12-31",
+    "brand": "Welockin3",
+    "topic": "Informatique · Incrémentation en binaire",
+    "title": "2026 TO 2027. IN BINARY, HOW MANY BITS FLIP?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-31/C196/01.jpg",
+      "carousels/2026-12-31/C196/02.jpg",
+      "carousels/2026-12-31/C196/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "If a row of LEDs showed the year in binary, how many would change at midnight on 31 December 2026?\n\nJust one. The real puzzle is the move from 2027 to 2028. Start at the right, turn each trailing 1 into a 0, then flip the first 0 you reach. Check your answer in Python with bin(2027) and bin(2028).\n\nBlock your feeds while you try a few more years with WeLockIn at welock.in\n\n#ComputerScience #BinaryNumbers #NewYear"
+  },
+  {
+    "id": "C197",
+    "version": 1,
+    "date": "2026-12-31",
+    "brand": "Welockin3",
+    "topic": "Géométrie · Rapport des côtés du papier A4",
+    "title": "FOLD A4 IN HALF. SAME SHAPE. WHY?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-31/C197/01.jpg",
+      "carousels/2026-12-31/C197/02.jpg",
+      "carousels/2026-12-31/C197/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Why can you fold an A4 handout into a little booklet and still get almost the same shape?\n\nA-series paper uses the square root of two as its ideal ratio of long side to short side. Fold the long side in half and the sides swap jobs. The ratio stays the same apart from rounding to whole millimetres.\n\nTry it with a spare handout and a WeLockIn timer at welock.in\n\n#Geometry #DesignStudent #MathsRevision"
+  },
+  {
+    "id": "C198",
+    "version": 1,
+    "date": "2026-12-31",
+    "brand": "Welockin3",
+    "topic": "Mécanique · Seuil de glissement sur un plan incliné",
+    "title": "THE BLOCK JUST SLIPPED. WHAT CAN YOU MEASURE?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-31/C198/01.jpg",
+      "carousels/2026-12-31/C198/02.jpg",
+      "carousels/2026-12-31/C198/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "A plank, a wooden block and a protractor. Can you estimate the coefficient of static friction without weighing the block?\n\nJust as the block starts to slip, divide the component of its weight down the slope by the normal force. The mass cancels and you’re left with the tangent of the slope angle. Use degree mode if your protractor reads in degrees.\n\nBlock distractions with WeLockIn at welock.in and try a different surface.\n\n#EngineeringStudent #Mechanics #LabSkills"
+  },
+  {
+    "id": "C199",
+    "version": 1,
+    "date": "2026-12-31",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "SING A HIGHER NOTE. WHAT VIBRATES FASTER?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-31/C199/01.jpg",
+      "carousels/2026-12-31/C199/02.jpg",
+      "carousels/2026-12-31/C199/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "When the singing starts at midnight, someone always goes for the high note.\n\nWhat changes in their larynx? The vocal folds vibrate more times per second. Try drawing two waves over the same second. Give the higher note more cycles and keep the height of the waves the same.\n\nStart a shared quiz with WeLockIn at welock.in.\n\n#VoicePhysiology #MedSchoolUK #NewYearsEve"
+  },
+  {
+    "id": "C200",
+    "version": 1,
+    "date": "2026-12-31",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "WHY CAN A PLAIN CRACKER START TO TASTE SWEET?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-31/C200/01.jpg",
+      "carousels/2026-12-31/C200/02.jpg",
+      "carousels/2026-12-31/C200/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "A cream cracker can taste a little sweeter as you chew it. What’s already happening before you swallow?\n\nSalivary amylase starts breaking down starch in your mouth. One of the products is maltose, a sugar made of two glucose units. Try labelling the starch, enzyme and sugar on a single sketch.\n\nBlock distractions while you draw with WeLockIn at welock.in.\n\n#Digestion #Biochemistry #MedicalStudent"
+  },
+  {
+    "id": "C201",
+    "version": 1,
+    "date": "2026-12-31",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "LIGHTS LOW. WHICH PEN IS THE RED ONE?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-31/C201/01.jpg",
+      "carousels/2026-12-31/C201/02.jpg",
+      "carousels/2026-12-31/C201/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "You can still see both pens on the desk. Why is it getting harder to pick the red one as the light fades?\n\nRods are sensitive enough to work in very dim light. Colour vision depends on cones, which need more light. Sketch both types of photoreceptor. Add a desk lamp next to the one that helps you match a pen to its lid.\n\nKeep your revision tabs handy with WeLockIn at welock.in.\n\n#Retina #VisualPhysiology #MedStudent"
+  },
+  {
+    "id": "C202",
+    "version": 1,
+    "date": "2026-12-31",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "ONE CLAVICLE. TWO JOINTS. NAME BOTH.",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-31/C202/01.jpg",
+      "carousels/2026-12-31/C202/02.jpg",
+      "carousels/2026-12-31/C202/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "One pin at each end of a clavicle in an anatomy spotter. Can you name both joints and the bones on the other side?\n\nAt the sternoclavicular joint, look for the manubrium of the sternum. At the acromioclavicular joint, find the acromion of the scapula.\n\nSet a spotter timer with WeLockIn at welock.in.\n\n#Clavicle #AnatomySpotter #MedSchoolUK"
+  },
+  {
+    "id": "C203",
+    "version": 1,
+    "date": "2026-12-31",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "‘IS THAT CLEAR?’ THEY NOD. NOW WHAT?",
+    "status": "pending",
+    "images": [
+      "carousels/2026-12-31/C203/01.jpg",
+      "carousels/2026-12-31/C203/02.jpg",
+      "carousels/2026-12-31/C203/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "The appointment letter says East Wing. Your coursemate is heading for the main reception.\n\nTry a mock clinic with two reception desks. Explain where to go, then ask ‘Just to check I’ve explained it clearly, can you talk me through where you’ll go when you arrive?’ Teach-back gives you a chance to improve your explanation.\n\nShare a practice timer with WeLockIn at welock.in.\n\n#ClinicalSkills #TeachBack #MedicalPlacement"
+  },
+  {
     "id": "C164",
     "version": 1,
     "date": "2026-12-30",

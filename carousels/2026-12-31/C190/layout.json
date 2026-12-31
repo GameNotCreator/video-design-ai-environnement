@@ -1,0 +1,45 @@
+{
+  "slug": "launcher-startup",
+  "hook": [
+    "ESSAY DUE.",
+    "|WHY’S STEAM|",
+    "ALREADY",
+    "|OPEN?|"
+  ],
+  "guide": "CHECK |STARTUP|",
+  "steps": [
+    [
+      "Open Windows Settings",
+      "Select Apps, then Startup. Look for",
+      "Steam on the list."
+    ],
+    [
+      "Switch the launcher off",
+      "If it’s there, toggle Steam off.",
+      "Leave unfamiliar entries alone."
+    ],
+    [
+      "Test the next sign-in",
+      "Save your work and restart. Does the",
+      "launcher still beat you to the essay?"
+    ]
+  ],
+  "end": [
+    "|YOU CHOOSE|",
+    "WHAT OPENS."
+  ],
+  "body": [
+    "Block gaming sites in WeLockIn while",
+    "you get your first paragraph down."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.48,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "digital.png"
+}

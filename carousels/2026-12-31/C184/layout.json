@@ -1,0 +1,51 @@
+{
+  "slug": "restart-note",
+  "hook": [
+    "GOING OUT",
+    "|TONIGHT?|",
+    "LEAVE YOURSELF",
+    "|A CLUE.|"
+  ],
+  "guide": "WRITE A |RESTART NOTE|",
+  "steps": [
+    [
+      "Mark the stopping point",
+      "Stick a note on the last page you",
+      "used. Circle the question number."
+    ],
+    [
+      "Write the next move",
+      "Be specific. Try “Find one reason",
+      "the survey missed night workers.”"
+    ],
+    [
+      "Leave a way in",
+      "Note the page with the shift times.",
+      "That’s where you’ll start tomorrow."
+    ]
+  ],
+  "end": [
+    "|NOTE IN PLACE.|",
+    "ENJOY THE NIGHT."
+  ],
+  "body": [
+    "Set up tomorrow’s study block in",
+    "WeLockIn before you head out."
+  ],
+  "art": [
+    "list",
+    "Tomorrow",
+    "Instagram",
+    "Reddit",
+    "TikTok"
+  ],
+  "style": "list",
+  "detail": 0.55,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "official.png"
+}

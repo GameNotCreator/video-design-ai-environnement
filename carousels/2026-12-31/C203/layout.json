@@ -1,0 +1,51 @@
+{
+  "slug": "teach-back-clinic",
+  "hook": [
+    "‘IS THAT",
+    "|CLEAR?’|",
+    "THEY NOD.",
+    "|NOW WHAT?|"
+  ],
+  "guide": "TRY |TEACH-BACK|",
+  "steps": [
+    [
+      "Give one instruction",
+      "In a mock clinic, tell a coursemate",
+      "where to check in next time."
+    ],
+    [
+      "Check your explanation",
+      "‘To check I explained that clearly,",
+      "where will you go when you arrive?’"
+    ],
+    [
+      "Listen for a mix-up",
+      "If they name the wrong desk, explain",
+      "it another way and check again."
+    ]
+  ],
+  "end": [
+    "|TWO DESKS.|",
+    "ONE ROUTE."
+  ],
+  "body": [
+    "Practise giving directions with a mate",
+    "in a shared WeLockIn session."
+  ],
+  "art": [
+    "03:00",
+    "MOCK CLINIC",
+    "Explain",
+    "Ask",
+    "Listen"
+  ],
+  "style": "timer",
+  "detail": 0.36,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "mix.png"
+}

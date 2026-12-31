@@ -1,0 +1,16 @@
+{
+  "id": "C201",
+  "brand": "Welockin4",
+  "version": 1,
+  "date": "2026-12-31",
+  "topic": "Médecine",
+  "title": "LIGHTS LOW. WHICH PEN IS THE RED ONE?",
+  "status": "pending",
+  "images": [
+    "carousels/2026-12-31/C201/01.jpg",
+    "carousels/2026-12-31/C201/02.jpg",
+    "carousels/2026-12-31/C201/03.jpg"
+  ],
+  "aiGenerated": true,
+  "distribution": "automatic"
+}

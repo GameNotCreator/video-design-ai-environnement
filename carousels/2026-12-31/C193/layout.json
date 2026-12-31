@@ -1,0 +1,50 @@
+{
+  "slug": "tomato-soup-pdf",
+  "hook": [
+    "|SOUP RECIPE.|",
+    "THREE REELS.",
+    "STILL |NO SOUP.|"
+  ],
+  "guide": "SAVE THE |RECIPE|",
+  "steps": [
+    [
+      "Open the recipe in Safari",
+      "On your iPhone, find the web page",
+      "for the tomato soup you saved."
+    ],
+    [
+      "Take a screenshot",
+      "Open the preview and tap Full Page.",
+      "Check the ingredients and method fit."
+    ],
+    [
+      "Save the PDF to Files",
+      "Name it Tomato Soup. Next time,",
+      "open it in Files and skip the feed."
+    ]
+  ],
+  "end": [
+    "|SOUP ON.|",
+    "SCROLLING OFF."
+  ],
+  "body": [
+    "Keep Files available and block social",
+    "apps with WeLockIn while you cook."
+  ],
+  "art": [
+    "list",
+    "Cooking",
+    "TikTok",
+    "Instagram",
+    "Snapchat"
+  ],
+  "style": "list",
+  "detail": 0.5,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "mix.png"
+}

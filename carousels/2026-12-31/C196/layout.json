@@ -1,0 +1,45 @@
+{
+  "slug": "year-counter",
+  "hook": [
+    "2026 TO 2027.",
+    "IN BINARY,",
+    "|HOW MANY|",
+    "|BITS FLIP?|"
+  ],
+  "guide": "CHECK |THE LAST BIT|",
+  "steps": [
+    [
+      "Start with the year",
+      "Write 2026 in binary. You should",
+      "get 11111101010."
+    ],
+    [
+      "Add one on the right",
+      "The last bit is 0. Change it to 1.",
+      "There’s nothing to carry."
+    ],
+    [
+      "Count the changes",
+      "2027 is 11111101011. Only one bit",
+      "flips when the year changes."
+    ]
+  ],
+  "end": [
+    "NOW ADD",
+    "|ONE MORE YEAR.|"
+  ],
+  "body": [
+    "Open your editor and use WeLockIn",
+    "to block feeds on your other devices."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.5,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "science.png"
+}

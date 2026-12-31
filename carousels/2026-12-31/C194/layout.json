@@ -1,0 +1,51 @@
+{
+  "slug": "winter-tilt",
+  "hook": [
+    "CLOSER TO",
+    "THE SUN IN",
+    "|JANUARY?|",
+    "WHY SO COLD?"
+  ],
+  "guide": "TILT |THE GLOBE|",
+  "steps": [
+    [
+      "Make a model Sun",
+      "Use a lamp. Tilt the North Pole",
+      "away from the light for UK winter."
+    ],
+    [
+      "Spin the globe",
+      "Watch the UK. It spends more of",
+      "each turn in shadow than in light."
+    ],
+    [
+      "Try UK summer",
+      "Tilt the North Pole towards the lamp.",
+      "Spin again. The UK gets longer days."
+    ]
+  ],
+  "end": [
+    "WHAT ABOUT",
+    "|AUSTRALIA?|"
+  ],
+  "body": [
+    "Share a WeLockIn timer with a mate.",
+    "Each of you takes one hemisphere."
+  ],
+  "art": [
+    "02:00",
+    "SEASONS QUIZ",
+    "Tilt",
+    "Spin",
+    "Swap"
+  ],
+  "style": "timer",
+  "detail": 0.4,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "science.png"
+}

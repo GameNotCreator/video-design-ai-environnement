@@ -1,0 +1,51 @@
+{
+  "slug": "flat-quiet",
+  "hook": [
+    "YOUR FLATMATE",
+    "|HAS A SPEAKER.|",
+    "YOU HAVE",
+    "|AN EXAM.|"
+  ],
+  "guide": "AGREE A |QUIET HOUR|",
+  "steps": [
+    [
+      "Pick a calm moment",
+      "Ask over breakfast, while you can",
+      "both hear each other."
+    ],
+    [
+      "Name the hour you need",
+      "“Could you use headphones from six",
+      "to seven while I do a mock?”"
+    ],
+    [
+      "Offer a swap",
+      "Find out when they need quiet too.",
+      "Put both slots on the fridge."
+    ]
+  ],
+  "end": [
+    "|QUIET FLAT.|",
+    "QUIET PHONE."
+  ],
+  "body": [
+    "Schedule a block in WeLockIn for",
+    "the hour you’ve agreed on."
+  ],
+  "art": [
+    "list",
+    "Mock exam",
+    "TikTok",
+    "Instagram",
+    "Snapchat"
+  ],
+  "style": "list",
+  "detail": 0.4,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "official.png"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "cafe-cv",
+  "hook": [
+    "‘TEAM PLAYER’",
+    "|ON YOUR CV?|",
+    "SHOW ME",
+    "|ONE SHIFT.|"
+  ],
+  "guide": "USE A |REAL EXAMPLE|",
+  "steps": [
+    [
+      "Choose a busy moment",
+      "Think of the lunch rush. What did",
+      "you and a colleague need to sort out?"
+    ],
+    [
+      "Start with your action",
+      "Try “Split the queue into collections",
+      "and new orders with a colleague.”"
+    ],
+    [
+      "Add the result",
+      "What changed for customers? Only",
+      "add an outcome you actually saw."
+    ]
+  ],
+  "end": [
+    "|ONE SHIFT.|",
+    "ONE CV LINE."
+  ],
+  "body": [
+    "Block distracting sites in WeLockIn",
+    "while you rewrite one bullet point."
+  ],
+  "art": [
+    "devices"
+  ],
+  "style": "devices",
+  "detail": 0.47,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "official.png"
+}

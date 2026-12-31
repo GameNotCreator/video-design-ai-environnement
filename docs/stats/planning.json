@@ -1,9 +1,9 @@
 {
  "read_at": {
-  "Welockin": "2026-12-30T12:49",
-  "Welockin4": "2026-12-30T12:49",
-  "Welockin2": "2026-12-30T12:49",
-  "Welockin3": "2026-12-30T12:49"
+  "Welockin": "2026-12-31T08:04",
+  "Welockin4": "2026-12-31T08:06",
+  "Welockin2": "2026-12-31T08:06",
+  "Welockin3": "2026-12-31T08:06"
  },
  "posts": [
   {
@@ -4041,11 +4041,13 @@
    "networks": [
     {
      "network": "instagram",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/p/DhlJouFFwpH/"
     },
     {
      "network": "tiktok",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.tiktok.com/@welockin.korea/video/7725144829197323540"
     }
    ],
    "title": "",
@@ -4061,11 +4063,13 @@
    "networks": [
     {
      "network": "instagram",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/p/DhlJqWQCBnH/"
     },
     {
      "network": "tiktok",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.tiktok.com/@study_lock.in/video/7725144747291053318"
     }
    ],
    "title": "",
@@ -4081,7 +4085,8 @@
    "networks": [
     {
      "network": "instagram",
-     "status": "PENDING"
+     "status": "PUBLISHED",
+     "url": "https://www.instagram.com/p/DhlJoxhFyAV/"
     }
    ],
    "title": "",
@@ -4194,6 +4199,62 @@
    ],
    "title": "Finals in 2 weeks, study plan untouched",
    "text": "I colour-coded 14 days of revision and opened it once.\nWhen's your first final? Schedule the blocks and let them start without you. Free: welock.in\n\n#finals #studyplan #studytok #procrastination"
+  },
+  {
+   "id": 495651114,
+   "brand": "Welockin2",
+   "time": "2026-12-31T18:00",
+   "created": "2026-12-31T08:06",
+   "draft": false,
+   "kind": "photo",
+   "networks": [
+    {
+     "network": "instagram",
+     "status": "PENDING"
+    },
+    {
+     "network": "tiktok",
+     "status": "PENDING"
+    }
+   ],
+   "title": "",
+   "text": "The match was meant to be background noise. Then there was a penalty shout.\n\nTen minutes before kick-off, draw a pitch. Put ‘revenue’ in one half and ‘profit’ in the other. What do you subtract to get from one to the other? Label the arrow between them, then check your notes.\n\nSet your block for the build-up with WeLockIn at welock.in\n\n#FootballFans #ExamSeason #UniLife"
+  },
+  {
+   "id": 495651403,
+   "brand": "Welockin3",
+   "time": "2026-12-31T18:00",
+   "created": "2026-12-31T08:06",
+   "draft": false,
+   "kind": "photo",
+   "networks": [
+    {
+     "network": "instagram",
+     "status": "PENDING"
+    },
+    {
+     "network": "tiktok",
+     "status": "PENDING"
+    }
+   ],
+   "title": "",
+   "text": "The arrow goes in upright. Where should its tip land on your ray diagram?\n\nFor a thin converging lens, draw the object three focal lengths away. The rays meet on the other side, halfway between one and two focal lengths from the lens. The image is inverted and half as tall.\n\nSketch it before you check the answer. Block your social apps with WeLockIn at welock.in\n\n#PhysicsRevision #Optics #RayDiagrams"
+  },
+  {
+   "id": 495651671,
+   "brand": "Welockin4",
+   "time": "2026-12-31T18:00",
+   "created": "2026-12-31T08:06",
+   "draft": false,
+   "kind": "photo",
+   "networks": [
+    {
+     "network": "instagram",
+     "status": "PENDING"
+    }
+   ],
+   "title": "",
+   "text": "Someone calls your name in the library. You hear them and turn round. Which bits of the inner ear are involved?\n\nThe cochlea is the spiral involved in hearing. The semicircular canals sense changes in rotation as you start and stop turning. Try matching each part of the story to a shape on your diagram.\n\nChoose which apps to block during your next quiz with WeLockIn at welock.in.\n\n#InnerEar #Neuroanatomy #MedStudent #StudyTok"
   },
   {
    "id": 470308737,

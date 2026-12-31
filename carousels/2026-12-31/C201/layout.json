@@ -1,0 +1,45 @@
+{
+  "slug": "dim-light-colour",
+  "hook": [
+    "LIGHTS LOW.",
+    "|WHICH PEN|",
+    "IS THE",
+    "|RED ONE?|"
+  ],
+  "guide": "RODS |OR CONES?|",
+  "steps": [
+    [
+      "Picture a dim room",
+      "You can make out two pens but",
+      "struggle to tell their colours apart."
+    ],
+    [
+      "Pick the low-light cells",
+      "Rods in the retina are sensitive to",
+      "faint light and give no colour vision."
+    ],
+    [
+      "Turn up the lights",
+      "Cones work better in brighter light.",
+      "They help you tell red from blue."
+    ]
+  ],
+  "end": [
+    "|RED OR BLUE?|",
+    "EXPLAIN WHY."
+  ],
+  "body": [
+    "Keep your atlas open and block feeds",
+    "across your devices with WeLockIn."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.48,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "medical.png"
+}

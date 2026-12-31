@@ -1,0 +1,7 @@
+A plank, a wooden block and a protractor. Can you estimate the coefficient of static friction without weighing the block?
+
+Just as the block starts to slip, divide the component of its weight down the slope by the normal force. The mass cancels and you’re left with the tangent of the slope angle. Use degree mode if your protractor reads in degrees.
+
+Block distractions with WeLockIn at welock.in and try a different surface.
+
+#EngineeringStudent #Mechanics #LabSkills
