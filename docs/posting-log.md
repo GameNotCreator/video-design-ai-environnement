@@ -1401,3 +1401,9 @@ Sur les trois comptes Instagram, la relecture confirme les trois JPEG dans l’o
 Les deux TikTok utilisent les mêmes images et légendes que leurs publications Instagram respectives et déclarent la promotion de la marque. Les contrôles avant envoi et après relecture confirment `autoPublish=true` et `tiktokData.autoAddMusic=true`. Ambiance visée pour C040, énergique comme un soir de match. Pour C050, calme pour suivre le tracé des rayons. Les deux restent en mode auto.
 
 Les cinq diffusions du 30 décembre sont confirmées. Les identifiants publics TikTok sont 7725144829197323540 pour C039 v1 et 7725144747291053318 pour C049 v1. La lecture des métadonnées TikTok a échoué sur les trois comptes (proxy HTTP 403). Titres et artistes non vérifiés.
+
+### 31/12 (12:50) : toujours en brouillon
+
+- Les vidéos du 31/12 (Welockin 492499730, Welockin2 492499525, Welockin3 492499785) et celle du 01/01 de Welockin2 (492499634) restent en
+  brouillon depuis le 29/12 à 18:13. Rien n'est parti à 10:00 le 30 ni le 31/12 ; les diaporamas de 18:00 continuent (Codex).
+- video-156 v3 (Welockin2, 29/12 10:00, TikTok 7724648853617757461) n'est pas dans la liste publique de @welockin.korea.

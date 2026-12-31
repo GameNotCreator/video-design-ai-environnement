@@ -462,3 +462,8 @@ Metricool ; Instagram et Facebook = Metricool ; YouTube = stats publiques + Wind
 | 30/12 12:50 | video-156 v3 | Instagram thestudystack1 (TikTok pas encore lisible) | EN | 29/12 10:00 | 27 | 32 | 0 | 0 | 0 | 1 | zappeurs 63 % | 3,7 s |
 | 30/12 12:50 | diaporamas du 28/12 ; du 29/12 (Codex) | TikTok @welockin.korea ; @study_lock.in | EN | 18:00 | 43 ; 19 | 245 et 299 ; 84 et 108 | – | – | – | – | – | – |
 | 30/12 12:50 | Brouillons du 29/12 18:13 (pas faits par l'analyse) : vidéos du 30 et du 31/12 de Welockin2 et Welockin3, et du 31/12 de Welockin. Files : 0 alerte | – | – | – | – | – | – | – | – | – | – | – |
+| 31/12 12:50 | Rythme d'une vidéo par jour, bilan des 25 au 29/12 à 48 h : TikTok Welockin3 397, 464, 417, 394, 424 ; TikTok Welockin2 290, 574, 415 ; Instagram Welockin4 130, 123 (EN) ; Instagram Welockin3 131, 155, 210 ; TikTok principal 792 → même niveau par vidéo qu'à trois par jour | – | EN | 10:00 | 48 à 51 | – | – | – | – | – | – | – |
+| 31/12 12:50 | video-155 v3 | TikTok @study_lock.in ; Instagram mystudy.skills | EN | 29/12 10:00 | 51 | 424 ; 210 | 13 ; 4 | 0 | 1 ; 0 | – ; 0 | zappeurs 37,8 % (IG) | – ; 5,6 s |
+| 31/12 12:50 | video-156 v3 | TikTok @welockin.korea ; Instagram thestudystack1 | EN | 29/12 10:00 | 51 | absente de la liste publique ; 36 | – ; 0 | 0 | 0 | – ; 1 | zappeurs 60 % (IG) | – ; 3,9 s |
+| 31/12 12:50 | diaporamas C002 v1 ; C005 v1 (compte principal) | TikTok @welock.in | EN | 28/12 et 29/12 18:00 | 67 ; 43 | 748 ; 746 | 2 ; 7 | 0 | 0 | 0 | Pour toi 99,8 % | 1 s ; 2 s |
+| 31/12 12:50 | Aucune vidéo le 31/12 ni le 01/01 sur Welockin2 (brouillons du 29/12 18:13) ; files : 0 alerte | – | – | – | – | – | – | – | – | – | – | – |
