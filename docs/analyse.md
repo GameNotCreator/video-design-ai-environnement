@@ -8,7 +8,7 @@ prochains scripts à faire ». Deux tâches planifiées reviennent dans la sessi
 
 | Tâche | Quand (Europe/Zurich) | Ce qu'elle fait |
 |---|---|---|
-| **Analyse quotidienne** | tous les jours à 12:47 | relevé des stats, évolution de chaque vidéo, règles, backlog, 5 lignes au client |
+| **Analyse quotidienne** | ~~tous les jours à 12:47~~ **arrêtée le 31/12 à la demande du client** (« Arrête la task ») ; désactivée, pas supprimée | relevé des stats, évolution de chaque vidéo, règles, backlog, 5 lignes au client |
 | **Bilan de la semaine** | dimanche à 20:13 | semaine contre semaine, décisions de format et de cadence, scripts de la semaine suivante, rapport |
 
 Chaque passage de publication (`docs/posting.md`) fait aussi un **relevé d'impact rapide**
