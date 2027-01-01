@@ -1,0 +1,51 @@
+{
+  "slug": "two-tickets",
+  "hook": [
+    "TWO GIGS.",
+    "|SAME NIGHT.|",
+    "WHAT DOES YOUR",
+    "|CHOICE COST?|"
+  ],
+  "guide": "PICK |ONE GIG|",
+  "steps": [
+    [
+      "Set up the clash",
+      "You have tickets to two gigs at the",
+      "same time. You can’t sell either."
+    ],
+    [
+      "Rank your options",
+      "You’d pick jazz first, rock second",
+      "and a night in third."
+    ],
+    [
+      "Name what you lose",
+      "Choose jazz. Your opportunity cost",
+      "is the value of seeing the rock gig."
+    ]
+  ],
+  "end": [
+    "|YOUR TURN.|",
+    "SWAP THE RANKS."
+  ],
+  "body": [
+    "Start a shared WeLockIn timer and",
+    "quiz a mate on their next best choice."
+  ],
+  "art": [
+    "02:00",
+    "ECONOMICS",
+    "Rank",
+    "Pick",
+    "Explain"
+  ],
+  "style": "timer",
+  "detail": 0.5,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "official.png"
+}

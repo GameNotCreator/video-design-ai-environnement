@@ -1407,3 +1407,23 @@ Les cinq diffusions du 30 décembre sont confirmées. Les identifiants publics T
 - Les vidéos du 31/12 (Welockin 492499730, Welockin2 492499525, Welockin3 492499785) et celle du 01/01 de Welockin2 (492499634) restent en
   brouillon depuis le 29/12 à 18:13. Rien n'est parti à 10:00 le 30 ni le 31/12 ; les diaporamas de 18:00 continuent (Codex).
 - video-156 v3 (Welockin2, 29/12 10:00, TikTok 7724648853617757461) n'est pas dans la liste publique de @welockin.korea.
+
+### 01/01/2027 · Diaporamas de 18 h
+
+| Date à Zurich | Marque | Carrousel | Réseau | Identifiant Metricool | État lors du contrôle |
+|---|---|---|---|---|---|
+| 01/01/2027 18:00 | Welockin2 | C041 v1 | Instagram | [497350936](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-7171772842223909384) | Programmé |
+| 01/01/2027 18:00 | Welockin2 | C041 v1 | TikTok | [497350936](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-7171772842223909384) | Programmé |
+| 01/01/2027 18:00 | Welockin3 | C051 v1 | Instagram | [497351202](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=8984137714561075211) | Programmé |
+| 01/01/2027 18:00 | Welockin3 | C051 v1 | TikTok | [497351202](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=8984137714561075211) | Programmé |
+| 01/01/2027 18:00 | Welockin4 | C061 v1 | Instagram | [497351329](https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=-2410470977736260295) | Programmé |
+
+Les trois propositions inédites proviennent de la [réserve du 24 décembre](https://github.com/GameNotCreator/video-design-ai-environnement/tree/839ccf2de862b5118af7d083eda81d32bd7950c9/carousels/2026-12-24-extra). Aucun nouveau ticket de validation. C001 v1 reste en attente de confirmation et son accroche de Noël est datée. Les autres versions officielles acceptées ont déjà servi. Aucun envoi officiel aujourd’hui, aucun conflit et aucun diaporama programmé le 2 janvier au moment de la vérification. Les vidéos restent en brouillon.
+
+Les neuf JPEG sources correspondent aux fichiers épinglés. La relecture des cinq destinations confirme les trois références de médias dans l’ordre par envoi, la légende d’origine et la publication automatique. Le proxy empêche de télécharger les copies de Metricool pour les comparer directement aux originaux.
+
+Sur les trois Instagram, le label IA facultatif est désactivé. Le lieu reste vide faute d’accès à une fiche Meta vérifiée du campus EPFL dans le connecteur ou le navigateur. [La musique sur les carrousels Instagram reste indisponible en publication automatique](https://help.metricool.com/api-limitations-per-social-network-n7zlr).
+
+Les TikTok de Welockin2 et Welockin3 déclarent la promotion de la marque. Les contrôles avant envoi et après relecture confirment `autoPublish=true` et `tiktokData.autoAddMusic=true`. Les deux restent en mode auto faute d’accès au sélecteur. Ambiances visées, un rythme léger pour quitter le canapé avec C041 et une musique calme pour tracer les vecteurs avec C051.
+
+Metricool confirme les cinq diffusions du 31 décembre. Les identifiants publics TikTok sont 7725516878906445064 pour C040 v1 et 7725516521287519495 pour C050 v1. Le proxy refuse les métadonnées des trois comptes TikTok (HTTP 403). Titres et artistes non vérifiés.

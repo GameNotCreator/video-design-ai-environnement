@@ -1,0 +1,16 @@
+{
+  "id": "C223",
+  "brand": "Welockin4",
+  "version": 1,
+  "date": "2027-01-01",
+  "topic": "Médecine",
+  "title": "SBAR CALL. ‘SO WHAT DO YOU NEED ME TO DO?’",
+  "status": "pending",
+  "images": [
+    "carousels/2027-01-01/C223/01.jpg",
+    "carousels/2027-01-01/C223/02.jpg",
+    "carousels/2027-01-01/C223/03.jpg"
+  ],
+  "aiGenerated": true,
+  "distribution": "automatic"
+}

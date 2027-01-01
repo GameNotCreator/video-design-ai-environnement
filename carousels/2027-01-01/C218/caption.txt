@@ -1,0 +1,7 @@
+Your gym playlist just changed the music in your revision mix. Can you spot the bug?
+
+In Python, gym = mix gives the same list a second name. Adding a track through either name changes that one list. Start with the original two tracks again and use gym = mix.copy() instead. After gym.append(9), mix still has just two tracks.
+
+Run both versions with social sites blocked by WeLockIn at welock.in
+
+#PythonTips #ComputerScience #LearnToCode

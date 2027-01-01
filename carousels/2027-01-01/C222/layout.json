@@ -1,0 +1,45 @@
+{
+  "slug": "capillary-squeeze",
+  "hook": [
+    "|8 µm CELL.|",
+    "5 µm GAP.",
+    "HOW DOES IT",
+    "|GET THROUGH?|"
+  ],
+  "guide": "SKETCH |THE SQUEEZE|",
+  "steps": [
+    [
+      "Draw a narrow capillary",
+      "Use two lines 5 squares apart. Let",
+      "each square stand for 1 micrometre."
+    ],
+    [
+      "Add a red blood cell",
+      "Draw it 8 squares across at the",
+      "entrance. It looks too wide to fit."
+    ],
+    [
+      "Show it changing shape",
+      "Sketch it longer and narrower inside.",
+      "A healthy red cell can bend to fit."
+    ]
+  ],
+  "end": [
+    "|SAME CELL.|",
+    "NEW SHAPE."
+  ],
+  "body": [
+    "Use WeLockIn to block feeds on both",
+    "screens while you finish the sketch."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.43,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "medical.png"
+}

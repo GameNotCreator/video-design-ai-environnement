@@ -1,0 +1,45 @@
+{
+  "slug": "shared-playlist",
+  "hook": [
+    "I EDITED",
+    "|ONE PLAYLIST.|",
+    "WHY DID BOTH",
+    "|CHANGE?|"
+  ],
+  "guide": "TRY IT |IN PYTHON|",
+  "steps": [
+    [
+      "Make a list of track IDs",
+      "Type mix = [7, 4] on one line.",
+      "On the next, type gym = mix."
+    ],
+    [
+      "Add a track to gym",
+      "Run gym.append(9), then print(mix).",
+      "Both names share the list [7, 4, 9]."
+    ],
+    [
+      "Start again with a copy",
+      "This time use gym = mix.copy()",
+      "before you add the track."
+    ]
+  ],
+  "end": [
+    "|ONE TRACK.|",
+    "WHICH LIST?"
+  ],
+  "body": [
+    "Use WeLockIn to block social sites",
+    "across devices while you test the code."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.45,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "mix.png"
+}

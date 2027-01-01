@@ -1,0 +1,50 @@
+{
+  "slug": "lost-exam-card",
+  "hook": [
+    "EXAM TOMORROW.",
+    "|STUDENT CARD|",
+    "|MISSING?|"
+  ],
+  "guide": "CHECK |THE ID RULES|",
+  "steps": [
+    [
+      "Find the exams page",
+      "Search your uni’s site for “lost ID”",
+      "and “exams”. Check the latest rules."
+    ],
+    [
+      "Check what counts",
+      "Is a digital card allowed? Do you",
+      "need a temporary slip instead?"
+    ],
+    [
+      "Plan the next step",
+      "Note where to go and when it opens.",
+      "If unsure, contact the exams team."
+    ]
+  ],
+  "end": [
+    "|ID PLAN SORTED.|",
+    "BACK TO REVISION."
+  ],
+  "body": [
+    "Keep your uni site open. Block social",
+    "apps with WeLockIn while you revise."
+  ],
+  "art": [
+    "list",
+    "Exam prep",
+    "Instagram",
+    "TikTok",
+    "Reddit"
+  ],
+  "style": "list",
+  "detail": 0.42,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "official.png"
+}

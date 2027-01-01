@@ -1,0 +1,51 @@
+{
+  "slug": "toss-streak",
+  "hook": [
+    "FIVE HEADS",
+    "|IN A ROW.|",
+    "IS TAILS",
+    "|MORE LIKELY?|"
+  ],
+  "guide": "COVER |THE STREAK|",
+  "steps": [
+    [
+      "Write down five heads",
+      "Use H for heads and T for tails.",
+      "Your page should read H H H H H."
+    ],
+    [
+      "Hide the first five",
+      "For a fair coin and independent",
+      "tosses, H and T are equally likely."
+    ],
+    [
+      "Uncover the row",
+      "The earlier tosses change nothing.",
+      "The chance of tails is still 1 in 2."
+    ]
+  ],
+  "end": [
+    "WHAT ABOUT",
+    "|SIX HEADS?|"
+  ],
+  "body": [
+    "Block social apps with WeLockIn and",
+    "draw a tree for the first three tosses."
+  ],
+  "art": [
+    "list",
+    "Probability",
+    "Reddit",
+    "Instagram",
+    "TikTok"
+  ],
+  "style": "list",
+  "detail": 0.38,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "science.png"
+}

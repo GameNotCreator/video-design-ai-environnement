@@ -1,0 +1,51 @@
+{
+  "slug": "extra-friday",
+  "hook": [
+    "HOW MANY",
+    "|FRIDAYS|",
+    "IN 2027?",
+    "|52 OR 53?|"
+  ],
+  "guide": "FIND |THE EXTRA DAY|",
+  "steps": [
+    [
+      "Start on 1 January",
+      "It’s a Friday. Circle the first seven",
+      "days from Friday to Thursday."
+    ],
+    [
+      "Count whole weeks",
+      "2027 has 365 days. The first 52 weeks",
+      "use up 364 days and give 52 Fridays."
+    ],
+    [
+      "Check the day left over",
+      "Day 364 is a Thursday. That makes",
+      "31 December the 53rd Friday."
+    ]
+  ],
+  "end": [
+    "NOW TRY",
+    "|2028.|"
+  ],
+  "body": [
+    "Share a WeLockIn timer with a mate.",
+    "Find both days that come up 53 times."
+  ],
+  "art": [
+    "01:00",
+    "CALENDAR QUIZ",
+    "Start",
+    "Count",
+    "Check"
+  ],
+  "style": "timer",
+  "detail": 0.48,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "science.png"
+}

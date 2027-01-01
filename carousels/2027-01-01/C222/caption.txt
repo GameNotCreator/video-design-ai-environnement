@@ -1,0 +1,7 @@
+A red blood cell can travel through a capillary narrower than its resting diameter. What would you miss if you modelled it with a rigid bead?
+
+Take an 8 µm cell and a 5 µm channel as an example. The cell can change shape as it squeezes through. Draw it again just beyond the narrow section as it returns to its usual shape.
+
+Keep distractions off your screens with WeLockIn at welock.in.
+
+#Haematology #Microcirculation #MedStudent

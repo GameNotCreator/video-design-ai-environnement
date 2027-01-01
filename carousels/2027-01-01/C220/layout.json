@@ -1,0 +1,51 @@
+{
+  "slug": "tear-drainage",
+  "hook": [
+    "|CHOP ONIONS.|",
+    "EYES WATER.",
+    "WHY DOES YOUR",
+    "|NOSE RUN?|"
+  ],
+  "guide": "FOLLOW |ONE TEAR|",
+  "steps": [
+    [
+      "Find the tiny openings",
+      "Look near the inner corner of the",
+      "eye. Each lid has a punctum."
+    ],
+    [
+      "Trace the small channels",
+      "The canaliculi carry tears from the",
+      "puncta to the lacrimal sac."
+    ],
+    [
+      "Draw the final arrow",
+      "The nasolacrimal duct drains tears",
+      "from the sac into the nose."
+    ]
+  ],
+  "end": [
+    "|COVER THE|",
+    "LABELS."
+  ],
+  "body": [
+    "Block social feeds in WeLockIn while",
+    "you retrace the route from memory."
+  ],
+  "art": [
+    "list",
+    "Eye anatomy",
+    "TikTok",
+    "Instagram",
+    "Reddit"
+  ],
+  "style": "list",
+  "detail": 0.37,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "medical.png"
+}

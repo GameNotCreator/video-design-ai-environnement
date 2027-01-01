@@ -1,0 +1,51 @@
+{
+  "slug": "pear-drawing",
+  "hook": [
+    "PINTEREST",
+    "|BOARD FULL.|",
+    "SKETCHBOOK",
+    "|EMPTY?|"
+  ],
+  "guide": "USE |ONE PHOTO|",
+  "steps": [
+    [
+      "Make your own reference",
+      "Put a pear beside a desk lamp. Take",
+      "one photo and prop up your phone."
+    ],
+    [
+      "Trace the shape by eye",
+      "Draw the outline on paper. Where",
+      "does the pear start to narrow?"
+    ],
+    [
+      "Find the darkest patch",
+      "Shade the shadow under the fruit.",
+      "Leave the brightest spot white."
+    ]
+  ],
+  "end": [
+    "|ONE PEAR.|",
+    "ONE SKETCH."
+  ],
+  "body": [
+    "Keep Photos open and block your",
+    "social feeds with WeLockIn."
+  ],
+  "art": [
+    "05:00",
+    "STILL LIFE",
+    "Look",
+    "Draw",
+    "Shade"
+  ],
+  "style": "timer",
+  "detail": 0.5,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "digital.png"
+}

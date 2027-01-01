@@ -1,0 +1,51 @@
+{
+  "slug": "sbar-phone-request",
+  "hook": [
+    "|SBAR CALL.|",
+    "‘SO WHAT DO",
+    "YOU NEED",
+    "|ME TO DO?’|"
+  ],
+  "guide": "PRACTISE |THE ASK|",
+  "steps": [
+    [
+      "Set up a mock call",
+      "You’re a student on a fictional ward.",
+      "A scan time has changed."
+    ],
+    [
+      "Explain the problem",
+      "The scan is now at ten. Transport",
+      "is still booked for eleven."
+    ],
+    [
+      "Finish with a request",
+      "‘Could you rearrange transport and",
+      "let me know the new pick-up time?’"
+    ]
+  ],
+  "end": [
+    "|PASS THE|",
+    "PHONE."
+  ],
+  "body": [
+    "Start a shared WeLockIn session and",
+    "give your mate a new scenario."
+  ],
+  "art": [
+    "03:00",
+    "SBAR PRACTICE",
+    "Call",
+    "Ask",
+    "Swap"
+  ],
+  "style": "timer",
+  "detail": 0.35,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "mix.png"
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "bent-straw",
+  "hook": [
+    "STRAIGHT",
+    "|STRAW.|",
+    "WHY DOES IT",
+    "|LOOK BENT?|"
+  ],
+  "guide": "FOLLOW |THE LIGHT|",
+  "steps": [
+    [
+      "Tilt a straw in water",
+      "Look down at it from an angle.",
+      "Find the kink at the surface."
+    ],
+    [
+      "Trace a ray from the tip",
+      "Light changes speed and direction",
+      "as it leaves the water at an angle."
+    ],
+    [
+      "Draw the ray backwards",
+      "Extend the ray in air straight back.",
+      "The tip appears closer to the surface."
+    ]
+  ],
+  "end": [
+    "SKETCH",
+    "|WHAT YOU SEE.|"
+  ],
+  "body": [
+    "Block your feeds in WeLockIn while",
+    "you draw the real and apparent tips."
+  ],
+  "art": [
+    "list",
+    "Ray diagrams",
+    "TikTok",
+    "Snapchat",
+    "Instagram"
+  ],
+  "style": "list",
+  "detail": 0.45,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "science.png"
+}

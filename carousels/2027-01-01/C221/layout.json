@@ -1,0 +1,51 @@
+{
+  "slug": "lub-dub-timeline",
+  "hook": [
+    "LUB. DUB.",
+    "|WHERE DOES|",
+    "SYSTOLE",
+    "|FIT IN?|"
+  ],
+  "guide": "MAP |ONE BEAT|",
+  "steps": [
+    [
+      "Tap out ‘lub, dub, lub’",
+      "Mark each sound on a line. Write",
+      "S1, S2 and S1 above the marks."
+    ],
+    [
+      "Shade the first gap",
+      "From S1 to S2, the ventricles",
+      "contract. That’s ventricular systole."
+    ],
+    [
+      "Label the second gap",
+      "From S2 to the next S1, they relax",
+      "and fill. That’s diastole."
+    ]
+  ],
+  "end": [
+    "|TAP IT OUT.|",
+    "SWAP ROLES."
+  ],
+  "body": [
+    "Share a WeLockIn timer. One of you",
+    "taps the beat, the other names the gaps."
+  ],
+  "art": [
+    "02:00",
+    "HEART SOUNDS",
+    "Tap",
+    "Shade",
+    "Name"
+  ],
+  "style": "timer",
+  "detail": 0.48,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "medical.png"
+}

@@ -1,0 +1,7 @@
+Six heads in a row sounds unlikely. But what if you’ve already seen five?
+
+Before the first toss, the chance of six straight heads is 1 in 64. Once five heads are on the page, only the last toss is uncertain. Assuming a fair coin and independent tosses, heads and tails each have a 1 in 2 chance.
+
+Draw the branches with your feeds blocked in WeLockIn at welock.in
+
+#Probability #Statistics #MathsRevision

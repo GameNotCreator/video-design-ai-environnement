@@ -1,5 +1,340 @@
 window.WLI_CAROUSELS = [
   {
+    "id": "C204",
+    "version": 1,
+    "date": "2027-01-01",
+    "brand": "Welockin",
+    "topic": "Se remettre aux révisions le soir du Nouvel An",
+    "title": "1 JANUARY. ALREADY BEHIND? GO FOR ONE MARK.",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-01/C204/01.jpg",
+      "carousels/2027-01-01/C204/02.jpg",
+      "carousels/2027-01-01/C204/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "You meant to start revising this morning. It’s dark already and the past paper is still in your bag.\n\nSkip to a question worth one mark. If it asks for the unit of force, write your answer before you check the mark scheme. Got “newton”? That’s your first mark of the year.\n\nGive yourself five minutes with WeLockIn at welock.in\n\n#JanuaryExams #PastPapers #NewYearsDay"
+  },
+  {
+    "id": "C205",
+    "version": 1,
+    "date": "2027-01-01",
+    "brand": "Welockin",
+    "topic": "Retracer le plan d’un essai après rédaction",
+    "title": "PARAGRAPH SIX. WHY IS IT EVEN HERE?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-01/C205/01.jpg",
+      "carousels/2027-01-01/C205/02.jpg",
+      "carousels/2027-01-01/C205/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "Your essay made sense when you planned it. Then paragraph six happened.\n\nTry a reverse outline. Write what each paragraph does and read the list on its own. If you jump from rising rents to a housing policy without explaining the link, you’ve found a gap worth fixing.\n\nKeep your draft open and block your feeds with WeLockIn at welock.in\n\n#EssayWriting #ReverseOutline #UniTips"
+  },
+  {
+    "id": "C206",
+    "version": 1,
+    "date": "2027-01-01",
+    "brand": "Welockin",
+    "topic": "Vérifier la procédure en cas de perte de carte étudiante",
+    "title": "EXAM TOMORROW. STUDENT CARD MISSING?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-01/C206/01.jpg",
+      "carousels/2027-01-01/C206/02.jpg",
+      "carousels/2027-01-01/C206/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "Your mate got into an exam with a digital ID. Will that work at your uni?\n\nCheck your own exams office guidance before you rely on a screenshot. If you need a temporary pass, look up the collection point, opening times and what to bring. Follow your uni’s lost card procedure too.\n\nSet up a revision block with WeLockIn at welock.in\n\n#ExamPrep #StudentID #UKUni"
+  },
+  {
+    "id": "C207",
+    "version": 1,
+    "date": "2027-01-01",
+    "brand": "Welockin",
+    "topic": "Comprendre le coût d’opportunité avec deux billets",
+    "title": "TWO GIGS. SAME NIGHT. WHAT DOES YOUR CHOICE COST?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-01/C207/01.jpg",
+      "carousels/2027-01-01/C207/02.jpg",
+      "carousels/2027-01-01/C207/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "Both tickets were a gift. Going to the jazz gig can still cost you something.\n\nIf the rock gig was your next best option, the value of that night is your opportunity cost. Now imagine you’d rather stay in than see either band. What do you give up by staying home?\n\nQuiz a mate in a shared WeLockIn session at welock.in\n\n#EconomicsStudent #OpportunityCost #RevisionTips"
+  },
+  {
+    "id": "C208",
+    "version": 1,
+    "date": "2027-01-01",
+    "brand": "Welockin",
+    "topic": "Déchiffrer le symbole du sèche-linge en résidence",
+    "title": "NEW JUMPER. ONE TINY LABEL. CAN IT GO IN THE DRYER?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-01/C208/01.jpg",
+      "carousels/2027-01-01/C208/02.jpg",
+      "carousels/2027-01-01/C208/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "That jumper fitted when you left for the holidays. Let’s keep it that way.\n\nA circle on its own and a circle inside a square mean different things. Look for the square first. If the tumble dryer symbol is crossed out, follow the label’s instructions for drying it naturally.\n\nRead a few pages between loads with WeLockIn at welock.in\n\n#StudentHalls #LaundryTips #UniLife"
+  },
+  {
+    "id": "C209",
+    "version": 1,
+    "date": "2027-01-01",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "NEW YEAR. SAME RED DOT. CAN YOU IGNORE IT?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-01/C209/01.jpg",
+      "carousels/2027-01-01/C209/02.jpg",
+      "carousels/2027-01-01/C209/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "It’s 1 January and you’ve already given yourself a job. Get every little red number on your phone down to zero.\n\nTry hiding the badge on one social app instead. You can still choose which alerts to hear. Next time you unlock your phone for your timetable, see if you go straight there.\n\nBlock your usual detours with WeLockIn at welock.in\n\n#JanuaryExams #iPhoneTips #StudentHabits"
+  },
+  {
+    "id": "C210",
+    "version": 1,
+    "date": "2027-01-01",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "WHICH TAB IS PLAYING THAT AD?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-01/C210/01.jpg",
+      "carousels/2027-01-01/C210/02.jpg",
+      "carousels/2027-01-01/C210/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Your lecturer’s explaining flood plains. Someone else is trying to sell you a sofa.\n\nIn Firefox on your laptop, find the speaker on the tab playing the advert. Click that speaker to mute just that tab. Click it again when you want the sound back.\n\nKeep shopping sites out of your study session with WeLockIn at welock.in\n\n#FirefoxTips #GeographyStudent #UniLife"
+  },
+  {
+    "id": "C211",
+    "version": 1,
+    "date": "2027-01-01",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "WORD COUNT GONE UP YET? YOU’VE TYPED ONE WORD.",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-01/C211/01.jpg",
+      "carousels/2027-01-01/C211/02.jpg",
+      "carousels/2027-01-01/C211/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "If you know your exact word count but can’t remember what you were arguing, try hiding the number for a paragraph.\n\nIn Word for Windows, press Alt + W, then the letter O. With the bottom bar out of sight, finish this sentence in your own words. “This changes how we understand…” Press Esc when you’re ready to check the length.\n\nTry a writing sprint with WeLockIn at welock.in\n\n#Dissertation #WordTips #AcademicWriting"
+  },
+  {
+    "id": "C212",
+    "version": 1,
+    "date": "2027-01-01",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "PINTEREST BOARD FULL. SKETCHBOOK EMPTY?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-01/C212/01.jpg",
+      "carousels/2027-01-01/C212/02.jpg",
+      "carousels/2027-01-01/C212/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "You’ve saved a whole Pinterest board of still life ideas and your pencil hasn’t touched the paper.\n\nMake your own reference with a desk lamp and whatever fruit your flatmates have left in the kitchen. For a second sketch, move the lamp to the other side. Where did the shadow go?\n\nBlock the feeds and give yourself five minutes to draw with WeLockIn at welock.in\n\n#ArtStudent #StillLife #Sketchbook"
+  },
+  {
+    "id": "C213",
+    "version": 1,
+    "date": "2027-01-01",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "11 PM. RUN AT NINE. TEXT YOUR MATE NOW?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-01/C213/01.jpg",
+      "carousels/2027-01-01/C213/02.jpg",
+      "carousels/2027-01-01/C213/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Your running mate’s probably asleep. You’ll forget to check the meeting spot in the morning if you leave it till then.\n\nOn iPhone, schedule an iMessage before you go to bed. Check the day as well as the time, especially if it’s just gone midnight. The dashed outline means it’s waiting to go.\n\nBlock your late scroll with WeLockIn at welock.in\n\n#StudentRunners #iMessage #JanuaryHabits"
+  },
+  {
+    "id": "C214",
+    "version": 1,
+    "date": "2027-01-01",
+    "brand": "Welockin3",
+    "topic": "Maths · Compter les vendredis de 2027",
+    "title": "HOW MANY FRIDAYS IN 2027? 52 OR 53?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-01/C214/01.jpg",
+      "carousels/2027-01-01/C214/02.jpg",
+      "carousels/2027-01-01/C214/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "If you worked every Friday in 2027, how many shifts would you do?\n\nStart counting from New Year’s Day. Every full week gives you one Friday. The last day of the year adds another. In a leap year you get two days left over, so which two weekdays turn up 53 times in 2028?\n\nRace a mate to the answer on a shared WeLockIn timer at welock.in\n\n#MathsPuzzle #NewYear #StudentJobs"
+  },
+  {
+    "id": "C215",
+    "version": 1,
+    "date": "2027-01-01",
+    "brand": "Welockin3",
+    "topic": "Optique · Réfraction à la surface de l’eau",
+    "title": "STRAIGHT STRAW. WHY DOES IT LOOK BENT?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-01/C215/01.jpg",
+      "carousels/2027-01-01/C215/02.jpg",
+      "carousels/2027-01-01/C215/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "The straw looks fine until you pour the water in.\n\nLook through the top of the glass. A ray coming up from the tip at an angle bends away from the normal as it enters the air. The normal is a line at right angles to the surface. Trace two nearby rays back in straight lines to see where the tip seems to be.\n\nKeep your sketchbook open and your feeds blocked with WeLockIn at welock.in\n\n#PhysicsRevision #Refraction #RayDiagrams"
+  },
+  {
+    "id": "C216",
+    "version": 1,
+    "date": "2027-01-01",
+    "brand": "Welockin3",
+    "topic": "Génie mécanique · Rigidité en flexion d’une règle",
+    "title": "RULER FLAT OR ON EDGE? WHICH SAGS MORE?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-01/C216/01.jpg",
+      "carousels/2027-01-01/C216/02.jpg",
+      "carousels/2027-01-01/C216/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Why do floor joists stand on edge? Build a tiny floor across two piles of lecture notes.\n\nFor a rectangular beam, bending stiffness depends on its width multiplied by the cube of its height. Turn a ruler that’s ten times as wide as it is thick onto its edge. Its height grows tenfold while its width shrinks tenfold. That makes it 100 times as stiff in vertical bending, assuming it stays upright.\n\nTry another ratio with a WeLockIn timer at welock.in\n\n#CivilEngineering #Mechanics #EngineeringStudent"
+  },
+  {
+    "id": "C217",
+    "version": 1,
+    "date": "2027-01-01",
+    "brand": "Welockin3",
+    "topic": "Probabilités · Indépendance des lancers de pièce",
+    "title": "FIVE HEADS IN A ROW. IS TAILS MORE LIKELY?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-01/C217/01.jpg",
+      "carousels/2027-01-01/C217/02.jpg",
+      "carousels/2027-01-01/C217/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Six heads in a row sounds unlikely. But what if you’ve already seen five?\n\nBefore the first toss, the chance of six straight heads is 1 in 64. Once five heads are on the page, only the last toss is uncertain. Assuming a fair coin and independent tosses, heads and tails each have a 1 in 2 chance.\n\nDraw the branches with your feeds blocked in WeLockIn at welock.in\n\n#Probability #Statistics #MathsRevision"
+  },
+  {
+    "id": "C218",
+    "version": 1,
+    "date": "2027-01-01",
+    "brand": "Welockin3",
+    "topic": "Python · Deux noms pour une même liste",
+    "title": "I EDITED ONE PLAYLIST. WHY DID BOTH CHANGE?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-01/C218/01.jpg",
+      "carousels/2027-01-01/C218/02.jpg",
+      "carousels/2027-01-01/C218/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Your gym playlist just changed the music in your revision mix. Can you spot the bug?\n\nIn Python, gym = mix gives the same list a second name. Adding a track through either name changes that one list. Start with the original two tracks again and use gym = mix.copy() instead. After gym.append(9), mix still has just two tracks.\n\nRun both versions with social sites blocked by WeLockIn at welock.in\n\n#PythonTips #ComputerScience #LearnToCode"
+  },
+  {
+    "id": "C219",
+    "version": 1,
+    "date": "2027-01-01",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "PALM DOWN. WHICH BONE CROSSES THE OTHER ONE?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-01/C219/01.jpg",
+      "carousels/2027-01-01/C219/02.jpg",
+      "carousels/2027-01-01/C219/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "You turn your hand over to type. What just happened to the two bones in your forearm?\n\nLay two pens side by side, tips towards your fingers. Make the pen on the thumb side your radius. Swing its tip across the other pen to model pronation. Which end of the radius travelled further?\n\nTime a quick anatomy demo with WeLockIn at welock.in.\n\n#UpperLimb #AnatomyRevision #MedSchoolUK"
+  },
+  {
+    "id": "C220",
+    "version": 1,
+    "date": "2027-01-01",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "CHOP ONIONS. EYES WATER. WHY DOES YOUR NOSE RUN?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-01/C220/01.jpg",
+      "carousels/2027-01-01/C220/02.jpg",
+      "carousels/2027-01-01/C220/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Making soup in the flat turned into a head and neck anatomy question. How can a tear end up in your nose?\n\nDraw two tiny openings near the inner corner of the eye, one on each lid. Follow both routes to the lacrimal sac. Which duct takes the tears from there into the nose?\n\nKeep your atlas open and block your feeds with WeLockIn at welock.in.\n\n#EyeAnatomy #LacrimalSystem #MedicalStudent"
+  },
+  {
+    "id": "C221",
+    "version": 1,
+    "date": "2027-01-01",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "LUB. DUB. WHERE DOES SYSTOLE FIT IN?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-01/C221/01.jpg",
+      "carousels/2027-01-01/C221/02.jpg",
+      "carousels/2027-01-01/C221/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Put three dots on a scrap of paper for ‘lub, dub, lub’. Could you point to ventricular systole without looking at your notes?\n\nS1 goes with closure of the mitral and tricuspid valves. S2 goes with closure of the aortic and pulmonary valves. Shade the space between S1 and S2, then see if a mate can name that phase.\n\nShare a revision timer with WeLockIn at welock.in.\n\n#HeartSounds #CardiacCycle #Physiology"
+  },
+  {
+    "id": "C222",
+    "version": 1,
+    "date": "2027-01-01",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "8 µm CELL. 5 µm GAP. HOW DOES IT GET THROUGH?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-01/C222/01.jpg",
+      "carousels/2027-01-01/C222/02.jpg",
+      "carousels/2027-01-01/C222/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "A red blood cell can travel through a capillary narrower than its resting diameter. What would you miss if you modelled it with a rigid bead?\n\nTake an 8 µm cell and a 5 µm channel as an example. The cell can change shape as it squeezes through. Draw it again just beyond the narrow section as it returns to its usual shape.\n\nKeep distractions off your screens with WeLockIn at welock.in.\n\n#Haematology #Microcirculation #MedStudent"
+  },
+  {
+    "id": "C223",
+    "version": 1,
+    "date": "2027-01-01",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "SBAR CALL. ‘SO WHAT DO YOU NEED ME TO DO?’",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-01/C223/01.jpg",
+      "carousels/2027-01-01/C223/02.jpg",
+      "carousels/2027-01-01/C223/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Your coursemate knows what happened. Do they know what you need them to do?\n\nFor a mock handover, try SBAR. Give the situation and background, then your assessment of the problem. If the scan is at ten and transport arrives at eleven, the patient will miss the slot. Finish with R for recommendation. Ask for a specific action and a call back.\n\nPractise with a made-up case and a shared WeLockIn timer at welock.in.\n\n#SBAR #ClinicalSkills #MedicalPlacement"
+  },
+  {
     "id": "C184",
     "version": 1,
     "date": "2026-12-31",

@@ -1,0 +1,16 @@
+{
+  "id": "C211",
+  "brand": "Welockin2",
+  "version": 1,
+  "date": "2027-01-01",
+  "topic": "Distractions numériques",
+  "title": "WORD COUNT GONE UP YET? YOU’VE TYPED ONE WORD.",
+  "status": "pending",
+  "images": [
+    "carousels/2027-01-01/C211/01.jpg",
+    "carousels/2027-01-01/C211/02.jpg",
+    "carousels/2027-01-01/C211/03.jpg"
+  ],
+  "aiGenerated": true,
+  "distribution": "automatic"
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "notification-badges",
+  "hook": [
+    "|NEW YEAR.|",
+    "SAME RED DOT.",
+    "CAN YOU",
+    "|IGNORE IT?|"
+  ],
+  "guide": "HIDE THE |BADGE|",
+  "steps": [
+    [
+      "Pick one app",
+      "Which red number do you tap just",
+      "to make it go away?"
+    ],
+    [
+      "Find it in Settings",
+      "On iPhone, tap Notifications. Pick",
+      "that app from the list."
+    ],
+    [
+      "Turn off Badges",
+      "Leave the alerts you need switched",
+      "on. Check the icon on your Home Screen."
+    ]
+  ],
+  "end": [
+    "|BADGE GONE.|",
+    "BOOK OPEN."
+  ],
+  "body": [
+    "Block that app in WeLockIn while you",
+    "tackle your first question of the year."
+  ],
+  "art": [
+    "list",
+    "Revision",
+    "Instagram",
+    "Snapchat",
+    "TikTok"
+  ],
+  "style": "list",
+  "detail": 0.5,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "digital.png"
+}

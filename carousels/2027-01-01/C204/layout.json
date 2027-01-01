@@ -1,0 +1,51 @@
+{
+  "slug": "one-mark-tonight",
+  "hook": [
+    "1 JANUARY.",
+    "|ALREADY BEHIND?|",
+    "GO FOR",
+    "|ONE MARK.|"
+  ],
+  "guide": "EARN |ONE MARK|",
+  "steps": [
+    [
+      "Find a short question",
+      "Pick a one-mark question on a past",
+      "paper. Cover the answer."
+    ],
+    [
+      "Try it from memory",
+      "Set a five-minute timer. Write down",
+      "your answer before you check."
+    ],
+    [
+      "Mark it honestly",
+      "Missed a key word? Cover the mark",
+      "scheme and have another go."
+    ]
+  ],
+  "end": [
+    "|FIRST MARK.|",
+    "FIRST DAY."
+  ],
+  "body": [
+    "Start a five-minute WeLockIn timer.",
+    "Leave the rest of the paper for later."
+  ],
+  "art": [
+    "05:00",
+    "ONE MARK",
+    "Try",
+    "Mark",
+    "Retry"
+  ],
+  "style": "timer",
+  "detail": 0.52,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "official.png"
+}

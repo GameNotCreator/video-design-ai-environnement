@@ -1,0 +1,44 @@
+{
+  "slug": "firefox-audio",
+  "hook": [
+    "|WHICH TAB|",
+    "IS PLAYING",
+    "|THAT AD?|"
+  ],
+  "guide": "MUTE |ONE TAB|",
+  "steps": [
+    [
+      "Keep the map open",
+      "Stay on your geography map. Leave",
+      "your laptop volume alone."
+    ],
+    [
+      "Look for a speaker",
+      "In Firefox, check the tabs along the",
+      "top. Which one is playing the ad?"
+    ],
+    [
+      "Click its speaker icon",
+      "The ad goes quiet. You can still",
+      "hear your lecturer in another tab."
+    ]
+  ],
+  "end": [
+    "|AD MUTED.|",
+    "LECTURE ON."
+  ],
+  "body": [
+    "Block distracting sites with WeLockIn",
+    "while you finish the map exercise."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.47,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "digital.png"
+}

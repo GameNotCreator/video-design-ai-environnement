@@ -1,0 +1,51 @@
+{
+  "slug": "ruler-bridge",
+  "hook": [
+    "RULER FLAT",
+    "|OR ON EDGE?|",
+    "WHICH SAGS",
+    "|MORE?|"
+  ],
+  "guide": "TURN |THE RULER|",
+  "steps": [
+    [
+      "Build a tiny bridge",
+      "Rest a flat ruler on two piles of",
+      "books. Add a weight in the middle."
+    ],
+    [
+      "Measure the dip",
+      "Compare the centre height with and",
+      "without it. Keep the gap fixed."
+    ],
+    [
+      "Stand the ruler on edge",
+      "Try the same test. The taller shape",
+      "resists bending, so it sags less."
+    ]
+  ],
+  "end": [
+    "HOW MUCH",
+    "|STIFFER?|"
+  ],
+  "body": [
+    "Set a WeLockIn timer and test your",
+    "prediction with a second ruler."
+  ],
+  "art": [
+    "05:00",
+    "BRIDGE TEST",
+    "Build",
+    "Turn",
+    "Check"
+  ],
+  "style": "timer",
+  "detail": 0.5,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "science.png"
+}

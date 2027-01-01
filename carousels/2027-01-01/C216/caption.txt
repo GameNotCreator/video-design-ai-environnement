@@ -1,0 +1,7 @@
+Why do floor joists stand on edge? Build a tiny floor across two piles of lecture notes.
+
+For a rectangular beam, bending stiffness depends on its width multiplied by the cube of its height. Turn a ruler that’s ten times as wide as it is thick onto its edge. Its height grows tenfold while its width shrinks tenfold. That makes it 100 times as stiff in vertical bending, assuming it stays upright.
+
+Try another ratio with a WeLockIn timer at welock.in
+
+#CivilEngineering #Mechanics #EngineeringStudent

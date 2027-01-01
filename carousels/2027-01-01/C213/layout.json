@@ -1,0 +1,51 @@
+{
+  "slug": "send-later-run",
+  "hook": [
+    "|11 PM.|",
+    "RUN AT NINE.",
+    "TEXT YOUR",
+    "|MATE NOW?|"
+  ],
+  "guide": "SEND IT |LATER|",
+  "steps": [
+    [
+      "Open your iMessage chat",
+      "On iPhone, tap the plus button and",
+      "choose Send Later."
+    ],
+    [
+      "Pick a morning slot",
+      "Set it for 8 am tomorrow. Type",
+      "“Still on for nine by the union?”"
+    ],
+    [
+      "Tap the send arrow",
+      "Check the date and time above the",
+      "dashed bubble. Put your kit out."
+    ]
+  ],
+  "end": [
+    "|KIT READY.|",
+    "FEEDS OFF."
+  ],
+  "body": [
+    "Schedule a block in WeLockIn for",
+    "your usual late scroll."
+  ],
+  "art": [
+    "list",
+    "Bedtime",
+    "TikTok",
+    "Reddit",
+    "Instagram"
+  ],
+  "style": "list",
+  "detail": 0.55,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "mix.png"
+}

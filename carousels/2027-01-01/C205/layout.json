@@ -1,0 +1,46 @@
+{
+  "slug": "reverse-outline",
+  "hook": [
+    "PARAGRAPH SIX.",
+    "|WHY IS IT|",
+    "|EVEN HERE?|"
+  ],
+  "guide": "READ |THE MARGINS|",
+  "steps": [
+    [
+      "Label each paragraph",
+      "Write its job in the margin. Try",
+      "“Explains why rents rose.”"
+    ],
+    [
+      "Hide the essay",
+      "Read just those labels in order.",
+      "Where does the argument jump?"
+    ],
+    [
+      "Test a new order",
+      "Move the cause before its effect.",
+      "Read the two labels together."
+    ]
+  ],
+  "end": [
+    "|NEW ORDER.|",
+    "CLEARER ESSAY."
+  ],
+  "body": [
+    "Block distracting sites in WeLockIn",
+    "while you rearrange your draft."
+  ],
+  "art": [
+    "devices"
+  ],
+  "style": "devices",
+  "detail": 0.48,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "official.png"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "C220",
+  "brand": "Welockin4",
+  "version": 1,
+  "date": "2027-01-01",
+  "topic": "Médecine",
+  "title": "CHOP ONIONS. EYES WATER. WHY DOES YOUR NOSE RUN?",
+  "status": "pending",
+  "images": [
+    "carousels/2027-01-01/C220/01.jpg",
+    "carousels/2027-01-01/C220/02.jpg",
+    "carousels/2027-01-01/C220/03.jpg"
+  ],
+  "aiGenerated": true,
+  "distribution": "automatic"
+}

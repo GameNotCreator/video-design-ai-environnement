@@ -1,0 +1,51 @@
+{
+  "slug": "jumper-label",
+  "hook": [
+    "NEW JUMPER.",
+    "|ONE TINY LABEL.|",
+    "CAN IT GO IN",
+    "|THE DRYER?|"
+  ],
+  "guide": "READ |THE SQUARE|",
+  "steps": [
+    [
+      "Find the drying symbol",
+      "Look for a square with a circle",
+      "inside. That’s the tumble dryer."
+    ],
+    [
+      "Check for a cross",
+      "If it’s crossed out, don’t tumble dry.",
+      "Look for drying instructions."
+    ],
+    [
+      "Count the dots",
+      "One dot means low heat. Two mean",
+      "normal heat. Check the dial too."
+    ]
+  ],
+  "end": [
+    "|JUMPER SAFE.|",
+    "BOOK OPEN."
+  ],
+  "body": [
+    "Waiting for the wash? Use WeLockIn",
+    "to block feeds while you read."
+  ],
+  "art": [
+    "list",
+    "Laundry",
+    "Instagram",
+    "Reddit",
+    "TikTok"
+  ],
+  "style": "list",
+  "detail": 0.43,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "mix.png"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "C206",
+  "brand": "Welockin",
+  "version": 1,
+  "date": "2027-01-01",
+  "topic": "Vérifier la procédure en cas de perte de carte étudiante",
+  "title": "EXAM TOMORROW. STUDENT CARD MISSING?",
+  "status": "pending",
+  "images": [
+    "carousels/2027-01-01/C206/01.jpg",
+    "carousels/2027-01-01/C206/02.jpg",
+    "carousels/2027-01-01/C206/03.jpg"
+  ],
+  "aiGenerated": true
+}

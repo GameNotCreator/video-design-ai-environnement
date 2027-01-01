@@ -1,0 +1,16 @@
+{
+  "id": "C222",
+  "brand": "Welockin4",
+  "version": 1,
+  "date": "2027-01-01",
+  "topic": "Médecine",
+  "title": "8 µm CELL. 5 µm GAP. HOW DOES IT GET THROUGH?",
+  "status": "pending",
+  "images": [
+    "carousels/2027-01-01/C222/01.jpg",
+    "carousels/2027-01-01/C222/02.jpg",
+    "carousels/2027-01-01/C222/03.jpg"
+  ],
+  "aiGenerated": true,
+  "distribution": "automatic"
+}

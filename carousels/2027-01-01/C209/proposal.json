@@ -1,0 +1,16 @@
+{
+  "id": "C209",
+  "brand": "Welockin2",
+  "version": 1,
+  "date": "2027-01-01",
+  "topic": "Distractions numériques",
+  "title": "NEW YEAR. SAME RED DOT. CAN YOU IGNORE IT?",
+  "status": "pending",
+  "images": [
+    "carousels/2027-01-01/C209/01.jpg",
+    "carousels/2027-01-01/C209/02.jpg",
+    "carousels/2027-01-01/C209/03.jpg"
+  ],
+  "aiGenerated": true,
+  "distribution": "automatic"
+}

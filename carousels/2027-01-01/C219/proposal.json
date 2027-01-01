@@ -1,0 +1,16 @@
+{
+  "id": "C219",
+  "brand": "Welockin4",
+  "version": 1,
+  "date": "2027-01-01",
+  "topic": "Médecine",
+  "title": "PALM DOWN. WHICH BONE CROSSES THE OTHER ONE?",
+  "status": "pending",
+  "images": [
+    "carousels/2027-01-01/C219/01.jpg",
+    "carousels/2027-01-01/C219/02.jpg",
+    "carousels/2027-01-01/C219/03.jpg"
+  ],
+  "aiGenerated": true,
+  "distribution": "automatic"
+}

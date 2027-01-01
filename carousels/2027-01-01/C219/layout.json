@@ -1,0 +1,51 @@
+{
+  "slug": "radius-crossing",
+  "hook": [
+    "PALM DOWN.",
+    "|WHICH BONE|",
+    "CROSSES THE",
+    "|OTHER ONE?|"
+  ],
+  "guide": "TRY |PRONATION|",
+  "steps": [
+    [
+      "Put your elbow by your side",
+      "Bend it to a right angle. Start with",
+      "your palm facing the ceiling."
+    ],
+    [
+      "Find the thumb side",
+      "That’s where the radius sits at the",
+      "wrist. The ulna runs alongside it."
+    ],
+    [
+      "Turn your palm down",
+      "Follow your thumb as it moves. The",
+      "radius crosses over the ulna."
+    ]
+  ],
+  "end": [
+    "|TWO PENS.|",
+    "TWO BONES."
+  ],
+  "body": [
+    "Start a WeLockIn timer and model",
+    "the turn with a pair of pens."
+  ],
+  "art": [
+    "01:00",
+    "FOREARM QUIZ",
+    "Find",
+    "Turn",
+    "Model"
+  ],
+  "style": "timer",
+  "detail": 0.42,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "medical.png"
+}
