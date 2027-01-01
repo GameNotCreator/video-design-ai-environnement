@@ -1412,13 +1412,17 @@ Les cinq diffusions du 30 décembre sont confirmées. Les identifiants publics T
 
 | Date à Zurich | Marque | Carrousel | Réseau | Identifiant Metricool | État lors du contrôle |
 |---|---|---|---|---|---|
+| 01/01/2027 18:00 | Welockin | C204 v1 | Facebook | [497715654](https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8095925568933834802) | Programmé |
+| 01/01/2027 18:00 | Welockin | C204 v1 | TikTok | [497715654](https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=-8095925568933834802) | Programmé |
 | 01/01/2027 18:00 | Welockin2 | C041 v1 | Instagram | [497350936](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-7171772842223909384) | Programmé |
 | 01/01/2027 18:00 | Welockin2 | C041 v1 | TikTok | [497350936](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=-7171772842223909384) | Programmé |
 | 01/01/2027 18:00 | Welockin3 | C051 v1 | Instagram | [497351202](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=8984137714561075211) | Programmé |
 | 01/01/2027 18:00 | Welockin3 | C051 v1 | TikTok | [497351202](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=8984137714561075211) | Programmé |
 | 01/01/2027 18:00 | Welockin4 | C061 v1 | Instagram | [497351329](https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=-2410470977736260295) | Programmé |
 
-Les trois propositions inédites proviennent de la [réserve du 24 décembre](https://github.com/GameNotCreator/video-design-ai-environnement/tree/839ccf2de862b5118af7d083eda81d32bd7950c9/carousels/2026-12-24-extra). Aucun nouveau ticket de validation. C001 v1 reste en attente de confirmation et son accroche de Noël est datée. Les autres versions officielles acceptées ont déjà servi. Aucun envoi officiel aujourd’hui, aucun conflit et aucun diaporama programmé le 2 janvier au moment de la vérification. Les vidéos restent en brouillon.
+Le 1er janvier 2027, le propriétaire a autorisé la diffusion automatique des diaporamas sur TikTok et Facebook officiels. Instagram officiel exige toujours une validation explicite par ID et version. [C204 v1](https://github.com/GameNotCreator/video-design-ai-environnement/tree/532bd217887cecddc21219867a76fd24886609d7/carousels/2027-01-01/C204) reste en attente de cette décision. Les trois JPEG sources ont été vérifiés. La relecture Metricool confirme uniquement Facebook et TikTok, la légende source, les trois médias dans l’ordre et la publication automatique à 18 h. Promotion de la marque déclarée sur TikTok, musique automatique vérifiée avant et après programmation. Ambiance visée pour cette reprise des révisions, calme. Aucun ajout sur Instagram.
+
+Les trois propositions secondaires proviennent de la [réserve du 24 décembre](https://github.com/GameNotCreator/video-design-ai-environnement/tree/839ccf2de862b5118af7d083eda81d32bd7950c9/carousels/2026-12-24-extra). Aucun nouveau ticket de validation. C001 v1 reste en attente de confirmation et son accroche de Noël est datée. Les autres versions officielles acceptées ont déjà servi. Aucun conflit et aucun diaporama programmé le 2 janvier au moment de la vérification. Les vidéos restent en brouillon.
 
 Les neuf JPEG sources correspondent aux fichiers épinglés. La relecture des cinq destinations confirme les trois références de médias dans l’ordre par envoi, la légende d’origine et la publication automatique. Le proxy empêche de télécharger les copies de Metricool pour les comparer directement aux originaux.
 

@@ -185,6 +185,6 @@ window.pageCarousels = function pageCarousels() {
     list.append(card);
   }
   refresh();
-  return [head("Carrousels", "Un diaporama par jour et par marque à 18 h, heure de Zurich. Pour Welockin, valide chaque version dans le chat ou sur GitHub. Les comptes secondaires passent en diffusion automatique. Consulte le calendrier pour vérifier les programmations."),
+  return [head("Carrousels", "Un diaporama par jour et par marque à 18 h, heure de Zurich. Sur Welockin, TikTok et Facebook sont automatiques. Seul Instagram officiel demande ta validation par version. Un refus exclut la version de tous les réseaux. Les comptes secondaires restent automatiques. Consulte le calendrier pour vérifier les programmations."),
     h("section", { class: "car-page" }, notice, filters, list, empty, tray, viewer)];
 };

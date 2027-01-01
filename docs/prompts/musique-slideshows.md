@@ -39,7 +39,7 @@ Nouvelle règle pour les slideshows WeLockIn : sur TikTok, chaque slideshow part
 - En mode auto, lis après publication la chanson que TikTok a mise, avec la même commande yt-dlp sur notre compte. « original sound » sans artiste veut dire qu'il n'y a pas de musique : cherche pourquoi et corrige le suivant.
 - Chaque lundi, relis-le avant de choisir. Une ambiance au-dessus de la médiane sur 3 posts : fais-en plus. En dessous 3 fois de suite : arrête-la. Garde 1 slideshow sur 5 pour tester autre chose.
 - Compare « auto » et « choisie ». Si, après 10 posts de chaque, ta sélection ne fait pas mieux, reste en « auto » et arrête la recherche.
-- Tu peux changer les points, les ambiances et la liste de comptes. Tu ne changes jamais seul ces limites : uniquement des chansons du Top 100 de Metricool, car on fait la promo d'une app et un son pris ailleurs peut être coupé ; pas de paroles vulgaires ; pas de chanson de Noël après le 26/12 ; un seul slideshow par compte et par jour, à 18:00 ; mon accord pour chaque slideshow de Welockin.
+- Tu peux changer les points, les ambiances et la liste de comptes. Tu ne changes jamais seul ces limites : uniquement des chansons du Top 100 de Metricool, car on fait la promo d'une app et un son pris ailleurs peut être coupé ; pas de paroles vulgaires ; pas de chanson de Noël après le 26/12 ; un seul slideshow par compte et par jour, à 18:00 ; mon accord pour chaque version sur Instagram officiel uniquement. Depuis le 1er janvier 2027, TikTok et Facebook officiels sont automatiques.
 - Chaque lundi, écris-moi 3 lignes : ce que tu as mis, ce qui a marché, ce que tu changes. Rien à valider de mon côté.
 
 POUR COMMENCER
