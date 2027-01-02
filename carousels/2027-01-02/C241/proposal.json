@@ -1,0 +1,16 @@
+{
+  "id": "C241",
+  "brand": "Welockin4",
+  "version": 1,
+  "date": "2027-01-02",
+  "topic": "Médecine",
+  "title": "TWO DROPS OF SWEAT. WHICH COOLS YOU MORE?",
+  "status": "pending",
+  "images": [
+    "carousels/2027-01-02/C241/01.jpg",
+    "carousels/2027-01-02/C241/02.jpg",
+    "carousels/2027-01-02/C241/03.jpg"
+  ],
+  "aiGenerated": true,
+  "distribution": "automatic"
+}

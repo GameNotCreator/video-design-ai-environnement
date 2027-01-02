@@ -1431,3 +1431,23 @@ Sur les trois Instagram, le label IA facultatif est désactivé. Le lieu reste v
 Les TikTok de Welockin2 et Welockin3 déclarent la promotion de la marque. Les contrôles avant envoi et après relecture confirment `autoPublish=true` et `tiktokData.autoAddMusic=true`. Les deux restent en mode auto faute d’accès au sélecteur. Ambiances visées, un rythme léger pour quitter le canapé avec C041 et une musique calme pour tracer les vecteurs avec C051.
 
 Metricool confirme les cinq diffusions du 31 décembre. Les identifiants publics TikTok sont 7725516878906445064 pour C040 v1 et 7725516521287519495 pour C050 v1. Le proxy refuse les métadonnées des trois comptes TikTok (HTTP 403). Titres et artistes non vérifiés.
+
+### 02/01/2027 · Diaporamas de 18 h
+
+| Date à Zurich | Marque | Carrousel | Réseau | Identifiant Metricool | État lors du contrôle |
+|---|---|---|---|---|---|
+| 02/01/2027 18:00 | Welockin | C185 v1 | Facebook | [499005278](https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=9097507198172022717) | Programmé |
+| 02/01/2027 18:00 | Welockin | C185 v1 | TikTok | [499005278](https://app.metricool.com/planner/calendar?blogId=8360223&openWithPostUuid=9097507198172022717) | Programmé |
+| 02/01/2027 18:00 | Welockin2 | C042 v1 | Instagram | [499005442](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=3127523472478520761) | Programmé |
+| 02/01/2027 18:00 | Welockin2 | C042 v1 | TikTok | [499005442](https://app.metricool.com/planner/calendar?blogId=8497660&openWithPostUuid=3127523472478520761) | Programmé |
+| 02/01/2027 18:00 | Welockin3 | C052 v1 | Instagram | [499005566](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=6449547188260588132) | Programmé |
+| 02/01/2027 18:00 | Welockin3 | C052 v1 | TikTok | [499005566](https://app.metricool.com/planner/calendar?blogId=8650494&openWithPostUuid=6449547188260588132) | Programmé |
+| 02/01/2027 18:00 | Welockin4 | C062 v1 | Instagram | [499005665](https://app.metricool.com/planner/calendar?blogId=8942506&openWithPostUuid=2147124259956933944) | Programmé |
+
+Aucun nouveau ticket de validation. C001 v1 est lié à Noël et les autres versions officielles acceptées ont déjà servi. [C185 v1](https://github.com/GameNotCreator/video-design-ai-environnement/tree/b9d7e318bec8c429e253309faca17ea63411fc8f/carousels/2026-12-31/C185) propose un exercice sur les QCM de janvier. Seuls TikTok et Facebook officiels sont programmés. Instagram officiel reste en attente de validation. Les trois autres propositions proviennent de la [réserve du 24 décembre](https://github.com/GameNotCreator/video-design-ai-environnement/tree/839ccf2de862b5118af7d083eda81d32bd7950c9/carousels/2026-12-24-extra). Aucun conflit détecté, aucun diaporama programmé le 3 janvier lors du contrôle. Vidéos inchangées.
+
+Les douze JPEG sources sont identiques aux fichiers épinglés. Les sept destinations relues reprennent la légende source et les trois médias de chaque envoi dans le bon ordre. Sur les trois Instagram secondaires, le label IA facultatif est désactivé. L’accès au navigateur a échoué et le connecteur ne permet pas de vérifier le lieu Meta du campus EPFL. Le lieu reste vide. [La publication automatique de carrousels Instagram ne prend pas en charge la musique](https://help.metricool.com/api-limitations-per-social-network-n7zlr). Facebook reste sans musique.
+
+Les trois TikTok déclarent la promotion de la marque. Les contrôles avant envoi et après relecture confirment `autoPublish=true` et `tiktokData.autoAddMusic=true`. Le sélecteur de titres était inaccessible. C185 se prête à une légère tension de QCM, C042 à un rythme énergique de fin de partie et C052 à une démonstration calme.
+
+Les sept diffusions du 1er janvier sont confirmées. Identifiants publics TikTok de C204 v1, C041 v1 et C051 v1 respectivement 7725886710357282081, 7725886441133214982 et 7725886302259793160. Le proxy refuse les métadonnées TikTok sur les trois comptes (HTTP 403). Les titres et les artistes restent non vérifiés. Les premières publications musicales du 26 décembre atteignent sept jours ce soir à 18 h.

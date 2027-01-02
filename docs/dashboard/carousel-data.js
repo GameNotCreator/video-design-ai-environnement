@@ -1,5 +1,340 @@
 window.WLI_CAROUSELS = [
   {
+    "id": "C224",
+    "version": 1,
+    "date": "2027-01-02",
+    "brand": "Welockin",
+    "topic": "Planifier la semaine avant le premier examen",
+    "title": "YOUR PLAN SAYS REVISE ALL DAY. YOUR ROTA SAYS NINE TO FIVE.",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-02/C224/01.jpg",
+      "carousels/2027-01-02/C224/02.jpg",
+      "carousels/2027-01-02/C224/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "The blank square on Saturday looked promising until the rota came through.\n\nPut the things you can’t move into your revision timetable first. Count the trip home too. If the evening gives you half an hour, pick a question now so you can open the paper at the right page after work.\n\nSchedule that slot with WeLockIn at welock.in\n\n#RevisionTimetable #StudentJobs #JanuaryExams"
+  },
+  {
+    "id": "C225",
+    "version": 1,
+    "date": "2027-01-02",
+    "brand": "Welockin",
+    "topic": "Retrouver les mots exacts d’une citation",
+    "title": "YOU KNOW THE QUOTE. HOW DOES IT START AGAIN?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-02/C225/01.jpg",
+      "carousels/2027-01-02/C225/02.jpg",
+      "carousels/2027-01-02/C225/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "You remember the scene, the speaker and even where the line sits on the page. The first few words have vanished.\n\nTry turning “The street fell silent at noon” into T S F S A N. Cover the sentence and rebuild it. Now make a card for a line you need for your literature exam.\n\nPractise with a mate on a shared WeLockIn timer at welock.in\n\n#EnglishLiterature #ExamRevision #StudyTips"
+  },
+  {
+    "id": "C226",
+    "version": 1,
+    "date": "2027-01-02",
+    "brand": "Welockin",
+    "topic": "Réagir au rappel d’un livre de bibliothèque",
+    "title": "YOUR BOOK WAS DUE IN MARCH. WHY IS IT DUE ON MONDAY?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-02/C226/01.jpg",
+      "carousels/2027-01-02/C226/02.jpg",
+      "carousels/2027-01-02/C226/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "Your library loan might be shorter than you thought. Some unis bring the due date forward when another reader requests the book.\n\nCheck your own library account before you travel back to halls. If you can’t get there in time, contact the library and ask about return options.\n\nKeep your reading notes in view and block distractions with WeLockIn at welock.in\n\n#UniLibrary #StudentLife #EssayPrep"
+  },
+  {
+    "id": "C227",
+    "version": 1,
+    "date": "2027-01-02",
+    "brand": "Welockin",
+    "topic": "Décoder une phrase de langue étrangère à l’oreille",
+    "title": "YOU KNOW EVERY WORD. WHY CAN’T YOU HEAR THEM?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-02/C227/01.jpg",
+      "carousels/2027-01-02/C227/02.jpg",
+      "carousels/2027-01-02/C227/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "You can read the whole sentence in French. At normal speed, “les amis” sounds like one long word.\n\nTry a tiny dictation. Write what you hear before opening the transcript. Play it again and listen for the z sound linking the two words. Can you catch it in “les enfants” too?\n\nBlock distracting apps while you listen with WeLockIn at welock.in\n\n#FrenchRevision #ListeningSkills #LanguageStudent"
+  },
+  {
+    "id": "C228",
+    "version": 1,
+    "date": "2027-01-02",
+    "brand": "Welockin",
+    "topic": "Évaluer une réponse d’entraînement à deux",
+    "title": "YOUR MATE SAYS “LOOKS GOOD.” WHERE’S THE EVIDENCE?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-02/C228/01.jpg",
+      "carousels/2027-01-02/C228/02.jpg",
+      "carousels/2027-01-02/C228/03.jpg"
+    ],
+    "aiGenerated": true,
+    "caption": "“Looks good” is lovely to hear. It gives you very little to do before the exam.\n\nSwap practice answers and agree on one thing to look for. If the question asks for evidence, can your mate underline the sentence that connects your example to your claim? If they can’t, write it now.\n\nSet a shared timer with WeLockIn at welock.in\n\n#StudyBuddies #PeerFeedback #ExamPractice"
+  },
+  {
+    "id": "C229",
+    "version": 1,
+    "date": "2027-01-02",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "PITCH CHANGE OR ANOTHER RUGBY MEME?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-02/C229/01.jpg",
+      "carousels/2027-01-02/C229/02.jpg",
+      "carousels/2027-01-02/C229/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "The pitch is frozen. You need to know where training’s moved to. Somehow you’ve just watched six clips of your mate dropping the ball.\n\nIf your rugby club keeps announcements and chat in separate Discord channels, mute the chat using its bell icon. Mentions can still come through. Check the training post before you pack your boots.\n\nBlock your other distractions with WeLockIn at welock.in\n\n#UniRugby #DiscordTips #JanuaryExams"
+  },
+  {
+    "id": "C230",
+    "version": 1,
+    "date": "2027-01-02",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "COPIED TWO NUMBERS. WHY CAN I ONLY PASTE ONE?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-02/C230/01.jpg",
+      "carousels/2027-01-02/C230/02.jpg",
+      "carousels/2027-01-02/C230/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Every trip back to the economics article takes you past a fresh batch of headlines.\n\nOn your own Windows PC, turn on clipboard history before you start copying figures. Press Windows + V in your table to choose which one to paste. Check the years and units against the original source.\n\nBlock the news sites while you work out the change with WeLockIn at welock.in\n\n#EconomicsStudent #WindowsTips #DataSkills"
+  },
+  {
+    "id": "C231",
+    "version": 1,
+    "date": "2027-01-02",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "TWO PAGES. TWO PHOTOS. WHICH ONE CAME FIRST?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-02/C231/01.jpg",
+      "carousels/2027-01-02/C231/02.jpg",
+      "carousels/2027-01-02/C231/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Somewhere between the New Year fireworks and a picture of a cat is the second page of your practical.\n\nNext time, scan your results table and graph into the same note on your iPhone. Give the note a title you’ll recognise in a fortnight, like “Cooling curve practical”. Check the tiny numbers are legible before you put the sheets away.\n\nGive the graph your full attention with WeLockIn at welock.in\n\n#ChemistryStudent #LabNotes #iPhoneTips"
+  },
+  {
+    "id": "C232",
+    "version": 1,
+    "date": "2027-01-02",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "NO SIGNAL. NEW STATION. WHICH WAY TO HALLS?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-02/C232/01.jpg",
+      "carousels/2027-01-02/C232/02.jpg",
+      "carousels/2027-01-02/C232/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "You’ve got three screenshots of the station and none of the junction where you need to turn.\n\nWhile you’re still on Wi-Fi, download the area in Apple Maps. Check the whole route fits inside the box. Offline maps are available on iOS 17 or later in supported areas.\n\nKeep your travel apps handy and block the feeds with WeLockIn at welock.in\n\n#BackToUni #StudentHalls #AppleMaps"
+  },
+  {
+    "id": "C233",
+    "version": 1,
+    "date": "2027-01-02",
+    "brand": "Welockin2",
+    "topic": "Distractions numériques",
+    "title": "SHEET MUSIC ON YOUR IPAD. WHY ARE YOU ON REDDIT?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-02/C233/01.jpg",
+      "carousels/2027-01-02/C233/02.jpg",
+      "carousels/2027-01-02/C233/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "The tricky bit is four bars long. The detour to Reddit lasted most of your practice session.\n\nTry Guided Access to keep your iPad in the app with your score. Leave touch enabled so you can turn the page. On iPadOS 26, triple-click the same button to finish, authenticate and tap End.\n\nSet a separate practice timer on your phone with WeLockIn at welock.in\n\n#MusicStudent #PianoPractice #iPadTips"
+  },
+  {
+    "id": "C234",
+    "version": 1,
+    "date": "2027-01-02",
+    "brand": "Welockin3",
+    "topic": "Génie civil · Contraction thermique d’une passerelle",
+    "title": "COLD NIGHT. BRIDGE GAP. WIDER OR NARROWER?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-02/C234/01.jpg",
+      "carousels/2027-01-02/C234/02.jpg",
+      "carousels/2027-01-02/C234/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "That clunk under your bike wheels could be an expansion joint. How much room does a bridge need to move?\n\nTake a 20 m steel deck fixed at one end. Suppose each metre shortens by 0.012 mm for every degree Celsius it cools. A fall of 25°C opens the gap at the other end by 20 × 0.012 × 25 = 6 mm.\n\nTry a longer span with WeLockIn at welock.in\n\n#CivilEngineering #ThermalExpansion #EngineeringStudent"
+  },
+  {
+    "id": "C235",
+    "version": 1,
+    "date": "2027-01-02",
+    "brand": "Welockin3",
+    "topic": "Optique · Projeter une ombre avec des triangles semblables",
+    "title": "8 cm DINOSAUR. 24 cm SHADOW. HOW FAR FROM THE TORCH?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-02/C235/01.jpg",
+      "carousels/2027-01-02/C235/02.jpg",
+      "carousels/2027-01-02/C235/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "The dinosaur fits in your pocket. Its shadow fills a sheet of A4.\n\nTreat the torch as a point of light. Draw rays past the top and bottom of a flat dinosaur cutout held parallel to the wall. The two similar triangles give you the same ratio for heights as for distances from the light.\n\nTry it in halls with a shared WeLockIn timer at welock.in\n\n#PhysicsRevision #SimilarTriangles #ShadowPlay"
+  },
+  {
+    "id": "C236",
+    "version": 1,
+    "date": "2027-01-02",
+    "brand": "Welockin3",
+    "topic": "Python · Éléments distincts dans un ensemble",
+    "title": "I GAVE PYTHON FIVE SOCKS. IT GAVE ME THREE BACK.",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-02/C236/01.jpg",
+      "carousels/2027-01-02/C236/02.jpg",
+      "carousels/2027-01-02/C236/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Five socks came out of the wash. Your Python set only has three entries. Before you blame the washing machine, check what you counted.\n\nHere each number stands for a pattern. Two pairs and a lone sock give five items but only three distinct patterns. Find the missing sock and you’ll have six items. How many patterns?\n\nTest your guess with distractions blocked by WeLockIn at welock.in\n\n#PythonTips #ComputerScience #UniLife"
+  },
+  {
+    "id": "C237",
+    "version": 1,
+    "date": "2027-01-02",
+    "brand": "Welockin3",
+    "topic": "Maths · Dénombrer les carreaux d’une bordure",
+    "title": "9 TILES A SIDE. 36 ROUND THE EDGE?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-02/C237/01.jpg",
+      "carousels/2027-01-02/C237/02.jpg",
+      "carousels/2027-01-02/C237/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Your flatmate orders 36 tiles for a square border. Four are left over. Where did the counting go wrong?\n\nWhen you count all four sides, each corner turns up twice. For a square with n tiles along each side and a border one tile wide, try expanding n² − (n − 2)². Can you spot the four spare tiles in the result?\n\nGive yourself a quiet minute with WeLockIn at welock.in\n\n#MathsRevision #Algebra #CountingProblems"
+  },
+  {
+    "id": "C238",
+    "version": 1,
+    "date": "2027-01-02",
+    "brand": "Welockin3",
+    "topic": "Physique · Advection et diffusion dans l’eau",
+    "title": "BLUE DYE SWIRLS. IS THAT JUST DIFFUSION?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-02/C238/01.jpg",
+      "carousels/2027-01-02/C238/02.jpg",
+      "carousels/2027-01-02/C238/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "“The water turned blue, so it must be diffusion.” What else could be moving the dye?\n\nStirring stretches the blue streaks into thinner ribbons. Now the dye has a shorter distance to diffuse across each ribbon. Even without a spoon, tiny currents can carry colour through the glass.\n\nSketch a streak before and after stirring with WeLockIn at welock.in\n\n#FluidMechanics #Diffusion #PhysicsStudent"
+  },
+  {
+    "id": "C239",
+    "version": 1,
+    "date": "2027-01-02",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "A BONE INSIDE A TENDON? TRY YOUR KNEE.",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-02/C239/01.jpg",
+      "carousels/2027-01-02/C239/02.jpg",
+      "carousels/2027-01-02/C239/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "What’s the largest sesamoid bone in your body? You can see its outline through a pair of leggings.\n\nSketch the front of a knee. Place the patella in the quadriceps tendon, then draw the patellar ligament down to the bump on the front of the tibia. Can you name that bump without your atlas?\n\nTime a quick anatomy sketch with WeLockIn at welock.in.\n\n#LowerLimb #MedSchoolUK #AnatomySpotter"
+  },
+  {
+    "id": "C240",
+    "version": 1,
+    "date": "2027-01-02",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "WHY DO YOUR EARS POP AS A PLANE LANDS?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-02/C240/01.jpg",
+      "carousels/2027-01-02/C240/02.jpg",
+      "carousels/2027-01-02/C240/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "You’re flying back to uni. As the plane descends, cabin pressure rises. How does air get behind your eardrum?\n\nDraw an arrow from the nasopharynx through the Eustachian tube into the middle ear. A swallow can open the tube and help balance the pressure on either side of the eardrum.\n\nKeep your atlas open and block social apps with WeLockIn at welock.in.\n\n#EarAnatomy #Physiology #MedicalStudent"
+  },
+  {
+    "id": "C241",
+    "version": 1,
+    "date": "2027-01-02",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "TWO DROPS OF SWEAT. WHICH COOLS YOU MORE?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-02/C241/01.jpg",
+      "carousels/2027-01-02/C241/02.jpg",
+      "carousels/2027-01-02/C241/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "Halfway through a January gym session, there’s sweat on the floor. Does a bigger puddle mean more cooling?\n\nCompare a drop that falls straight off your forehead with one that evaporates there. The change from liquid to vapour takes energy from your skin. Now imagine the gym air is already packed with water vapour. What happens to evaporation?\n\nTry explaining it to a mate with WeLockIn at welock.in.\n\n#Thermoregulation #SportsPhysiology #MedStudent"
+  },
+  {
+    "id": "C242",
+    "version": 1,
+    "date": "2027-01-02",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "BP CUFF TOO SMALL. READING HIGH OR LOW?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-02/C242/01.jpg",
+      "carousels/2027-01-02/C242/02.jpg",
+      "carousels/2027-01-02/C242/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "The cuff fastens. Does that mean it fits?\n\nAt your next clinical skills session, check the arm measurement against the cuff range before you reach for the monitor. A cuff that’s too small can give a falsely high reading. One that’s too large can give a falsely low one.\n\nKeep your skills guide handy and block distracting sites with WeLockIn at welock.in.\n\n#ClinicalSkills #BloodPressure #MedSchoolUK"
+  },
+  {
+    "id": "C243",
+    "version": 1,
+    "date": "2027-01-02",
+    "brand": "Welockin4",
+    "topic": "Médecine",
+    "title": "ON PLACEMENT. ‘CAN I SEE THE GP ALONE?’ WHAT NOW?",
+    "status": "pending",
+    "images": [
+      "carousels/2027-01-02/C243/01.jpg",
+      "carousels/2027-01-02/C243/02.jpg",
+      "carousels/2027-01-02/C243/03.jpg"
+    ],
+    "aiGenerated": true,
+    "distribution": "automatic",
+    "caption": "You’ve been invited to sit in on a GP appointment. A few minutes later the patient wants privacy.\n\nThey can change their mind. Acknowledge the request, step out and give them space to speak to the GP. They don’t owe you an explanation.\n\nRehearse the moment with a coursemate in a shared WeLockIn session at welock.in.\n\n#GPPlacement #PatientChoice #MedicalStudents"
+  },
+  {
     "id": "C204",
     "version": 1,
     "date": "2027-01-01",

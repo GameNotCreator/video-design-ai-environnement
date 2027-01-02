@@ -1,0 +1,15 @@
+{
+  "id": "C225",
+  "brand": "Welockin",
+  "version": 1,
+  "date": "2027-01-02",
+  "topic": "Retrouver les mots exacts d’une citation",
+  "title": "YOU KNOW THE QUOTE. HOW DOES IT START AGAIN?",
+  "status": "pending",
+  "images": [
+    "carousels/2027-01-02/C225/01.jpg",
+    "carousels/2027-01-02/C225/02.jpg",
+    "carousels/2027-01-02/C225/03.jpg"
+  ],
+  "aiGenerated": true
+}

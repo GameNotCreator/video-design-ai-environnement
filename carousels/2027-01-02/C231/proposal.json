@@ -1,0 +1,16 @@
+{
+  "id": "C231",
+  "brand": "Welockin2",
+  "version": 1,
+  "date": "2027-01-02",
+  "topic": "Distractions numériques",
+  "title": "TWO PAGES. TWO PHOTOS. WHICH ONE CAME FIRST?",
+  "status": "pending",
+  "images": [
+    "carousels/2027-01-02/C231/01.jpg",
+    "carousels/2027-01-02/C231/02.jpg",
+    "carousels/2027-01-02/C231/03.jpg"
+  ],
+  "aiGenerated": true,
+  "distribution": "automatic"
+}

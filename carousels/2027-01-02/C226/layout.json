@@ -1,0 +1,47 @@
+{
+  "slug": "book-recall",
+  "hook": [
+    "YOUR BOOK WAS",
+    "|DUE IN MARCH.|",
+    "WHY IS IT DUE",
+    "|ON MONDAY?|"
+  ],
+  "guide": "CHECK |THE RECALL|",
+  "steps": [
+    [
+      "Open your library account",
+      "Has someone requested the book?",
+      "Check the new date against the email."
+    ],
+    [
+      "Save the reference",
+      "Note the edition and page numbers",
+      "you need before you take it back."
+    ],
+    [
+      "Check the return point",
+      "Look up weekend opening hours.",
+      "Away? Contact the library today."
+    ]
+  ],
+  "end": [
+    "|BOOK BACK.|",
+    "NOTES READY."
+  ],
+  "body": [
+    "Block social apps in WeLockIn while",
+    "you turn those notes into a plan."
+  ],
+  "art": [
+    "devices"
+  ],
+  "style": "devices",
+  "detail": 0.55,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "official.png"
+}

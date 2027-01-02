@@ -1,0 +1,51 @@
+{
+  "slug": "swallow-pressure",
+  "hook": [
+    "WHY DO YOUR",
+    "|EARS POP|",
+    "AS A PLANE",
+    "|LANDS?|"
+  ],
+  "guide": "TRACE |THE AIR|",
+  "steps": [
+    [
+      "Draw the eardrum",
+      "Sketch the ear canal on one side",
+      "and the middle ear on the other."
+    ],
+    [
+      "Add a hidden route",
+      "Draw the Eustachian tube from the",
+      "middle ear to the back of the nose."
+    ],
+    [
+      "Picture a swallow",
+      "Air can enter through the tube to",
+      "balance pressure across the eardrum."
+    ]
+  ],
+  "end": [
+    "|NOW TRY|",
+    "TAKE-OFF."
+  ],
+  "body": [
+    "Block your feeds in WeLockIn. Which",
+    "way would the air move on the climb?"
+  ],
+  "art": [
+    "list",
+    "Ear anatomy",
+    "TikTok",
+    "Reddit",
+    "Instagram"
+  ],
+  "style": "list",
+  "detail": 0.45,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "medical.png"
+}

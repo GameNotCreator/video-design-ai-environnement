@@ -1,0 +1,7 @@
+Your flatmate orders 36 tiles for a square border. Four are left over. Where did the counting go wrong?
+
+When you count all four sides, each corner turns up twice. For a square with n tiles along each side and a border one tile wide, try expanding n² − (n − 2)². Can you spot the four spare tiles in the result?
+
+Give yourself a quiet minute with WeLockIn at welock.in
+
+#MathsRevision #Algebra #CountingProblems

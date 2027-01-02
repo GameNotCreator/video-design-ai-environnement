@@ -1,0 +1,51 @@
+{
+  "slug": "winter-joint",
+  "hook": [
+    "COLD NIGHT.",
+    "BRIDGE GAP.",
+    "|WIDER OR|",
+    "|NARROWER?|"
+  ],
+  "guide": "SHRINK |THE DECK|",
+  "steps": [
+    [
+      "Sketch a steel footbridge",
+      "Fix the left end. Leave a small gap",
+      "at the right end before the path."
+    ],
+    [
+      "Cool the steel",
+      "The deck contracts. Keep the left",
+      "end fixed and draw it shorter."
+    ],
+    [
+      "Look at the right end",
+      "It moves away from the path.",
+      "The gap gets wider."
+    ]
+  ],
+  "end": [
+    "|WARM IT UP.|",
+    "WHAT MOVES?"
+  ],
+  "body": [
+    "Set a WeLockIn timer and sketch",
+    "the same bridge on a hot day."
+  ],
+  "art": [
+    "02:00",
+    "BRIDGE JOINT",
+    "Draw",
+    "Cool",
+    "Check"
+  ],
+  "style": "timer",
+  "detail": 0.5,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "science.png"
+}

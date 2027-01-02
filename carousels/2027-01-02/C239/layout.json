@@ -1,0 +1,51 @@
+{
+  "slug": "patella-in-tendon",
+  "hook": [
+    "A BONE",
+    "|INSIDE|",
+    "|A TENDON?|",
+    "TRY YOUR KNEE."
+  ],
+  "guide": "FIND |THE PATELLA|",
+  "steps": [
+    [
+      "Start at the thigh",
+      "Find the quadriceps on a model.",
+      "Trace its tendon towards the knee."
+    ],
+    [
+      "Spot the kneecap",
+      "The patella sits in that tendon.",
+      "It’s a sesamoid bone."
+    ],
+    [
+      "Follow the next link",
+      "The patellar ligament runs down",
+      "to the tibial tuberosity."
+    ]
+  ],
+  "end": [
+    "|COVER THE|",
+    "KNEECAP."
+  ],
+  "body": [
+    "Set a WeLockIn timer. Name the",
+    "structures above and below it."
+  ],
+  "art": [
+    "01:00",
+    "KNEE SPOTTER",
+    "Find",
+    "Cover",
+    "Name"
+  ],
+  "style": "timer",
+  "detail": 0.45,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "medical.png"
+}

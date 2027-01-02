@@ -1,0 +1,7 @@
+That clunk under your bike wheels could be an expansion joint. How much room does a bridge need to move?
+
+Take a 20 m steel deck fixed at one end. Suppose each metre shortens by 0.012 mm for every degree Celsius it cools. A fall of 25°C opens the gap at the other end by 20 × 0.012 × 25 = 6 mm.
+
+Try a longer span with WeLockIn at welock.in
+
+#CivilEngineering #ThermalExpansion #EngineeringStudent

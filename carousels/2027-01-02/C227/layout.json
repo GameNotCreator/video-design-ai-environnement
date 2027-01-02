@@ -1,0 +1,51 @@
+{
+  "slug": "audio-gaps",
+  "hook": [
+    "YOU KNOW",
+    "|EVERY WORD.|",
+    "WHY CAN’T YOU",
+    "|HEAR THEM?|"
+  ],
+  "guide": "CATCH |THE GAP|",
+  "steps": [
+    [
+      "Pick one sentence",
+      "Choose a short clip in the language",
+      "you study. Hide the transcript."
+    ],
+    [
+      "Write what you hear",
+      "Leave a gap for each bit you miss.",
+      "Replay once before you look."
+    ],
+    [
+      "Listen for the join",
+      "Check the transcript. Replay the bit",
+      "where two words sounded like one."
+    ]
+  ],
+  "end": [
+    "|GAP FILLED.|",
+    "LISTEN AGAIN."
+  ],
+  "body": [
+    "Keep the audio open and block your",
+    "feeds with WeLockIn as you listen."
+  ],
+  "art": [
+    "list",
+    "Listening",
+    "Reddit",
+    "TikTok",
+    "Instagram"
+  ],
+  "style": "list",
+  "detail": 0.42,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "official.png"
+}

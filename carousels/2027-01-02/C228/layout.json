@@ -1,0 +1,51 @@
+{
+  "slug": "mark-swaps",
+  "hook": [
+    "YOUR MATE SAYS",
+    "|“LOOKS GOOD.”|",
+    "WHERE’S",
+    "|THE EVIDENCE?|"
+  ],
+  "guide": "SWAP |ONE ANSWER|",
+  "steps": [
+    [
+      "Pick a practice question",
+      "Write separate answers to the same",
+      "prompt. Swap them with a mate."
+    ],
+    [
+      "Choose one criterion",
+      "If it asks for evidence, underline the",
+      "example that supports the claim."
+    ],
+    [
+      "Point to a gap",
+      "Ask where the example proves the",
+      "point. Rewrite that link together."
+    ]
+  ],
+  "end": [
+    "|ONE LINE EACH.|",
+    "SWAP AGAIN."
+  ],
+  "body": [
+    "Start a shared WeLockIn timer for a",
+    "second round with a new question."
+  ],
+  "art": [
+    "05:00",
+    "PEER REVIEW",
+    "Read",
+    "Mark",
+    "Edit"
+  ],
+  "style": "timer",
+  "detail": 0.47,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "mix.png"
+}

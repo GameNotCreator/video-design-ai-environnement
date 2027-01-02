@@ -1,0 +1,51 @@
+{
+  "slug": "dye-flow",
+  "hook": [
+    "BLUE DYE",
+    "|SWIRLS.|",
+    "IS THAT JUST",
+    "|DIFFUSION?|"
+  ],
+  "guide": "FOLLOW |THE DYE|",
+  "steps": [
+    [
+      "Add a drop of food colouring",
+      "Watch the blue streaks in a glass",
+      "of water. Give it one gentle stir."
+    ],
+    [
+      "Track a whole streak",
+      "The moving water carries the dye",
+      "round the glass. That’s advection."
+    ],
+    [
+      "Zoom in on one edge",
+      "Random molecular motion spreads",
+      "dye across the edge. That’s diffusion."
+    ]
+  ],
+  "end": [
+    "|ONE GLASS.|",
+    "TWO PROCESSES."
+  ],
+  "body": [
+    "Use WeLockIn to block your feeds",
+    "while you sketch both effects."
+  ],
+  "art": [
+    "list",
+    "Fluid flow",
+    "TikTok",
+    "Instagram",
+    "Reddit"
+  ],
+  "style": "list",
+  "detail": 0.48,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "mix.png"
+}

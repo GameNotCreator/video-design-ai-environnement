@@ -1,0 +1,45 @@
+{
+  "slug": "windows-two-figures",
+  "hook": [
+    "COPIED |TWO|",
+    "|NUMBERS.|",
+    "WHY CAN I ONLY",
+    "|PASTE ONE?|"
+  ],
+  "guide": "TRY |WINDOWS + V|",
+  "steps": [
+    [
+      "Set up clipboard history",
+      "On your own PC, press Windows + V.",
+      "Choose Turn on if prompted."
+    ],
+    [
+      "Copy two figures",
+      "Copy the figure for 2026 from a table.",
+      "Then copy the one for 2025."
+    ],
+    [
+      "Pick the earlier copy",
+      "Click the 2026 cell. Press Windows + V",
+      "and pick the first figure you copied."
+    ]
+  ],
+  "end": [
+    "|BOTH FIGURES.|",
+    "ONE TABLE."
+  ],
+  "body": [
+    "Use WeLockIn to block news sites",
+    "while you check the rest of the data."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.5,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "digital.png"
+}

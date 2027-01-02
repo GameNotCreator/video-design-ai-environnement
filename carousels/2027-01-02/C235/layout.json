@@ -1,0 +1,51 @@
+{
+  "slug": "dinosaur-shadow",
+  "hook": [
+    "8 cm DINOSAUR.",
+    "|24 cm SHADOW.|",
+    "HOW FAR FROM",
+    "|THE TORCH?|"
+  ],
+  "guide": "FIND |THE DISTANCE|",
+  "steps": [
+    [
+      "Draw a side view",
+      "Put a point light 90 cm from a wall.",
+      "Stand the toy between them."
+    ],
+    [
+      "Find the scale factor",
+      "The shadow is 24 cm tall. The toy",
+      "is 8 cm tall. That’s a factor of 3."
+    ],
+    [
+      "Work back from the wall",
+      "Divide 90 cm by 3. The toy stands",
+      "30 cm from the light."
+    ]
+  ],
+  "end": [
+    "|MOVE THE TOY.|",
+    "GUESS AGAIN."
+  ],
+  "body": [
+    "Share a WeLockIn timer with a mate.",
+    "Predict the height at 45 cm."
+  ],
+  "art": [
+    "01:00",
+    "SHADOW QUIZ",
+    "Draw",
+    "Guess",
+    "Test"
+  ],
+  "style": "timer",
+  "detail": 0.42,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "science.png"
+}

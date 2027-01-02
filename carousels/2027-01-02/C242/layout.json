@@ -1,0 +1,45 @@
+{
+  "slug": "cuff-size",
+  "hook": [
+    "|BP CUFF|",
+    "|TOO SMALL.|",
+    "READING HIGH",
+    "OR LOW?"
+  ],
+  "guide": "CHECK |THE CUFF|",
+  "steps": [
+    [
+      "Use a practice arm",
+      "Find the midpoint between the",
+      "shoulder and elbow on a model."
+    ],
+    [
+      "Measure around it",
+      "Compare the circumference with",
+      "the size range printed on the cuff."
+    ],
+    [
+      "Predict the error",
+      "A cuff that’s too small can give a",
+      "falsely high blood pressure reading."
+    ]
+  ],
+  "end": [
+    "|LARGER CUFF.|",
+    "SAME ARM."
+  ],
+  "body": [
+    "Block distractions with WeLockIn.",
+    "What if the cuff is too big?"
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.56,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "medical.png"
+}

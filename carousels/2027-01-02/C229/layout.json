@@ -1,0 +1,50 @@
+{
+  "slug": "discord-rugby",
+  "hook": [
+    "|PITCH CHANGE|",
+    "OR ANOTHER",
+    "|RUGBY MEME?|"
+  ],
+  "guide": "MUTE |ONE CHANNEL|",
+  "steps": [
+    [
+      "Find the chatter",
+      "Open your club’s Discord on a laptop.",
+      "Which channel gets all the memes?"
+    ],
+    [
+      "Mute that channel",
+      "Click the bell at the top right of that",
+      "channel. Mentions may still get through."
+    ],
+    [
+      "Check the team news",
+      "Leave the announcements channel",
+      "unmuted for changes to training."
+    ]
+  ],
+  "end": [
+    "|TEAM NEWS ON.|",
+    "FEEDS OFF."
+  ],
+  "body": [
+    "Keep Discord available. Block social",
+    "feeds with WeLockIn while you revise."
+  ],
+  "art": [
+    "list",
+    "After training",
+    "TikTok",
+    "Instagram",
+    "Reddit"
+  ],
+  "style": "list",
+  "detail": 0.48,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "digital.png"
+}

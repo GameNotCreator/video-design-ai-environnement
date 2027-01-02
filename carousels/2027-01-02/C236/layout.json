@@ -1,0 +1,45 @@
+{
+  "slug": "sock-set",
+  "hook": [
+    "I GAVE PYTHON",
+    "|FIVE SOCKS.|",
+    "IT GAVE ME",
+    "|THREE BACK.|"
+  ],
+  "guide": "SPOT |THE REPEATS|",
+  "steps": [
+    [
+      "Give each pattern a number",
+      "Two pairs and an odd sock. Type",
+      "socks = [2, 2, 5, 5, 8] in Python."
+    ],
+    [
+      "Count the socks",
+      "Run print(len(socks)). You get 5.",
+      "Each sock has a place in the list."
+    ],
+    [
+      "Count the patterns",
+      "Run print(len(set(socks))). You get",
+      "3. A set keeps each number once."
+    ]
+  ],
+  "end": [
+    "|ADD A SOCK.|",
+    "WHAT CHANGES?"
+  ],
+  "body": [
+    "Block social sites with WeLockIn and",
+    "try adding another 8 to the list."
+  ],
+  "art": null,
+  "style": "devices",
+  "detail": 0.46,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "science.png"
+}

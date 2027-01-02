@@ -1,0 +1,7 @@
+The dinosaur fits in your pocket. Its shadow fills a sheet of A4.
+
+Treat the torch as a point of light. Draw rays past the top and bottom of a flat dinosaur cutout held parallel to the wall. The two similar triangles give you the same ratio for heights as for distances from the light.
+
+Try it in halls with a shared WeLockIn timer at welock.in
+
+#PhysicsRevision #SimilarTriangles #ShadowPlay

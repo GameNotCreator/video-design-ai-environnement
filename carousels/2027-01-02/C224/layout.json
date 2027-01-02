@@ -1,0 +1,51 @@
+{
+  "slug": "real-week",
+  "hook": [
+    "YOUR PLAN SAYS",
+    "|REVISE ALL DAY.|",
+    "YOUR ROTA SAYS",
+    "|NINE TO FIVE.|"
+  ],
+  "guide": "PLAN |BACKWARDS|",
+  "steps": [
+    [
+      "Start with the exam",
+      "Mark the date of your first paper.",
+      "Cross out the time you’ll be in work."
+    ],
+    [
+      "Include the journey",
+      "Add the bus ride home and dinner.",
+      "When can you actually sit down?"
+    ],
+    [
+      "Give the gap one job",
+      "Got half an hour at seven? Pick one",
+      "past paper question to plan."
+    ]
+  ],
+  "end": [
+    "|ONE REAL SLOT.|",
+    "ONE QUESTION."
+  ],
+  "body": [
+    "Schedule a WeLockIn block for the",
+    "half hour you’ve actually got."
+  ],
+  "art": [
+    "list",
+    "After work",
+    "TikTok",
+    "Instagram",
+    "YouTube"
+  ],
+  "style": "list",
+  "detail": 0.52,
+  "tile": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "sourceSheet": "official.png"
+}

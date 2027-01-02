@@ -1,0 +1,16 @@
+{
+  "id": "C239",
+  "brand": "Welockin4",
+  "version": 1,
+  "date": "2027-01-02",
+  "topic": "Médecine",
+  "title": "A BONE INSIDE A TENDON? TRY YOUR KNEE.",
+  "status": "pending",
+  "images": [
+    "carousels/2027-01-02/C239/01.jpg",
+    "carousels/2027-01-02/C239/02.jpg",
+    "carousels/2027-01-02/C239/03.jpg"
+  ],
+  "aiGenerated": true,
+  "distribution": "automatic"
+}

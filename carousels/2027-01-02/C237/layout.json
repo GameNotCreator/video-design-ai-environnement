@@ -1,0 +1,50 @@
+{
+  "slug": "mosaic-edge",
+  "hook": [
+    "9 TILES A SIDE.",
+    "|36 ROUND|",
+    "|THE EDGE?|"
+  ],
+  "guide": "CHECK |THE CORNERS|",
+  "steps": [
+    [
+      "Draw a square of tiles",
+      "Make it 9 tiles by 9. Shade the top",
+      "and bottom rows. That’s 18 tiles."
+    ],
+    [
+      "Fill in both sides",
+      "You’ve shaded all four corners.",
+      "Add just 7 tiles on each side."
+    ],
+    [
+      "Count the border",
+      "18 + 7 + 7 gives 32. Check by taking",
+      "the 7 × 7 centre away from 9 × 9."
+    ]
+  ],
+  "end": [
+    "|BIGGER SQUARE.|",
+    "SAME TRICK."
+  ],
+  "body": [
+    "Block chat apps with WeLockIn.",
+    "Try a square 100 tiles across."
+  ],
+  "art": [
+    "list",
+    "Maths break",
+    "WhatsApp",
+    "Snapchat",
+    "Instagram"
+  ],
+  "style": "list",
+  "detail": 0.53,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "science.png"
+}

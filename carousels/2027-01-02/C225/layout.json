@@ -1,0 +1,51 @@
+{
+  "slug": "missing-word",
+  "hook": [
+    "YOU KNOW",
+    "|THE QUOTE.|",
+    "HOW DOES IT",
+    "|START AGAIN?|"
+  ],
+  "guide": "HIDE |THE WORDS|",
+  "steps": [
+    [
+      "Pick one short line",
+      "Find it in your set text. Write the",
+      "first letter of each word on a card."
+    ],
+    [
+      "Close the book",
+      "Use just the initials to write out",
+      "the whole line from memory."
+    ],
+    [
+      "Check the exact words",
+      "Compare your version with the text.",
+      "Hide the initials and try again."
+    ]
+  ],
+  "end": [
+    "|CARD DOWN.|",
+    "SAY THE LINE."
+  ],
+  "body": [
+    "Set a WeLockIn timer and test each",
+    "other on a line from the same scene."
+  ],
+  "art": [
+    "03:00",
+    "QUOTE QUIZ",
+    "Hide",
+    "Write",
+    "Check"
+  ],
+  "style": "timer",
+  "detail": 0.42,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "official.png"
+}

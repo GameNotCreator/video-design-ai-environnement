@@ -1,0 +1,15 @@
+{
+  "id": "C226",
+  "brand": "Welockin",
+  "version": 1,
+  "date": "2027-01-02",
+  "topic": "Réagir au rappel d’un livre de bibliothèque",
+  "title": "YOUR BOOK WAS DUE IN MARCH. WHY IS IT DUE ON MONDAY?",
+  "status": "pending",
+  "images": [
+    "carousels/2027-01-02/C226/01.jpg",
+    "carousels/2027-01-02/C226/02.jpg",
+    "carousels/2027-01-02/C226/03.jpg"
+  ],
+  "aiGenerated": true
+}

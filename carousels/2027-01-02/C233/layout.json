@@ -1,0 +1,51 @@
+{
+  "slug": "piano-ipad",
+  "hook": [
+    "|SHEET MUSIC|",
+    "ON YOUR IPAD.",
+    "WHY ARE YOU",
+    "|ON REDDIT?|"
+  ],
+  "guide": "KEEP |THE SCORE UP|",
+  "steps": [
+    [
+      "Set up Guided Access",
+      "In iPad Settings, tap Accessibility.",
+      "Turn on Guided Access."
+    ],
+    [
+      "Open your score",
+      "Triple-click the top button. Use the",
+      "Home button if your iPad has one."
+    ],
+    [
+      "Start the session",
+      "Pick Guided Access if asked. Tap Start",
+      "and set a passcode if prompted."
+    ]
+  ],
+  "end": [
+    "|ONE APP.|",
+    "ONE PASSAGE."
+  ],
+  "body": [
+    "Block distractions on your phone",
+    "with WeLockIn while you practise."
+  ],
+  "art": [
+    "10:00",
+    "PIANO PRACTICE",
+    "Slow",
+    "Repeat",
+    "Play"
+  ],
+  "style": "timer",
+  "detail": 0.47,
+  "tile": [
+    2,
+    2,
+    1,
+    0
+  ],
+  "sourceSheet": "mix.png"
+}

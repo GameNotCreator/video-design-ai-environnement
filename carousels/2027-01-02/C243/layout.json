@@ -1,0 +1,51 @@
+{
+  "slug": "student-step-out",
+  "hook": [
+    "ON PLACEMENT.",
+    "|‘CAN I SEE|",
+    "|THE GP ALONE?’|",
+    "WHAT NOW?"
+  ],
+  "guide": "PRACTISE |THE EXIT|",
+  "steps": [
+    [
+      "Set the scene",
+      "You’re observing a GP consultation.",
+      "Your mate plays the patient."
+    ],
+    [
+      "Change the plan",
+      "Halfway through, they say, ‘Could I",
+      "speak to the GP alone?’"
+    ],
+    [
+      "Respect their choice",
+      "Say, ‘Of course. I’ll step outside.’",
+      "Leave promptly. No reason needed."
+    ]
+  ],
+  "end": [
+    "|SWAP ROLES.|",
+    "TRY IT AGAIN."
+  ],
+  "body": [
+    "Share a WeLockIn timer. Practise what",
+    "you’d say if they asked at the door."
+  ],
+  "art": [
+    "02:00",
+    "GP PLACEMENT",
+    "Ask",
+    "Exit",
+    "Swap"
+  ],
+  "style": "timer",
+  "detail": 0.43,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "mix.png"
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "sweat-evaporation",
+  "hook": [
+    "|TWO DROPS|",
+    "OF SWEAT.",
+    "WHICH COOLS",
+    "|YOU MORE?|"
+  ],
+  "guide": "TRACK |TWO DROPS|",
+  "steps": [
+    [
+      "Draw a runner",
+      "Put two drops of sweat on the skin.",
+      "Give each one a different route."
+    ],
+    [
+      "Let one drip off",
+      "It lands on the floor as a liquid.",
+      "It hasn’t evaporated on the skin."
+    ],
+    [
+      "Turn one into vapour",
+      "Evaporation takes heat from the skin.",
+      "That’s the one to circle."
+    ]
+  ],
+  "end": [
+    "|SAME RUN.|",
+    "HUMID AIR."
+  ],
+  "body": [
+    "Set a shared WeLockIn timer. Explain",
+    "why less sweat can evaporate."
+  ],
+  "art": [
+    "02:00",
+    "HEAT LOSS",
+    "Draw",
+    "Pair",
+    "Explain"
+  ],
+  "style": "timer",
+  "detail": 0.46,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "medical.png"
+}

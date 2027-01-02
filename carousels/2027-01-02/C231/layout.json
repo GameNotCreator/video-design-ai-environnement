@@ -1,0 +1,51 @@
+{
+  "slug": "scan-practical",
+  "hook": [
+    "TWO PAGES.",
+    "|TWO PHOTOS.|",
+    "WHICH ONE",
+    "|CAME FIRST?|"
+  ],
+  "guide": "SCAN |BOTH PAGES|",
+  "steps": [
+    [
+      "Open a note on iPhone",
+      "Tap the paperclip in Notes. Pick",
+      "Scan Documents."
+    ],
+    [
+      "Start with the results",
+      "In Auto, hold the camera over your",
+      "table until the first page scans."
+    ],
+    [
+      "Add the graph",
+      "Scan the graph next, then tap Done.",
+      "Check you can read both axes."
+    ]
+  ],
+  "end": [
+    "|ONE SCAN.|",
+    "BOTH PAGES."
+  ],
+  "body": [
+    "Start a WeLockIn timer and explain",
+    "one pattern in your results."
+  ],
+  "art": [
+    "05:00",
+    "CHEMISTRY",
+    "Read",
+    "Plot",
+    "Explain"
+  ],
+  "style": "timer",
+  "detail": 0.56,
+  "tile": [
+    2,
+    2,
+    0,
+    1
+  ],
+  "sourceSheet": "digital.png"
+}

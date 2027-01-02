@@ -1,0 +1,51 @@
+{
+  "slug": "maps-back-to-halls",
+  "hook": [
+    "|NO SIGNAL.|",
+    "NEW STATION.",
+    "WHICH WAY",
+    "|TO HALLS?|"
+  ],
+  "guide": "SAVE |THE WALK|",
+  "steps": [
+    [
+      "Find the station",
+      "Before you travel, open Maps on",
+      "iPhone. Press and hold the station."
+    ],
+    [
+      "Set the area",
+      "When the pin appears, tap Download.",
+      "Fit the whole walk to halls in the box."
+    ],
+    [
+      "Tap Download again",
+      "Wait for it to finish. You can now get",
+      "walking directions offline."
+    ]
+  ],
+  "end": [
+    "|MAP SAVED.|",
+    "BAG PACKED."
+  ],
+  "body": [
+    "Leave Maps available and use WeLockIn",
+    "to block feeds while you pack."
+  ],
+  "art": [
+    "list",
+    "Packing",
+    "Instagram",
+    "TikTok",
+    "Snapchat"
+  ],
+  "style": "list",
+  "detail": 0.49,
+  "tile": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "sourceSheet": "digital.png"
+}

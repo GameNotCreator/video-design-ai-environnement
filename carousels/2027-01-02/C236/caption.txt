@@ -1,0 +1,7 @@
+Five socks came out of the wash. Your Python set only has three entries. Before you blame the washing machine, check what you counted.
+
+Here each number stands for a pattern. Two pairs and a lone sock give five items but only three distinct patterns. Find the missing sock and you’ll have six items. How many patterns?
+
+Test your guess with distractions blocked by WeLockIn at welock.in
+
+#PythonTips #ComputerScience #UniLife
